@@ -1,5 +1,131 @@
 [
   {
+    "id": 1795888805249,
+    "fecha": "2026-11-28",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Vadhir Derbez: anulan orden de aprehensión, pero la Fiscalía mantiene abierta la investigación",
+    "descripcion": "Magistrados del Poder Judicial de la CDMX dejaron sin efectos la orden de aprehensión contra el actor por presunta violación, al acoger irregularidades procesales señaladas por su defensa. El expediente sigue activo y la Fiscalía podría solicitar nuevas diligencias o una nueva orden si reúne más pruebas.",
+    "narracion": "La resolución emitida por magistrados del Poder Judicial de la Ciudad de México que deja sin efectos la orden de aprehensión contra Vadhir Derbez constituye un punto de inflexión procesal, no una exoneración. El tribunal de alzada acogió los argumentos de la defensa sobre irregularidades en el trámite de la medida cautelar, pero no se pronunció sobre el fondo de la imputación por presunta violación. El expediente permanece abierto en la Fiscalía capitalina, que conserva la facultad de solicitar nuevas diligencias y, en su momento, consignar el caso ante un juez de control o pedir una nueva orden de captura si reúne más pruebas.\n\nEl caso inició por una denuncia presentada en la capital y ha tenido un largo recorrido judicial. La defensa del actor sostuvo irregularidades procesales que los magistrados validaron únicamente en cuanto a la orden de aprehensión. Esto significa que Derbez no está exonerado: simplemente, la medida cautelar fue revocada por cuestiones de procedimiento. La Fiscalía mantiene la indagatoria bajo reserva, y el actor puede continuar con su carrera mientras el proceso legal sigue su curso.\n\nEn el plano industrial, el caso ilustra la tensión entre la presunción de inocencia y la protección de las víctimas en la industria del espectáculo mexicano. La resolución no declara inocente al actor, solo elimina la orden de captura, lo que subraya la importancia de distinguir entre fallos procesales y sentencias de fondo. Para productoras, agencias de representación y recintos, el episodio recuerda la necesidad de protocolos claros ante imputaciones penales que afectan la continuidad de proyectos y la confianza del público.\n\nEn paralelo, la cartelera nacional muestra la diversidad de la industria: José Eduardo Derbez protagoniza el taquillazo \"Mesa de regalos\", mientras Mariana Bo aclaró públicamente que también está soltera tras el desmentido de romance. En el ámbito musical, KATSEYE completó su primer concierto en México con tres integrantes debido a que Megan se retiró por motivos de salud, y Alejandra Guzmán canceló un concierto en la Arena Ciudad de México por una nueva dislocación de cadera, aunque luego aclaró que la lesión no fue grave y continuará con sus presentaciones. Estos hechos, junto con la biografía de Johnny Depp que revela sus excesos y conflictos en Hollywood, configuran un panorama donde los litigios, la salud de los artistas y las narrativas biográficas inciden directamente en la programación de recintos, los contratos de gira y la cobertura mediática.\n\nLa industria cultural mexicana observa con atención el desenlace del caso Derbez, pues establece precedentes sobre cómo se comunican las decisiones judiciales y cómo las productoras gestionan riesgos reputacionales y contractuales cuando un talento enfrenta un proceso penal. La Fiscalía tiene la última palabra: el expediente sigue activo y cualquier nueva prueba podría reactivar la medida. Mientras tanto, Vadhir Derbez respira, pero no está exonerado.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: ¿Qué ver?: \"Mesa de regalos\", el taquillazo de José Eduardo Derbez que estrenó cuando aún era feliz",
+        "url": "https://www.eluniversal.com.mx/espectaculos/que-ver-mesa-de-regalos-el-taquillazo-de-jose-eduardo-derbez-que-estreno-cuando-aun-era-feliz/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Mariana Bo le responde a José Eduardo Derbez luego de que negara su romance: \"Yo también estoy soltera\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/mariana-bo-le-responde-a-jose-eduardo-derbez-luego-de-que-negara-su-romance-yo-tambien-estoy-soltera/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Johnny Depp: una nueva biografía revela sus excesos, conflictos en Hollywood y su turbulenta vida fuera de cámaras",
+        "url": "https://www.quien.com/espectaculos/2026/11/27/johnny-depp-una-nueva-biografia-revela-sus-excesos-conflictos-en-hollywood-y-su-turbulenta-vida-fuera-de-camaras",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Anulan orden de aprehensión contra Vadhir Derbez",
+        "url": "https://www.quien.com/espectaculos/2026/11/27/anulan-orden-de-aprehension-contra-vadhir-derbez",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "La Chispa: Alejandra Guzmán vuelve a sufrir de la cadera",
+        "url": "https://lachispa.mx/alejandra-guzman-vuelve-a-sufrir-de-la-cadera/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "La Chispa: El hijo de Ricky Martin derrocha complicidad junto a su novia",
+        "url": "https://lachispa.mx/el-hijo-de-ricky-martin-derrocha-complicidad-junto-a-su-novia/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: KATSEYE termina primer concierto en México con tres integrantes; Megan se retira por motivos de salud",
+        "url": "https://www.eluniversal.com.mx/espectaculos/katseye-termina-primer-concierto-en-mexico-con-tres-integrantes-megan-se-retira-por-motivos-de-salud/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Memo Villegas le huye al matrimonio",
+        "url": "https://www.eluniversal.com.mx/espectaculos/memo-villegas-le-huye-al-matrimonio/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Alejandra Guzmán cancela concierto en Arena Ciudad de México debido a nueva dislocación de cadera; show será reprogramado",
+        "url": "https://www.eluniversal.com.mx/espectaculos/alejandra-guzman-cancela-concierto-en-arena-ciudad-de-mexico-debido-a-nueva-dislocacion-de-cadera-show-sera-reprogramado/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Alejandra Guzmán no tuvo una lesión de cadera grave y anuncia que continuará con sus conciertos",
+        "url": "https://www.eluniversal.com.mx/espectaculos/alejandra-guzman-no-tuvo-una-lesion-de-cadera-grave-y-anuncia-que-continuara-con-sus-conciertos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Leonardo Aguilar asume el peso de ser un Aguilar",
+        "url": "https://www.eluniversal.com.mx/espectaculos/leonardo-aguilar-asume-el-peso-de-ser-un-aguilar/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: ¿Qué películas ver este fin de semana? Ariana Grande y Ana de la Reguera encabezan los estrenos en cartelera",
+        "url": "https://www.eluniversal.com.mx/espectaculos/que-peliculas-ver-este-fin-de-semana-ariana-grande-y-ana-de-la-reguera-encabezan-los-estrenos-en-cartelera/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Doce lunas: Ana de la Reguera y Victoria Franco ponen el dedo en la llaga sobre las adicciones y la maternidad",
+        "url": "https://www.quien.com/cultura/2026/11/28/doce-lunas-ana-de-la-reguera-adicciones-maternidad",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Cuando el torero se quita el traje de luces: Entrevista con Andrés Roca Rey",
+        "url": "https://www.quien.com/cultura/2026/11/27/cuando-el-torero-se-quita-el-traje-de-luces-entrevista-con-andres-roca-rey",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Reforma: Se le vuelve a 'zafar' la cadera a Alejandra Guzmán",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaWxybGFpTG5lRFRRM3FGZi1PX0xYSXFoVVBaVDJ3cVVHSy1lZXZNcnI4bjRCUXBXSEthbzZmaHR2bGk0R0tIUEZFY2ZOTEhmLWI1c015M0Z1NzQ5a251WnhPSS00UWdlZm9HSmctTUNMWWxoR0U1bWthSHV4UzQ5YWFTcmFuWXZEOVFV?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "HOLA: Aitana tiene las uñas más originales (y divertidas) para dar su primer concierto en la ciudad de Nueva York",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSjd1b1pnOS1JbDAtZWt5NFJDZS1ydE41X3JvbU83Y0Jta3ZTVEhfeEJVU1VYY0lGY3JSbm5kV1VXc09MeXRNNHhUT0taV1pvcG9XemxXb0J2elMxQmdueTJqdml2aWs2WTIxc0lmZHZSbVA5VEZnUXA1dTFEMU0takNFeHE1R1VJZFBKMkdKWUdDdTBMN1RoZE1Ham5jZDlCSnFSeXZVZUotUTdzLUo1cjBkalBTcy1mMC1RejQ1a0YyQQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "TV Azteca: La Granja VIP: Ver EN VIVO y GRATIS el Viernes de Traición que definirá la Lista de Nominados en la semana 12; sigue la transmisión ONLINE hoy 27 de noviembre",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOVA4c0lRNFNVbkR1UFRjVHVndEc0LWpfZ1BodUwtRF9qVFVHbjBmTE9GT2xEYjZ0NnFKbUV3eUFleWktQ2Jjekh2aFpZM1NZeHZGcDVJT2xZd09VejUwaGpnUnRjRmZmMjRUckhmaExIaGRPN2plWVhuSnhtOGVBUzg1X3U4bUhubUNHYWpJajNVZ1Zqb2dMU3l5enItVlNjcmxYQVZtQVB0MkZaLU9FR0hBYjZ6a1Y3dk5RRFVUOWM0RFZNWUQ3TWQtNHRHQ3B3eDNtRVFmdUxrZFFOMjZXamt5RlFCQlc1NUVRR3Z1RjItZ9IBhgJBVV95cUxOYWpfYTI2QnRkZTdtVmVrUnphYmFPU1FKNk1UUEV2NzJ3NVM2VXROZGFOVnlxdjNoYmR5Tlk0a2JyVURlR2xKeUlZOXpfYzhGd0llRElWdDhPMnhmLVI0UmZEYnYzbTctQ21rNVRuZVBXX0hRN0k2R1ptSE9jLVc5LVZwNFpKbzQ1bmY2aVNKbDgtWHNhUDNUWndPM29tTGNJV2xsbVZ3WXhMYk9jSUhMR0NZc3hWeXJERWViMnF6MkdoTWVwX0NVSnJhWVpNNXlVQnY1NmpLaDBkbVBDME41UWNOWWpjWnh5UEhuNEZIcHkxR1IzbDlKUFdIQnFNcE85MU9aUVR3?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Financiero: La historia detrás de la película ‘Puedes verlo todo’: Así recrearon el fraude en Theranos",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ0I2d1E2cUxNZzNvSGxlNEgtUXkyNDVFVUd3S2FnVHRDNjNucWtNR2J5dTdkaVA0UlhyUzJWaEwtcjExallXVjdvd2lLS0lRR0EzY3doQmVpdjZON2ZPRzVhdEwxdnVIMl9KM2NuMXBJaUoxSGxtUFd0bkUzQ0FsY0NsNEhyNW5TV3ZORVB4Yng1cTdoT3JILWwwcnYwX2VoQmFpTjB5eGxRLWZmellxeWtXMEhBNl9WUDJOdXBXRjVrYnBzOE1SNXZzOVlPQkR4UVVNZ2NTcHk1Q01TS0hZcw?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Sin Embargo: Bronson Reed, luchador de la WWE, fallece a los 38 años por complicaciones médicas",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzNMa2RpMGFjX0VTVXNFVi1CMWxaYUdYXy1BZVJUYkRLT2J4Tm0zSktpMFQ0dGJRMVlVbzZfWWtEZ1ZJWURoUTVJczU3VmhPV0J2dF8xUDRiWHV4UzhfOWZSSmU3VE5Fdmw4ZnU4MUhZRTE1OEV6VkNiNmxXNlk2ZDRQVlp4MjBkZktqNDVCOWMwWVNqaGlaeDBSa3NxQzE1bm10em04VkJPdDZFRU13b2lWMm1mUQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Infobae: Luis de Llano se niega a volver a pedir disculpas a Sasha Sokol y habló de la nueva orden de arresto en su contra",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaWVZXzNnNTBUMTBWbjdEVGRva1F5Q0xDUWlnNjA0MTNHTFdlaVRGYkpJYWVpbVMzblliamI5VmdZdkpHQjBfNG1qSUVsdkEwRFRpSzBlSnpQYS1WcGFzTUJVOWZPYlhObERyV25FLW5lZnM1MmczdEhBc0M0di03ZU1xMUUzR3VGWlpfTHBtcHlMdTlmaW9sUEZpb1lCalhsN25iRXg0ZjZRWlF1UUhhMGt3V2owaWUzRF9XTFl2d2NMM3hHV1I5Vk5FN3pDNTRId1lzaDZKV1l4RUpuQXgyNW94SFgyZHlZNnNCONIBhwJBVV95cUxQakFBeHZDWkl4a2haRldHYS1kUGVWVkRNdjlSMi1jdDNVYzkzQjRpUVR5TURwdGFKenhOUTZoRjZwQnFpc2cxY0hUMWxYc3JPUWY0blM4MEtjU2htTVhoM3MxYVFwaTB2a2toZlkzcV9tTzlOUHVxRk1jMXFheEhjQ2NKZzlDVWVxTC1BcFA5SGNVdGRySUoyX0J1NFZZcUoxSUoxNjRaNDZ3SzY3dmNtWG84WWx0cU5HckF1UnhHZTdkTVdRTzBuQmNuNUZic0VmYS1xX2EzZlZNb2N3QUdfVkhKY25nNENrMWtNcHFYcUxxbldVNnlySkZuYWlIcFROQ0lMdDZ2cw?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Sol de México: Feria de León 2027: liberan boletos gratis para conciertos el 1 de diciembre; conoce cuáles son - El Sol de León",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcG5FQWJsOHlMQlNRTUhpeWJnbWd6S0ZmZk53MUdRcGswd3h3eDlld1I4TWdFQ3BBX2VGU3FNRUdFMmE0TGZuR1FiMWN0OFUzZXB4LWhlYWYtZnh3VmdKb3o2VGo1TnRDMDN2Sjg4Vmtkb2NTaTRPTFZJaW83TzNtSExQbHJOVTVaYVZFYmRhQ3dmeG9wZkFKcTFNLWtkMmlkaVpzQkY1UnZDdGw4N1dnaGk1YzlGOENtLUJFQUFtWVY5aTlIUldkdlI5OThnZW9Zc3VvZTd3?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: “El duelo es un fenómeno fisiológico”: Siri Hustvedt recuerda a Paul Auster en Guadalajara",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSnlEN3NWTjZibE5VbzlZSVB6aDM3VE44S2hnSkJXc0tSYUhqYWQ0c0d6WGQ1VlhhamxkeW9tdi1ubjZiYmFpV1dBbHRuLUJldVY1bTl3V29kM1ZlS3o1Vm5Kajdvajdtd19fV2ctWHgxUmlhaWxNcHd4eXZEc0J2S3NNbHlhZE9lQTNCMzFSYWt5aTRiQjRHZmdmLTBjWGdacms2Y3ZQYWxoN1A4M2NuNG94ZDVJeDdYYXJmZmhtaFZaUWh1bEZhaGF4R2JLRGhxUmY4eg?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=0CYnV4t5z0o"
+  },
+  {
     "id": 1795827605063,
     "fecha": "2026-11-27",
     "categoria": "Noticias México",
