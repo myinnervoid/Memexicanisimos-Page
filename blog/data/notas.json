@@ -1,5 +1,131 @@
 [
   {
+    "id": 1795892406897,
+    "fecha": "2026-11-28",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Aranceles de EU frenan inversión automotriz en México, según S&P",
+    "descripcion": "Standard & Poor's advierte que el proteccionismo estadounidense desalienta capital fresco y encarece vehículos en México. Samsung lanza función de accesibilidad y Mercado Libre remata pantalla QLED.",
+    "narracion": "La industria automotriz mexicana enfrenta un panorama adverso tras el giro proteccionista de Estados Unidos, de acuerdo con un análisis de Standard & Poor's (S&P) difundido esta semana. Guido Vildozo, director asociado de la calificadora, señaló que el resultado se traducirá en menos proyectos productivos y en autos más caros en las agencias. La medida afecta directamente la competitividad de México como plataforma de exportación, ya que concentra la inversión en territorio estadounidense y deja al país en la orilla. En el corto plazo no llegarán más plantas ni capital fresco a la industria automotriz nacional, lo que frena el crecimiento del sector y la generación de empleo. \n\nEl análisis de S&P subraya que los aranceles impuestos por Estados Unidos desalientan la inversión extranjera directa en México, pues las armadoras prefieren instalar sus nuevas fábricas en territorio estadounidense para evitar los gravámenes. Esta situación se suma a los desafíos que ya enfrentaba la industria por la transición hacia vehículos eléctricos y la competencia de China. Vildozo explicó que el proteccionismo estadounidense no solo afecta las decisiones de inversión, sino que también encarece los vehículos importados desde México, lo que repercute en los consumidores finales. \n\nMientras tanto, en el ámbito tecnológico, Samsung presentó una función de accesibilidad llamada 'Tiempo para realizar una acción', que extiende los segundos que permanecen visibles las notificaciones emergentes en los Galaxy. Esta herramienta permite al usuario decidir con calma qué hacer con los avisos, sin presiones, y está diseñada para personas con discapacidades cognitivas o motoras. La función se puede configurar en los ajustes de accesibilidad de los dispositivos Galaxy compatibles. \n\nEn el comercio electrónico, Mercado Libre remata una pantalla QLED de 65 pulgadas Aiwa con Roku TV integrado por 7,861 pesos, gracias al Black Friday 2026. La oferta incluye promociones bancarias que reducen aún más el precio final, lo que la convierte en una opción accesible para los usuarios mexicanos. \n\nEstos hechos reflejan un entorno donde la tecnología avanza con opciones accesibles, mientras la política comercial impone retos significativos a la economía mexicana. La inversión automotriz se contrae, pero el consumo digital y las ofertas tecnológicas siguen su curso. La soberanía tecnológica nacional se ve tensionada por decisiones externas, y la comunidad digital encuentra en las promociones una válvula de escape. Visita memexicanisimos.com para más análisis.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "Xataka México: Samsung tiene una función para que los avisos de tu celular no desaparezcan antes de que puedas utilizarlos",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/samsung-tiene-funcion-avisos-tu-celular-no-desaparezcan-puedas-utilizarlos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Mercado Libre está rematando la grandiosa pantalla QLED de 65 pulgadas Aiwa con Roku TV integrado gracias al Black Friday 2026",
+        "url": "https://www.xataka.com.mx/seleccion/mercado-libre-esta-rematando-grandiosa-pantalla-qled-65-pulgadas-aiwa-roku-tv-integrado-gracias-al-black-friday-2026",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Expansión Tech: Primera tormenta invernal amenaza con congelar CDMX este fin de semana, con temperaturas de hasta 3°C y lluvias fuertes",
+        "url": "https://news.google.com/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Si siempre caminas rápido, la psicología tiene una explicación: podrías ser una persona más organizada y enfocada en tus objetivos",
+        "url": "https://www.xataka.com.mx/medicina-y-salud/siempre-caminas-rapido-psicologia-tiene-explicacion-podrias-ser-persona-organizada-enfocada-tus-objetivos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Cómo configurar el navegador, teléfono y SMS predeterminados en un Samsung Galaxy",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/como-configurar-navegador-telefono-sms-predeterminados-samsung-galaxy",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon tiene la pantalla ideal para tu sala, y gracias al Black Friday está de remate: Hisense MiniLED QLED 4K de 65 pulgadas",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-tiene-pantalla-ideal-para-tu-sala-gracias-al-black-friday-esta-remate-hisense-miniled-qled-4k-65-pulgadas",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Walmart y Xataka México te regalan el juego del momento: así puedes participar",
+        "url": "https://www.xataka.com.mx/seleccion/walmart-xataka-mexico-te-regalan-juego-momento-asi-puedes-participar",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Aranceles de Estados Unidos truncan el sueño automotriz de México: sin nuevas fábricas y con coches más caros",
+        "url": "https://www.xataka.com.mx/automovil/aranceles-estados-unidos-truncan-sueno-automotriz-mexico-nuevas-fabricas-coches-caros",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon tiene el regalo de Navidad perfecto para los fans de Marvel: La torre de Los Vengadores en su versión de LEGO",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-tiene-regalo-navidad-perfecto-para-fans-marvel-torre-vengadores-su-version-lego",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Texas vendió a SpaceX siete terrenos cerca de la frontera con México por 10 dólares, pero documentos revelan que pagó más de 364,000",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/texas-vendio-a-spacex-siete-terrenos-cerca-frontera-mexico-10-dolares-documentos-revelan-que-pago-364-000",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: La IA de Samsung ahora te sugiere qué hacer según lo que aparece en pantalla: así funciona Now Nudge",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/ia-samsung-ahora-te-sugiere-que-hacer-que-aparece-pantalla-asi-funciona-now-nudge",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Morena quiere frenar los abusos en los seguros médicos en México. Su propuesta permitiría cambiar de compañía sin perder años de antigüedad",
+        "url": "https://www.xataka.com.mx/otros-1/morena-quiere-frenar-abusos-seguros-medicos-mexico-su-propuesta-permitiria-cambiar-compania-perder-anos-antiguedad",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Acaba de llegar a Netflix una de las mejores películas de terror psicológico moderno; tiene 79% de aprobación",
+        "url": "https://www.xataka.com.mx/cine-y-tv/acaba-llegar-a-netflix-mejores-peliculas-terror-psicologico-moderno-tiene-79-aprobacion",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: 15 cupones secretos de Amazon en Black Friday 2026: ofertas en Ninja, Shark, skin care, edredones y hasta computadoras",
+        "url": "https://www.xataka.com.mx/seleccion/15-cupones-secretos-amazon-black-friday-2026-ofertas-ninja-shark-skin-care-edredones-computadoras",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "MILENIO: ¿Cómo descargar STICKERS con audio en WhatsApp con Android y Apple? | GUÍA",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNjFkNGt6b0hKcjE5azl1ZXlBY0VhSklxeE44R0JfTEpKQ1FFdktnYUR1a0VrbjVUM3lkci1Qa0Q3R05yVG9ZU0RGRWlPNUd3b3VGcXJ5VVJSWEJaLW5ybjZIbDg4b1UxQzQ3WHpMQUpMOUNTUFRQQ29ZSFppYmRiRThRemJZNlQ3N0k40gGLAUFVX3lxTE5iWUhpMnpCZmtOdG1VWUVaXzZMNWhXLXJna0ZqYjVIa0tLZFZpa3k5Wk01cWh4THRhNGdSYS1OQVJoYlZ4ejYzRm0waEdwZVhyMzY4VVZta1NDaUhXSkxER2NSbGJBTGN6V3NfSGcxSzk3R0xWTTZFYnJiR1RtUDlGem5MdWlYVnh2Mm8?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "BBC: Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05XzRvVngwdHl2Ml93SEQxWUZzRXVTNWE0cjFKTjhwWlloX0JWcVc4TEtzdmdBQkV5V0dvQnl1S1JVNVJ5WnJDQU1Ecmt3blZObndGbGFaa1hHSmZv0gFiQVVfeXFMUHRBbC1vUXIySFBFNmgyLVp2blBLWFB3eE5EaUVzUzNsWVRnYmE2LWRtTHBHV05RY3VENzFUTW9NRlJ2RmlCVVMzSURvRDFyaWVHOUhWdERoTW5IQnFYQ3FhTVE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Meteored México: Consumen 4 veces más electricidad que toda una ciudad: el brutal coste energético de los centros de datos de IA",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSkF2dnBKOVVaanRTbHVEQU1RVEJoN2lvcU81WjYyX0VPa3FXUXdtenEtZHJhSG4xNDBIbFZfYzZod2xWMTAxQ0EwNUVTZ3FOV0RyVFF4Z3htQ2RCQzBlWEo3QXRCbUZ3MFdEaVRaQi15MmNQZUprUGFLeUl1cG15TDJhSDF3OWF0UDlYYkNWd2FTNlF4V29LWEJIVmZZX2RIT2ZwRWdJeUFfQll4MnV1Y2NuOGdPNDhNZlBZV04wcW5tc0xSa1FPbjdYMWh4OWdaUm53eDBBaDg4NndWVFFWejBOVHpod25INzZDRVlSR2E?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Financiero: Nvidia, en ‘aprietos’: Hallan chips de IA restringidos en centro de datos ligado a Alice Huang",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYWV6Z3k3UFRkUHNQZFZwS2liMy1ORVBxeTd4bzR5X1l0T0c2Q2hsYWxrRG5XNC1KWkp5SW40SUR3YTdKVUg5eGJ5TDFiTDhNZVVqMjU3eVhmUk5PMFh5YUNCeWRjU2hZMVhUOGZaMi04aG5mQlpWVlNkZm9Ed0tWRzdaeENiS2E2V2dYSHV2bnV0ZHZWbXAtU0xWUVRLMUtlLVM3dHZrQ2lVaGI2Q1lsbmVwNzV0VWYtaUQzRWJrSkpnem50SjRmcU1WQUd5RTY4YzlDYktB?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "PC Master Race Latinoamérica: GTA 6 en PC ahora tiene un Port Nativo con Soporte Ultrawide 32:9, HDR y 180 FPS con Frame Generation — DLSS 5 y RR pronto",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXlhWWdXQ2lTTVNlcUd4TkJ5TWZuWGtoQnAybEI2WVFJWkM4X1FYZ2JrMy0xVVF1MjFEUE9SRzU5aVhESU5OenZHOFA3cWw4c0I2SjRXNHV3cS0tVHVNaW9oQkY4ZFo4TXdHUUduN1IxOFZHUnNNVlRzbkJQMVpYRg?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "DW.com: SAP sufre un incidente de seguridad informática y toma medidas de protección",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVd0b3d1WnZoX19qZVo4cG14dXRQcE9xRGxCdk5xM2VwV3dySTBuYVJ0dUpGX1lmWldzZVlIYkM4bHJBSEJ5RUtMdGlhT0w3QW51MHpBNm0ycURkOGMwbWpXNkxwUXZWYWV0eVhiRDBSWnhTUkFEX0ozT0h0V0xaTWJCZFFJeXJVa3VjbnZPckF5RENsSkp2d1pLOVhEeS11V0gxam5EeHd1UEpYekRkM2ZTblR6cGl6RU1VOXJ6Z9IBvwFBVV95cUxNc1lMS0xIRERFaVFjNEN2TDA0TDJRTjZmWWdvcDlzbEtiaDJuM1NvMUw3bzdENUFlUnExWkFhejF2VDl0bXFVUW9ZbGt5MlpsMG9UZHh1OVBndFVLWDd3NWFYYjUxSFp0UUtRYXI5cE01NWhNNEh1R29uMHRsQ1BoZF9LRW5KcTRWQzdjZkxPbmFxZlFxZzRJeUZDZHNZLWZCaE1yYmRYbUVab1U4ZnoteXZIRFBmY3pydXFiYVZRUQ?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Sin Embargo: Hackearon a la CIA, al FBI, a la USDA y al FinCEN. Y ahora, a la Fuerza Aérea de EU",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3hibGxFR1c3M1RHVGZXUHR0eGpHX1dfU0dLS3RuUnRxOVNpSXRNM2VobDc2d1BtbUpldnVieVhiYm54NDNsMlZoZURyNlJJak13WWkwZ3BGR21selhlMF9iRDI3bXl0MnFoWWtGZVRrRlFTeG5YSDR3MmpFZGQyajJqeEhNYk5SamlVZFR6X1BlUTV1UDhIaXlSU3p5Zko2RDZCd0phQjRUdUE0ajk0Z09hYWY?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Diario: Intenta esquivar alcantarilla y se estrella contra caseta de vigilancia",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUEZ0Uy1Dbk1NN3BhRk5vRnpmS3J6V3UyY0lGRFBjc3lpUDMwWUlHZDFVNUM2dWVOTTh1ZGVWWmNPRzM5R1g3dTNRZmJhNk9uVkxVblJ1SUpjU3BRRl8ya2N6alQ0cGpiYUsxSEhaamFUNnFySmRCR3ZFMVpXWTNUQXRrb1ZZQVU5S0QyUmp0M21UaWpydVNMSjZtcGo0X1dYbVZFRHU1cW5FcFY0LTdsbkRPcmhWWkRZenlEWWV30gHDAUFVX3lxTFBFRjdTTmp4UGFJNkFjd1Fpby02RlpTVUR3V3lNSTFSVktMa2JkMUVfVGh3eFJGOHNTS1cydGVMcFp3Tjdybl9FN19KQ3hFYjlNb0FuODQ5a3psZm9UTEJIQ1NibVFueldJR25ISS1IRUhza1dwUFVsZTRuYkhZbVpxMDBaVk1NQ3A1eVJHTUgwejB3N3VwTTJaS284by1lRGhpaTdaWjdnSWZNcUU4M281bUJSZlBfT2pLb2NNbjBPeGxsNA?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=PtKaJYqNbkY"
+  },
+  {
     "id": 1795888805249,
     "fecha": "2026-11-28",
     "categoria": "Farándula",
