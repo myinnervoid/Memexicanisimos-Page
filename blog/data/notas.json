@@ -1,5 +1,131 @@
 [
   {
+    "id": 1795906806005,
+    "fecha": "2026-11-28",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Abuelita de 103 años busca Récord Guinness en Tekken y GTA 6 rinde homenajes íntimos",
+    "descripcion": "Una jugadora japonesa de 103 años compite en torneos de Tekken por un Récord Guinness, mientras Rockstar revela homenajes a familiares fallecidos de desarrolladores en GTA 6 y Nintendo enfrenta críticas por el uso de IA.",
+    "narracion": "La industria de los videojuegos vuelve a demostrar que no tiene límites de edad. En Japón, una mujer de 103 años participa en torneos de juegos de pelea con un objetivo claro: obtener un Récord Guinness. Según 3DJuegos México, la anciana compite en Tekken, pero no busca el trofeo del torneo, sino el reconocimiento mundial como la jugadora de mayor edad en competir activamente. Este caso evidencia cómo los juegos de lucha, tradicionalmente asociados a un público joven, encuentran audiencias en segmentos demográficos inesperados, impulsados por comunidades locales y torneos para adultos mayores. La noticia trasciende lo anecdótico y plantea una reflexión sobre la accesibilidad y la inclusión en el gaming, un sector que a menudo se percibe como exclusivo para jóvenes.\n\nEn paralelo, Rockstar Games confirmó que GTA 6 incluirá emotivos homenajes a familiares fallecidos de sus desarrolladores. IGN Latinoamérica detalla que el estado de Leonida esconderá detalles íntimos dedicados a seres queridos del equipo, lo que cobra un significado especial tras el lanzamiento del juego, previsto para el 19 de noviembre. Esta práctica, aunque no es nueva en la industria, subraya la dimensión humana detrás de los grandes lanzamientos y conecta emocionalmente con los jugadores, que valoran estos guiños como parte de la obra. Rockstar, conocida por su hermetismo, permite así un vistazo a la cultura interna de sus estudios y al costo personal de desarrollar títulos faraónicos.\n\nPor otro lado, el ex presidente de Nintendo of America se disculpó públicamente por compartir una imagen generada con inteligencia artificial. Atomix reporta que el directivo reconoció el error y pidió disculpas, en un contexto de creciente debate sobre el uso de IA en la creación de contenido. La industria enfrenta una tensión entre la eficiencia que ofrece la IA y las preocupaciones éticas y laborales que genera, especialmente en un momento en que las herramientas generativas avanzan rápidamente. Nintendo, como una de las compañías más tradicionales, no es ajena a esta polémica, y el incidente refleja la necesidad de establecer directrices claras sobre el uso de estas tecnologías.\n\nFinalmente, en el ámbito comercial, Amazon México y Mercado Libre rematan más de 25 juegos para Nintendo Switch y Switch 2 por el Black Friday 2026, según Xataka México. Los descuentos buscan nutrir bibliotecas y facilitar los regalos navideños, en un año marcado por la transición generacional hacia la nueva consola. Para los jugadores mexicanos y latinoamericanos, estas ofertas representan una oportunidad para acceder a títulos a precios reducidos, aunque también reflejan la estrategia de las plataformas por dinamizar el mercado ante la llegada de nuevo hardware. La combinación de estos hechos —longevidad, homenajes, IA y promociones— dibuja un panorama diverso y complejo para el gaming en la región.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Una abuelita de 103 años compite en un torneo de juegos de pelea, pero no para llevarse el trofeo: su mirada está en un Récord Guinness",
+        "url": "https://www.3djuegos.com.mx/industria/abuelita-103-anos-compite-torneo-juegos-pelea-no-para-llevarse-trofeo-su-mirada-esta-record-guinness",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Ex-presidente de Nintendo of America se disculpa por compartir imagen con IA",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1hwQk01dzR2MFpxbXN6bTUzX1RQeHJEWU1ucnVZSVNLQXFaMEJHeDFUVU5TcV9uUnR5UFZUU1Z1YnBSZzFwbmZiSWduamxxM28yaEVqbTdiaHQ2TUh1eWxTXzV1OXpLTVRiZmlMY2xtMy1zZ2RPeWd0cDhGZUkzYWdJSmxQeWlwRTZKUzk4dU9qVGo5RDFkbXBR?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon México y Mercado Libre están rematando más de 25 juegos para Nintendo Switch y Nintendo Switch 2 por el Black Friday 2026",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-mexico-mercado-libre-estan-rematando-25-juegos-para-nintendo-switch-nintendo-switch-2-black-friday-2026",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: GTA 6 incluye emotivos homenajes a familiares fallecidos de desarrolladores",
+        "url": "https://latam.ign.com/grand-theft-auto-vi/115513/gta-6-homenajes-familiares-desarrolladores-leonida",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "LEVELUP: Este juego de supervivencia inspirado en Fallout está disponible gratis en Steam, pero pronto se acabará la promoción y se hará de paga",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZGVOaW1ITFhOSUNKd2RxTE94RG5JMXE3TVNsNkt6ZUROOUxXQ1FpWWdUaDN6aS1Fd3dfM2trU19PdHlWR2pSdWc5YXpJZV9FOUV1OEl6WkZJUzRUNVJtdmpwN0ZNa092VDgtTjZCd1U2ZWVraGZsTDNxRy1DM2tyT3o5Q3d0RVJnXy1DLUEwX1g3alZwb2FOamVGdkppT29oQ29LQ3V2a1l1am50VFR5eXgzRm5DOG9rRjVxSkZLbEtDTkQ0ZHNYSWdyWDJYUW96VHFRWmdHWFdnWlplekJDb1VDUy03QnRoX28xd2ZrQTh1U1g4Vk9TTlRWVjE?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Fue el juego de servicio definitivo en 2026: nos hizo combatir junto a Sonic y Mega Man y nos llevó hasta el universo de One Piece",
+        "url": "https://www.3djuegos.com.mx/accion/fue-juego-servicio-definitivo-2026-nos-hizo-combatir-a-sonic-mega-man-nos-llevo-universo-one-piece",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Los mejores regalos gamer por menos de $500, $1,000 y $2,000",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lZmlicWJrZUF1TTgtUXlLbUk1T3dNMGF5ZnNHcExUVDRrb3hlTnhwOEgxTEF0eVZLb2dtYjlTbDd1NXlDMlNXOGNweXhmLXNQSV84TXI2T200RTdYVk1Jai02ZmlqNVZVY1Q1dklaa0JaWmhUNC1WdzU4cVE?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Ponen a la venta en Florida una casa casi idéntica a la de Jason en GTA 6",
+        "url": "https://latam.ign.com/grand-theft-auto-vi/115508/gta-6-casa-jason-vida-real-venta-florida-precio",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "HardZone: Steam Deck ha demostrado que Linux sirve para gaming, pero tu PC sigue y seguirá necesitando Windows",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0VnRTlxSXdaNGxKbi1SRzdrVG4tZzlrSjhsVUQ1Y0t1VTM3dElQWEQ1bjAwT1RHbF9BNWJWNFJTOGVsZl93SXh0cGZOOHpBNGJCVzB2Z0lmbjJfWkZkd1BGN19TYjJFRFVGTHNKbWhIZGIwYVNvREs1UWg5akJkSElXTGhyZ2syU0tnMkJXbUttT1BSaXBtdUdZaDlFLVNldkJvcElmLXo2VzQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Este legendario shooter revivió en 2026 gracias a una gran inyección de contenido. Manual para que un free to play vuelva a la conversación",
+        "url": "https://www.3djuegos.com.mx/shooters/este-legendario-shooter-revivio-2026-gracias-a-gran-inyeccion-contenido-manual-free-to-play-vuelva-a-conversacion",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Black Friday gamer: qué comprar y qué ofertas aprovechar",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VUU9WNVpUcWE2eG9OdnV6cUE1QzZ3MmtzeldGLW96SGlUcDNvN1lnVjBqRFdyTnFzRTgzZ3A1eF9tYUtCUW80SVUzQlpXUmJVcHFVaWJ1Q2Vyb3NOdUZsZk5DN0RaSXg2OTJ3LVlRVXp1alROMUN1LXE4ZGpBQQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: EA lanza nueva ropa oficial de Dragon Age pese al cierre de BioWare y desata el enojo de los jugadores",
+        "url": "https://latam.ign.com/electronic-arts/115506/ea-lanza-nueva-ropa-oficial-de-dragon-age-pese-al-cierre-de-bioware-y-desata-el-enojo-de-los-jugador",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Chic Magazine: Amazon remata Nintendo Switch 2 con \"Zelda\" por el Black Friday 2026",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNzByR3piaWNwd3RoTllsSGVFMmFrdXFBNkJoNE9fSHFTU3JNdDJSdV82VW5XR3RYMndKMG5LWnV0RHpONU9JVVYzV3UzT21VZ2NqbEFTWkpBeWRycXREOVAyOEZ6SjV3eVpxM0gxMlFULTQ1UTljSnlIazVPaHZIUk12STAzUzhlZU9LTTdVdjJScW5waVh2bG1oMENpU0lsc2hCekxOa2liSmc?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintenderos: Zelda: Ocarina of Time y EA Sports FC 27 siguen liderando los tops ventas del momento en las eShop de Nintendo Switch 2 y Nintendo Switch (28/11/26)",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOeTNYbkg4UUpSdVJ2Y2NzUU81V2EzSm9tZVhYRzh0T0NIQzVjOTFRc1Z0MmpEdktVb1FsUUtKMUVjbFJ4bzR2cFpBVUI4VVZKa1lzX0hFMmpncEFHMG9EV29TMXBzX2pZNUhsak83ZjJ1WGtmaDdnMW1qU2VXOXZxSE5nVlo2X19RalRUdEV0Q3NxblF4cURmTU4zRkJxQ0dxRE1kWGo1TWRYVG5rcVgzMTU0MW5SeDl5WUFNUUNNb2dGU2ZmZXNOVkRNRTFGSUtFZGd1Q1F6V3ZSWHdlLUJTclhOcGJDSzZPVnlBZ3M3WFJESUVKTTd3cEJHZjJKb1R0R2w2cmRxa0w2LThVa0ZPdkt4d2xjalJiR0daUw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "HardZone: Steam Deck ha demostrado que Linux sirve para gaming, pero tu PC sigue y seguirá necesitando Windows",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0VnRTlxSXdaNGxKbi1SRzdrVG4tZzlrSjhsVUQ1Y0t1VTM3dElQWEQ1bjAwT1RHbF9BNWJWNFJTOGVsZl93SXh0cGZOOHpBNGJCVzB2Z0lmbjJfWkZkd1BGN19TYjJFRFVGTHNKbWhIZGIwYVNvREs1UWg5akJkSElXTGhyZ2syU0tnMkJXbUttT1BSaXBtdUdZaDlFLVNldkJvcElmLXo2VzQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "LEVELUP: Este juego de supervivencia inspirado en Fallout está disponible gratis en Steam, pero pronto se acabará la promoción y se hará de paga",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZGVOaW1ITFhOSUNKd2RxTE94RG5JMXE3TVNsNkt6ZUROOUxXQ1FpWWdUaDN6aS1Fd3dfM2trU19PdHlWR2pSdWc5YXpJZV9FOUV1OEl6WkZJUzRUNVJtdmpwN0ZNa092VDgtTjZCd1U2ZWVraGZsTDNxRy1DM2tyT3o5Q3d0RVJnXy1DLUEwX1g3alZwb2FOamVGdkppT29oQ29LQ3V2a1l1am50VFR5eXgzRm5DOG9rRjVxSkZLbEtDTkQ0ZHNYSWdyWDJYUW96VHFRWmdHWFdnWlplekJDb1VDUy03QnRoX28xd2ZrQTh1U1g4Vk9TTlRWVjE?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "3DJuegos: ¡Steam no se olvida del Black Friday! 11 ofertas que te recomendamos con hasta el 90% de descuento",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQzJPYnZUellOY2VrQUUyWHcteDRWcGhMZHp3ZW9vTGcxRmQwMWV3ek84a0hwV3BTNGcwREFtTlNSOGFXSVNudEItSTZLaDhySU8teGdySkx4U0w5aFNLeHd5UzNqd1RFYjY3NVlXdTR2NS0xWWF0Mzg3c29aYURnbHlTVjJlcW9HblM1emwzekR1TEJYR1B0czVpZl84a1NZMHpLWC1zajg4UVlWMkdweFdB0gG3AUFVX3lxTE9DeUozRlZUSmU0RlBCVmVRdkZtV0Q1MENGMWlmbkI4VDAxRDBaQXBIRTUwcnk0a2REUGFwdUstNEZ6TExxS0t2SEhuQ2swVk9lVER3Vmk4aEtYbzF5VUowTjVuMVF0UktsaFJfSVpKWnFKNnh1SnVOVW01cFZMZ0NMd2l6STN1Snh1RDhlcmgtaFN3V1kwQ3hMZklVVE1zdGRtb0VjRU5NRXN2aGkyT0pXM1F6UzR3TQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Chic Magazine: Amazon remata Nintendo Switch 2 con \"Zelda\" por el Black Friday 2026",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNzByR3piaWNwd3RoTllsSGVFMmFrdXFBNkJoNE9fSHFTU3JNdDJSdV82VW5XR3RYMndKMG5LWnV0RHpONU9JVVYzV3UzT21VZ2NqbEFTWkpBeWRycXREOVAyOEZ6SjV3eVpxM0gxMlFULTQ1UTljSnlIazVPaHZIUk12STAzUzhlZU9LTTdVdjJScW5waVh2bG1oMENpU0lsc2hCekxOa2liSmc?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintenderos: 24 juegos rebajados a menos de 5€ que triunfan ahora mismo en la eShop de Nintendo Switch 2 / Nintendo Switch",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3VKNlhxQ3MxWGVjLXdhSC1CNE05eS1QSVVjN1p3SGVqMFBQOXJSVEVtcS1KLTJ0QjQ1Yzh4RXFSanQzcWZPNkRocHgteElubFg1cVlLcU45ZG9DdzhRTmZpNmFkLW5TeURGUVFxUkFyM21HY18xRkRPY3N2Wkt3Zm9JQUxYREJtZlhpTGI1OVgxblBVS2xGQkUzOXFXZU5Ra1BHWUVNalhISHNoRkI3eThyazhxeW9HQWEtMFh6c3VOZXpFd0xPS0ZQRGpGXzZMd1dfYW9ueHh6eldDUFRRQ0p1OTdrQWMwRFE?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "El Universal: PlayStation Plus: ¿qué juegos llegan al catálogo en diciembre?; servicio ofrece descuentos por Black Friday",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUU54aFRKbzc4eEtCZm5WQzdqRTVjdU1FV0lhNzdBTXVpU3EyR09uZTlreTZvZzB4SzhuMV8wTjVxVVhhWXBuRHAwODN0QTNmWkkxdmNwTVc1VlJoejA4SUNoUm9DMktxOXhEYjNod1JkMDJUQ3JKS0lnd2RQSkRfV2JUMEotWkh4b0Z4VHRUTVN1UWxtbXJtd2pRY1RhS3JCQnptbTBBekp2aGY2WUt2TTFDWlJmbks4NVktamt3dm9VYW05ZWRJMm1CaEVSV1hBY2YtTXA4NEpGd0lLajJJ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Infobae: Cómo el padre de PlayStation ayudó a crear Xbox",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV05GSmJHdUFtdWFBbWI1YkMtMk9KMXR5aG5rNkQ3N2dwRy12b1lHMXQ0UnFZOUIxdG96bVNuXzFsNEY2QlhWaERBN2hubXpCYVZ1OG03OW53NG1zVGxxcWxIcjNKRC1RaldhelJCanNvb1ZxQm9Rd2ZCZHdYZmJncVl5UWxhTWpGR0kxY3loX19uVG_SAa4BQVVfeXFMTW9EOFZUcXdEMzBicG5UYTlPbk1lZEVjcjY3OVN4LWlUTm91SG0weVlRV0NWYUVwcVdpTTlXSjBMdHVYdkdtbFNIUEdTQl9KNmxyWUtuaEh4eUFlZGVHMV9uVTFHa3V3NTdQWnphQVBqdm4wZ3kyRVFtN0NRTnJZRzMxWXpJa3pHbnZRX09TTWpWRTVMNFlFYTBvcGNpY0VzbHNkdmVVZjZ4Tm5KWXNB?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintendúo: Switch recibe un nuevo juego gratis tras superar los 5 millones de descargas en móviles",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsWFVieXNfZnZUTXV5SUhGVjJZb0VxS1JOR0pLWmpDUHVBZWwweHdZR0F1SmZpd3c4Q1BobThNdktSSmZ4cC1uSXlabF9nMy1UYlFOekU5Nm9tYUoyQ2QxaHhvY01FNDcwMFE?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=_8caw0pAy0w"
+  },
+  {
     "id": 1795892406897,
     "fecha": "2026-11-28",
     "categoria": "Tecnología",
