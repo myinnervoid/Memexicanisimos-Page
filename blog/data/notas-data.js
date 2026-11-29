@@ -122,7 +122,8 @@ window.MEMEX_NOTAS = [
         "tipo": "Prensa Nacional"
       }
     ],
-    "estado": "publicado"
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=DOzY9wpK0Dw"
   },
   {
     "id": 1795906806005,
