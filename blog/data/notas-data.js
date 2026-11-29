@@ -1,5 +1,130 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1795914005608,
+    "fecha": "2026-11-28",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Soberanía, transparencia y seguridad: el pulso institucional de México",
+    "descripcion": "Morena respalda la queja de Sheinbaum ante EU por la línea de denuncia de la DEA; el Senado avanza en exigir declaraciones patrimoniales a candidatos; la UNAM regula acceso por riesgos; Pemex reporta producción y reducción de deuda; y la FGR informa sobre el caso INE.",
+    "narracion": "La agenda nacional de este día muestra un tablero institucional en tensión entre la defensa de la soberanía, la transparencia electoral y la seguridad ciudadana. En el frente diplomático, Morena respaldó la queja de la presidenta Claudia Sheinbaum ante Estados Unidos por la línea de denuncia de la DEA, al considerar que la soberanía mexicana es irrenunciable (VF1). Este posicionamiento se produce en un contexto de cooperación bilateral en materia de seguridad, donde la delimitación de competencias es crucial para la confianza mutua.\n\nEn el ámbito legislativo, el Senado avanza en una iniciativa para que los candidatos registrados presenten declaraciones patrimoniales (VF2). Esta medida busca fortalecer la rendición de cuentas y la integridad en los procesos electorales, un reclamo ciudadano recurrente. La transparencia patrimonial de los aspirantes a cargos públicos es un paso hacia la confianza en las instituciones democráticas.\n\nLa seguridad ciudadana también ocupa la agenda. La UNAM podrá restringir el acceso a estudiantes por conductas de riesgo a la seguridad, sin que ello implique suspensión de estudios (VF3). Esta medida, que deberá aplicarse con criterios claros y respeto a los derechos universitarios, refleja la preocupación por ambientes seguros en las instituciones educativas. En paralelo, la FGR informó sobre el caso INE, asegurando cuatro inmuebles en la CDMX vinculados a una presunta red de corrupción, con 16 carpetas de investigación abiertas (VF10). Este caso pone a prueba la capacidad del sistema de justicia para sancionar actos de corrupción que afectan la función electoral.\n\nEn materia energética, la presidenta Sheinbaum informó que Pemex procesa 1.4 millones de barriles diarios y que cerrará 2026 con 20 mil millones de dólares menos de deuda (VF5). Además, dio el banderazo a plataformas marítimas en Dos Bocas, subrayando que el petróleo y la energía no estarán al servicio de intereses ajenos (VF6). Estos anuncios buscan enviar señales de estabilidad y soberanía energética, aunque persisten desafíos en la producción y finanzas de la empresa estatal.\n\nEl ámbito cultural y educativo también registra movimientos: diputados avalaron en comisiones reconocer la labor de la Secretaría de Cultura (VF4), mientras que Marx Arriaga acusó a la SEP de recurrir a triquiñuelas para desacreditarlo (VF7). Estas tensiones reflejan la complejidad de la gestión pública en sectores sensibles.\n\nFinalmente, la seguridad y la justicia se entrelazan con la audiencia contra El Chapo Isidro, donde se definirá si es vinculado por delincuencia organizada (VF8), y con la preocupante cifra de un militar muerto a la semana en combate al crimen, siendo 2023 el peor año (VF9). Estos datos subrayan el costo humano de la lucha contra el crimen organizado y la necesidad de estrategias integrales que prioricen la vida y los derechos humanos.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: La soberanía de México es irrenunciable: Morena; respalda a Sheinbaum en queja ante EU por línea de denuncia de la DEA",
+        "url": "https://www.eluniversal.com.mx/nacion/la-soberania-de-mexico-es-irrenunciable-morena-respalda-a-sheinbaum-en-queja-ante-eu-por-linea-de-denuncia-de-la-dea/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Buscan que candidatos registrados presenten declaraciones patrimoniales; avanza iniciativa en el Senado",
+        "url": "https://www.eluniversal.com.mx/nacion/buscan-que-candidatos-registrados-presenten-declaraciones-patrimoniales-avanza-iniciativa-en-el-senado/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: UNAM podrá restringir acceso a estudiantes por conductas de \"riesgo a la seguridad\"; no implica la suspensión de estudios",
+        "url": "https://www.eluniversal.com.mx/nacion/unam-podra-restringir-acceso-a-estudiantes-por-conductas-de-riesgo-a-la-seguridad-no-implica-la-suspension-de-estudios/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Diputados avalan en comisiones reconocer labor de la Secretaría de Cultura; alistan discusión en el pleno",
+        "url": "https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comisiones-reconocer-labor-de-la-secretaria-de-cultura-alistan-discusion-en-el-pleno/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Pemex procesa 1.4 millones de barriles diarios, asegura Sheinbaum; cerrará 2026 con 20 mil mdd menos de deuda, afirma",
+        "url": "https://www.eluniversal.com.mx/nacion/pemex-produce-14-millones-de-barriles-diarios-asegura-sheinbaum-cerrara-2026-con-20-mil-mdd-menos-de-deuda-afirma/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum da banderazo a plataformas marítimas en Dos Bocas; petróleo y energía, nunca más al servicio de intereses ajenos, dice",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-da-banderazo-a-plataformas-maritimas-en-dos-bocas-petroleo-y-energia-nunca-mas-al-servicio-de-intereses-ajenos-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Marx Arriaga acusa a la SEP de recurrir a \"triquiñuelas\" para desacreditarlo; arremete contra Mario Delgado",
+        "url": "https://www.eluniversal.com.mx/nacion/marx-arriaga-acusa-a-la-sep-de-recurrir-a-triquinuelas-para-desacreditarlo-arremete-contra-mario-delgado/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Reanudan audiencia contra \"El Chapo Isidro\" en el Altiplano; este sábado definen si es vinculado por delincuencia organizada",
+        "url": "https://www.eluniversal.com.mx/nacion/reanudan-audiencia-contra-el-chapo-isidro-en-el-altiplano-este-sabado-definen-si-es-vinculado-por-delincuencia-organizada/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Muere un militar a la semana en combate al crimen; 2023, el peor año",
+        "url": "https://www.eluniversal.com.mx/nacion/muere-un-militar-a-la-semana-en-combate-al-crimen-2023-el-peor-ano/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: FGR da informe sobre caso INE; asegura 4 inmuebles en CDMX vinculados a presunta red de corrupción",
+        "url": "https://www.eluniversal.com.mx/nacion/fgr-da-informe-sobre-caso-ine-tiene-16-carpetas-de-investigacion-abiertas/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum encabeza arranque del Campo Petrolero Pemex Ixachi en Veracruz; destaca la recuperación del gas",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-encabeza-arranque-del-campo-petrolero-pemex-ixachi-en-veracruz-destaca-la-recuperacion-del-gas/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: Claudia Sheinbaum supervisa recuperación del complejo petroquímico Escolín en Veracruz",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/11/28/claudia-sheinbaum-supervisa-recuperacion-del-complejo-petroquimico-escolin-en-veracruz-2924934.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: FGR continuará cateos por caso INE",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/11/28/fgr-continuara-cateos-por-caso-ine-2924945.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: Claudia Sheinbaum destaca producción histórica petrolera",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/11/28/claudia-sheinbaum-destaca-produccion-historica-petrolera-2924933.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Nieva en cuatro estados por primera tormenta invernal de la temporada",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVFVJNURLVktJX0NZX3RmV1RIUzF5S3owbk1QV2l0aE9GQjJNNEgxSVhpbGFWUVlJVERWUEYxdzM4S0hMMEV3M2NFbGJ4b21LWkIyNjlXNzlFU3VZRUFkOXhZeFZBaGxaRzVkZVowbGhpd3VUZ3dtaEhjd2dFUU5Xa2QybkY5MXQtcDRKRTA5NlhpUlZaY3FxLVk4aWpheVE4TFR0eXgwcER5NzBMY2w3WDNsdDY1ZG5JT3Z1ODM3QTY?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Sheinbaum resalta avances en la soberanía energética de México; refinerías procesaron 1.4 millones de barriles diarios",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNX0pkQVRRcXVGNTlCUnc3aTZJWkRWRkVPT05aaXVaV3Itbk83LTkyT1BETUFxdWplVEtSRGdxM0NiblJpcWRSQTc4eWY4R280OHBfRlgzSVVUTC1mMzlNLS11bWI5Y2pVZHRSTmdCcjBwUG1JLWZSd0YtQXM2aXlvZGI2VDlzUlJnaEp4RXZ0WWdFOVJDU0Q2c3JNWkpXSzZIUUo2cEdaaHZnMlFDRjB0dGQtRnRncFNLY0Y0eG9rT2pIbi1KUjliY2ppUjFJc05GUm1GRDVPTG5BWEI4VG9jT09MSU1vQzRoaWtiLVJ1R1JWZw?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: FGR asegura 4 casas ligadas a Taddei y a presunta red de corrupción del INE en CDMX: Esto encontraron",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS1pwbGFRRnI2WXFxb1lfNmVQRTMtNjh3MmllN1puLTl0akFTNlBSWjB2ajRoUFpxeVpMUmlvaTQzYkpEWTczcDhJV1c1YXlaVVBIUG90SXlTTWc5SkY5WEtkd3lnV3VaTFY5ZEt0bTFHRGM3d0lJcWlsbXVYTHhDZVNkdHp2NTNKa2JUbHZ1bGpTdE5iZmg5Mi1vRjNNeUVRaXYzOHZYNVlET1hSYTNZbFNQWkJGQXU0TFExUFg3X29HV080cUlzbmVEWVItb3UtWko2RkpIYjVxakwzcTMwTHVmNG5vLThk?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "MILENIO: Detienen a cuatro integrantes de una red transnacional de tráfico de personas, entre ellos la lideresa",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZS1FMndqak0xbHlXZE1DbDNnT2t3VTl1SnA4TVhieklMOXh2OVBLUUkzUnpNaGt3Vkx3bHZydXFvTmtBM1dOUVgxTHhiUkZWOUswbnp6M2Yzc0JsWV8yWWxyQkNWUUlsZDVuSEFQRFFPazFzZ2Z1OHRSeUh6aFRFRjhmTXRXYklrcmlKbmJGLTJqMTZVaHVQZ0t1WFdLTF9nVmfSAaIBQVVfeXFMTm1fM2JET1FXY2dWNlF6Q09Ud2hNNkFHWlZ1Ti16RHVXUVh2S1haUnBveGpFLWpZMVNtSm90cjFzeHhLcEdzeWw0TFAxMWRhNDI4eTZHWGZBR2JudmFBNTAxOWRKb3Q3U2UyeW11TTlpcjYyZTVvVlRGOEloOUZTZ0dZVUpwdXhjUldRUXJOMXpsXzg5Q291MzBvbThWSlJnb3hR?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Norte: Va SHCP por erradicar efectivo en las gasolineras y casetas",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2dsQXlRSkJqeVdPVGw2Tm1zNWRwNEhGRTMzdVJra2poSU1EMHpIaGZaZGN1MGM0ekRGRjdFdURzeVpNNktudWFWVTVlZm81NkV0WG1XM3d0eklfeHZVNEZOd05HTlRZbG16cFdxekFDOXZGLXRUZ0dvbWVNU3RkNklLQ28zSlJ1S3NWdzhHMzgzeU9TZWF0VA?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "CNN en Español: La fiscal de México cierra la puerta, por ahora, a la extradición del Chapo Isidro a EE.UU.: “Vamos a juzgarlo en el país”",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVV8tMERtdm9kYnNBelhyLTRsb3RMNE1xRlpISXZneGJqN1RtTU43OF9MQ1JvR3doTmNFUnpRVFEwUFk5Z1BlR2l3WG9vUjNLaEFyU3Y0TVhXY3Nyd1U1ZDNQMEJwMjBJaGQyTTVBVGVwRnpqeEhNUjY2Z0Z6Q0FQc2Ftcmk5blNuUmR5UUhMNERDQ1NHQUhyOEFtMGdPYXJLQ0RJ?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Activan alerta naranja por temperaturas de 1 a 3 grados y heladas en cinco alcaldías de CDMX",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPczJlXzlmeVU2cFptTkNEOS0zQjBST1FtX2p4OXcyeW9ISElKYW9JX3BacjE5cXZqYkZKaDlJNmV3OHo2Rk9lQmxiY1N4bklySzk2VTdwNm81VEwwcnoxZHFjeDFmUHlwZmt3M1lKaWJIUmg3NWlwOVA0akh5b05tbldyT1hNYVc4QkxJYjN3QndEUy1sNGpSSVNsSEJfMkxwbEVqLU03NFg1dXBiNnkyVU9iSFN0RmlsVjZLeWhfY00zdm5sLTd2Zw?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Negociación entre Nestlé y caficultores debe ser por precios justos: Sheinbaum al anunciar reunión en Chiapas",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZk1RdHY1QTlwQ0ZCWmN2SGxlM0N0MGFQQ1RmUzktOUtkQy16ak42aHFCREd5T0R3ODBnZkczV3JOdEdnRzlVc2wxN2c5NjNFa1Vub1NtYlU0cURvMm1jWkFudHp4Qm80Nm0xakRvRjhNQlZGUWhWQ0RqUkdZNW1JT3liaS1xSGgxRXRNZkZ4aURKTnZIckNadU9CVHR4SWFvM1VzWkdvcnFCSTdQcjRYYTAwYlk4TWFtNjFwYVVYd0pQVUt2MmRCVk9GNFhDUzdtZDRka3NvRDZYcVV3NUpKNDhWaHlwbGpDdERTTzdZbkhldExxWVE?oc=5",
+        "tipo": "Prensa Nacional"
+      }
+    ],
+    "estado": "publicado"
+  },
+  {
     "id": 1795906806005,
     "fecha": "2026-11-28",
     "categoria": "Gaming",
