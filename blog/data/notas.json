@@ -1,5 +1,131 @@
 [
   {
+    "id": 1795975207621,
+    "fecha": "2026-11-29",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Alejandra Guzmán cancela en Arena CDMX por dislocación de cadera; reprogramación y costos millonarios",
+    "descripcion": "La cantante suspendió su concierto en la Arena Ciudad de México debido a una nueva dislocación de cadera; su equipo confirmó que la lesión no es grave y pidió conservar los boletos para la reprogramación. El incidente ocurrió cuando la artista se sentó en el escenario, lo que generó frustración y un operativo logístico para reprogramar la fecha.",
+    "narracion": "La noche del 28 de noviembre, Alejandra Guzmán se presentaba en la Arena Ciudad de México, recinto con capacidad para 23 mil personas, cuando una nueva dislocación de cadera la obligó a suspender el espectáculo. Según El Universal, la cantante se sentó en el escenario y expresó su frustración; su equipo médico confirmó más tarde, a través de Quién, que la lesión no es grave y que se reprogramará la fecha. La empresa organizadora no ha revelado el monto de las pérdidas, pero se estima en millones de pesos por la cancelación de último momento, considerando costos operativos, logísticos y de producción. La suspensión afecta también a los asistentes que deberán conservar sus boletos para la nueva fecha, un mecanismo habitual en la industria para mitigar el impacto económico y preservar la relación con el público.\n\nEl antecedente contractual es relevante: la Arena Ciudad de México es un recinto de gran escala que exige una planeación financiera rigurosa. La cancelación de último momento implica penalizaciones, seguros y la renegociación con proveedores. Hasta el momento, ni la productora ni la administración del inmueble han detallado las cláusulas de reprogramación, pero la práctica común en México es que el boleto original sea válido para la nueva fecha o, en su defecto, se ofrezca reembolso. La industria del entretenimiento enfrenta así un doble desafío: la salud de sus estrellas y los acuerdos contractuales que se ven afectados por imprevistos.\n\nEn el plano artístico, Gloria Trevi se solidarizó con Guzmán y le envió un mensaje de apoyo durante su propio concierto, según El Universal. Este gesto muestra la solidaridad en la industria y la conciencia de que los percances de salud pueden afectar a cualquier artista. La reprogramación deberá coordinarse con la agenda de la cantante, quien arrastra antecedentes de problemas en la cadera, lo que añade un componente de riesgo para futuras presentaciones.\n\nEn paralelo, el actor Memo Villegas declaró que su personaje no cree en el matrimonio, mientras su pareja, Tato Alexander, espera el anillo, de acuerdo con El Universal. Esta situación refleja las tensiones entre la vida personal y la exposición mediática, un tema recurrente en la farándula mexicana. Aunque no guarda relación directa con la cancelación, evidencia cómo los artistas gestionan su imagen pública y sus decisiones privadas bajo el escrutinio de los medios.\n\nLa cancelación de Guzmán deja lecciones sobre la importancia de los seguros de espectáculos y la comunicación oportuna con el público. La industria cultural mexicana, que mueve miles de millones de pesos anuales, requiere protocolos claros para estos casos. Mientras tanto, los fans esperan la nueva fecha y las autoridades de protección al consumidor podrían supervisar que se respeten los derechos de los boletos adquiridos.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Alejandra Guzmán cancela concierto en Arena Ciudad de México debido a nueva dislocación de cadera; show será reprogramado",
+        "url": "https://www.eluniversal.com.mx/espectaculos/alejandra-guzman-cancela-concierto-en-arena-ciudad-de-mexico-debido-a-nueva-dislocacion-de-cadera-show-sera-reprogramado/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Memo Villegas le huye al matrimonio",
+        "url": "https://www.eluniversal.com.mx/espectaculos/memo-villegas-le-huye-al-matrimonio/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Leonardo Aguilar asume el peso de ser un Aguilar",
+        "url": "https://www.eluniversal.com.mx/espectaculos/leonardo-aguilar-asume-el-peso-de-ser-un-aguilar/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Tras suspender su concierto, equipo de Alejandra Guzmán informa que la lesión en la cadera no es grave",
+        "url": "https://www.quien.com/espectaculos/2026/11/28/tras-suspender-su-concierto-equipo-de-alejandra-guzman-informa-que-la-lesion-en-la-cadera-no-es-grave",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "La Chispa: Médicos Sin Fronteras denuncia la muerte de dos trabajadores",
+        "url": "https://lachispa.mx/medicos-sin-fronteras-denuncia-la-muerte-de-dos-trabajadores/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Silverio Palacios: el cine se ha convertido en una mentira",
+        "url": "https://www.eluniversal.com.mx/espectaculos/silverio-palacios-el-cine-se-ha-convertido-en-una-mentira/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Gloria Trevi se solidariza con Alejandra Guzmán; le envía mensaje de apoyo en su concierto",
+        "url": "https://www.eluniversal.com.mx/espectaculos/gloria-trevi-se-solidariza-con-alejandra-guzman-le-envia-mensaje-de-apoyo-en-su-concierto/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: El hombre detrás del Sub Marcos",
+        "url": "https://www.eluniversal.com.mx/espectaculos/el-hombre-detras-del-sub-marcos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: El regional mexicano se apodera del Flow Fest con el show de Grupo Frontera; Chencho Corleone revive los éxitos de Plan B",
+        "url": "https://www.eluniversal.com.mx/espectaculos/el-regional-mexicano-se-apodera-del-flow-fest-con-el-show-de-grupo-frontera-chencho-corleone-revive-los-exitos-de-plan-b/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Edith Márquez evita hablar de la serie de \"Timbiriche\" por separado; envía un abrazo a Sasha Sokol",
+        "url": "https://www.eluniversal.com.mx/espectaculos/edith-marquez-evita-hablar-de-la-serie-de-timbiriche-por-separado-envia-un-abrazo-a-sasha-sokol/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: KATSEYE pospone concierto en el Palacio de los Deportes; una integrante presenta problemas de salud",
+        "url": "https://www.eluniversal.com.mx/espectaculos/katseye-pospone-concierto-en-el-palacio-de-los-deportes-una-integrante-presenta-problemas-de-salud/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Buscan a la expareja de Hong Min-ki, actor surcoreano de “Love Your Enemy”; ella lo denunció por violencia",
+        "url": "https://www.eluniversal.com.mx/espectaculos/buscan-a-la-expareja-de-hong-min-ki-actor-surcoreano-de-love-your-enemy-ella-lo-denuncio-durante-su-relacion-por-violencia/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Flow Fest 2026: horarios por día, cómo llegar y todo lo que debes saber sobre el festival de música urbana",
+        "url": "https://www.eluniversal.com.mx/espectaculos/flow-fest-2026-horarios-por-dia-como-llegar-y-todo-lo-que-debes-saber-sobre-el-festival-de-musica-urbana/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Pedro Pascal habla del suicidio de su mamá y reconoce que también ha enfrentado problemas de salud mental",
+        "url": "https://www.quien.com/espectaculos/2026/11/29/pedro-pascal-habla-del-suicidio-de-su-mama-y-reconoce-que-tambien-ha-enfrentado-problemas-de-salud-mental",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Canal26: Murió Mike Love, vocalista y cofundador de The Beach Boys, a los 85 años",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXI2ZGJqdko3ekJfWHQzRzZ2NzkwY09oUVhTaVJ0TlhfLXNDbnhYR2x6T0pfTnEzOHk5U1N1cVNTLXNpQmludkdHeC1qdVpCVUZkcXdTNDNBbkZhWEh0SG9zdzM2Wk1WaFNvanc5cGtDcVRVako1Z1o5OGVzWWZDaUIzOXZKbnZjdDVmckNOam95MHYtakhFcGJlQzNqNUlkY1VDQU1hVUhwRlpSV2pjUHVHVnVsUG5QaXRF?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "CNN en Español: Miss Universo está envuelto en el caos. Otra vez",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeEt3ZjM4bW5GZlFuS1l2NE1nQ3ZVOE9hbjNiU2tVTDJ6Wms3NVVVYXNfQmNTaGc5aEZNNU5tLUJPeEJxUVFyb3AxcUxkdXhjWWdpYWxGVTRZRnhENjdvVDdCZk9WYk9LQ0dIeFhwSTNMR2dRZ3FBOUdqcXhVX1F5c1RRVjU?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Universal: Luis de Llano dice que no puede pagar la indemnización a Sasha Sokol y pide revisar el monto",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdjVGdVdCeDY3T0M3RkUwQ2JkVHVVTnVBLVBWd1BBcERrY2FlR1RRcWVzVF9LZDZJNEV1ZWFQX0ZYc1k5ck9JUkZfbTJfN0tVbHRNTTM4NkZOMUs5ZTZZUWJaWVRDa1Rtb1VWUVVPSGs5T1p6M29xWXhoT0g4bFFoSDBjMVBaTlJBWHNxVUZrMVhIMk5rUjVkVDJWNjdHeTZlaWx5dU1pWjBpdkFVOFdzM0dEQTZXRW5PX3hZNm9IVDMyV2ROYVpEZDFZRWpWRVJGQ3lFSDF3?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Univision: Alejandra Guzmán no cancelará conciertos: se le 'zafó' la cadera y este es su estado de salud",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUGsxSGxQVDRENjZXSUdsS1BsN1E1aEQ2a3lMTFJlOTI0Y1hLUGlXVjNBNnNFSGVpTnljcXlhU3J2T1lreTRpTE5XRjhnUXFrUXRGLU1xYWp5dk9hY3hkTENXbmY2VGU4NzNnTjVFQ3NEUzVIYklKX0I1VDNOVkx1bHR5V3VMTnl2U0pnNTd2OFNReWt4WXQtTF9zM3BUUDNTWjNKcWhQX3gxNmZWSW1TSmNGS1UwQQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "ESPN México: WWE Survivor Series 2026: Resultados y análisis de WarGames",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1Z2TkxLT2tQZzJaX01uSmpTOHNqY3JiNmI0Zm5xVV9kZldDNmZPcEJJdjlqSXVYdFZ3SHZDbWF4dzVUWENxUHU3ZXBJY1hsQzhZNXZxZm4xWFY5ei0zdHIzV0Y1SEdaTVhvZnlsS1Bsdlg4UjBCTVZGc3NmajZERGFtRHFJWk1OVHRyX1VJejBTZE55NmxROFFEdlU4Nlp2bXhiU0hn?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: “El duelo es un fenómeno fisiológico”: Siri Hustvedt recuerda a Paul Auster en Guadalajara",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSnlEN3NWTjZibE5VbzlZSVB6aDM3VE44S2hnSkJXc0tSYUhqYWQ0c0d6WGQ1VlhhamxkeW9tdi1ubjZiYmFpV1dBbHRuLUJldVY1bTl3V29kM1ZlS3o1Vm5Kajdvajdtd19fV2ctWHgxUmlhaWxNcHd4eXZEc0J2S3NNbHlhZE9lQTNCMzFSYWt5aTRiQjRHZmdmLTBjWGdacms2Y3ZQYWxoN1A4M2NuNG94ZDVJeDdYYXJmZmhtaFZaUWh1bEZhaGF4R2JLRGhxUmY4eg?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Universal: Aleks Syntek llega por sorpresa al Flow Fest 2026 como invitado de Uzielito Mix",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMVRlOWJZWmE5WFdzNTRIQ3RZdGtheGM0ajlqTWN4QndNQkZPczVDR0tsOUdVRThXRkNFOG1qeXN1QWpLd0NjVzJ3LXU0VUZQWjd1VE1hc2VhUnFBaEpwV1VHY3VUYmVuWGNvQWFlVGZqc2lhLWlfMVRQOHZjX1hHRElrVUw0ZThoZWZfeV9kb1NqT1dvc0ZrOUdhNXU0NWs1YnBjeS1Ub2ktRlFTc0xsak42VHBNSW5HaHA2ckV3dkhEZUE4NU9kZ1hleGtNOHFuS0pEZXN2UUFvQW1pZzdsUnByaXg5WW1PS09BWXJiTktJRjRPaHBaMWNqNG94UQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: EL CAPO Jerge",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oMFMwa0hnMmtKdi16bzVSS0lXb3AwbVJ4SU4yam9MNllIWUlTQzRvdEJSb0dtSkZPeml5R19XUkRkSXpDWmZmNENUYzUzR0R1N2F4RnhUVmhxWFla?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=d_I6wHDU6aU"
+  },
+  {
     "id": 1795944000001,
     "fecha": "2026-11-29",
     "categoria": "Gaming · Dossier",
