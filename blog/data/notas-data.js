@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1795993207760,
+    "fecha": "2026-11-29",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "SNK World Championship 2027: Japón, 3.5 mdd y cuatro títulos",
+    "descripcion": "SNK confirma Japón como sede del SWC 2027 con una bolsa de 3.5 millones de dólares y cuatro juegos en competencia, recuperando el formato standalone y ampliando clasificatorias regionales.",
+    "narracion": "La escena de los fighting games recibió un golpe de autoridad. SNK confirmó que el SNK World Championship 2027 (SWC 2027) se celebrará en Japón y repartirá 3.5 millones de dólares en premios, según reportó IGN Latinoamérica [VF4]. La cifra representa un incremento significativo respecto a ediciones anteriores y posiciona al torneo como uno de los más lucrativos del calendario competitivo. El circuito incluirá cuatro títulos: Fatal Fury: City of the Wolves, The King of Fighters XV, Samurai Shodown y The King of Fighters '98. La decisión de recuperar el formato standalone —sin ataduras a otros eventos— permite mayor flexibilidad organizativa y una mejor experiencia para los espectadores, de acuerdo con la información difundida por SNK.\n\nEl antecedente inmediato es clave: SNK había integrado su campeonato dentro de otras competencias, lo que diluía la identidad del circuito. Ahora, la compañía apuesta por un evento propio con clasificatorias regionales en múltiples continentes, lo que garantiza representación diversa en la final. La sede en Japón refuerza la posición de SNK en el mercado asiático de esports y busca capitalizar el resurgimiento de los juegos de pelea. La inversión en premios y la elección del país nipón subrayan la apuesta por consolidar su comunidad competitiva.\n\nPara los jugadores de México y Latinoamérica, el anuncio abre una ventana de oportunidad. Las clasificatorias regionales en múltiples continentes implican que la región podría tener cupos directos o torneos clasificatorios locales, algo que históricamente ha sido limitado. La comunidad mexicana de KOF y Samurai Shodown es una de las más activas de la región, y un circuito con mayor alcance podría traducirse en más plazas y visibilidad para competidores latinoamericanos. Sin embargo, el reto logístico y económico persiste: viajar a Japón para la final representa un costo elevado, y hasta ahora SNK no ha detallado si habrá apoyos para jugadores clasificados desde América Latina.\n\nEn términos de modelo de negocio, la bolsa de 3.5 millones de dólares no es un gasto aislado. SNK busca reactivar el interés en sus franquicias mediante el competitivo, especialmente tras el lanzamiento de Fatal Fury: City of the Wolves, que debutó en 2025 y necesita un circuito sólido para mantenerse vigente. La inclusión de KOF '98, un clásico de 1998, apela a la nostalgia y a la escena retro, mientras que KOF XV y Samurai Shodown cubren el espectro moderno. La estrategia recuerda a lo que Capcom hizo con su Capcom Pro Tour, pero con una diferencia: SNK llega tarde a la carrera por los grandes premios y deberá demostrar que puede sostener el circuito en el tiempo.\n\nLa industria de los esports de fighting games muestra signos de crecimiento sostenido. El SWC 2027 se posiciona como uno de los más importantes del calendario, pero su éxito dependerá de la ejecución: clasificatorias transparentes, comunicación clara y un formato que no excluya a las regiones emergentes. Para México, la expectativa es concreta: más torneos clasificatorios, mayor exposición para sus jugadores y, sobre todo, la posibilidad de competir en igualdad de condiciones por una bolsa histórica. SNK tiene la oportunidad de consolidar su comunidad; la pelota está en su cancha.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Parece un cuento infantil, pero esconde una de las mejores aventuras del año: este metroidvania independiente es una auténtica joya y uno de mis juegos favoritos de 2026",
+        "url": "https://www.3djuegos.com.mx/aventura-plataformas/parece-cuento-infantil-esconde-mejores-aventuras-ano-este-metroidvania-independiente-autentica-joya-uno-mis-juegos-favoritos-2026",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Ubisoft crea estudio dedicado a la IA generativa para videojuegos",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWHBVNFVNM3pscVByckFEWm15RTdXRWxlMElNaG9rZzE1bHJmeG9TLU9KRmZHWmhJTHBick5nMUlSaENUdjRORTRPNDVuUks1bU9mWXg1aFJhaGNVTXVoaGhKVk55YXFOWmR4RnVFWm9nd2QwN25uQkRBbXZ1MWt0MU0xWG9YMXZNWnV3?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon y el Black Friday están rematado el control ideal para XBOX y PC: PowerA Advantage Wired Controller",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-black-friday-estan-rematado-control-ideal-para-xbox-pc-powera-advantage-wired-controller",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Japón será la sede del SWC 2027 y repartirá 3.5 mdd",
+        "url": "https://latam.ign.com/snk-world-championship/115515/swc-2027-sede-japon-cotw-kof-xv-samsho-kof-98",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Howl.Link: IA y videojuegos, nuevas herramientas para transformar la educación - Edomex Al Día",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ta2xMUHhQRThFTm5LbmkzeFkzcU1uQlNXa2txX3dyZlFuOWhIMkc2dDk4LTJNdFFZS2NN?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Era difícil que este clásico de acción funcionara bien en celulares: sus desarrolladores lo lograron, y ahora es un obligado en iOS y Android",
+        "url": "https://www.3djuegos.com.mx/celulares/era-dificil-que-este-clasico-accion-funcionara-bien-celulares-sus-desarrolladores-lograron-ahora-obligado-ios-android",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Es posible conseguir gorras de Mario y Luigi en GTA VI",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uLUo1QWxUV0NKanNqUzRlbEY2YmdhRFF5TFNkbVpFR0hyNE5tb3NsTGRaR3FQVzByM3RIYWxLbjM2dzY0dnJWOTc1alRRRXZpOHg0SWxBS2REc3pxUVd4QXgweFdxZDZ3TlhnaGdUQWVkZUdQbjRGZDNpX00?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintenderos: The Wolf Among Us Remastered confirma su tamaño de descarga y precio oficial en Nintendo Switch",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYXhZRnVWejIyelNzb3Nob1RTZGFqMFFqMnhQY1pPdHVMUHBMRVFLMW1uTUx4cUFKcmw5Z1JsdXMwWlJRRE1JMDhZWkpGM1lkX3VfdVZxNW91OXB3ZlpUcURuRGx3eXl5ZTVhU2M4VVNnUWxIMUxPS2t0OWVfckdYd051eWJQNk15ZWkxYnZPNExKOGptVnJBVTk4T2xLVHZ5R2UzX1ZfVG1ldnFTYVhVdjMyUEJOb1NXbXNCN0UxUF9SMEdNSUxNM2xNTEJHZll1dFNVTFBDQXFNUQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Te impacta por sus gráficos, te sumerge por su historia y te cautiva por su asombrosa ambientación. Este es el juego de las \"mil mecánicas\"",
+        "url": "https://www.3djuegos.com.mx/accion/te-impacta-sus-graficos-te-sumerge-su-historia-te-cautiva-su-asombrosa-ambientacion-este-juego-mil-mecanicas",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Actriz de Mandy de GTA VI habla sobre su participación en el juego",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQUUteTcxRGhvY3BpUzRvLUhCekxkTUpFaEJXZG1uMHZibWw3Z3BRRUMtS1BxbjFiR21CcHlJbTZ4Rkd3dUN6aGdtRm8tWlU3MkJwXzZxYXF0M0pPYkNRUjl5aFh1bGllbnlXa2VjVVk3Y05Mcm9MRFAyaC1faklyMEY3NEZtTmRrcmpqOA?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka: Los videojuegos llevan dos generaciones llevándonos de la mano. 'GTA VI' ha vuelto a confiar en la inteligencia de los jugadores",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWENnX1lNNXZWTlJKWHhWU0xpNmh4N1JacHVsZEY4ZTVCQ240dDQ4M19uRzE5RHh3NHZrbXBSdVEydUoydTVUWUEwWHFSQVplYlFqWFRLZGdjM3JqUFUyRndkdUM1WmJFMTlaaWJMbkl1RDJHWEhDVkRTZUhKUFRkZ2RXc25EWk5RQ3VyeVlLblVGUjVkRTdqQVUxaERTemxhZk5LajRVZzlpR1ZPTjRic05EbmtrLThoYnF5VE16RXY2UHRxb2cwVnoxOGZvVE1WaGln0gHYAUFVX3lxTE41ZmRjOFhtcDVreFNfVjBTTFpBYUFSc1lxZ3JSMkhhcUh2NU5abXAwY3RoS2NtZC1MRm85Tk5MMDgwdlcwR1NvcUJMY3hBT202QTN3bTYtSFRTaWZZZHphU2dnRU1oS0x1cE85Z2ZpWmNNTzRZdnJuTUJxV3F2T0FlN1JqV3JfQWR6N015R01GWG10VXBwTW9BdTFqQVE1dUc2amNJeTFrRTh0U1FsOVR4T3NYUFFmZXZ3VU84Q2ZXVWtjalpKQWZXa1FTam1VY2RVUG80SWJDQw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: GTA VI: gana dinero desde el primer momento. Estos son los lugares más rápidos y fáciles para hacerlo en el Capítulo 1",
+        "url": "https://www.3djuegos.com.mx/accion/gta-vi-gana-dinero-primer-momento-estos-lugares-rapidos-faciles-para-hacerlo-capitulo-1",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Rockstar Games explica por qué no agregaron prostitución en GTA VI",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0NPUGZyLS1HSFhwS2tTUF9oY05ISjZCanloTFB5bG9vNm5KNmtUZEl4ZjNEd0JfZFUwMVdiSkJoN3IzYXZFYkxkMUU5ODZ5R0tfdFZnNkticTdfSENtWHRUQXJJcEpoLTlZMzJhaHI3bXB1b0VXWjBPMUJiREVMUklRblJ2U3J0RTdDVA?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon México y Mercado Libre están rematando más de 25 juegos para Nintendo Switch y Nintendo Switch 2 por el Black Friday 2026",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-mexico-mercado-libre-estan-rematando-25-juegos-para-nintendo-switch-nintendo-switch-2-black-friday-2026",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon y el Black Friday están rematado el control ideal para XBOX y PC: PowerA Advantage Wired Controller",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOUJqTEdKaFN4alE0SzhpTkhSM1JMeEFwN0s4THB3bGQ2LUlDY1E2bmtvZ0ppRTJwckdmN0Z2Rld3eEdsS2ZyNWlmdVA2ZGNVY0tJTVZ3SzFtcXlkYXY1eGNPVE1iM2NQaWZqNWdXdFp0VTRZY0R6R3BXeDh2b0hBVU5JWlh1QTlXalZoUTQ0LTRMektRVjV2SVQySTJvMUdJUnB6RTZEZ25oUTNBYkEtYUx3eUV1c09IX1VnSDZHd2w3QjRtWTljc1lib9IB0AFBVV95cUxPTzdCZklacWRaVXQ1UUlrVnJ4cW1jVzFuRktKX0x2QnluMmFwR19KMF9OMXFtblc3Q2xUbzhrTXdaVnd2aHFKUllGNmZHNVpJVHJrWFkxMjNCSVAxR0tHZ2tmZnNhYlNoWHF0WUxkb0pUOGV5QTFiV2RXeU51WlBZSlZVSXg5ai0zSDhiSlNlWUZ2ckxzUzNvZDVuOVZYX01EQjdnUDFPdUE2aUNaRzhIZkNTX1ptZkhyeVFkR3VBcVNwaGRFaEF0ZlljdHFfZG5f?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Howl.Link: IA y videojuegos, nuevas herramientas para transformar la educación - Edomex Al Día",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ta2xMUHhQRThFTm5LbmkzeFkzcU1uQlNXa2txX3dyZlFuOWhIMkc2dDk4LTJNdFFZS2NN?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintenderos: Xenoblade Chronicles 3 - Nintendo Switch 2 Edition detalla sus precios y tamaño de descarga",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNkk2N1U0V2JQOWx1V2F0ejBKTmR4RG5YN2dubXFOdFNUcnZaeEI3cmFJZGJlLURiREc1bzFpY3BmcXFiOVpzbm80ZFZjcG9VdjNhVVJrLVVoX2FJSzdpY3FkV2hMUTdCZFBVS1FhZG1jZVphQVNTLW8tNGxhZUFfMkp6U3B0Z2hkak5GdnByaHIxbGJlWVJPckExZWtha0hPX29zTHc1UGNHU2dROXMtVjRkRVNmY241QkZnSmc4VVVDYk9xZXhnMVhQUzFNYm1lLWc?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Xataka: Los videojuegos llevan dos generaciones llevándonos de la mano. 'GTA VI' ha vuelto a confiar en la inteligencia de los jugadores",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWENnX1lNNXZWTlJKWHhWU0xpNmh4N1JacHVsZEY4ZTVCQ240dDQ4M19uRzE5RHh3NHZrbXBSdVEydUoydTVUWUEwWHFSQVplYlFqWFRLZGdjM3JqUFUyRndkdUM1WmJFMTlaaWJMbkl1RDJHWEhDVkRTZUhKUFRkZ2RXc25EWk5RQ3VyeVlLblVGUjVkRTdqQVUxaERTemxhZk5LajRVZzlpR1ZPTjRic05EbmtrLThoYnF5VE16RXY2UHRxb2cwVnoxOGZvVE1WaGln0gHYAUFVX3lxTE41ZmRjOFhtcDVreFNfVjBTTFpBYUFSc1lxZ3JSMkhhcUh2NU5abXAwY3RoS2NtZC1MRm85Tk5MMDgwdlcwR1NvcUJMY3hBT202QTN3bTYtSFRTaWZZZHphU2dnRU1oS0x1cE85Z2ZpWmNNTzRZdnJuTUJxV3F2T0FlN1JqV3JfQWR6N015R01GWG10VXBwTW9BdTFqQVE1dUc2amNJeTFrRTh0U1FsOVR4T3NYUFFmZXZ3VU84Q2ZXVWtjalpKQWZXa1FTam1VY2RVUG80SWJDQw?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "LEVELUP: Grand Theft Auto 6 tiene un efecto inesperado en PlayStation 5 que afecta a los DualSense, y los jugadores comparten recomendaciones",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT201ZHRDSnVhTTVTelF2dkoxWTh3ZkdqZkQtYklIZ205YndUcU95Y3I1RGgyLXBpeFNRXzZ0dndzU3JaUkdzWVVjQUlWMUNWajdSWlpUNDVGNkVtQkd3TW9HZmx1MEFYaTNNNFBfN2FReVN5cEtIT3RrTC1raXFra1ozd2VHZjdkWDB2UFRnRzdCTUxnWGU2TWs2RHJXUDAweGljTGNnbHlkbUoycUQxdVB2UXA2dHZQclk4Nmo5YXhWNUV2Nkl3YjVWS0V1ZGltX0hETTRmcURKYVAwYmFDZHNBakhOX2FBM3N1NW0tWUZodm9aRGhRWQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Amexi: Videojuegos elevan riesgo de daño auditivo en jóvenes",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN1VtdzR5OG5BOTlKR2YtYVZvTUNGaENhcjNzYnBLWDhJaXpGNzNQeHE5TDdYUmlqT1Qxbl94N1d1SVhUVU92dkdZQ21SSkRnZnhfczg0di1Rd1laVWZHUm1nUnotVkRwcDduV2x5c1cteU5qU1FnakRXZlFxSUlQTlZzQ3BFQlNJb0JRZEZmbjBXV3JGV2NnZ0h6TE5qNTRx?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "PlayStation.Blog LATAM: Juegos mensuales de PlayStation Plus de diciembre: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaHZDRHBjLTUxV2MyTm0teXVmbS1sYS03TzlfWXF6cFVzazZSTmZnY214X3FlNFVEOWNkQzhfNDRXanhtaDJEWFg4WGFzMXFOUHhQa095YXNuY1UxWUhIdVM1ajFTRVJNVzBrWXlyaVZjV3RzcGVMcDlCTjNlbG9YaDl1YzNMUnhMOTFsRWFqTWtWNXVFZTM2eTRCazlWc3Jscm9lUGVfZkZJODcwWWNaY3REWFR0X3ItM0V0amgxTF9WclBIeW9aR3U1Z3VYR3NZMXU2bG1oM3V0OEkwWFU5am1iNEdhLUxfRTk5X0EwYlhla3R4QVAw?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "3DJuegos: El nuevo Fable de XBOX no se ha estrenado aún, pero sus creadores presumen de cifras que ni Skyrim y Mass Effect 3 juntos alcanzan",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQzRBNUZCSkpKMkppZUNnN0NGdXNheXJPRVd3RHVaUXBTN0w4TUZkbTMzWnBNNkhpVm11QmxOejM5VERkbk1RcUxpN0hkMTItWk0yODJYS3lHOWpFS3A2M3RJWTk1aGJLQ0lwUmdNS0UxMjAwMzNIRVBaUExScDdzN1JWNy1zQ0VPeUh2TFBFRjJnNWV2QzY3VVZDQ0pNb0lGVVdud0JtV0s1ZHJibFdGVmRsZkdHYjlGWmZfSFoxYmNuU3h2dElWUS1xVGNIakRzbU40MUF2TDVrWkw0RnZONGRocTQ0aXV2XzREcFVEONIB9AFBVV95cUxPaXJYRFh4RllSN2x3OXpYMDZ4eWZQNzVuZFZKU2V1ZlNwa2FwZ3lFTXZ5c2ZlODJjR1M4SEpWcmNvS09lMThzOEhtY3FDRkEzVE1OOTNQN0YtOGVfWlVvMVhKTm9QRnI3QzgwOVFYMHhjVWF6RFMzZkIxbUdTS3A2dnFqLWhZNnRnNDZITUpJczNxb2JqUFMxWkZmcTBqMTExbE40Y1AzU0xPR1RuUzNxaDdrdWVPY0dQZTdLWGUyRjN1VzBnTDBkeWRabzBIZ0doNVVnX2MxeDNMYWp1LS1FREh5cWkyMjIzUENTb3JWM3AzZmtr?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=Jgs-02rQ8pA"
+  },
+  {
     "id": 1795978806672,
     "fecha": "2026-11-29",
     "categoria": "Tecnología",
