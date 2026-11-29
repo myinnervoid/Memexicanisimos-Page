@@ -1,5 +1,131 @@
 [
   {
+    "id": 1795978806672,
+    "fecha": "2026-11-29",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Samsung personaliza alertas y banca digital mexicana crece 502%",
+    "descripcion": "Samsung Reminder en One UI 9.0 permite fondos personalizados para alertas críticas, mientras el Índice Banamex revela que las cuentas bancarias abiertas por internet o app crecieron 502% entre 2017 y 2024 en México.",
+    "narracion": "La personalización de notificaciones y la migración hacia canales financieros digitales avanzan en paralelo en el ecosistema móvil mexicano. Samsung, a través de su aplicación Reminder en la versión One UI 9.0, ha incorporado la posibilidad de asignar fondos personalizados —degradados o fotografías de la galería— a cada alerta. Según Xataka México, esta función busca evitar que los recordatorios importantes se confundan con notificaciones rutinarias, mejorando la distinción visual de avisos críticos en los dispositivos Galaxy. La medida responde a una necesidad técnica: la sobrecarga de notificaciones en los sistemas operativos móviles reduce la atención del usuario a eventos relevantes. Al permitir una jerarquía visual personalizada, Samsung introduce una capa de configuración granular que podría influir en la gestión de tareas cotidianas, aunque su impacto real dependerá de la adopción por parte de los usuarios.\n\nEn el ámbito financiero, el octavo Índice Banamex de Inclusión Financiera revela una transformación profunda en el acceso a servicios bancarios en México. Las cuentas creadas por internet o aplicación pasaron de 2.7% en 2021 a 10.3% en 2024, lo que representa un crecimiento acumulado del 502% entre 2017 y 2024, según reporte de El Universal retomado por Xataka México. Este indicador contrasta con el estancamiento de la banca física tradicional. La causa es verificable: la penetración de smartphones y la reducción de costos de infraestructura digital han permitido a los bancos ampliar su base de clientes sin necesidad de sucursales. El efecto es una mayor dependencia de los dispositivos móviles para la gestión financiera cotidiana, lo que plantea desafíos en ciberseguridad y protección de datos personales.\n\nLa combinación de herramientas de personalización como las de Samsung y el avance de la banca digital apunta a una economía cada vez más conectada. Para los usuarios mexicanos, esto significa que el teléfono se convierte en el centro de operaciones financieras y de productividad. Para las PyMEs, la digitalización bancaria reduce barreras de acceso al crédito y facilita la cobranza, aunque también exige mayores estándares de seguridad. En términos de soberanía tecnológica, la dependencia de plataformas extranjeras —Samsung, bancos con tecnología global— subraya la necesidad de regulaciones locales en materia de datos y ciberseguridad. El crecimiento del 502% no es solo una cifra: es un síntoma de una transformación estructural en la relación entre los mexicanos y sus dispositivos móviles, donde la personalización de alertas y la banca digital convergen hacia un modelo de gestión cotidiana completamente digitalizado.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "Expansión Tech: Primera tormenta invernal amenaza con congelar CDMX este fin de semana, con temperaturas de hasta 3°C y lluvias fuertes",
+        "url": "https://news.google.com/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Samsung permite darle una apariencia distinta a cada alerta con fondos personalizados",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/samsung-permite-darle-apariencia-distinta-a-cada-alerta-fondos-personalizados",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Mientras en México ponemos un billete en el zapato para atraer dinero, en Filipinas agitan monedas a medianoche para recibir el Año Nuevo",
+        "url": "https://www.xataka.com.mx/otros-1/mexico-ponemos-billete-zapato-para-atraer-dinero-filipinas-agitan-monedas-a-medianoche-para-recibir-ano-nuevo",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: El modelo más reciente del Amazon Echo Show 5 con Alexa Plus ya tiene precio de remate gracias al Black Friday 2026",
+        "url": "https://www.xataka.com.mx/seleccion/modelo-reciente-amazon-echo-show-5-alexa-plus-tiene-precio-remate-gracias-al-black-friday-2026",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: En México la gente quiere abrir cuentas de banco más que nunca, pero con una condición: no tener que ir al banco",
+        "url": "https://www.xataka.com.mx/banca-digital/mexico-gente-quiere-abrir-cuentas-banco-que-nunca-condicion-no-tener-que-ir-al-banco",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Ya no tienes que depender de notificaciones discretas: tu Samsung puede mostrar recordatorios a pantalla completa",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/no-tienes-que-depender-notificaciones-discretas-tu-samsung-puede-mostrar-recordatorios-a-pantalla-completa",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon y el Black Friday están rematado el control ideal para XBOX y PC: PowerA Advantage Wired Controller",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-black-friday-estan-rematado-control-ideal-para-xbox-pc-powera-advantage-wired-controller",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Hace 66 años, Kevin Costner no se dio cuenta cuando conoció a una de las mayores leyendas de la historia del cine",
+        "url": "https://www.xataka.com.mx/cine-y-tv/hace-66-anos-kevin-costner-no-se-dio-cuenta-cuando-conocio-a-mayores-leyendas-historia-cine",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Liquidación en Amazon México: Silent Hill 2 ya cuesta menos de 399 pesos por las ofertas del Black Friday 2026",
+        "url": "https://www.xataka.com.mx/seleccion/liquidacion-amazon-mexico-silent-hill-2-cuesta-399-pesos-ofertas-black-friday-2026",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Samsung Select AI: cómo funciona el programa que te ayuda a mantener y renovar tus electrodomésticos",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/samsung-select-ai-como-funciona-programa-que-te-ayuda-a-mantener-renovar-tus-electrodomesticos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Bait ya es la primera opción de quienes cambian de compañía celular en México. Telcel quedó en segundo lugar",
+        "url": "https://www.xataka.com.mx/telecomunicaciones/bait-primera-opcion-quienes-cambian-compania-celular-mexico-telcel-quedo-segundo-lugar",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Así puedes copiar texto de documentos PDF escaneados desde tu Samsung Galaxy",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/asi-puedes-copiar-texto-documentos-pdf-escaneados-tu-samsung-galaxy",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Tras 121 días, por fin llegó a HBO Max la mejor película de Marvel del 2026, el 97% del público la recomienda",
+        "url": "https://www.xataka.com.mx/cine-y-tv/121-dias-fin-llego-a-hbo-max-mejor-pelicula-marvel-2026-97-publico-recomienda",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Televisor QLED de 75 pulgadas por menos de 10,000 pesos. Tiene hasta 15 MSI",
+        "url": "https://www.xataka.com.mx/seleccion/televisor-qled-75-pulgadas-10-000-pesos-tiene-15-msi",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "BBC: Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05XzRvVngwdHl2Ml93SEQxWUZzRXVTNWE0cjFKTjhwWlloX0JWcVc4TEtzdmdBQkV5V0dvQnl1S1JVNVJ5WnJDQU1Ecmt3blZObndGbGFaa1hHSmZv0gFiQVVfeXFMUHRBbC1vUXIySFBFNmgyLVp2blBLWFB3eE5EaUVzUzNsWVRnYmE2LWRtTHBHV05RY3VENzFUTW9NRlJ2RmlCVVMzSURvRDFyaWVHOUhWdERoTW5IQnFYQ3FhTVE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "MILENIO: ¿Cómo hacer STICKERS con audio en WhatsApp para Android y Apple? Guía paso a paso",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGRZMGxqTGFGVU45R1ZOdjVpdFhvMGJfeUFKWEVpVFBIdF96a3c1VDZHTEJ5aExob2h1WGtrTjNyR3hwSVdFeWFPYzJrNlVVQ0hEU19Ya3Z6RXhxdDV0cEZhQ29OZVh6dmdUNFpqNDNFTFFQcUhNd0MtcXdHcnFQQUx1N0VBbEhva2N1Um9ZLVkxYWlpa2hTMUdpY0RSS0It0gGgAUFVX3lxTE9MNE52MVJuUXNXUDU0TTN5bUt0dzZneUpvanhCbXFjaEhBSVozb0wwd2dRM1hhVjU2M3hxa2Jqc1JVYlZFUmpfakszaWY5ejRPdFdycDRDRThlbVhqUnJ4UWJQbTFtd0pFdE9sSG83LWg1YU9mN3ZBRHV0ZkhFNFJTT080SlBNWnQxc2R6V0dXRm5aQ05CcWxpX2NabFptMEQ?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "PC Master Race Latinoamérica: GTA 6 en PC ahora tiene un Port Nativo con Soporte Ultrawide 32:9, HDR y 180 FPS con Frame Generation — DLSS 5 y RR pronto",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXlhWWdXQ2lTTVNlcUd4TkJ5TWZuWGtoQnAybEI2WVFJWkM4X1FYZ2JrMy0xVVF1MjFEUE9SRzU5aVhESU5OenZHOFA3cWw4c0I2SjRXNHV3cS0tVHVNaW9oQkY4ZFo4TXdHUUduN1IxOFZHUnNNVlRzbkJQMVpYRg?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Financiero: Los robots pueden pegar a la ventaja manufacturera de México",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV0Zob0RtN193VEE1Y3ItSkZJdDdzRnBXVjJNZExsZy02WWptenBBX1c0ZW03Q2ZOMlZCWXYyTVNhZUs4Y2NEYkNUNERaSDZzVl91M0ZYNmVjYzR5M0YyTnBVb0twM0FaRnpZODJSYmZ2ZGxzYV9iNmZQWk5DVU1qMkNRNEhIV3VVcDBnRkFYc0RxNHdvOEZrc2NOc2d4Sk51a095V05Fd0hLSFpfcEpMT3N1a0pQVE1ISXpoNmRselVsNUV6aG5JWg?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "EL PAÍS: Una avalancha de robots humanoides chinos en busca de empleo para hacer la colada, planchar o cocinar un filete",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUzk1WHowWm5STHVSWXRGOUZJT3JRbmJ0U3FiTTRLN0pPQVp1TElVYU5qM0dXV01PQXFKaDdXN1IyM2toVDJBLXVFUHkySDhjSjNpeUU1NVVlTElyQUtHU2NtNkZfTnktcHNPaS1VWFJYaS1uQzlnWW9pdlJzTmZuWmFZWFczaWJFV2FObXkwMW5ZMjMxaGplY3BhWHJQZHFCRU1jMHVkWUkwdmNwQTA0a1ByemNxb2JWNFJuMkNnTGlsVUxndG05czhLYTVaU2RSbU12Zm1IclpkRmNvbWEtRVctbXBJRXVHSFBUaw?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "La Jornada: La IA frente al miedo bursátil: ¿falta capital?",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRENlWVZvVlVoZFRxTENQdFAzdUNqTFVwdENnMi1tdnVrNzJodm5XN3JEQ1FYNXhlU3VUZ1RrZGZlVEd1a1Z4eTA3TjhZLW92S29oeFlVVVlCSWJhZWthQ2p3UEpadmFHS1lqWHJDUVExalVsdUhHSVZpOVhHckx6a1M5bC1ZMEMwdjZWcVQ5ajR6UmRadGZfTk0xR0RLMlE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Reforma: 'Asusta' a empleados potencia de modelos de IA",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFlYOXRZT2w1N3VRRmZQXzFzcENJbENEWVJCT2xuQ1QzVnpSYUtod1VWeHowc3V6My0tc041TEJtbGduWnItWnlTM0Yybi13UVFXTVczT25JLU1PR0lDYk5LQmVNU2N6MF9xaEtCVnhMdDVqT09DY3F6QVBYandmbXQ2YkU?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Imagen Radio: ¿Quién es Elizabeth Holmes? De prodigio multimillonaria de Silicon Valley a la cárcel por estafa",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmRZcFBMWmNLTmJwZHlybDBnMGxNOWJnT2I3OVItdVVYOVV0aUVnOHpjby1MclBNdDRzVTMtMUFFZ3ExQWMtOGN6eEFnVjl5a2tncmhuUzl2ZHBabzRsR3FET3BobG9LaE5fLXQxZkxhV0s3TU5LeTJNWE4yZEUyVXNIdktkdDlkV3pkcW9GeVVma3lNZV9ZZnZ5SHZLRXRjNmthMThQVVFZUG42MndrdzQxd0lqMHZKWUp1Znc0MHLSAcYBQVVfeXFMUEluRzVGTTM1Z3FITkFUOXJNZzc1bHZISkctN19kSnpJMTdIcXBpaUVwb1N3Wi1XTU1qZzQ1TEZRYWtyNjB0LW55dmNIaWtIMm5sSkhGMkxLNTdFUG0xUEFBWTctQUpvV1NRb3JRSW1RNmJXVEhWLWVMaGx5Sm1CZ0xRNkM0b3k4QXNLUHI3SHg2Uzg2SENTanFkYTE0cl8tZFhfR0k3c1Qxdk5wTjdZRVJ1VGpvMm81bnU5TGdVODB6NnMtRzFn?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=GGcre4EYLI0"
+  },
+  {
     "id": 1795975207621,
     "fecha": "2026-11-29",
     "categoria": "Farándula",
