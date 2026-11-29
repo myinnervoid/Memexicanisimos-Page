@@ -1,5 +1,47 @@
 [
   {
+    "id": 1795944000001,
+    "fecha": "2026-11-29",
+    "categoria": "Gaming · Dossier",
+    "edicion": "Especial Zona Gamer · Team Cherry",
+    "titulo": "De colapsar tiendas en 2025 a Sea of Sorrow: El fenómeno de Hollow Knight Silksong y su expansión gratuita",
+    "descripcion": "Tras superar los 7 millones de copias vendidas desde su histórico estreno en septiembre de 2025, Team Cherry anuncia la expansión gratuita Sea of Sorrow para el 11 de diciembre de 2026, abriendo el océano olvidado de Pharloom y encendiendo tres grandes debates en la comunidad global.",
+    "narracion": "El camino de Hollow Knight: Silksong consolida uno de los casos de estudio más singulares en la economía moderna del videojuego independiente. Cuando el estudio australiano Team Cherry lanzó oficialmente la secuela el 4 de septiembre de 2025 tras más de seis años de desarrollo hermético, la respuesta del mercado rompió las previsiones de distribución digital. Durante su primera hora de disponibilidad, el tráfico simultáneo de compradores colapsó temporalmente las pasarelas de pago en Steam, Nintendo eShop, PlayStation Store y la tienda de Xbox. En sus primeros meses en el mercado, el título superó los siete millones de copias comercializadas a nivel mundial, cifra a la que se sumaron millones de jugadores activos desde el día uno mediante Xbox Game Pass y su estreno simultáneo en Nintendo Switch 2.\n\nA nivel de diseño, la obra trasladó la acción hacia la estructura vertical del reino de Pharloom con Hornet como protagonista. A diferencia del combate defensivo y pausado de la entrega original de 2017 en Hallownest, Silksong implementó un sistema acrobático impulsado por hebras de seda, fabricación de herramientas tácticas en tiempo real y más de 150 enemigos inéditos acompañados por la partitura orquestal de Christopher Larkin. Mientras la crítica especializada lo estableció como el nuevo estándar técnico del género metroidvania, sus balances financieros confirmaron que un equipo independiente reducido podía competir frontalmente en recaudación contra las mayores producciones corporativas de la industria.\n\nQuince meses después de aquel estreno histórico, Team Cherry volvió a sacudir el calendario de fin de año durante su transmisión oficial Cherry Time al anunciar Sea of Sorrow, la primera gran expansión del juego, programada para el próximo 11 de diciembre de 2026. El contenido descargable llegará de forma completamente gratuita para todos los propietarios del juego base en PC, PlayStation, Xbox, consolas Nintendo Switch y suscriptores de Game Pass. Esta actualización abrirá el océano olvidado de Pharloom, una región marítima integrada por archipiélagos, fortalezas costeras y cavernas submarinas abisales que incorpora navegación en embarcación, nuevos jefes, herramientas de movilidad acuática y composiciones inéditas de Larkin.\n\nEn redes sociales y foros especializados, la conversación de la comunidad se concentra en tres ejes principales. En primer lugar, la sorpresa ante la celeridad y gratuidad del lanzamiento: tras haber aguardado seis años por el título base, los jugadores destacan que una expansión descrita por sus creadores como más grande que cualquiera de los paquetes individuales del primer juego llegue a poco más de un año del estreno y sin costo adicional. En segundo término, analistas del lore sostienen que Sea of Sorrow rescata y expande los mapas acuáticos recortados durante el desarrollo original, debatiendo si su acceso exigirá habilidades de final de partida o se integrará a mitad de la campaña. Finalmente, la escena de cierre del tráiler oficial —donde Hornet aparece sosteniendo una caña de pescar— ha desatado miles de teorías sobre la inclusión de un sistema formal de pesca y colección marítima frente a la posibilidad de un guiño humorístico del estudio.",
+    "narracion_corta": "Te lo resumo: Tras vender más de siete millones de copias y colapsar las tiendas digitales en su estreno de septiembre de dos mil veinticinco, Hollow Knight Silksong recibirá gratis su primera gran expansión titulada Sea of Sorrow el próximo once de diciembre. El contenido de Team Cherry abrirá el océano olvidado de Pharloom con navegación en barco, nuevos jefes y el debate viral de la comunidad sobre su nuevo sistema de pesca. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte Especial de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "Team Cherry (YouTube Oficial): Hollow Knight: Silksong - Sea of Sorrow - Launch Trailer (Estreno 11 de diciembre de 2026)",
+        "url": "https://www.youtube.com/watch?v=7hj4g173FhM",
+        "tipo": "Tráiler Oficial YouTube"
+      },
+      {
+        "nombre": "Team Cherry: Sitio Oficial y Notas de Lanzamiento de Hollow Knight: Silksong (Pharloom & Expansiones)",
+        "url": "https://hollowknightsilksong.com/",
+        "tipo": "Fuente Oficial del Estudio"
+      },
+      {
+        "nombre": "TechPowerUp / Prensa Gaming: Team Cherry anuncia la expansión gratuita Sea of Sorrow para Hollow Knight: Silksong con estreno el 11 de diciembre",
+        "url": "https://www.techpowerup.com/",
+        "tipo": "Cobertura de Industria"
+      },
+      {
+        "nombre": "IGN / Reporte Comercial: Hollow Knight: Silksong supera los 7 millones de copias vendidas y millones de jugadores en Xbox Game Pass tras su lanzamiento en 2025",
+        "url": "https://www.ign.com/games/hollow-knight-silksong",
+        "tipo": "Datos de Ventas e Impacto"
+      },
+      {
+        "nombre": "Comunidad r/Silksong & r/Metroidvania: Análisis del mapa marítimo recortado, entrada midgame vs endgame y teorías del minijuego de pesca",
+        "url": "https://www.reddit.com/r/Silksong/",
+        "tipo": "Debate de la Comunidad"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=7hj4g173FhM"
+  },
+  {
     "id": 1795914005608,
     "fecha": "2026-11-28",
     "categoria": "Noticias México",
