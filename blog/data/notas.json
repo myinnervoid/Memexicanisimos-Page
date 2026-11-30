@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796079611702,
+    "fecha": "2026-11-30",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Fortnite Infinite: Epic Games reinicia su battle royale con la Temporada 1",
+    "descripcion": "Epic Games pone fin al Capítulo 7 y lanza la era Infinite el 6 de diciembre, con cambios profundos en mapa, mecánicas y progresión. La industria observa un movimiento clave para retener jugadores tras nueve años.",
+    "narracion": "Epic Games confirmó que Fortnite cierra el Capítulo 7 y abre una nueva etapa denominada 'Infinite' con la Temporada 1, cuyo arranque está programado para el domingo 6 de diciembre bajo el concepto 'el futuro tiene un nuevo comienzo'. La compañía no ha revelado el alcance total de las modificaciones, pero un reinicio de capítulo implica una reestructuración completa del título: nuevo mapa, ajustes en mecánicas de juego y una revisión de los sistemas de progresión. Según 3DJuegos México, esta era busca renovar la base de usuarios de un battle royale que cumple nueve años y que, pese a su longevidad, enfrenta una competencia feroz por la retención de jugadores.\n\nEl movimiento de Epic no es aislado. La industria del battle royale se encuentra en una fase de madurez donde los títulos deben justificar su permanencia con actualizaciones constantes y modelos de negocio sostenibles. Fortnite, desde su lanzamiento en 2017, ha sido un referente por su capacidad de reinventarse mediante temporadas temáticas y colaboraciones transmedia. Sin embargo, el desgaste es inevitable: la decisión de reiniciar el capítulo sugiere que Epic apuesta por un golpe de timón profundo antes que por ajustes incrementales. La ausencia de detalles técnicos —como requisitos de hardware, tamaño de la actualización o posibles cambios en el pase de batalla— mantiene a la comunidad en expectativa, pero también genera incertidumbre sobre el costo real para los jugadores.\n\nEn México y Latinoamérica, Fortnite mantiene una base activa significativa, especialmente entre jugadores de PC de gama media y consolas de generaciones pasadas. La transición a 'Infinite' podría implicar un aumento en los requisitos técnicos o en el peso del juego, lo que afectaría a quienes acceden desde equipos modestos. Hasta ahora, Epic no ha anunciado cambios en el modelo de monetización, pero cualquier ajuste en la progresión suele repercutir en la economía del jugador: nuevos pases, objetos cosméticos y eventos de tiempo limitado son el pan de cada día. La compañía tampoco ha detallado si habrá incentivos de migración o recompensas por el cierre del Capítulo 7.\n\nEl contexto de hardware añade presión. La industria observa movimientos como la facilitación del cambio de batería en la Switch 2 revisada por parte de Nintendo, aunque solo en algunos mercados, o la filtración de imágenes del supuesto Xbox Elite Controller Series 3. Estos hechos, aunque no directamente vinculados a Fortnite, reflejan un mercado que exige innovación constante y atención al ciclo de vida de los dispositivos. Para los jugadores latinoamericanos, la disponibilidad de hardware y los precios en dólares siguen siendo una barrera: una actualización integral como 'Infinite' puede ser el empujón para renovar equipo, pero también un motivo de exclusión si los requisitos se elevan.\n\nEpic Games no ha emitido declaraciones adicionales sobre el impacto en el rendimiento o en la economía del juego. La comunidad espera que la Temporada 1 de 'Infinite' no solo renueve el mapa, sino que también ofrezca transparencia en cuanto a precios y acceso. El 6 de diciembre será la prueba de fuego: un reinicio de capítulo es una declaración de intenciones, pero también un riesgo calculado en un mercado donde los jugadores tienen cada vez más opciones y menos tolerancia a la incertidumbre.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Fortnite cambia para siempre con su nueva era llamada “Infinite”: estos son los primeros detalles de la Temporada 1",
+        "url": "https://www.3djuegos.com.mx/battle-royale/fortnite-cambia-para-siempre-su-nueva-era-llamada-infinite-estos-primeros-detalles-temporada-1",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: El creador de PlayStation se atribuye parte del origen de Xbox",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRDlRTUFWRVYwdzEwRXc2c1JzZzFoX3cwdTVZM19jSTRQLWE2TDFuYTFXMUZDTkFMcWN1WmxZNS1FaVVoWFIxMW5vNlY1c0gwVnM2TWJ5UUd1RkhCdFV3Zi0yWHUxV3JuR3BHbU5OWGlLa2l5S191b25oRVhudDdQMnptNmFqb0E?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon y el Cyber Monday están rematando las laptop gamer Lenovo LOQ con hasta 32 GB de RAM y RTX5050",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-cyber-monday-estan-rematando-laptop-gamer-lenovo-loq-32-gb-ram-rtx5050",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Voltron presenta las primeras imágenes de su película live-action con Henry Cavill y Sterling K. Brown",
+        "url": "https://latam.ign.com/voltron-theater/115525/voltron-presenta-las-primeras-imagenes-de-su-pelicula-live-action-con-henry-cavill-y-sterling-k-brow",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "DiarioBitcoin: Nintendo facilita el cambio de batería en la Switch 2 revisada, pero solo para algunos mercados",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX01FQ3poNVhidWdMU192MWNrRVFpV012aEJub0Jmb0duVVNsQ0kzSjdnandHblJCVTg4dFlJTXVVSzhzQmhabjVEQlVuQ2VJMHp3V2JPdWcxQUxYT09zS2hZQmtpS1l3ZVdwbUUzdnJnZW1NbWJSQThLeXNJT2FObFlkWmNxaF9kbTJ0cWFXQzgxNUZudUJNcFEwY1pkZGowbGFvMU1ZLWZmclptX3p3T3I5ZlpaTFhrRUFrUl9SQnppU21MN0NtblR4OFczYnRiTkE?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Pokémon Viento y Ola muestra nuevas ilustraciones oficiales de sus tres iniciales y sus diseños con lujo de detalle",
+        "url": "https://www.3djuegos.com.mx/rpg/pokemon-viento-ola-muestra-nuevas-ilustraciones-oficiales-sus-tres-iniciales-sus-disenos-lujo-detalle",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Filtran supuestas imágenes del Xbox Elite Controller Series 3",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWk4ejBoVng3S0QxRUJQMW1CcDFJOGo4VjI3Yi1QaFdBdXloblYyMTFWbkxQRGhXLWJybEo1c1lDS1AxVHA4V2ZRa01pMnZjdEoxbHJkUmZsTXBIMlhpZEx1ZVo4UlFIVzJpeVFxdUpnUjkyczlaMlBDczN2MzZFTGNWX2FUQQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Primer tráiler oficial de Star Wars: Starfighter presenta a Ryan Gosling en acción",
+        "url": "https://latam.ign.com/star-wars-starfighter-1/115521/primer-trailer-oficial-de-star-wars-starfighter-presenta-a-ryan-gosling-en-accion",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos: La avalancha de juegos basura en Steam ya tiene sus primeras consecuencias, y no son nada buenas para los desarrolladores",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObU5aWVB6TzUyNDc1b1dHbzZmSlRZSVlQMEYxVHNwR2stLXo0eHBiNnBSYnU1SkJ6S3ZxSlltekVyd3NmVmhEaU9ldmlQeE84ZkRSaFVJNmI0NVlDLTV1Q0lpbFRvQXlyMV8yemZza3BjaF9BeXpTbEFlbnZ5WGZRcFNMZ2FvdG5JclFuZHYwQTZ5MDVQYWpzbnVXSEczYWNqSXBGbDg2cmxkdXpra0w4c282UEFHc1RsUDFwQWVfVzNmTTlqalUtWS0tTVlMSFZm0gHWAUFVX3lxTFAwazdzX3h3MzRfQ09LcFduUDJXMVFpLVRUUm9IUnZWelpPd056a05SWngtd2hFdXJrRWtWSnJaeTMtZ1hXWTBRZzIzbmhPN0dvc3ZrSEppdmNHUzJVRFNZODYyMndaWmNoU0Z3SzIxNkJnWkE3blUyVi1UeDNHNUhGUHIxNjZWNWFIblhCVkZxQWxpQ0I0RWVfVFA0SE42Tk5KWFVKRzFNRUdfTUtaTXZQcGlpMGNVdldXYndPdmxkT1dKUHFYLW9oRmxOS1VHdE1zNm9icUE?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: A 10 días de su lanzamiento, un jugador de Xbox es el primero en alcanzar el 100% del juego con todo y sus 55 logros",
+        "url": "https://www.3djuegos.com.mx/sandbox/a-10-dias-su-lanzamiento-jugador-xbox-primero-alcanzar-100-juego-todo-sus-55-logros",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Varios jugadores deciden saltarse GTA VI y están jugando Red Dead Redemption 2",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTG1QYTVzcUZCRm9idjdzcm5vY2FwUnVwb0ZqOTFlUFF4WUE3N2JOd01CelFhMFMwUHdKNElKbnpYbnZtMU84VmZRVnlmM0NlRFYzQUV5aWhWMjN1dlRVR2hRa0RGM3hNdUhNOFpsdEkxQnBSbWZncHJpUkVSZElISFJkUmFtb2JWY25HZlluVE5idVVXRUNKR2hvQzc?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Street Fighter: Duel cerrará sus servidores en 2027: fechas y cronograma oficial",
+        "url": "https://latam.ign.com/street-fighter-duel/115518/street-fighter-duel-cierre-servidores-fin-servicio-2027-fechas",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "DiarioBitcoin: Filtración de GTA 6 apunta a gráficos iguales en PS5 y Xbox Series X",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjVMRVlGSUNlbDMwdWNFZFlHbkFVTXpLR204bDJNbTlDYU1veHNVUXFVYXBiQ2tZMXBjX3VpNVlQOGNubndzRUFXNTZZSkZ3NFJGQjc4Y2pVYnpkbG5oRHg5WDc2YkVkOTE3TjdLb1Nub1ZvLTdjYlJlaUFZQXRVVXpEU2FMaWpFZ19ZSVdYVzV0ZVBMQld4RWxhQlM2NFBXVWRpendlNDJaUXUt?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: El fomo de la comunidad de PC por GTA VI ha hecho que Red Dead Redemption 2 tengo un hito de jugadores simultáneos en Steam. Lo mejor: ahora está a 300 pesos",
+        "url": "https://www.3djuegos.com.mx/accion/fomo-comunidad-pc-gta-vi-ha-hecho-que-red-dead-redemption-2-tengo-hito-jugadores-simultaneos-steam-mejor-ahora-esta-a-300-pesos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos: La avalancha de juegos basura en Steam ya tiene sus primeras consecuencias, y no son nada buenas para los desarrolladores",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObU5aWVB6TzUyNDc1b1dHbzZmSlRZSVlQMEYxVHNwR2stLXo0eHBiNnBSYnU1SkJ6S3ZxSlltekVyd3NmVmhEaU9ldmlQeE84ZkRSaFVJNmI0NVlDLTV1Q0lpbFRvQXlyMV8yemZza3BjaF9BeXpTbEFlbnZ5WGZRcFNMZ2FvdG5JclFuZHYwQTZ5MDVQYWpzbnVXSEczYWNqSXBGbDg2cmxkdXpra0w4c282UEFHc1RsUDFwQWVfVzNmTTlqalUtWS0tTVlMSFZm0gHWAUFVX3lxTFAwazdzX3h3MzRfQ09LcFduUDJXMVFpLVRUUm9IUnZWelpPd056a05SWngtd2hFdXJrRWtWSnJaeTMtZ1hXWTBRZzIzbmhPN0dvc3ZrSEppdmNHUzJVRFNZODYyMndaWmNoU0Z3SzIxNkJnWkE3blUyVi1UeDNHNUhGUHIxNjZWNWFIblhCVkZxQWxpQ0I0RWVfVFA0SE42Tk5KWFVKRzFNRUdfTUtaTXZQcGlpMGNVdldXYndPdmxkT1dKUHFYLW9oRmxOS1VHdE1zNm9icUE?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "DiarioBitcoin: Nintendo facilita el cambio de batería en la Switch 2 revisada, pero solo para algunos mercados",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX01FQ3poNVhidWdMU192MWNrRVFpV012aEJub0Jmb0duVVNsQ0kzSjdnandHblJCVTg4dFlJTXVVSzhzQmhabjVEQlVuQ2VJMHp3V2JPdWcxQUxYT09zS2hZQmtpS1l3ZVdwbUUzdnJnZW1NbWJSQThLeXNJT2FObFlkWmNxaF9kbTJ0cWFXQzgxNUZudUJNcFEwY1pkZGowbGFvMU1ZLWZmclptX3p3T3I5ZlpaTFhrRUFrUl9SQnppU21MN0NtblR4OFczYnRiTkE?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Xataka: Nuevo parche de GTA 6: aquí tienes los 117 cambios en la actualización de Rockstar para PS5 y Xbox Series",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVSMUZSRmg1WHFaNUtRb2tYMmt0UGJsTFpVTUZicGl3NmtROGh5enBvYlFnbVFYMDFkMGo1NkhnZzNNMHFUVXNwOFcyUmxvTTl5U0Z3TEZuZVlCNS1jR2VLU3NWQXk5TmJYZmZxX0Jpd3JESlUxUTk4SkpoS3pzOHJzN0tjdUJKV3RLVnBxbFpVWHgtVEJoUTFVZktYMi1PajZ0aEJfTkVSWThJTlNONlVGY1JNOElOcDVXX25B0gHDAUFVX3lxTE8yRlFxN3ZXZllaVlluSkF5bHZzakEtb1ZwVjRvYWpGc0lTNzlJU0ZmQlp2VDFwNjlEZ3p4OXFXaUtMQllRdVZHN0E3cHVsQ1gtMktxeFNDSUpwZzRURG1ZaFFxYXUyNEdTZVVVTFlsaEFfaHNidUp6MEdMMVBNYlg0azFBSWtpc2s5emRvbkFzUXVFUXE2S29nLVZRMGdTTmE4ZTdUMDd1Rk5CREN6b01KdkJkTUxfT3VPZk16blFoNU5yaw?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "VidaExtra: Nuevo parche de GTA 6: aquí tienes los 110 cambios en la actualización de Rockstar para PS5 y Xbox Series",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUlpuQ3Z3T3NkQ2dhVUxoWGptR3ZRUjdBa0N5N2FfODNubWlhREwwbkJlVDVOZlRVX21PaDI4djlXakU5RlAxaHNtU2twUGRjXy10X1pCZWlKUnpkcy1sZktOUjhTVWtRWWpPV3pKUEh2VHFsYXZsSnd5Sk5uaUF2bTBRY1ZzUm9CN0M1SzhsSWJWaHhSRXU4RDJCTXltY2ZrZmJuYXpZMVExbFpCS25tVzFwWGNUYzFSMXJB?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "LEVELUP: Gears of War llega por sorpresa a Nintendo Switch con un port del juego original del XBOX 360 hecho por la comunidad",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR0pNWmtCQVM2Y2VmeUwzUTlSUGtKZUVKamdyNy1UcGRicHhxRzhETEZwQmdJbTJxbEp4MlIwaFhPeXhxN2ZXRVNCTEJsWWJVRjNuSldSTHZfTHdoUWhCQzNWNG1VVjVaQ2ZFaDk2a3plcDMyQlpxajFyOG5nYVRpWUp1S2ktY0xmWE9uOXBCVUMwVEh2TTh5OTJkeGxHaXdfODZ3ZmZfTnZzV1RCWmJnX1pnV2FaSXdOU1FPSVJURVBzcTQxMTc4N0VLWHYwREFldHF2SXdlX1hoNHY1N0lwYVNhVFY?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Hobbyconsolas: Hobby Consolas 425, ya a la venta, con una portada especial desplegable de GTA VI, el primer 100 de la historia de la revista",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSHkwNFBwS2xhQ0hDVlRfNGc1dDB0OUo3UU5kWTZzcnZ6OWRFRFlsWS1LcmdBU3NsNGZraHRVRGthUmNYZkxwS1JiWXMxWXFmUmU0ckgzM3Y5VFlwT1dDWVM5emN2S3o0MVpadXhFYkh6RnZUNThFTk5XYVh3YjhELTd6Vm5wVnNVX2JkNW1Rend1M3UzTy1Uakh0cmF3QkpBd2lQX0RGYnNZMWZPZGl1N3hVeG9tVTQxOWtnMVNad0ZTUFNNdmliSXdpakc1Q29CcllRVFF3ZGZPUHN0cXU0SU9BSGlaajZWeWhaNQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Cadena Politica: Xbox Game Pass arranca diciembre con estrenos de día 1: conoce todos los juegos que llegan esta semana a Xbox",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbk85cFplNWtfLUZxNXdQN2xKNGtnZ3dScF9VN0tka3FwdWZGQm1SaW40alJNT0JCV25FOWM3Q0I4SmxPYXpnQzAtZjZwMGFQbUg5NXRMV1RoM3REbm91d29VMDlWMW9aUldmXzB2dko0cDV2TVJyOWd3clNBSHNaa1RaZS0ySmVSRURLbW1zQ21yeW91VGptT2s2Q0V2MEk3QzV3RFpn?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "TierraGamer: Xbox Game Pass suma Rayman, Hela y FreeStyle Football 2 esta semana",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcS1YZmROUTBWNWVKV1lZbnI5MlQ0aGdPM0Q0czNJbkZRbndMNlcxaEFmLURyV2lUMDhSRE9EdlFydERvaVZYWFRPM21GZEJleGtWMFh0ZGJuX1h2WDdCVTg1cUpTdnVYU2ZrREp3OVJNLURMWG02SUdrblNVeVhocTZRczdVc3pod0E?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=AxZxy5C4rDo"
+  },
+  {
     "id": 1796065210105,
     "fecha": "2026-11-30",
     "categoria": "Tecnología",
