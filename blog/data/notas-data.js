@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796061605404,
+    "fecha": "2026-11-30",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Russell Brand: cárcel, Biblia y crisis familiar; Silverio Palacios cuestiona al cine mexicano",
+    "descripcion": "El comediante británico enfrenta cargos graves y una crisis mediática mientras su esposa lidia con la presión legal. En México, Silverio Palacios declara que el cine se ha convertido en una mentira y se distancia del séptimo arte.",
+    "narracion": "La industria del espectáculo británica se encuentra en vilo tras la imputación formal de Russell Brand por cuatro delitos de agresión sexual y dos de exhibicionismo, según el expediente de la Fiscalía de la Corona. El comediante, de 49 años, permanece recluido en el centro penitenciario de alta seguridad de Belmarsh, en Londres, desde hace más de tres semanas. Su esposa, Laura Gallacher, con quien contrajo matrimonio en 2017, pudo visitarlo una sola vez esta semana en un encuentro de 45 minutos supervisado por funcionarios penitenciarios, de acuerdo con información difundida por El Universal. La presión mediática se intensifica: los medios británicos han reportado que Brand podría enfrentar una pena de hasta diez años de prisión si es declarado culpable. El caso ha generado un intenso debate sobre el poder y la responsabilidad de las celebridades en la era digital, con un impacto económico estimado en más de cinco millones de libras en contratos publicitarios cancelados. Mientras tanto, en México, el actor Silverio Palacios, con más de treinta años de trayectoria y nominado en dos ocasiones al Ariel, declaró que el cine se ha convertido en una mentira y se ha distanciado del séptimo arte por perpetuar el personaje de víctima de los mexicanos. En entrevista con El Universal, Palacios afirmó que la industria cinematográfica nacional prioriza narrativas de sufrimiento sobre propuestas de transformación social. Sus declaraciones se suman a un creciente cuestionamiento sobre el papel del entretenimiento en la construcción de identidad. Ambos casos, aunque distantes geográficamente, evidencian las tensiones entre la vida privada de las figuras públicas, la presión mediática y la responsabilidad ética de la industria cultural. La situación de Brand pone de relieve los mecanismos de arbitraje y las cláusulas contractuales que las productoras y marcas activan ante escándalos de esta magnitud, mientras que el pronunciamiento de Palacios invita a reflexionar sobre los contenidos que el cine mexicano produce y consume. La industria cultural, tanto en Reino Unido como en México, enfrenta el desafío de equilibrar la libertad creativa con la responsabilidad social y el respeto a los derechos de las audiencias.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Esposa de Russell Brand y la crisis familiar que atraviesa; el actor lee la Biblia a los pájaros en la cárcel, asegura",
+        "url": "https://www.eluniversal.com.mx/espectaculos/esposa-de-russell-brand-y-la-crisis-familiar-que-atraviesa-el-actor-le-lee-la-biblia-a-los-pajaros-en-la-carcel-asegura/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Silverio Palacios: el cine se ha convertido en una mentira",
+        "url": "https://www.eluniversal.com.mx/espectaculos/silverio-palacios-el-cine-se-ha-convertido-en-una-mentira/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: El hombre detrás del Sub Marcos",
+        "url": "https://www.eluniversal.com.mx/espectaculos/el-hombre-detras-del-sub-marcos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: El regional mexicano se apodera del Flow Fest con el show de Grupo Frontera; Chencho Corleone revive los éxitos de Plan B",
+        "url": "https://www.eluniversal.com.mx/espectaculos/el-regional-mexicano-se-apodera-del-flow-fest-con-el-show-de-grupo-frontera-chencho-corleone-revive-los-exitos-de-plan-b/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Julian Casablancas, de The Strokes, molesto porque sus fans en Argentina no le permitían hablar: \"cállense la boca\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/julian-casablancas-de-the-strokes-molesto-porque-sus-fans-en-argentina-no-le-permitian-hablar-callense-la-boca/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: \"Mistetloe\" en México, un romance navideño",
+        "url": "https://www.eluniversal.com.mx/espectaculos/mistetloe-en-mexico-un-romance-navideno/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Lucero y Majo Aguilar se hicieron cómplices",
+        "url": "https://www.eluniversal.com.mx/espectaculos/lucero-y-majo-se-hicieron-complices/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Lucha Villa, la artista frontal que destronó a la mujer sufrida",
+        "url": "https://www.eluniversal.com.mx/espectaculos/lucha-villa-la-artista-frontal-que-destrono-a-la-mujer/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Yandel pone a perrear al Flow Fest con orquesta sinfónica; Ozuna cierra la fiesta",
+        "url": "https://www.eluniversal.com.mx/espectaculos/yandel-pone-a-perrear-al-flow-fest-con-orquesta-sinfonica-ozuna-cierra-la-fiesta/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Las prohibiciones del Flow Fest que no aplican para los influencers",
+        "url": "https://www.eluniversal.com.mx/espectaculos/las-prohibiciones-del-flow-fest-que-no-aplican-para-los-influencers/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: De Bruno Mars a Gorillaz, los conciertos para cerrar con broche de oro este 2026",
+        "url": "https://www.eluniversal.com.mx/espectaculos/de-bruno-mars-a-gorillaz-los-conciertos-para-cerrar-con-broche-de-oro-este-2026/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Matisse se pasa al reggaetón y El Malilla enciende el Flow Fest; las sorpresas que dio el festival",
+        "url": "https://www.eluniversal.com.mx/espectaculos/matisse-se-pasa-al-reggaeton-y-el-malilla-enciende-el-flow-fest-las-sorpresas-que-dio-el-festival/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Netflix arranca diciembre con más de 30 estrenos; estas son las producciones que llegarán a la plataforma",
+        "url": "https://www.eluniversal.com.mx/espectaculos/netflix-arranca-diciembre-con-mas-de-30-estrenos-estas-son-las-producciones-que-llegaran-a-la-plataforma/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: J Álvarez y Noriel reviven la vieja escuela del reggaetón en el Flow Fest; el frío vuelve a adueñarse del festival",
+        "url": "https://www.eluniversal.com.mx/espectaculos/j-alvarez-y-noriel-reviven-la-vieja-escuela-del-reggaeton-en-el-flow-fest-el-frio-vuelve-a-aduenarse-del-festival/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "TV Azteca: La Granja VIP: Quién es el eliminado de HOY, domingo 29 de noviembre, y se va en la semana 12 del reality",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSVZrQ0RBY21uakxMNVZRcHFEX2tBR2tQRkN1bmxPb0FoMXdBaGNMQ1oxS0RacGZuQ2lzeS1UQkNXMHRpNHJ5cDNYZi1NLVNaUHJ6WFZQUFEwbmJwUDZmbkJERUlERGxUZWtQUEZieU04ek93Sng4dnRZRFlSczdxU1pHQmtLd1FlZVFUZHJFWFdyREtwd1RNcnFYM0hOeXl6Q3pjei1wUGF4Q0lNUWUwaVFCLUs5aU5vS050NHppal9oZ1pXdklWZmtvTXVsamRoakowamN5b2JwWl9sejNBQWlEM3RtSUU?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: Cultura",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uVUp3b0t5QlpFalV1bEFzd05oT3h1SGZKU1dkT3lvTVFwZ3hiRks5RzBrLWdvNXdvdWwwNGozRTZ5UUQ2VU5HVDEtcWJuZnJEajBMOEF3bms?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: Las memorias mexicanas de Salman Rushdie: “Quizás Latinoamérica sea ahora el corazón de la lengua española”",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT2cwRFRIYWNQamd0VmNqanNndl80SmNyNVZIbEdFZ0ltdEMzUmlaRFE2SXRVekl6dkdiUTdoaUptWGpSd09GV3Ffb2ZCTEhMQWZRRnFnd0hWUXZwMXpCcFJWV01NU19YVGFBY283T1d6eHkxZjV0cFdCX3hCMF9YMFRYTUpOWVRZRVo4V1Y4bkM3aURjSzVvbVk5bVZzOWhZUXp5RXRiN2xYb3M2bWUzbzVJRWFMTTk2QWxuMTY4UlVUUVJhcGRYRXNmdnVJN1VPU091Mnd1QkFFMi0wakhv?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "TV Azteca: Exatlón México 2026: ¿Quién es el eliminado de HOY, domingo 29 de noviembre?",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZFhQQWNjOU9BOFpPLTdSTWZkRG9NOUt0SV9rR2QwR0NTRXE3aEw0enJWSWpXUktSS2NGdng3V3AxeFV1UUtsU1B6NThDd2kzMGdxWGJCUmxHVWRLVVR3TzMwM2NZYmNzME1maUp1aE5CeHI1TnF1RU1vbm1xLUNjVGNwM2I0SUIxLWFuNDhlQWlBQjNSVHFVVnZOTUFMblRHaTlWeUVkMS1NLW55TGpBdVlFMkVHYVE?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "ESPN México: Rey Mysterio anuncia su retiro en el Estadio Azteca",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1l5WWxBeGZORUd4bGJrTjNkMnJvWjlULWo4eHRMUkRVSDhBbTlOUEhBOU8xdmxEZmlTdXNFblRMS1NYek1DUUx4Q0JkVVJQNTVYcW1rajRkNEd0YWdhYW9qcjN3OHl6MklCWUpIYmFOMy1kZTFQclFKTmxrSkpTUnFVUV9KUk44LUxRRGdQTWphX05YX1R6QXQ1aDNwcU52ZUhF?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: NUEVA TEMPORADA Magú",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42UWlVSlpSWmVaVWJFNE9RcHkxalh5TTRLWGc3ZHRtckVjLW9NbEhhbG9mWTR2SXNUeGZpMzFpeEpmcktMVFR6Y2NYb3RqVTVHbW9taHVXSGlzdTJP?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Infobae: Tabla de la Mansión VIP: cómo van las posiciones y quién está en riesgo de salir hoy domingo 29 de noviembre",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUm5DTFNIMWd6VXloU2RPcWttUTVlZ25tTDZuVFBqdmJVa254QmNZS1B6b1ZrdkF2aWhWUDBoM1doZkJ2UGp0NGQyRFlyNWtTSlZhWWkza0xGbjY1VklkbUhkdXFRSnl3Z0VlcTVWVzhMZlk4VzhuZ3o2dzRleWhiRjlBcG5ra2x6VVFYd0RtYU5ZWGhIYl9oUmV3bzNnekw3bng4cEVJcEotN0hnY0dhREJ4V2ZneW94UWpSeUduUmNfV25jRUY3N0cxNFJ5YmNGSHE0d1Q4Nnh1M1VnU2JoQng0YWnSAf8BQVVfeXFMTkk3SEFuWjhnaTNQdE1SSzZKdjlhSnJBa3BadFh6eW1IYzJuUWJjYm0zVU9NeFdvOFZLSWJCVlNxVC1uOGw3UGprXzFjSTdUZDd5QTN4cWg1QlRTYjkybmhXUHM5MXR0dVByMkFZLW5PWVFqQ0w3NHFfdmVOd0dKeGlUUEZSU2pQa2dXZm9YMWl6NVV1N3NEZnc1VE1NbGN3djRuMmJfWFRHODVzbXdNRE1Qbmw0eHJQOXA3a3dhSjdkd2JOVDRrMXhLNUdyOU9XcmRCSGQwcl9ia205OWFGQVJoR0M2bVVYLUlaOXdhMHZLQ0d4amI4aHhfaHJ4d2Iw?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: FIL Guadalajara 2026: rechaza Siri Hustvedt las fórmulas para superar el duelo; “es una condición permanente”",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbXhfLTlWQllMZGRPQ29xYlJhbEtkeW1XdmdnZ0p2emdSdWNLWjhaQnlSRS1GaWFtY0pOSFVZaTVyZm8xOUxuVGNwaFpuRk5IalhCRHU1X2RCMUJtV05tMWpwTm0yMFpQa3ZjYzdLLUticktEbHloSTBTdDNpQW9LOW1ZamJMUENOcElQSGl2NnhxaFZOTU9ZWVJ2bE9feUFwTnZpTXJ6Q09yZnNVMG5RTDdSbU8zeWx5N3lBYUZPRGYwYXhTT3I5UGp5VXlFLUxNWHd2ZzF4cnlVLUR1aEZNRWU5aVdfZmJ5QlM5elRIVks?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=X3_q0a5O_3c"
+  },
+  {
     "id": 1796000407003,
     "fecha": "2026-11-29",
     "categoria": "Noticias México",
