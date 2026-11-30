@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796000407003,
+    "fecha": "2026-11-29",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Pemex, Seguros Médicos, FGR, IMSS y Soberanía Legislativa: Los Cinco Frentes del Poder",
+    "descripcion": "Análisis de datos duros: producción petrolera y deuda de Pemex, reforma a seguros de gastos médicos, incineración de narcóticos, máquinas despachadoras del IMSS y sobrerrepresentación legislativa.",
+    "narracion": "La edición central de Memexicanísimos abordó este día cinco frentes que definen la agenda nacional: la situación financiera y operativa de Pemex, la reforma a los seguros de gastos médicos mayores, la destrucción de narcóticos por la FGR, la automatización en las Farmacias del Bienestar del IMSS y el debate sobre la sobrerrepresentación legislativa. En materia energética, la presidenta Claudia Sheinbaum aseguró que Pemex procesa un millón cuatrocientos mil barriles diarios y que cerrará 2026 con veinte mil millones de dólares menos de deuda. Sin embargo, la paraestatal enfrenta vencimientos por once mil millones de dólares en 2025, una deuda total que ronda los ciento cinco mil millones de dólares y una calificación crediticia en perspectiva negativa por parte de Moody's. La producción se mantiene estancada y su aportación al PIB nacional es cercana al tres por ciento, lo que exige eficiencia operativa para no comprometer las finanzas públicas. En el ámbito legislativo, la Comisión de Hacienda de la Cámara de Diputados defendió los cambios a los seguros de gastos médicos mayores. El diputado Carol Antonio Altamirano afirmó que la reforma avanzará pese a la oposición de la Asociación Mexicana de Instituciones de Seguros (AMIS). La iniciativa busca proteger la economía familiar ante incrementos anuales superiores al diez por ciento y obliga a las aseguradoras a justificar aumentos y ofrecer coberturas mínimas. El gasto de bolsillo en salud representa el cuarenta y uno por ciento del gasto total en México, y las primas del ramo crecieron un doce por ciento en 2024. La industria advierte riesgos de descapitalización, mientras el dictamen podría votarse en el pleno en las próximas semanas. En seguridad y justicia, la Fiscalía General de la República incineró más de trescientos kilos de narcóticos en el Estado de México, de los cuales ciento diez kilos correspondían a metanfetamina. La destrucción se vinculó a doscientas cuarenta y seis investigaciones y equivale a más de un millón de dosis, con un valor en el mercado ilícito superior a los cincuenta millones de pesos. El operativo incluyó narcóticos de cinco entidades federativas y cumplió con la Ley General de Salud y el Código Nacional de Procedimientos Penales, en coordinación con la Secretaría de la Defensa Nacional. En el sector salud, el IMSS autorizó la instalación de trescientas treinta y ocho máquinas despachadoras en Farmacias del Bienestar, con veintidós claves de medicamentos y una inversión de ciento veinte millones de pesos. El director Zoé Robledo explicó que el programa Salud Casa por Casa no está dirigido exclusivamente a personas sin seguridad social y que las máquinas operarán en dieciocho estados para reducir tiempos de espera y garantizar abasto continuo. No obstante, el desabasto de fármacos oncológicos y para diabetes persiste en zonas rurales. Finalmente, la sobrerrepresentación legislativa marca la agenda: Morena alcanzó el cuarenta y cinco punto veintisiete por ciento de la votación nacional en 2024 y tiene doscientos cincuenta y cuatro diputados, por debajo del límite constitucional de trescientos por partido. El Instituto Nacional Electoral analiza la distribución de escaños y el Tribunal Electoral resolverá en los próximos meses, en un debate que tensiona representación y gobernabilidad.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Pemex procesa 1.4 millones de barriles diarios, asegura Sheinbaum; cerrará 2026 con 20 mil mdd menos de deuda, afirma",
+        "url": "https://www.eluniversal.com.mx/nacion/pemex-produce-14-millones-de-barriles-diarios-asegura-sheinbaum-cerrara-2026-con-20-mil-mdd-menos-de-deuda-afirma/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum da banderazo a plataformas marítimas en Dos Bocas; petróleo y energía, nunca más al servicio de intereses ajenos, dice",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-da-banderazo-a-plataformas-maritimas-en-dos-bocas-petroleo-y-energia-nunca-mas-al-servicio-de-intereses-ajenos-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Comisión de Hacienda defiende cambios a seguros de gastos médicos mayores; busca proteger economía de las familias",
+        "url": "https://www.eluniversal.com.mx/nacion/comision-de-hacienda-defiende-cambios-a-seguros-de-gastos-medicos-mayores-busca-proteger-economia-de-las-familias/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Noroña acusa a alcalde de Las Choapas de cargarle cuenta de restaurante; pedirá su expulsión de Morena",
+        "url": "https://www.eluniversal.com.mx/nacion/norona-acusa-a-alcalde-de-las-choapas-de-cargarle-cuenta-de-restaurante-pedira-su-expulsion-de-morena/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: FGR incinera más de 300 kilos de narcóticos en el Edomex; 110 era de metanfetamina",
+        "url": "https://www.eluniversal.com.mx/nacion/fgr-incinera-mas-de-300-kilos-de-narcoticos-en-el-edomex-110-era-de-metanfetamina/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: FGR catea casas de hermanos Hernández Casillas; concluye diligencias 5 domicilios relacionados al clan Taddei",
+        "url": "https://www.eluniversal.com.mx/nacion/fgr-catea-casas-de-hermanos-hernandez-casillas-concluye-diligencias-5-domicilios-relacionados-al-clan-taddei/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: IMSS autoriza instalación de 338 máquinas despachadoras en Farmacias del Bienestar; contarán con 22 claves de medicamentos",
+        "url": "https://www.eluniversal.com.mx/nacion/imss-autoriza-instalacion-de-338-maquinas-despachadoras-en-farmacias-del-bienestar-contaran-con-22-claves-de-medicamentos/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: PAN propone tipificar abandono prenatal como delito en el Código Penal Federal; pide hasta tres años de cárcel",
+        "url": "https://www.eluniversal.com.mx/nacion/pan-propone-tipificar-abandono-prenatal-como-delito-en-el-codigo-penal-federal-pide-hasta-tres-anos-de-carcel/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sobrerrepresentación legislativa: ¿Realmente Morena tiene más diputados de los que merece?; acá te explicamos",
+        "url": "https://www.eluniversal.com.mx/nacion/sobrerrepresentacion-legislativa-realmente-morena-tiene-mas-diputados-de-los-que-merece-aca-te-explicamos/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Vivienda para el Bienestar impulsa la economía, asegura Sheinbaum; \"está jalando cerca de un punto del PIB\", dice",
+        "url": "https://www.eluniversal.com.mx/nacion/vivienda-para-el-bienestar-impulsa-la-economia-asegura-sheinbaum-esta-jalando-cerca-de-un-punto-del-pib-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: FGR asegura en Texcoco más de mil 200 pares de tenis pirata; reporta valor aproximado de 3.8 mdp",
+        "url": "https://www.eluniversal.com.mx/nacion/fgr-asegura-en-texcoco-mas-de-mil-200-pares-de-tenis-pirata-reporta-valor-aproximado-de-38-mdp/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Hugo Aguilar presenta libro en la FIL Guadalajara; \"no basta con haber sido votados, fallos deben impactar positivamente\", dice",
+        "url": "https://www.eluniversal.com.mx/nacion/hugo-aguilar-presenta-libro-en-la-fil-guadalajara-no-basta-con-haber-sido-votados-fallos-deben-impactar-positivamente-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: \"El mejor presidente del siglo XXI es AMLO\": Sheinbaum; \"tabasqueños deben estar orgullosos\", dice",
+        "url": "https://www.eluniversal.com.mx/nacion/el-mejor-presidente-del-siglo-xxi-es-amlo-sheinbaum-tabasquenos-deben-estar-orgullosos-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: En imágenes: así fue la \"Gira por la soberanía energética\" de Claudia Sheinbaum en Veracruz y Tabasco",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/11/29/en-imagenes-asi-fue-la-gira-por-la-soberania-energetica-de-claudia-sheinbaum-en-veracruz-y-tabasco-2925224.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Financiero: Iglesia pide al INE evitar sobrerrepresentación en el Congreso; ‘No conoce la Constitución’: Noroña",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb2k2NVNsWGd5d0NScTRnaldlWUI3V0VmQ0RIUUltTGxuVGVUdzFOeVBub1FfTEJWV3JjbHd4ZERrNWtnTnY5TkU1dWRMQy1nc0YyR2xiMGpfUWJmbGV1NDZHVVFrUzJoY2JrV2lTcmRIMlEzaFNlNl9kMGVYT3IxeEdYUk5DTzNJTGw1bkF6alYtZFBVdF9VblU2anJMQXEzWmFYV3J2Q1lYY2ZJcUlCN3FYc1Y2d0F0eXk3MFMwSldyaUxHdzl0dEhkQmkyUlBfVERjZkxfOV9JMzgzcjdkRWpB?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Sheinbaum: al terminar 2026, los beneficiarios de Programas del Bienestar recibirán un billón de pesos, 3 % del PIB",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUi1MM0N0RGVjdDlidzBUOWQ0QlFJRXhqRC1SQU55cU1PaEJwbG41N05iUUpXTmx2MnJfeEJHWWI5alI2V3V2cFNkTmNxNnQxZTNZbjladjVPaXZNSnJjX25Ic012NGQzakdMckFEaWZ6MkFSZFQzZ2hHb21sRGlxNzNRVlBVa3h1eFAzMEg4bWk1LXRBV01yZ1dGRzMwVFBkMXNOdUxTWFVyT0ZfSUQ3SjRoYTdERzNRdG9uQ0FnLTg3enhpb2dnX09ERFo4Z1pvWVdfdGlSMTVGWFAzZ3dV?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Garantiza Gobernación libre tránsito y derecho de manifestación a integrantes del EZLN",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNGkwdnE4bjE4Q3ZwVlc1Q1E5b01jZzlkdnRsbEZzRnZzNUVxeFNDaWFjWUxjdXdlWlJHb2UtZ3FVMXFVSUVReXpsWDJMQlRHdGwzeXJFZU11SnlmNWZGRy1QOXlfbFRkbjdsRmZLVkhsamJJeTFFUFpHdlEzd1J3am9pNXQ1Njl2ZHM3TXdUaXJXRHdWZGRYaHZXV2QzMVI5TmppVHBUZmlmel9vdml1V0pqdVFRbl9MSE9KUExTaFlHN1lHV2RCaHZxdjEyNG5PQkprNmFqTUE?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "Reforma: Denuncia Hacienda a Taddei por lavado",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93Nm0zNmtlRHNaQVktSWswNERRNFl6UlZIRWRPbjh5ZXM2eEllZ09LbEZBVi1HSEdZenZNeTJBVGtxWk1TR19rN05CYjBzd0M1UDVOM29BazFRVUZFOHZmQVI3Rm1aZjN6dThfZDZtU1dfZkNaeXlUNVlvOA?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Universal: Sobrerrepresentación legislativa: ¿Realmente Morena tiene más diputados de los que merece?",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQlFEaWkwMW9xenM3ZTdxbFBlUUh6dUFPbkpEZ3BIU0NhN0piQUtKRG5ScDFsUnRxTG5qNGJfMWJENEgtT2k2UFBZS2FjS0NmRjdONkNsUE50UWtZWGQ2WkZ2QmpmVWtOV19mUVNndHJIWTRZR042amYzS0x3MHpRWVhIMGttUjFDNzB3MUt3VG80anl3OWh4a0xoZkxFTDBrLXBqanRER01lMVBuT0NGcVZlZWtMak5qM2xET1ROcmN1WDd6VVJzblFRZUFTMTVYUjl0Y3R5X3h1X2x5?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Se debilita tormenta invernal, pero llega el frente frío número 9: ¿qué estados tendrán bajas temperaturas y lluvias?",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYlhmNVBvWWlFVlZaLTBXTVBNZlFfNXpnRjFfZmlkaVd4LTRnZ0V3OHROV1VhUjEzdkRwMkN6d01xVmJJWXdOOXc0MEFmeTRxZGVVRzgtN3ZFRnRqRm51NjByUlk0MkZMU0xhT3ZvZk9ZUTBwTWJLSXFweVpfRWpvcldnMndyTkVxa3ZzVEFPU2hHOVhpSktkSWtRTXFjLWJhNDRqUEVzREEyamZqUlZZdkpCY2dUY3hSNjQ3cElBbkh3OFJja052Zk5nTTVyMmxOYnFMVFRxZVVOamdaOU80?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: ‘El Chapo Isidro’ se queda preso en México: Es vinculado a proceso por narcotráfico y posesión de armas",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdGpBV1MxN2duOW5Gdkd4MThGeFQtUUhEWk9jRHZabG1hV2RQU293Um5SVnNxUnQydWhsRktpWFh0T1ZSWk5DdzVsSG1kc1VrZzlaVjJvLVlPcVNPMHh4QWxubjcycHd4QjFacjJMMHBFYUZkOW5xX3gwTGROR0pDblRUUFdjRGszWW81b25uejBTVlgyMk9FNzJkWVpQRVNsQnRmQzludWx2VFhLN2xDbTMzanZkMEVCTGt2SVhtWFZPSGhSN0VRbTdGbkUxVXdnd1M3T05vbDZ2MHRGa21qUjVwSUN5cVE?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: ¿Nos vamos a quedar ‘frozen’? Primera tormenta invernal tendrá efectos en el Valle de México este domingo",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNzkzeHdrSzh2azNEWl9nUW45Q04tN1lIcy13MzVyM3l2WFgwZ1dReDh1aTY5cFd0UWkwaUxMVjA4VkZpTzZWZDJCeXM1dEs3LU50SXRJN29INzI4UVVEdWp3bDN0VmpRUDNmLWIxaG5lNzVmbUVkcDM0aDlEQmdiZTlzSXVrN2djQ2hjSDZwOUR1V3RrcjJXeG1iNUhYbFVydlkzbGd2RDJLNFJwOEdvWXZkNFpNZVBDTnkwZElBT0JXMmpGRE5kRTg4X2d2SGNKbUZ6NTRRWQ?oc=5",
+        "tipo": "Prensa Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=SD8tW8o3VNM"
+  },
+  {
     "id": 1795993207760,
     "fecha": "2026-11-29",
     "categoria": "Gaming",
