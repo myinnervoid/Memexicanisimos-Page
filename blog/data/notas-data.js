@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796065210105,
+    "fecha": "2026-11-30",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Amazon enfrenta huelgas globales en Black Friday; México ausente por debilidad sindical",
+    "descripcion": "Trabajadores de Amazon en más de 20 países, incluidos Alemania, Brasil, Colombia y Uruguay, se movilizaron durante el Black Friday para exigir mejores condiciones laborales. En México no hubo protestas, lo que evidencia la fragilidad de la organización sindical en el sector logístico digital.",
+    "narracion": "El Black Friday de 2025 evidenció una fractura en la cadena logística global de Amazon: mientras en más de veinte países los trabajadores abandonaron sus puestos para exigir mejores salarios y condiciones laborales, en México no se registró ninguna movilización. Las protestas, coordinadas entre el 27 y el 30 de noviembre, afectaron centros logísticos clave en Alemania, Brasil, Colombia y Uruguay, según confirmaron los organizadores. En Alemania, por séptimo año consecutivo, el sindicato Verdi respaldó las huelgas en once centros de distribución, donde los empleados exigen un convenio colectivo que regule salarios y cargas laborales. Amazon ha sostenido que ofrece salarios competitivos y beneficios adicionales, pero los sindicatos argumentan que la empresa evade la negociación colectiva. En América Latina, las movilizaciones se concentraron en Brasil, con paros en centros de distribución, mientras que en Colombia y Uruguay se realizaron actos simbólicos. La ausencia de México en esta ola de protestas refleja la debilidad sindical en el sector y las dificultades para organizar a los empleados de la empresa en el país. De acuerdo con expertos laborales, la falta de contratos colectivos y la dispersión de la fuerza laboral en plataformas digitales dificultan la acción sindical. Además, la legislación mexicana en materia de subcontratación y trabajo digital aún presenta vacíos que limitan la capacidad de negociación. El impacto de las huelgas en la temporada alta podría generar retrasos en las entregas, aunque Amazon no ha reportado interrupciones significativas en México. Para los usuarios mexicanos, la ausencia de protestas no implica mejores condiciones laborales, sino una menor visibilidad de los conflictos. La empresa enfrenta presión sindical en Europa y América Latina, pero en México el movimiento laboral permanece fragmentado. Este escenario plantea interrogantes sobre la soberanía digital y la protección de los trabajadores en la economía de plataformas. Mientras los sindicatos europeos buscan regular las cargas laborales, en México la discusión sobre los derechos laborales en el comercio electrónico apenas comienza. La huelga global de Amazon, por tanto, no solo es un llamado a mejorar las condiciones laborales, sino también un recordatorio de las asimetrías regulatorias entre regiones. La empresa, por su parte, ha reiterado su compromiso con el bienestar de sus empleados, pero los hechos demuestran que la presión sindical es necesaria para equilibrar la balanza. En México, la falta de movilizaciones sugiere que los trabajadores de Amazon aún no han encontrado los canales efectivos para hacer valer sus demandas, lo que subraya la necesidad de fortalecer el marco legal y las instituciones laborales en el sector tecnológico.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "Xataka México: Hoy en Prime Video: la aterradora película con 86% de aprobación que costó solo 1 millón de dólares",
+        "url": "https://www.xataka.com.mx/cine-y-tv/hoy-prime-video-aterradora-pelicula-86-aprobacion-que-costo-solo-1-millon-dolares",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Expansión Tech: Primera tormenta invernal amenaza con congelar CDMX este fin de semana, con temperaturas de hasta 3°C y lluvias fuertes",
+        "url": "https://news.google.com/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon enfrentó huelgas en más de 20 países durante Black Friday, pero alguien no participó: México",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/amazon-enfrento-huelgas-20-paises-durante-black-friday-alguien-no-participo-mexico",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Alguien creó su propio Olinia con piezas recicladas de Tesla: venderá un kit para que armes tu auto eléctrico",
+        "url": "https://www.xataka.com.mx/automovil/alguien-creo-su-propio-olinia-piezas-recicladas-tesla-vendera-kit-armes-tu-auto-electrico",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Tu Galaxy puede recordarte tomar agua, vitaminas o revisar pendientes sin programar cada aviso",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/tu-galaxy-puede-recordarte-tomar-agua-vitaminas-revisar-pendientes-programar-cada-aviso",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Nueva colección Apple (RED) en México. Estos dispositivos conmemoran 20 años de la lucha contra el sida",
+        "url": "https://www.xataka.com.mx/accesorios/nueva-coleccion-apple-red-mexico-estos-dispositivos-conmemoran-20-anos-lucha-sida",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon y el Cyber Monday están rematando las laptop gamer Lenovo LOQ con hasta 32 GB de RAM y RTX5050",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-cyber-monday-estan-rematando-laptop-gamer-lenovo-loq-32-gb-ram-rtx5050",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Cámara de acción DJI con grabación 4K y 120 fps. Es resistente a todo y tiene un precio de infarto",
+        "url": "https://www.xataka.com.mx/seleccion/camara-accion-dji-grabacion-4k-120-fps-resistente-a-todo-tiene-precio-infarto",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Ya no necesitas programar pendientes por hora: tu Galaxy puede avisarte cuando salgas de un lugar",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/no-necesitas-programar-pendientes-hora-tu-galaxy-puede-avisarte-cuando-salgas-lugar",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Usé Galaxy canje para obtener un Galaxy Fold8. Esto me dieron por mi viejo celular",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/use-galaxy-canje-para-obtener-fold8-esto-me-dieron-mi-viejo-celular",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Galaxy S27 Ultra se filtra en todo esplendor. El cambio más revolucionario de Samsung en los últimos años",
+        "url": "https://www.xataka.com.mx/celulares-y-smartphones/galaxy-s27-ultra-se-filtra-todo-esplendor-cambio-revolucionario-samsung-ultimos-anos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Limpiador de vapor para alfombras y sillones con precio histórico en Black Friday. Y tiene 12 MSI",
+        "url": "https://www.xataka.com.mx/seleccion/limpiador-vapor-para-alfombras-sillones-precio-historico-black-friday-tiene-12-msi",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Cinco temporadas, 52 episodios y un verdadero final: la serie de ciencia ficción postapocalíptica de Steven Spielberg que puedes ver en Netflix",
+        "url": "https://www.xataka.com.mx/cine-y-tv/cinco-temporadas-52-episodios-verdadero-final-serie-ciencia-ficcion-postapocaliptica-steven-spielberg-que-puedes-ver-netflix",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Tu Samsung puede separar las compras, los pagos y el trabajo en distintas listas de pendientes",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/tu-samsung-puede-separar-compras-pagos-trabajo-distintas-listas-pendientes",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "BBC: Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05XzRvVngwdHl2Ml93SEQxWUZzRXVTNWE0cjFKTjhwWlloX0JWcVc4TEtzdmdBQkV5V0dvQnl1S1JVNVJ5WnJDQU1Ecmt3blZObndGbGFaa1hHSmZv0gFiQVVfeXFMUHRBbC1vUXIySFBFNmgyLVp2blBLWFB3eE5EaUVzUzNsWVRnYmE2LWRtTHBHV05RY3VENzFUTW9NRlJ2RmlCVVMzSURvRDFyaWVHOUhWdERoTW5IQnFYQ3FhTVE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Financiero: Los robots pueden pegar a la ventaja manufacturera de México",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV0Zob0RtN193VEE1Y3ItSkZJdDdzRnBXVjJNZExsZy02WWptenBBX1c0ZW03Q2ZOMlZCWXYyTVNhZUs4Y2NEYkNUNERaSDZzVl91M0ZYNmVjYzR5M0YyTnBVb0twM0FaRnpZODJSYmZ2ZGxzYV9iNmZQWk5DVU1qMkNRNEhIV3VVcDBnRkFYc0RxNHdvOEZrc2NOc2d4Sk51a095V05Fd0hLSFpfcEpMT3N1a0pQVE1ISXpoNmRselVsNUV6aG5JWg?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "BBC: El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TZS1DT0x1TDFQdGNlWndmZ1hmUk1UaTc4SnMyZWozWkxIMTQ1M2o0MlZTWWl6bnZhSUVNRWFiSXRnVm02dUhlZHZDMDV2SjN0QUR4OU5rTXlqenY40gFiQVVfeXFMTTR1ZjJFNDhpd3lzOTAyT05BTmF2UGJnSDAtWHRUbUpPY1hmeDhmdk9VdGxJaU8yZG5WWXVRNVFhdjBsbkZ0cHNzOTl3U1p2VUx6TDZ6TlJsd2NvTWhmbkpiRHc?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "CNN en Español: Cómo Corea del Norte creó el mejor ejército de hackers del mundo",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUFmY2RKdUVQbWRUcHpwbDFPZEx2ZW4tNkpNZVl3OTZMQVk0bDZEeFBrWlhNOHowbTJRSVFxSzN2dmlOU1F5Sk9NYkU2dVJEVzhydWZzT1c4dDg5S2QzWEJyTmYzZFRJQndGczhpRTJNWmpFQWFZQ0JtNHV4ZVRXX18zdVpMRm9weURycTRR?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "MILENIO: ¿Cómo hacer STICKERS con audio en WhatsApp para Android y Apple? Guía paso a paso",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGRZMGxqTGFGVU45R1ZOdjVpdFhvMGJfeUFKWEVpVFBIdF96a3c1VDZHTEJ5aExob2h1WGtrTjNyR3hwSVdFeWFPYzJrNlVVQ0hEU19Ya3Z6RXhxdDV0cEZhQ29OZVh6dmdUNFpqNDNFTFFQcUhNd0MtcXdHcnFQQUx1N0VBbEhva2N1Um9ZLVkxYWlpa2hTMUdpY0RSS0It0gGgAUFVX3lxTE9MNE52MVJuUXNXUDU0TTN5bUt0dzZneUpvanhCbXFjaEhBSVozb0wwd2dRM1hhVjU2M3hxa2Jqc1JVYlZFUmpfakszaWY5ejRPdFdycDRDRThlbVhqUnJ4UWJQbTFtd0pFdE9sSG83LWg1YU9mN3ZBRHV0ZkhFNFJTT080SlBNWnQxc2R6V0dXRm5aQ05CcWxpX2NabFptMEQ?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "EL PAÍS: Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNnlnZ09qQWtpTmlHZnlLQWtoRkdwb3lTLXdQZzNOVWlwVktFWHlHcTVMMVRWMUg0TEp5ZzNxdmJrTlRoSWxVUU11V184RzE2Y3hYNDNkYTJpZi1odlJGbnY5RlFkZzBURHRWS1BKcExfRWlkUzdqd3I2Nmg5N1dJcC14UmctSVBaWlNGZXZsUU42RWNNd0xtekt5VXVodTc5Z0ZubkFxVmhhTjZJYkExOV9JajV2Wko1dmVlTldpTFBvekZvUVRGMm41Z3EzTU5LTWV2NHFGcENNVjFoQV9Yd2o1Z1lteVB3Q0d3UzV30gGCAkFVX3lxTE9KRUZvRmVaWk1sWG4xSWh4V2hreldQZzFGX1RGaEtzc0w0SVh3cURYU3ZiYkNLU05oT3VPNTNXUFBzOUtuYmNEME8wXy1lYktGajhSb0Fib0VLSFJGVkc4ZmRyS1hFM3pZREpHaFA2WjdQVzg0NF9wcUduaFpwZ0hWRGRXLTBCczg4TF9XVVU2eGFGemhhUjZDZWZtRC1QMWhEdE5BODd0NGI1NEJyeWRGTEJnbHdjWkljNGZiOVVONXJYLTNPdDROMGFYTkMxTFRpY0U0WklYY0htXzZqWWp3S0NzbjZIT3Y0WmFoQXFQaEVkUHRmV3pnem1mQzdaQWczdw?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Xataka México: Galaxy S27 Ultra se filtra en todo esplendor. El cambio más revolucionario de Samsung en los últimos años",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYk5lNXlYUU9rX1l4N3FkVUYyNTNtNzZKOGwzLWlFZjMwTUZldXBGUWh0UWJhZXY1RXl3X0pTbm12SHpzWFAzRzVTTWt1TUdtdzlIamVJMVlnbDM3bjI1czBjYVdzRFl0N0lfV0lBRVpVMDhVWnJCNGFVa08wRFd6V01Fb0RlVGZXY1lUN0pwdnlYTmtiemk3a0xoSGwxZ3BrcEpjbU5GUERORzZTVnlhTVpCNVV1OXM2RndnandocmR3bS00aTRJTjVNYVNqVHPSAdQBQVVfeXFMUFhvUEVtMzVBMG84cHJiOWpIQ1A3bG44S0JPUl83UDVpZmlkblBMTFphTnFPdERVaXVwbmZ6SnY3Xy03ZHo2amtuOGh5YllOSVBjZHRoUkcxcjUtSTdDNWx4ZzRnbl82d0RvOGNWelZWY25DZ2NqTUJ5TlpPNDJ4NGRUNDZ3bW5ZNklaOTJnZl8zN0hiNmpSS3IwS1BLV1YtQ2RTaWN3M2VaeXotenh2b2JSWVdPTldaeEcwcmxvVGZ6TFhTTGg5QUpTeFBvNWxJblhQN0g?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Reforma: Temen desaparición de clusters en NL",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54cVI0LVVzQ3VHc3V1cUJNWlNDNnNjN2U0RTZFTFIyVElFdFBZWm1weXJrcTdJZDdoMkVqUWE0MkQzV2QxbTlyUkdnYnUwRm9xNFRhQU9MX2NSeXpSZGh3YVN3N3Z2NWNBN0w3NTA1QVh6WEFMb3FXblln?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=eovh6vNNcGs"
+  },
+  {
     "id": 1796061605404,
     "fecha": "2026-11-30",
     "categoria": "Farándula",
