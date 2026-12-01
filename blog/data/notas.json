@@ -1,5 +1,130 @@
 [
   {
+    "id": 1796086806458,
+    "fecha": "2026-11-30",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Sheinbaum propone cónsul en Guangzhou; PAN denuncia a secretaria de Energía; aseguramiento histórico en Aduana",
+    "descripcion": "La presidenta envía al Senado el nombramiento de Daniel Domínguez Cantú como cónsul en Guangzhou, China. Legisladores del PAN denuncian ante la FGR a la secretaria de Energía por tráfico de influencias. Aseguran 400 kilos de cocaína en la aduana de Ciudad Hidalgo. El INE defiende la asignación de plurinominales y la SEP reporta participación docente en la consulta para desaparecer la Usicamm.",
+    "narracion": "La jornada política y de seguridad pública de este martes concentró cuatro definiciones institucionales de alto calado: la ratificación pendiente de un nombramiento consular estratégico, una denuncia penal contra una secretaria de Estado, un aseguramiento récord de estupefacientes en la frontera sur y dos procesos regulatorios en materia electoral y educativa. En conjunto, estos hechos delinean el pulso entre la consolidación diplomática, la fiscalización del gasto energético, la presión del crimen organizado sobre las rutas comerciales y la reconfiguración de las reglas de representación política y carrera magisterial.\n\nEn el ámbito diplomático, la presidenta Claudia Sheinbaum envió al Senado la propuesta de Daniel Domínguez Cantú como cónsul en Guangzhou, China. La Secretaría de Relaciones Exteriores destacó su trayectoria en representaciones mexicanas en Rusia, Alemania, Estados Unidos y Ucrania. Guangzhou concentra el mayor volumen de exportaciones mexicanas a Asia, por lo que la consolidación diplomática en la región es clave para diversificar mercados. El Senado deberá ratificar el nombramiento en los próximos días, conforme al artículo 76 de la Constitución.\n\nEn paralelo, los diputados del PAN Genoveva Huerta y Héctor Saúl Téllez denunciaron ante la Fiscalía General de la República a la secretaria de Energía, Luz Elena González, por presunto tráfico de influencias. La denuncia carece aún de pruebas públicas y la Secretaría de Energía no ha emitido declaración. Este hecho ocurre en un contexto de revisión del marco regulatorio energético y de inversiones en el sector, donde la oposición busca fiscalizar posibles conflictos de interés en la asignación de contratos. La FGR deberá determinar si admite la denuncia y abre una carpeta de investigación.\n\nEn materia de seguridad, el Gabinete de Seguridad informó el aseguramiento de 400 kilos de cocaína en la Aduana de Ciudad Hidalgo, Chiapas, ocultos en un cargamento de plátanos. La droga estaba distribuida en paquetes dentro de cajas de fruta; no se reportaron detenciones. Las autoridades reforzaron la vigilancia e inspección en las aduanas del país. Este aseguramiento evidencia la presión del crimen organizado sobre las rutas comerciales del sureste, donde la ruta del plátano es estratégica para el comercio con Centroamérica.\n\nEn el ámbito electoral, el consejero Arturo Chávez defendió la asignación de plurinominales por partido y afirmó que el INE no puede someterse a chantajes. Señaló que modificar el esquema actual requiere una reforma constitucional. La discusión sobre la representación proporcional se intensifica rumbo a los próximos comicios, y los partidos políticos han cuestionado la distribución de escaños y amenazado con impugnaciones. El INE sostiene que su actuar se basa en la ley vigente y en criterios de equidad.\n\nFinalmente, la Secretaría de Educación Pública reportó la participación de 724 mil docentes en la consulta para desaparecer la Usicamm. El titular de la SEP, Mario Delgado, calificó la respuesta como extraordinaria. La consulta se realizó en aproximadamente 133 mil centros de trabajo. La Usicamm regula la asignación de plazas docentes; su posible desaparición implicaría un cambio en la carrera magisterial. Los resultados serán analizados por la SEP para definir los siguientes pasos.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Sheinbaum propone a Daniel Domínguez Cantú como cónsul en Guangzhou, China; envía nombramiento al Senado",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-propone-a-daniel-dominguez-cantu-como-consul-en-guangzhou-china-envia-nombramiento-al-senado/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Clara Luz Flores denuncia a Adrián de la Garza ante la FGR; acusa presunto desvío de recursos en caso Next Energy",
+        "url": "https://www.eluniversal.com.mx/nacion/clara-luz-flores-denuncia-a-adrian-de-la-garza-ante-la-fgr-acusa-presunto-desvio-de-recursos-en-caso-next-energy/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum presenta cinco acciones contra la violencia hacia las mujeres; se implementarán en 2027",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-presenta-cinco-acciones-contra-la-violencia-hacia-las-mujeres-se-implementaran-en-2027/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Aseguran 400 kilos de cocaína en Aduana de Ciudad Hidalgo; estaban ocultos en un cargamento de plátanos",
+        "url": "https://www.eluniversal.com.mx/nacion/aseguran-400-kilos-de-cocaina-en-aduana-de-ciudad-hidalgo-estaban-ocultos-en-un-cargamento-de-platanos/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Vinculan a proceso a seis personas; los acusan de posible participación en un delito contra la salud",
+        "url": "https://www.eluniversal.com.mx/nacion/vinculan-a-proceso-a-seis-personas-los-acusan-de-posible-participacion-en-un-delito-contra-la-salud/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Consejero Arturo Chávez defiende asignación de pluris por partido; \"el INE no puede someterse a chantajes\", expresa",
+        "url": "https://www.eluniversal.com.mx/nacion/consejero-arturo-chavez-defiende-asignacion-de-pluris-por-partido-el-ine-no-puede-someterse-a-chantajes-expresa/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum: México registra uno de los menores aumentos en combustibles entre países de la OCDE; registra apenas 1.6%",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-mexico-registra-uno-de-los-menores-aumentos-en-combustibles-entre-paises-de-la-ocde-registra-apenas-16/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Diputados del PAN denuncian ante FGR a Luz Elena González, secretaria de Energía; acusan tráfico de influencias",
+        "url": "https://www.eluniversal.com.mx/nacion/diputados-del-pan-denuncian-ante-fgr-a-luz-elena-gonzalez-secretaria-de-energia-acusan-trafico-de-influencias/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: SEP reporta participación de 724 mil docentes en consulta para desaparecer Usicamm; \"fue una respuesta extraordinaria\", afirma",
+        "url": "https://www.eluniversal.com.mx/nacion/sep-reporta-participacion-de-724-mil-docentes-en-consulta-para-desaparecer-usicamm-fue-una-respuesta-extraordinaria-afirma/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Avanza proceso para elegir director del IPN; SEP dará a conocer mañana seis finalistas",
+        "url": "https://www.eluniversal.com.mx/nacion/avanza-proceso-para-elegir-director-del-ipn-sep-dara-a-conocer-manana-seis-finalistas/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum descarta ruptura diplomática con Israel; \"las relaciones son con los pueblos\", sostiene",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-descarta-ruptura-diplomatica-con-israel-las-relaciones-son-con-los-pueblos-sostiene/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum descarta reunirse con Ejército Zapatista ante llegada a CDMX; no la han pedido y hay libre manifestación, afirma",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-descarta-reunirse-con-ejercito-zapatista-ante-llegada-a-cdmx-no-la-han-pedido-y-hay-libre-manifestacion-afirma/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum dice no tener información de que Taddei haya salido de México; FGR mantiene investigaciones, señala",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-dice-no-tener-informacion-de-que-taddei-haya-salido-de-mexico-fgr-mantiene-investigaciones-senala/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: \"No respondo a provocaciones\"; Sheinbaum opina sobre petición de exjefe de la DEA de extraditar a Rocha y al \"Chapo Isidro\"",
+        "url": "https://www.eluniversal.com.mx/nacion/no-respondo-a-provocaciones-sheinbaum-opina-sobre-peticion-de-exjefe-de-la-dea-de-extraditar-a-rocha-y-al-chapo-isidro/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Revientan panistas sesión del INE sobre asignación de plurinominales",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVVBcFdIeHNiX2pOZFlDZHdzTjNfTVRUXzlhbGtZTzVIZGkxc25wVjJIY2ttOHNUa19GR1lKYWkwc3Bwdkk5Q2VKdEpiZUtSaDN3MGJ6eWItU1ozMEpCN1NseVVtQjJWWGwybW5DYjQtUlFkQ2dvb1BFMlRoaEN3SmxIbjJJS2lxWmx3ZDhJckgtNm1Db1JJNVhSblhTSExldnk2dmFKMXBsTVFqQmRGLUxZbi1Udm5QSHBBM1dSd2E?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "BBC: Terremoto en México: Un sismo de magnitud 6,8 sacude el sur del país y se siente en la capital",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hb1g3SHBrcGN5WW02RE1TTW9PaWwxZVpjd1hpMk40SFctOHEtMW5YcXFkWXB6bW1DWVJBME1yN3dCbHdRU1lBY3VfSTk0dW1iQ0o4SnlCRWNhU0Y20gFiQVVfeXFMT2tnbHBraVBjelhMbzJCX3k5SEFlU2NrYldLRDRJZE5ENlc0VjFaR2lqQy1Uckp2SUV2ZG1ialhRMG1ZUE5GUGNDYks0cnk1b3lOcjBkLTNHa3JKNi0xXzUxWVE?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: Sheinbaum asegura que la relación de México con España continuará “independientemente de quien gobierne”",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZpUmhMN3dWcmN5UDFGUDloYmhHUlUtaXM1SWNFdVBlXy03TkU4ZW5CQVc3QkViUVlvQ2NVR1hMVVlNQ0FVUHBCZy0zRnhraEdjOTFsVzQ5RnNrZDRwSEt1NzE4WDg1Z0d5X0pjZktvS0dXWlFienZpbFNtb19UVE5zMDl6bGdiRTZzMUdILUNhaUJzcExXTGw1WFpDdVVaWm5FVTlyd3lqSmpLcGI2dzQ5emRNbERlZHY2elRnVkpQeFNwcGNHTTItakY2WHNjVThkRXZiYVpGNTFZ?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "Reforma: Amplía Clara Luz denuncia contra Adrián de la Garza en FGR",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUG95UXBCMmZwOFNabWF6MWdERE85blluZ21MdHBEX2pNTHJXT2JvUEdJNEhKWDAwTnVDQzdTMmJmVzlMb2FPNmtvWmFrVzFhemhqcmwzSnFpVHg2YlVJaFVLd25GWXJDdzg0SE1EU2F5T084ZTFpRFZRdHc3R1JVR2VoeWY5aVU2SHNGTHZRbktJTUxtUXR3?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Delegación de mil 551 zapatistas parte de Chiapas rumbo a CDMX",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaWRxYnY0U1pIRVQzMDZMMzVQWnNucXZrUW43ZWw1SUZ3WFRRZUZ4RXUtY0FWUGlRNGNYWVNJT1dkLTlZSDN2UnVhRk5acF9VLVFnc2hIMVYyeEpGV1NrVlVfSDh2bFk3Q2ZmRzFVTlZMVXFZbG4tcDg3WTdXT0pKZ1N3ZVdad3l5ZjMwYW5XY2s1cWoxdDV2aTJYNjVqMXhnWDVDeEFwQS1SOXdCeVhPYmpWZmdDamV1dFgwTGV5MHRhbVk0QkpBSFBLbFRYSW45?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Alfonso Durazo afirma que \"desconocía\" conductas de Guadalupe Taddei en el INE",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNVY3TVUzbWhqX2J2WWVjMXA2anRlX1JPQWFCRlVJVW5KdU1Icmw3QUxYVFNtZEFqdS1IX0wycC0zdlMwZU80SFFwMnNNUVVNOVZNUWVCNERNaGlVSWphWmI5cGVwVVdUc0tkY3JKUjQ1SnYwb1d2V3ZEVFhSY3JfM05zYTJmSlh5cU1qWF9fYThSZ2c3ZjFoV2NOZmVYb1ZqamdsZktFUWxKeWRsNGRfbC1nYUNYM0dTN0dnWjM4enNmb0pVTFZGY045MA?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: Detienen a ‘El Doctor’, presunto líder de un grupo ligado a ‘Los Chapitos’, y 9 personas más en Mazatlán",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVzhwZEs4TkNuLTZPUEQ0OFNleUNHbmdVWXF3X1lpVVhFa1U5bkJubkhPakVFMGJWbm81QjhqNXNfOGRrbTBIN1ppak00Nkt6clNGMnN0OEhkcEFPTzNqZjBmZGRpUDdUejRlWVNZdk9aNWtyaGZRdHlxVm9heEpmOUcxV3BFX2tqYmROMW5URjZrbWdBVl9jOHZIYmFGLWVZb2llTkdVWF91U2xaZjZFc3o4My1CeDRBWEswVnRWVUZBa3ZXc3dGeTROdUtzek54b0FaaHIySXlCVlZrZzVGU3pvQ0w?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: México, entre los cuatro países con menor aumento de gasolina por guerra en Medio Oriente, según la OCDE: Sheinbaum",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUGFMN2FjSFNSZ0U1RDRzRW5WRjRHZlFJVVdhXzRTSUVGalFVRUc3NUlnQ1otMk54QUlTOEFHYTFtYXRwb1lCZ1Jva0hiT0xmSHN1NUNBSUF4V0M1QldJMU1JN0NNQ0tLY1d3SllOQnZQNVRqTFh2Z1dRaG1IVXRtRHE4blgxRGE3aVhXMHhkenVDc0lvWlhpaVFkY1pyZnVXQXlwS0tfTzUwSWVZQm0xX2JBTzl5Z1FaMC11aUlwc2Z2MER4a2FfUFNlTzFiTHJMeGI2cG5HcXY3aXJZYzZyWmVYRGVjc1haeG9POEVOcFJBX2JMZjEzYTJoMA?oc=5",
+        "tipo": "Prensa Nacional"
+      }
+    ],
+    "estado": "publicado"
+  },
+  {
     "id": 1796079611702,
     "fecha": "2026-11-30",
     "categoria": "Gaming",
