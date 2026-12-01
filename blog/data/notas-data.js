@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796148007285,
+    "fecha": "2026-12-01",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Michael Caine muere a los 93 años; el doblaje en México enfrenta la IA sin regulación",
+    "descripcion": "El actor británico Michael Caine falleció a los 93 años dejando un legado de más de 160 películas y una fortuna estimada en 80 millones de dólares. Su muerte coincide con la exigencia del actor de doblaje René García de regular el uso de voces sintéticas en México, donde la Ley Federal del Derecho de Autor no contempla el doblaje con IA.",
+    "narracion": "La industria del entretenimiento despidió a una de sus figuras más emblemáticas: Michael Caine falleció a los 93 años, según confirmó su familia. El actor británico, ganador de dos premios Óscar, deja un legado de más de 160 películas y una fortuna estimada en 80 millones de dólares. Su deceso ocurre mientras el sector del doblaje en México enfrenta una crisis por el avance de la inteligencia artificial, un tema que el actor René García, voz de Batman y de múltiples estrellas de Hollywood, ha puesto sobre la mesa con una exigencia concreta: regulación y pago justo por el uso de voces sintéticas.\n\nCaine se retiró en 2023 tras confirmar que padecía una enfermedad degenerativa; su último trabajo fue en la película El mediador, estrenada ese mismo año. La familia no ha revelado la causa de muerte ni los detalles del funeral. El fallecimiento del intérprete de Alfred en la trilogía de Batman de Christopher Nolan cierra una carrera que abarcó más de seis décadas y que lo convirtió en un referente del cine británico y de Hollywood.\n\nEn paralelo, la industria del doblaje mexicana vive un momento crítico. René García advirtió que empresas ya clonan voces sin consentimiento ni compensación económica. La Ley Federal del Derecho de Autor en México no contempla aún el doblaje con IA, lo que deja un vacío legal para cientos de actores. La Cámara Nacional de la Industria Cinematográfica estima que el doblaje genera más de 2,000 empleos directos en el país. García, quien ha dado voz a Batman y a figuras como Keanu Reeves y Tom Cruise, ha insistido en la necesidad de que los contratos incluyan cláusulas claras sobre el uso de la voz en entornos digitales y de que se establezcan tarifas por la explotación de voces sintéticas.\n\nEl doblaje es una parte fundamental de la cadena de valor de la industria audiovisual en México. No solo permite que el público acceda a contenidos en su idioma, sino que sostiene a un gremio de actores, directores de doblaje, ingenieros y técnicos. La falta de regulación expone a estos trabajadores a la pérdida de ingresos y a la competencia desleal de herramientas de IA que pueden replicar sus voces sin autorización. García ha señalado que ya existen casos de voces clonadas sin permiso, lo que constituye una violación a los derechos de imagen y de autor.\n\nLa muerte de Michael Caine y la lucha de René García convergen en un mismo punto: la transformación tecnológica del entretenimiento. Mientras el cine llora a una leyenda, el doblaje mexicano exige reglas claras para no quedar en la indefensión. La industria cultural enfrenta el reto de proteger a sus trabajadores y de garantizar que la innovación no se traduzca en precarización. La familia de Caine no ha revelado la causa de muerte ni los detalles del funeral, pero su legado de 160 películas y dos Óscar permanece intacto. En México, la voz de Batman alza la suya para que el doblaje no sea borrado por la IA sin compensación ni consentimiento.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Julian Casablancas, de The Strokes, molesto con sus fans argentinos: \"cállense la boca\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/julian-casablancas-de-the-strokes-molesto-porque-sus-fans-en-argentina-no-le-permitian-hablar-callense-la-boca/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: \"Mistetloe\" en México, un romance navideño",
+        "url": "https://www.eluniversal.com.mx/espectaculos/mistetloe-en-mexico-un-romance-navideno/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Lucero y Majo Aguilar se hicieron cómplices",
+        "url": "https://www.eluniversal.com.mx/espectaculos/lucero-y-majo-se-hicieron-complices/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Lucha Villa, la artista frontal que destronó a la mujer sufrida",
+        "url": "https://www.eluniversal.com.mx/espectaculos/lucha-villa-la-artista-frontal-que-destrono-a-la-mujer/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Muere Michael Caine, el actor que dio vida al mayordomo Alfred en la trilogía de \"Batman\"; tenía 93 años",
+        "url": "https://www.eluniversal.com.mx/espectaculos/muere-michael-caine-el-actor-que-dio-vida-al-mayordomo-alfred-en-la-trilogia-de-batman-tenia-93-anos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Angelina Jolie y Billy Bob Thornton; juntos de nuevo: las entrañables fotos de su reencuentro 23 años después de su divorcio",
+        "url": "https://www.eluniversal.com.mx/espectaculos/angelina-jolie-y-billy-bob-thornton-juntos-de-nuevo-las-entranables-fotos-de-su-reencuentro-23-anos-despues-de-su-divorcio/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Juan Soler será el más repudiado en la nueva versión de \"El Manantial\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/juan-soler-sera-el-mas-repudiado-en-la-nueva-version-de-el-manantial/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: René García da voz a sus derechos",
+        "url": "https://www.eluniversal.com.mx/espectaculos/rene-garcia-da-voz-a-sus-derechos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Alejandra Guzmán reprograma concierto en la Arena CDMX tras sufrir una luxación de cadera; esta es la nueva fecha",
+        "url": "https://www.eluniversal.com.mx/espectaculos/alejandra-guzman-reprograma-concierto-en-la-arena-cdmx-tras-sufrir-una-luxacion-de-cadera-esta-es-la-nueva-fecha/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Muere el exmánager de U2, Paul McGuinness, a los 75 años; \"le debemos muchísimo\", afirma la banda",
+        "url": "https://www.eluniversal.com.mx/espectaculos/muere-el-exmanager-de-u2-paul-mcguinness-a-los-75-anos-le-debemos-muchisimo-afirma-la-banda/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: OCESA se queda con la gira de Luis Miguel en México; esto es lo que se sabe",
+        "url": "https://www.eluniversal.com.mx/espectaculos/ocesa-se-queda-con-la-gira-de-luis-miguel-en-mexico-esto-es-lo-que-se-sabe/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Vin Diesel dedica emotivo mensaje a Paul Walker en el aniversario 13 de su muerte: “Mantuve mi promesa, la familia está unida”",
+        "url": "https://www.eluniversal.com.mx/espectaculos/vin-diesel-dedica-emotivo-mensaje-a-paul-walker-en-el-aniversario-13-de-su-muerte-mantuve-mi-promesa-la-familia-esta-unida/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Charly López reconoce haber escarmentado, tras opinar sobre el caso de Sasha Sökol y Luis de Llano, a quien considera \"su mentor\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/charly-lopez-reconoce-haber-escarmentado-tras-opinar-sobre-el-caso-de-sasha-sokol-y-luis-de-llano-a-quien-considera-su-mentor/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: La \"aventura independiente\" de Ryan Gosling en \"Star Wars: Starfighter\" comienza; Disney lanza primer tráiler",
+        "url": "https://www.eluniversal.com.mx/espectaculos/la-aventura-independiente-de-ryan-gosling-en-star-wars-starfighter-comienza-disney-lanza-primer-trailer/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "HOLA: Luis de Llano asegura que no puede pagar la indemnización a Sasha Sökol: 'Me he visto en la necesidad de vivir de mi pensión'",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNnJreTUwbUlfeWJJekk3QlZ3LWVPejcteXV4bnJHbzFpaUNTNGk4NTBSaGRocTNCU0tNRE55VFJ0ZlBvWnNZUllNdTVPSnJCTXA3elhJQlNnTmVUQklER0VsTm4xUFlERTBOZF91QU92TVYxcExzOHdWd1I1UzFNLUlDd0M1THFhdngzY2NrckRPblpvdEdmWVp1b2prcDlZRHJMRHVR?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Reforma: Acusa sobrina de Luis Miguel abandono de su padre y tío",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTN3Zk9XaTlPaEJLYXFKR2g3ME1LS2FNVjJXYzFTQVA0aGZrQy0wbDliejRXemQtc1g0bTg2SVI5elI0RkhmMG1yMUpiWkFfUUg3bDJSZTIxbHByVWE0WVZsMmdRZFBuVU5VU0l3NUNDbzJhbTV5UTZ6SDdDLXZZTnY2ZHBrZFB5djUxb25YbmZWUUk?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: Los cigarrillos, el silencio y la mirada de Juan Rulfo",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRHdLMnB5NXBvMGQ2OFgzcjZ4SHpvcThqdVRneWFhQVZUcHVCb2NWY3l0MlBSLXFuZGowWmN5dG5na2RjVE02S2NCdE9vcE8yNHNubF9OSk0yd2FtVHgtdGg3YWJvUHNoMENUaXRYUnBsMjhQTlZ1Z1Qtc1RSUDdYM0dTbFc3MFQ3LW05Z0ljZnRBNG94aXlDdTJaTdIBrwFBVV95cUxOazJBWGxEZGpGMWdFNzZPQ3RtMGpITVZHd1YyckEtZzVubGRPTWpsOEQ1UnJOMTlXb0xIVWp1UHJPV1BUMHVqZWg4LXR2R3dZUVMxMnRHclVBTkdfTE5QVm9CSnNjV0x3bktEalFYbzBja0NJdE1vNzItYVp6Q1JDdTU3S1RlMW5ySzlOQ3pnWnVRcW5rQ2NvQzd3UTVyU2RBMkc3R3ozRUJGckVZMmZz?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: Cultura",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uVUp3b0t5QlpFalV1bEFzd05oT3h1SGZKU1dkT3lvTVFwZ3hiRks5RzBrLWdvNXdvdWwwNGozRTZ5UUQ2VU5HVDEtcWJuZnJEajBMOEF3bms?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "TV Azteca: La Granja VIP: ¿Quiénes son los finalistas por el puesto de CAPATAZ en la recta final de la competencia y qué recibirá el ganador, hoy 30 de noviembre?",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPN1JMVzdDcGtsZFZnT0Fqc2didzBfRy11ZDVEc0UtRVA5RDBJLTROWXlibU9NalF3YnVhbzVDT3JsaUpPYjl1Qjloc25nSkpJU2lVUVMtdzAxMEVXUk9HQS1yU3h5WlVCa1VjbVAtUW9pRFd0V243MmktVkFIS3AwVmMxdVNJVmt6eE9ienQ1b2doNTQtQmd5MmoxRHM1SUY0M3pmR0t6el90UjUtb2dMaXlKWk9wb2JIdUJXbkdhVFltNUV6aFFKeFVmZjdmMmxvclhfVkR0a1EwWHNydEp4ZU5URS1BRVhwcWVSN3YwSmtJdUhpQmxxdXFhdmNWalFTbHRqMV9Fay1CaGQtakFQYmZwRFpCQy02R3BoYlBycFUtOFk?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Vogue España: En el Baile de Debutantes 2026, promesas de la moda, hijas de supermodelos y herederas de la aristocracia se presentaron en sociedad",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxR0JQdFNSLVZVR295QTl2N0NLQmwyRGlXS25Ebmd6dm5iRE9PSmVhSkFoY0ZTN2FFRjYzcVN6MGZ3ZlpNdkZSMW53bEhwVUVWUENLMnR0b1VpdUtBNmJiOFRwTnlNQkV1bTZxWEhZdDA4Vk9Ra0pZ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: ELECCIONES EN ESPAÑA Fisgón",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNT0lJOGU1NnBYdVJxQ0pIRGpkay1uMEZoU3ZaRkRGdFlIUUVhWG9BNktlTzdkX2JwbGpEVWxSZ29sQkRRcUJsS2dWcGVUZEVRNHhhWHllR1JQSjAt?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: FIL Guadalajara 2026: rechaza Siri Hustvedt las fórmulas para superar el duelo; “es una condición permanente”",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbXhfLTlWQllMZGRPQ29xYlJhbEtkeW1XdmdnZ0p2emdSdWNLWjhaQnlSRS1GaWFtY0pOSFVZaTVyZm8xOUxuVGNwaFpuRk5IalhCRHU1X2RCMUJtV05tMWpwTm0yMFpQa3ZjYzdLLUticktEbHloSTBTdDNpQW9LOW1ZamJMUENOcElQSGl2NnhxaFZOTU9ZWVJ2bE9feUFwTnZpTXJ6Q09yZnNVMG5RTDdSbU8zeWx5N3lBYUZPRGYwYXhTT3I5UGp5VXlFLUxNWHd2ZzF4cnlVLUR1aEZNRWU5aVdfZmJ5QlM5elRIVks?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=pP6HPvAQN-Q"
+  },
+  {
     "id": 1796086806458,
     "fecha": "2026-11-30",
     "categoria": "Noticias México",
