@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796151607057,
+    "fecha": "2026-12-01",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Consumo fraccionado y desconfianza en IA: la economía de la quincena en México",
+    "descripcion": "El 75.9% de los comerciantes reporta ventas fraccionadas; la IA gana terreno en compras navideñas pero solo el 18% confiaría su dinero a transacciones automatizadas.",
+    "narracion": "La Alianza Nacional de Pequeños Comerciantes (ANPEC) documenta que el 75.9% de los comerciantes mexicanos reporta que sus clientes compran medio kilo de arroz o menos, mientras que el 76.6% adquiere el pan por pieza. Esta fragmentación del consumo, revelada en la cápsula audiovisual de hoy, refleja un ingreso familiar que no alcanza para la canasta básica completa. El fenómeno no es menor: comprar porciones pequeñas eleva el costo por kilo hasta un 30%, según cálculos de la propia ANPEC. Las tienditas se convierten en termómetro de una economía donde la quincena se agota antes de tiempo.\n\nEn paralelo, la inteligencia artificial irrumpe en las compras navideñas. El 52% de los consumidores mexicanos encuestados considera usar herramientas de IA para comparar precios y hallar ofertas, de acuerdo con Xataka México (VF6). Sin embargo, solo un 18% confiaría su dinero a una transacción automatizada. La desconfianza frena la adopción plena. Mientras tanto, Amazon México lanza un Echo Pop edición Harry Potter a 1,199 pesos, con descuento del 10% para suscriptores Prime (VF5). La estrategia apunta a familiarizar al usuario con asistentes de voz que gestionan compras.\n\nEl contraste es claro: la IA promete eficiencia, pero la realidad económica obliga a estirar cada peso. La tecnología avanza, pero la confianza y el bolsillo marcan el ritmo. La fragmentación del consumo no es solo un síntoma de carencia; es una adaptación forzada que encarece la vida y limita la capacidad de ahorro. En el terreno digital, la desconfianza en las transacciones automatizadas representa una barrera para la inclusión financiera tecnológica. Las empresas de comercio electrónico y los desarrolladores de asistentes de voz deberán abordar la seguridad y la transparencia para convertir la curiosidad en confianza. Mientras tanto, el Echo Pop de Harry Potter busca capitalizar la nostalgia y la familiaridad con la saga para introducir a los usuarios en el ecosistema Alexa, pero su éxito dependerá de que los consumidores superen el escepticismo. La ANPEC advierte que la compra fraccionada no solo afecta la economía familiar, sino que también distorsiona las métricas de consumo y dificulta la planeación de inventarios para los pequeños comercios. En un contexto de inflación y salarios estancados, la tecnología puede ser un aliado para optimizar recursos, pero requiere confianza. El dato del 18% de confianza en transacciones automatizadas es una señal de alerta para la industria fintech y de retail: sin seguridad percibida, la adopción masiva de la IA en compras seguirá siendo limitada. La soberanía tecnológica nacional también está en juego: depender de asistentes extranjeros para gestionar compras implica ceder datos y hábitos de consumo. México necesita desarrollar capacidades locales en IA y ciberseguridad para proteger a los consumidores y fomentar un ecosistema digital confiable. La crisis de la quincena y la desconfianza en la IA son dos caras de una misma moneda: la necesidad de políticas públicas que fortalezcan el ingreso y la educación digital.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "Expansión Tech: Primera tormenta invernal amenaza con congelar CDMX este fin de semana, con temperaturas de hasta 3°C y lluvias fuertes",
+        "url": "https://news.google.com/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Mientras Liverpool prepara su última Venta Nocturna de 2026, Suburbia tendrá sus Noches Moradas este fin de semana",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/liverpool-prepara-su-ultima-venta-nocturna-2026-suburbia-tendra-sus-noches-moradas-este-fin-semana",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Savina Paül, piloto de 30 años: \"aunque sea mediodía, si no tengo hambre, no como, pero otros días desayuno hasta dos veces\"",
+        "url": "https://www.xataka.com.mx/otros-1/savina-paul-piloto-30-anos-sea-mediodia-no-tengo-hambre-no-como-otros-dias-desayuno-dos-veces",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Hoy en Netflix: la sangrienta película de acción y artes marciales asiática que muchos no conocen. Como si Jackie Chan protagonizara John Wick",
+        "url": "https://www.xataka.com.mx/cine-y-tv/hoy-netflix-sangrienta-pelicula-accion-artes-marciales-asiatica-que-muchos-no-conocen-como-jackie-chan-protagonizara-john-wick",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon tiene una sorpresa que une a Alexa con el Mundo Mágico: el Echo Pop edición especial de Harry Potter",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-tiene-sorpresa-que-une-a-alexa-mundo-magico-echo-pop-edicion-especial-harry-potter",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Los mexicanos ya dejan que la IA les ayude con sus compras navideñas, pero pocos le confiarían su dinero",
+        "url": "https://www.xataka.com.mx/robotica-e-ia/mexicanos-dejan-que-ia-les-ayude-sus-compras-navidenas-pocos-le-confiarian-su-dinero",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: En México ya compran el arroz por medio kilo y el pan por pieza: así intentan estirar la quincena",
+        "url": "https://www.xataka.com.mx/otros-1/mexico-compran-arroz-medio-kilo-pan-pieza-asi-intentan-estirar-quincena",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Top 1 en Netflix: la película de época inspirada en un libro de hace 195 años y basada en un personaje real",
+        "url": "https://www.xataka.com.mx/cine-y-tv/top-1-netflix-pelicula-epoca-inspirada-libro-hace-195-anos-basada-supuesto-personaje-real",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Cinépolis ya tiene su menú de Avengers: Doomsday en México: cuesta 749 pesos y trae un vaso de Doctor Doom",
+        "url": "https://www.xataka.com.mx/cine-y-tv/cinepolis-tiene-su-menu-avengers-doomsday-mexico-cuesta-749-pesos-trae-vaso-doctor-doom",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Llega a México el celular con dos pantallas, cámaras Leica y el mejor chip Snapdragon: Xiaomi 18 Pro Max",
+        "url": "https://www.xataka.com.mx/celulares-y-smartphones/xiaomi-18-pro-xiaomi-18-pro-max-lanzamiento-precio-mexico-caracteristicas-especificaciones-ficha-tecnica",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Black Mamba, el vehículo táctico blindado hecho en México que llegará a las policías de Culiacán y Mazatlán",
+        "url": "https://www.xataka.com.mx/automovil/black-mamba-vehiculo-tactico-blindado-hecho-mexico-que-llegara-a-policias-culiacan-mazatlan",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Tras arrasar en matemáticas y ciberseguridad, la IA tiene nuevo objetivo: desbloquear funciones ocultas de tu cámara de fotos",
+        "url": "https://www.xataka.com.mx/robotica-e-ia/arrasar-matematicas-ciberseguridad-ia-tiene-nuevo-objetivo-desbloquear-funciones-ocultas-tu-camara-fotos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: \"Tiré el guion en una carretera de Texas\": Ethan Hawke todavía se arrepiente de haber rechazado uno de los mayores éxitos de los 90",
+        "url": "https://www.xataka.com.mx/cine-y-tv/tire-guion-carretera-texas-ethan-hawke-todavia-se-arrepiente-haber-rechazado-uno-mayores-exitos-90",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: La fábrica de Nissan y Mercedes en Aguascalientes tiene nuevo dueño: una marca de Vietnam le ganó la compra a BYD y Geely",
+        "url": "https://www.xataka.com.mx/automovil/vinfast-encontro-mexico-fabrica-nissan-lista-para-producir-autos-ahora-quiere-convertir-aguascalientes-su-plataforma-para-latinoamerica",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "BBC: Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05XzRvVngwdHl2Ml93SEQxWUZzRXVTNWE0cjFKTjhwWlloX0JWcVc4TEtzdmdBQkV5V0dvQnl1S1JVNVJ5WnJDQU1Ecmt3blZObndGbGFaa1hHSmZv0gFiQVVfeXFMUHRBbC1vUXIySFBFNmgyLVp2blBLWFB3eE5EaUVzUzNsWVRnYmE2LWRtTHBHV05RY3VENzFUTW9NRlJ2RmlCVVMzSURvRDFyaWVHOUhWdERoTW5IQnFYQ3FhTVE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "PC Master Race Latinoamérica: Ante la avalancha de juegos generados con IA en Steam, Valve decide cancelar el Steam Next Fest de febrero de 2027",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00djZZbGJKMzZsOFRxRW9KNUtUTHlJSFhrSEl2dTNONlJscXVyOW56YU1kbnpFeEJXSzZzSDdIRWZ6d0tJOXFlcU1PWDRxSTA5SEd0LXRnMXE0QTk1RERMWnpqS0VCWDRkV1VKazM2Tjl6WTVpeEY0aHJKaGlpR2s?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Xataka México: Galaxy S27 Ultra se filtra en todo esplendor. El cambio más revolucionario de Samsung en los últimos años",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYk5lNXlYUU9rX1l4N3FkVUYyNTNtNzZKOGwzLWlFZjMwTUZldXBGUWh0UWJhZXY1RXl3X0pTbm12SHpzWFAzRzVTTWt1TUdtdzlIamVJMVlnbDM3bjI1czBjYVdzRFl0N0lfV0lBRVpVMDhVWnJCNGFVa08wRFd6V01Fb0RlVGZXY1lUN0pwdnlYTmtiemk3a0xoSGwxZ3BrcEpjbU5GUERORzZTVnlhTVpCNVV1OXM2RndnandocmR3bS00aTRJTjVNYVNqVHPSAdQBQVVfeXFMUFhvUEVtMzVBMG84cHJiOWpIQ1A3bG44S0JPUl83UDVpZmlkblBMTFphTnFPdERVaXVwbmZ6SnY3Xy03ZHo2amtuOGh5YllOSVBjZHRoUkcxcjUtSTdDNWx4ZzRnbl82d0RvOGNWelZWY25DZ2NqTUJ5TlpPNDJ4NGRUNDZ3bW5ZNklaOTJnZl8zN0hiNmpSS3IwS1BLV1YtQ2RTaWN3M2VaeXotenh2b2JSWVdPTldaeEcwcmxvVGZ6TFhTTGg5QUpTeFBvNWxJblhQN0g?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "EL PAÍS: Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNnlnZ09qQWtpTmlHZnlLQWtoRkdwb3lTLXdQZzNOVWlwVktFWHlHcTVMMVRWMUg0TEp5ZzNxdmJrTlRoSWxVUU11V184RzE2Y3hYNDNkYTJpZi1odlJGbnY5RlFkZzBURHRWS1BKcExfRWlkUzdqd3I2Nmg5N1dJcC14UmctSVBaWlNGZXZsUU42RWNNd0xtekt5VXVodTc5Z0ZubkFxVmhhTjZJYkExOV9JajV2Wko1dmVlTldpTFBvekZvUVRGMm41Z3EzTU5LTWV2NHFGcENNVjFoQV9Yd2o1Z1lteVB3Q0d3UzV30gGCAkFVX3lxTE9KRUZvRmVaWk1sWG4xSWh4V2hreldQZzFGX1RGaEtzc0w0SVh3cURYU3ZiYkNLU05oT3VPNTNXUFBzOUtuYmNEME8wXy1lYktGajhSb0Fib0VLSFJGVkc4ZmRyS1hFM3pZREpHaFA2WjdQVzg0NF9wcUduaFpwZ0hWRGRXLTBCczg4TF9XVVU2eGFGemhhUjZDZWZtRC1QMWhEdE5BODd0NGI1NEJyeWRGTEJnbHdjWkljNGZiOVVONXJYLTNPdDROMGFYTkMxTFRpY0U0WklYY0htXzZqWWp3S0NzbjZIT3Y0WmFoQXFQaEVkUHRmV3pnem1mQzdaQWczdw?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "CNN en Español: Cómo Corea del Norte creó el mejor ejército de hackers del mundo",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUFmY2RKdUVQbWRUcHpwbDFPZEx2ZW4tNkpNZVl3OTZMQVk0bDZEeFBrWlhNOHowbTJRSVFxSzN2dmlOU1F5Sk9NYkU2dVJEVzhydWZzT1c4dDg5S2QzWEJyTmYzZFRJQndGczhpRTJNWmpFQWFZQ0JtNHV4ZVRXX18zdVpMRm9weURycTRR?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "BBC: El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TZS1DT0x1TDFQdGNlWndmZ1hmUk1UaTc4SnMyZWozWkxIMTQ1M2o0MlZTWWl6bnZhSUVNRWFiSXRnVm02dUhlZHZDMDV2SjN0QUR4OU5rTXlqenY40gFiQVVfeXFMTTR1ZjJFNDhpd3lzOTAyT05BTmF2UGJnSDAtWHRUbUpPY1hmeDhmdk9VdGxJaU8yZG5WWXVRNVFhdjBsbkZ0cHNzOTl3U1p2VUx6TDZ6TlJsd2NvTWhmbkpiRHc?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "EL PAÍS: La mayor revista científica del mundo dispara las alarmas: 50.000 estudios al año, chapuzas con IA y cientos de millones de euros ingresados",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcFJUOUdDRlVWUWFLZVlpMThNVHZMVFE4X2JCYmJtN3hOaDloNTNJMEZuMXA1aFRyVDhXMmFkSVRGWHNrclFyZ3VIcXNrQ2JGMUJvWWdDS3g4RFBtYmN6VW5DSmpYb3BCUGpuQmJUSGRXRjQ0NkVNcWRXMHFxZ0NTUmVUeFJISXRUMEh6Y0ZKU3ZXMFhvNXdldHRjcllWclJVRXVZSFdleE9uSVVldHk5cUR3RlI4Q3E0TlFXTVdhVmZIMTBXN2Qwc3RkUjdEcnlNSjZ4MzVRSTZhNXZmZk15dk5lb2J4LU9pMC16WlRtY2JIbW03YWpvRE5sRGhoa1pYb2dfelo4bENIbXI50gGgAkFVX3lxTE94LUI3Mkd2TlJnRFVfUjF4WFd3MFpDYVFsRkdFNE9rUGxlaHZZeU5rT2lCWTg0Uk1sS19pZGRUalJhV3VEWmxzQTdVLWNIcVlONW12c1pTQ1ZuVTN3enZBX0tjeGZhUWxLeFRVNFRaeEZqLVJfeFlyUE1NUi1sZVdCNVZxX2hicENadm04SDFxVzhqR1F2d21HVXM2MVVWdUhveWw5ekF0WWlmODA2Q19DVUlORXdta3pBaGUxYmkzRjc1V2F1ZUtaN0tVUFVwMUtfUzVFNk1NYUFCQUFWSGFVOFZNaHpBS1kxUXpmV0hmNUpvT0hQdEd3TUlEM0p0blBocmdBNDJjbTNnS1FCN3U2Nm1KVnJ0RVQwVHp0STY4Uw?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "CNN en Español: Caos en la principal empresa de criptomonedas de la familia Trump, sacudida por el desplome de su token",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3FhbTRIVGVCRDZKWGs0OEVyd1VBS3VZekd5eWwtLWN6b0VBWWxRNnM4Wk9OaGpYYlRSUkVSc0ZaMmtYWTgxNUFmWHNlc2NkRXhYeFhlM0I5N2lnMnd4dTVMSVVVdWJxc0wzMzFQTGZhQmtINzlWdUl1V1M3eGJXVDFuT1p5azlhTGtHbGNmWlowbFNV?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=BosJv1KxGKY"
+  },
+  {
     "id": 1796148007285,
     "fecha": "2026-12-01",
     "categoria": "Farándula",
