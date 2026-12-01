@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796166007061,
+    "fecha": "2026-12-01",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Nintendo define game key cards caso por caso y Kirby no fue decisión de HAL",
+    "descripcion": "Nintendo confirma que evaluará cada lanzamiento propio para decidir si usa cartucho completo o game key card, mientras NateTheHate señala que HAL Laboratory no tuvo voto en Kirby and the World Beyond. La política afecta reventa, préstamo y preservación.",
+    "narracion": "Nintendo ha confirmado que la implementación de game key cards en sus títulos first party se definirá \"caso por caso\", según reportes de Atomix y Nintenderos. Esto significa que la compañía evaluará cada lanzamiento de forma individual para determinar si incluye el cartucho completo o una licencia digital vinculada a la cuenta del jugador. La noticia cobra relevancia tras las declaraciones del filtrador NateTheHate, quien aseguró que HAL Laboratory no tuvo voto en la decisión de que Kirby and the World Beyond utilice este formato. Es decir, la política la define la matriz en Kioto y no los estudios externos, lo que sugiere un control centralizado sobre la distribución física.\n\nEl contexto es claro: Nintendo busca equilibrar la preservación del formato físico con el control de licencias. Las game key cards son cartuchos que no contienen el juego completo, sino un código que requiere descarga y verificación online. Para los jugadores, esto implica que el préstamo, la reventa y la preservación a largo plazo se ven comprometidas, pues la licencia queda atada a la cuenta del comprador original. En México y Latinoamérica, donde el mercado secundario de videojuegos es robusto y muchos usuarios dependen de la reventa para acceder a títulos a menor precio, esta medida podría golpear directamente el bolsillo. Un juego de Switch 2 con game key card no podrá prestarse a un amigo sin compartir la cuenta, y su valor de reventa caerá drásticamente al no ser un cartucho autónomo.\n\nParalelamente, Nintendo presentó los Joy-Con 2 de edición Kirby para Nintendo Switch 2, un movimiento comercial que busca sostener el atractivo de la consola con accesorios temáticos mientras define su estrategia de distribución. Según Nintendúo, estos controles buscan capitalizar la popularidad del personaje, pero no abordan la preocupación de fondo sobre la propiedad del software. La industria observa si este modelo se extiende a otros estudios first party y si los consumidores aceptan pagar precio completo por una licencia revocable. La presión de coleccionistas y mercados secundarios será clave para medir el costo reputacional de esta política. En Latinoamérica, donde el precio de los juegos nuevos ronda los 70 dólares y el salario mínimo es bajo, la posibilidad de revender un título físico es un factor decisivo de compra. Si Nintendo prioriza el control sobre la preservación, podría enfrentar una reacción negativa similar a la de Xbox One en 2013, cuando el always-on y las restricciones al préstamo generaron rechazo masivo. La diferencia es que ahora el mercado físico es un nicho, pero leal y ruidoso. La decisión caso por caso deja la puerta abierta a que títulos menores o experimentales usen game key cards, mientras las grandes franquicias mantengan el cartucho completo. Sin embargo, la falta de transparencia sobre qué juegos seguirán cada modelo genera incertidumbre. Los jugadores mexicanos que compran en preventa o importan títulos deben estar atentos a la letra pequeña en la caja: si dice \"game key card\", no hay juego dentro. La preservación a largo plazo también se ve afectada, pues si los servidores de Nintendo cierran, esos cartuchos quedan inservibles. La industria mira el pulso entre preservación y control de licencias, y Nintendo parece inclinarse por lo segundo.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Motel Cascara GTA VI: dónde encontrar el código de la caja fuerte y los objetos de valor del mejor atraco de Port Gellhorn",
+        "url": "https://www.3djuegos.com.mx/accion/motel-cascara-gta-vi-donde-encontrar-codigo-caja-fuerte-objetos-valor-mejor-atraco-port-gellhorn",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Nintendo Labo podría regresar según nuevo registro",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10aHVoQnl5M2IybWIyb3plMmM1N3JBRE1HQXVOVWhITWdsOUlyaXN1cUNpcFBaaDY1NnFPR0pnYlZ5dDV3czJvdU1RMHJNMktWdWFYVTZnQTFPV1pWclFJZXpRTUZuODFZVUNXeUEyWDhZbHBkMHJv?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: La serie de Harry Potter confirma su calendario de estreno y muestra el primer vistazo a Warwick Davis como Filius Flitwick",
+        "url": "https://latam.ign.com/harry-potter-2/115540/la-serie-de-harry-potter-confirma-su-calendario-de-estreno-y-muestra-el-primer-vistazo-a-warwick-dav",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintendúo: Nintendo presenta los Joy-Con 2 de edición Kirby para Nintendo Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUQ0RobTRZQ2tPTkxUeU5abGM3aklSQTVWT2l6Zlc4U0lSeDVLT3dxTUxOSS1FbGQyMXEzaGc4Szl3MzdzTXlVb2I5ZmtaWGFGeHB3RHBaSWN0a0N6Q3RpUW5YTmFSV25YTVNwdTh1TTlTZw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Este indie nos conquistó con un hermoso pixel art y su fascinante exploración del mar. Lo mejor: puedes jugarlo desde tu celular",
+        "url": "https://www.3djuegos.com.mx/celulares/este-indie-nos-conquisto-hermoso-pixel-art-su-fascinante-exploracion-mar-mejor-puedes-jugarlo-tu-celular",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Llega el primer tráiler de la película live action de Voltron",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEpLYXZzaUc5SDdwU1k2SUp3YkdCdm1ENGliYU12RzRyalpXX2dYZEFaRnBHcEY2Z2NtbUd3UzlpRWhmeXVWcUZoYkpjSkluUzYteUlEdWpfUFV0SlBHMzVYY2Q0RWI1RWJCTkJaSHNWWVlYYWk0RnF0Q0RpcmpYOVAxamJSZw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Voltron: Tráiler exclusivo y desglose del director para la película live-action",
+        "url": "https://latam.ign.com/voltron-live-action/115534/voltron-trailer-exclusivo-y-desglose-del-director-para-la-pelicula-live-action",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintenderos: Nintendo usará game key cards en sus juegos propios \"caso por caso\" y Kirby and the World Beyond no ha sido decisión de HAL Laboratory, según NateTheHate",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPS0Qwc25CWEJvNFJPUV84S3c3MjdBOGxycXUzTE1MM0cybkhPX2FraU10YzJ3ZzNqay05WS1lbFd4UHNOeFVXOXk0d0V2NFFVS0paaGc0VHU5SElpeHVsNFdPb05KZXJkQ2ZjUWczWkk1ZjRHejgtYkZucU8wTl9lV3pDSW1UWGhiZXVMYW1uWWM1em1pQVV2dFZfWHJmQmMzVFE3eE5DX3pNd1pEbkRRLXR4V1d2Y2laeFMwQVRDT0VhMzRNaXlJTkRSb1ZDbW45THo5RVowOXloMlVfRVJURElPdGZKbm1ZM0JoZFV4UE1mUjJFZXQwLWpKc244aTZEeVZEUDZjTWw0YlVwbjhia1lNUGxYcG5wODF6NXU2S2JsdXc?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Blizzard reordena las piezas de su compañía: cambió el mando de World of Warcraft y ha creado una división para rescatar sus clásicos",
+        "url": "https://www.3djuegos.com.mx/rpg/blizzard-reordena-piezas-su-compania-cambio-mando-world-of-warcraft-ha-creado-division-para-rescatar-sus-clasicos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Nintendo evaluará cuáles de sus juegos exclusivos serán Game-Key Card",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDF1RGZWZHZYZjhvMWlBc3ZBTHkwNmNKYzVDTkpTN0tSdjBfWmY0ZjdFNUY5NnlRZzNTZkV3bmNLNkltMXl5SlNoUnJqNVAzcmRPekJqNXpQaU1XOHdxbk1lV09qcHYxRUp1MG00Wjl4T3ROamdZMElVc1Z0N3NiQWZIQlctZGpRSTZWN19BdGM?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Voltron: Exclusive Trailer Breakdown With Director Rawson Marshall Thurber",
+        "url": "https://latam.ign.com/voltron-live-action/115536/voltron-exclusive-trailer-breakdown-with-director-rawson-marshall-thurber",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "LEVELUP: XBOX Game Pass recibirá más de 10 juegos durante diciembre de 2026, incluidos 4 estrenos de día 1 y uno de los títulos más populares de Steam",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVjk5NFZRc1FuV1F3SUl2d1BZQkdHMHNCTkY0TWdmREdtUjNZdjEzWVRfVF9iTjQwclQyOGRIU2tQMS00SExUcWlIMnFVM3daMWg3NG9ORVJBNi00X0xCR1gtNGFCVHUyTXJjLUkyRV93OU92NFpYLVl5ZzMxYm1mYVNYVkRLSVJsR1VQcWJMZVBhd29oRWUzQkx2V1NqVnk4VGVlQXhyUTJaeTk2ZTFJRHZEWk04SE14Tk5xRHRIU0hqQ3pWMHdZdVhPX1E3SjhEUGRVUFpieDROd0JIa1FNbnNUZ0N3Mi1GQy1URlA3SnNPeno5bThYOHpjcGlSMDAyX2lLMA?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Tags > Xbox Elite Controller Series 3",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VaURXdFl3RkZWb0dMcE9fNjUySkMyUlozRWEwRWliQjBSVjdDWWs2Z2xFYV9qazNpbDhtbkZaajdsOHhkZThvek5Wc21HdjMyTlhXZHpOYnhKc2FZVkY2Y0tLdlRsQWROQ2c?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Primer tráiler de Star Wars: Starfighter, la nueva película",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRFRnWmFMWnZSS0U0Vk13aHVsTWlqd2ZrRWt0NG1IUmMxTTgtdUZ3cWRmY3FoekY1bkpOVHRUdGd1MHlacF95UXhNaWZGMWMyUEo2Z2U5cjhWQ2lrelphUll1RW55SVljV2tVelQ3a1pIZU5hZUpVWVd0Mzc3dWhiUQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintendúo: Nintendo presenta los Joy-Con 2 de edición Kirby para Nintendo Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUQ0RobTRZQ2tPTkxUeU5abGM3aklSQTVWT2l6Zlc4U0lSeDVLT3dxTUxOSS1FbGQyMXEzaGc4Szl3MzdzTXlVb2I5ZmtaWGFGeHB3RHBaSWN0a0N6Q3RpUW5YTmFSV25YTVNwdTh1TTlTZw?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintenderos: Nintendo usará game key cards en sus juegos propios \"caso por caso\" y Kirby and the World Beyond no ha sido decisión de HAL Laboratory, según NateTheHate",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPS0Qwc25CWEJvNFJPUV84S3c3MjdBOGxycXUzTE1MM0cybkhPX2FraU10YzJ3ZzNqay05WS1lbFd4UHNOeFVXOXk0d0V2NFFVS0paaGc0VHU5SElpeHVsNFdPb05KZXJkQ2ZjUWczWkk1ZjRHejgtYkZucU8wTl9lV3pDSW1UWGhiZXVMYW1uWWM1em1pQVV2dFZfWHJmQmMzVFE3eE5DX3pNd1pEbkRRLXR4V1d2Y2laeFMwQVRDT0VhMzRNaXlJTkRSb1ZDbW45THo5RVowOXloMlVfRVJURElPdGZKbm1ZM0JoZFV4UE1mUjJFZXQwLWpKc244aTZEeVZEUDZjTWw0YlVwbjhia1lNUGxYcG5wODF6NXU2S2JsdXc?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "LEVELUP: XBOX Game Pass recibirá más de 10 juegos durante diciembre de 2026, incluidos 4 estrenos de día 1 y uno de los títulos más populares de Steam",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVjk5NFZRc1FuV1F3SUl2d1BZQkdHMHNCTkY0TWdmREdtUjNZdjEzWVRfVF9iTjQwclQyOGRIU2tQMS00SExUcWlIMnFVM3daMWg3NG9ORVJBNi00X0xCR1gtNGFCVHUyTXJjLUkyRV93OU92NFpYLVl5ZzMxYm1mYVNYVkRLSVJsR1VQcWJMZVBhd29oRWUzQkx2V1NqVnk4VGVlQXhyUTJaeTk2ZTFJRHZEWk04SE14Tk5xRHRIU0hqQ3pWMHdZdVhPX1E3SjhEUGRVUFpieDROd0JIa1FNbnNUZ0N3Mi1GQy1URlA3SnNPeno5bThYOHpjcGlSMDAyX2lLMA?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Chic Magazine: Joy-Con 2 de Kirby para Nintendo Switch 2: precio y lanzamiento",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEtWaU0yb3M4R2ZESmRKQTZvd0x2a3FhbHVsODJESVp3WWFuU1E1XzdUN3lKSXFubDN3NGllcl82TlplNEVZMU9wcnRhR0VOQkp4TW5KZi1qako4RG93LTJoYWxIVFVLVjhMeks2S25FakNsRkJBRFhMaDVuYlV5TkNLMjFSaEtuNlUtUHVfbklTdmotbEF2a0NxZDBJdDJsX0k1VnZ3U21pdjN2?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Infobae: Adicción a los videojuegos: cómo reconocer las señales de alerta y cuándo pedir ayuda",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSE01R2hINjhqRzkyMUFDX2VYdERRZk5VOWpOMzlkNEY0SFJkaHQ0SFB0MGdJQ1FJbmJ4SlBCNy1Cd2t1YTM0RHlIOHJKYXczV3QwSFh6R09iaS11bkg0SGN5UjFJNTBMSlNKM0VrbmJHZDE5Y3I2RVhvRkp0SjFtU3lDVEdkQWpVeEY2aU5wRUJrUVNBd3FRRWFIWHNOQ0twNmZnTEhSOWt4dTV5cDNlNlNVRURMUHNkR0I4Z1lBb05IRWha0gHfAUFVX3lxTE9WaWxmQ3JmcXZzbkxHbU1kSnJsbWRiN1dJMjlEZTQ5Q0s5Y0ptOXFmcXJUc1FMQUU4YWpxZjdvLU9xRGJpVDh0bU0tdmxQSzJZblB4el9HbnJvNXZNVllBYjQtY2JfSHpqbFo2Q042cWcyQldwT0owSlpoU3c4alB6am9acjJmUElQUm8wOTM0QmpFaXZvaTczMElzdUdXWWpXcU04VHFFUG8wRkJ4MXBITzBOd3ZlTHJMa19GQm9MaF9YUEpBTm5ubVBmLWdBbmhfOHYtbXh4OTRsTmlDY2M?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Yahoo: Una de las sagas más aclamadas de la historia llegará a Xbox Game Pass en unos días. ¿Serías tan amable...?",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb0pWN3B0Z1dkMnhoNFpnWktzOWYtUEZEWDNLb3JlSFpIUFhpV3ZWTnM2MTdVdVlSYTBIcnczWE94VVc2LVFnNUNlRFFsaGJPX1U1Y1UwUVkwdlUxdFBBZDBrQXBfUER6X3JCekhYSEtQMkNrX2hsMy1JSUw4UEtSb2dOT0tJWDJQaU9XQ2g4WUVlSmZN?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Revista Merca2.0: Nintendo presenta Joy-Con de Kirby y anuncia nuevo juego para Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWG9uZ1JnNzljQXhWZXA5LVJRTXVwZXpxc1NJbXA3SjdjaTQ5LUtBVTJHeWc2VmVPTlVVTVRFWVFKUnFuM3VpY0dzX05aZnZ1Q0NfNmVRVDl4bkd3b2ExUmFrOVRidVJkZzEyak1LcGlyZkhaeUQ2ZTdSRG5kbzN4REFTMXVpUVlucm9ZWDRFV0taamVqTDZsWmNVQQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "3DJuegos: La avalancha de juegos basura en Steam ya tiene sus primeras consecuencias, y no son nada buenas para los desarrolladores",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObU5aWVB6TzUyNDc1b1dHbzZmSlRZSVlQMEYxVHNwR2stLXo0eHBiNnBSYnU1SkJ6S3ZxSlltekVyd3NmVmhEaU9ldmlQeE84ZkRSaFVJNmI0NVlDLTV1Q0lpbFRvQXlyMV8yemZza3BjaF9BeXpTbEFlbnZ5WGZRcFNMZ2FvdG5JclFuZHYwQTZ5MDVQYWpzbnVXSEczYWNqSXBGbDg2cmxkdXpra0w4c282UEFHc1RsUDFwQWVfVzNmTTlqalUtWS0tTVlMSFZm0gHWAUFVX3lxTFAwazdzX3h3MzRfQ09LcFduUDJXMVFpLVRUUm9IUnZWelpPd056a05SWngtd2hFdXJrRWtWSnJaeTMtZ1hXWTBRZzIzbmhPN0dvc3ZrSEppdmNHUzJVRFNZODYyMndaWmNoU0Z3SzIxNkJnWkE3blUyVi1UeDNHNUhGUHIxNjZWNWFIblhCVkZxQWxpQ0I0RWVfVFA0SE42Tk5KWFVKRzFNRUdfTUtaTXZQcGlpMGNVdldXYndPdmxkT1dKUHFYLW9oRmxOS1VHdE1zNm9icUE?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=Acx-Khq_Irc"
+  },
+  {
     "id": 1796151607057,
     "fecha": "2026-12-01",
     "categoria": "Tecnología",
