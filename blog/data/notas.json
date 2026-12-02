@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796238008363,
+    "fecha": "2026-12-02",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "México activa alerta sísmica y de huracanes en celulares con 10.5 segundos de ventaja",
+    "descripcion": "El Gobierno de México presentó un sistema de alertas en celulares para huracanes y tsunamis, con un tono distinto al sísmico y avisos hasta tres días antes. La alerta sísmica conserva su sonido. Se probará próximamente.",
+    "narracion": "El Gobierno de México, a través de la conferencia mañanera del 2 de diciembre, anunció la activación de un nuevo sistema de alertas en celulares para huracanes y tsunamis, que se suma a la alerta sísmica existente. De acuerdo con la información oficial, la alerta sísmica conservará el sonido que ya conocemos, mientras que las emergencias climáticas tendrán un tono distinto para evitar confusión. El aviso llegará hasta tres días antes del posible impacto de un huracán, lo que busca reducir riesgos en zonas costeras. El sistema se probará próximamente, según se indicó.\n\nEl hecho central es la incorporación de un canal de comunicación de emergencia para fenómenos hidrometeorológicos, con una ventana de 10.5 segundos que, según las autoridades, salvan vidas. Este tipo de sistemas requiere una infraestructura de mensajería celular masiva, como la que ya opera para la alerta sísmica a través de la tecnología Cell Broadcast, que permite enviar mensajes a todos los dispositivos en un área determinada sin necesidad de una aplicación específica. La diferenciación de tonos es clave para que la población identifique el tipo de amenaza y actúe en consecuencia.\n\nEn el plano técnico, la alerta temprana de huracanes implica la integración de datos del Servicio Meteorológico Nacional (SMN) y de la Comisión Nacional del Agua (Conagua) con las plataformas de los operadores móviles. La precisión de los avisos con tres días de anticipación depende de modelos numéricos de pronóstico y de la capacidad de las autoridades para emitir mensajes claros y oportunos. La prueba que se realizará próximamente será fundamental para medir la efectividad de la red y la respuesta de la población.\n\nEn paralelo, la Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) anunció que limitará el tránsito de camiones pesados, grúas industriales y equipos especiales en carreteras federales durante las vacaciones de fin de año. La restricción aplicará en varias fechas de diciembre de 2026 y enero de 2027, con el objetivo de reducir accidentes viales. Esta medida, si bien no es tecnológica, forma parte del mismo comunicado y afecta la logística y la movilidad en el país.\n\nEn el ámbito del consumo, Mercado Libre ofrece el Motorola Moto G86 Power 5G con 8 GB de RAM y 256 GB de almacenamiento por 4,649 pesos, un precio de remate para un celular de gama media con carga rápida. Esta oferta se alinea con la creciente demanda de dispositivos asequibles con conectividad 5G, lo que puede facilitar el acceso a las alertas gubernamentales si se requiere una aplicación o actualización del sistema operativo.\n\nEl impacto para los usuarios mexicanos es directo: por un lado, la posibilidad de recibir alertas más específicas para huracanes y tsunamis, lo que puede salvar vidas en zonas costeras; por otro, la necesidad de contar con dispositivos compatibles y actualizados. Para las PyMEs, especialmente las ubicadas en regiones vulnerables, estos sistemas representan una herramienta para la continuidad de sus operaciones. La soberanía digital nacional se ve reforzada al depender de infraestructura local y de protocolos estandarizados.\n\nLa causa y efecto verificables son: la implementación de un sistema de alertas diferenciadas con base en la infraestructura existente de Cell Broadcast, y la restricción de tránsito pesado en fechas específicas para reducir accidentes. Ambas medidas buscan mitigar riesgos en un país expuesto a fenómenos naturales y a la alta siniestralidad vial. La prueba del sistema de alertas será el primer paso para evaluar su eficacia y realizar ajustes.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "Xataka México: Mercado Libre ya tiene este grandioso celular Motorola con 8 GB de RAM y batería de carga ultra rápida a precio de remate",
+        "url": "https://www.xataka.com.mx/seleccion/mercado-libre-tiene-este-grandioso-celular-motorola-8-gb-ram-bateria-carga-ultra-rapida-a-precio-remate",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Dicen que estas plantas pueden ahuyentar y matar a las chinches de cama. Esto es lo que opina la ciencia",
+        "url": "https://www.xataka.com.mx/home/dicen-que-estas-plantas-pueden-ahuyentar-matar-a-chinches-cama-esto-que-opina-ciencia",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: La nueva action cam de Insta360 con lentes intercambiables también quiere ser tu cámara para vlogs",
+        "url": "https://www.xataka.com.mx/fotografia-y-video/insta360-ace-pro-3-precio-mexico-caracteristicas-especificaciones-ficha-tecnica",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: El día que uno de los mejores videojuegos de todos los tiempos llegó a la plataforma menos esperada: celulares",
+        "url": "https://www.xataka.com.mx/videojuegos/dia-que-uno-mejores-videojuegos-todos-tiempos-llego-a-plataforma-esperada-celulares",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: México ya tiene un sonido para alertar de huracanes en el celular y ya sabemos cuándo será la primera prueba",
+        "url": "https://www.xataka.com.mx/otros-1/mexico-tiene-sonido-para-alertar-huracanes-celular-sabemos-cuando-sera-primera-prueba",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: México limitará el tránsito de camiones pesados en carreteras federales durante vacaciones de fin de año: estas son las fechas y restricciones",
+        "url": "https://www.xataka.com.mx/automovil/mexico-limitara-transito-camiones-pesados-carreteras-federales-durante-vacaciones-fin-ano-estas-fechas-restricciones",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon está rematando el monitor portátil ideal para llevar a la oficina: parece una tablet y cuesta menos de 900 pesos",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-esta-rematando-monitor-portatil-ideal-para-llevar-a-oficina-parece-tablet-cuesta-900-pesos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Arnold Schwarzenegger lleva más de 30 años repitiendo un ritual que aprendió en un restaurante de México",
+        "url": "https://www.xataka.com.mx/cine-y-tv/arnold-schwarzenegger-lleva-30-anos-repitiendo-ritual-que-aprendio-restaurante-mexico",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Sudáfrica está construyendo pequeños hoteles para abejas. La idea es descubrir qué especies sobreviven mejor en las ciudades",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/sudafrica-esta-construyendo-pequenos-hoteles-para-abejas-idea-descubrir-que-especies-sobreviven-mejor-ciudades",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Prime Video y la miniserie de una de las mejores sagas de ciencia ficción: tiene 8 episodios y la produce Ridley Scott",
+        "url": "https://www.xataka.com.mx/cine-y-tv/prime-video-miniserie-mejores-sagas-ciencia-ficcion-tiene-8-episodios-produce-ridley-scott",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Spotify Wrapped 2026: el resumen musical más esperado del año ya está en México",
+        "url": "https://www.xataka.com.mx/streaming/spotify-wrapped-2026-resumen-musical-esperado-ano-esta-mexico",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Rayman Legends Retold es un regreso lleno de color, música, creatividad y diversión",
+        "url": "https://www.xataka.com.mx/analisis/rayman-legends-retold-regreso-lleno-color-musica-creatividad-diversion",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Pakistán hace historia en la órbita de China: Muhammad Zeeshan Ali vuelve a la Tierra tras convertirse en el primer astronauta extranjero en Tiangong",
+        "url": "https://www.xataka.com.mx/espacio/pakistan-hace-historia-orbita-china-muhammad-zeeshan-ali-vuelve-a-tierra-convertirse-primer-astronauta-extranjero-tiangong",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Hay productos que parecen leche en polvo, pero no lo son: Profeco explica cómo distinguirlos antes de comprar",
+        "url": "https://www.xataka.com.mx/home/hay-productos-que-parecen-leche-polvo-no-profeco-explica-como-distinguirlos-antes-comprar",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Diario: Mediante hackeo, tratan de extorsionar a El Diario",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN3hRZnVLSHVYaTFSQTQyTGJ2aUlOdEtRRVFqNWxBTFc1eEpVWkU1SkxYeGJKV3k2ek1SVElMNF82ejZoMGRwQTdYT2FwVEVFQTlUZWR4NkV3SFBZcEJZM2dNUGJiVVhBYVA4WDZiUDJzbjVZNmxvdmZKTk02M252TEVpQ1hIMjV3REtSNEluRmczZVVUY2FlWUE2dldLaDBi0gGmAUFVX3lxTE1SbDRySDdTVmNwNmpGbnNVT2szS201Y2R4UmhLS1ZwMTd5MUt2VE93TWs5eV9za0NieWZRNm90WWxaTldvX2c1RnFMblpzd25UZmt1U09vZDczYVUwVk5MRTA1bEw0amJVUUVCdGRCdUZ3WWtFTzNrZUwwc09nc29xS2xtY3pLM19ocTU4T2piUG1mMjdCVWJldzFHSi1PNkgxVFdpZkE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "MILENIO: Estrategia de seguridad de la presidenta Sheinbaum busca pacificar al país: García Harfuch",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbXBPTGtkRVAyS2kzQ3Q1V1BObGtycndsajBlOHJkUlBtemJjNXhWbzRmMENsc0F5dng0b3NtS1BlczBKYjJWbE5xTHlxY0J3Y0R6b3Q2dzRpTzFGV3NWS1lZZEF4amJZc2hjNlFJM0h5TWhSSTFtRXVUdzFWX25CX3hrcTZISEVSYWQ1MHhmZzVzajh60gGUAUFVX3lxTE1QeEdtdTdkTXo1aE9rOFZxZEtOSmZ1NmJnTXBXblpyTnkyZmJIa19WbGMxNkhKYWktMzlZWnpaXy1CZW10OEhIZkRxenJUTG94QnBoOFJvbGZERi14LXYxTHVTV0poS0dFd0pMOTN1QW1VM2k5QllwTloyN0Qta0RyTGVZZWp1UVV1UzluSS1neTBqU04?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Financiero: De la billetera digital al CFO virtual: la nueva competencia Fintech",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYk1VeFF2NEZxUXNoVFpGWlV3alpnU21ZUVd1bWRJOUE0QVY1SDZ5eVNWM25NelFMdEdLM09RZHFTWWtKWG9TdU9YNTNaVU1PS0VRcnM0VGd4YlR1M09mejkzOE1ORUxjQXZ0RlJQejRsYWRPQmpvMml5Nl94RTJQQUwweE1VZXJYU1pwVFVHZG1VQjRwam1pQjZkdzJEQ2hkV1doSTlwYUdGWUh3YVZSUjBvM1pyd0VRTDFweXQwd19iTUFDSFYxTXJMYllZM00?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "EL PAÍS: La “ceguera deliberada” de Jensen Huang: el Congreso de EE UU interroga durante más de 11 horas al fundador de Nvidia",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLVpxRlhXeC15UnItVldGY1dLMEUtRWh1OE1MS2hIOWFMYU5yb2x0ZWNqeTBVVXJLYl85OTR3SmZpY3FBcWdsVExUTm9kX1NxYnNiWkNFOWZQQUJ0NmpKSWhRYjR2U2djWlJ4T3lRUk5CYkhxZDY3MHJ3Nlc3NHBMaWx1MHRTTWJGUEFtd3I5ekMyNXpnMGJtWWZhV1dUaUF3Tl9LMU1GVlQwN3BTV1pDZThhTTN2SENiVlR3YVRTajFyWm1SUDJBa1B6QzZYb1dmd3RsWGZyNzVNczBJV3hMVUJIemVocnFxeWfSAf4BQVVfeXFMTWFzYVVmNl9YQjItcEkyZ3o4cTg3R05lQkJWcm1Td3RFMHE1dkk5NXZCMUJKYXh2X1A1b2dZRmV1SmYtYkM3OVJwYTh1ZzdILWNUbjA4M3FMRVhMSXhKRXF0MnJMYXpsSGVQMUk1Y0I2Sm50MFN3c21TbHA5UERPcWVKdnUxM3hhZ1Fod0pJQVdxTDNJdHhGU2RmbzVUWVcxUzM5VXR5SUJvbnpBWDAzbVU0dTBSeGpQRmFaOXhZd21WTGxUWGItTkdwQVVXd3lMNHZ6R2pMWjgydVAtcndxQlRsSXhLSUo0bWlZRHZxVW8yYU1LblhVUHRKLXBva2c?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "DW.com: Un dron ruso se estrella con una fuerta explosión frente a la Embajada de Alemania en Kiev",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYmRFdzR5VU5xb2pRRG5JRnEyUGdOUjlfR3Zxa05WeWZGMXNZenNGY0Y2NlRwQnpXZGtEbDhiZnBmaFIzYmtBb3VmU1dmdWZ4eHZyOURVWDFXeWxTeFBxYUhzdHNaZ3F1RklmWUt1aGtiMm9XMXByMTF6RWdlaGtqWG56MzIxc0E1OWVveXlZeS1zSW80RVVNc0xpUWc4bGx2MXk1ZUpUTFljY1p3bVlxQWFXT3pZR1luUmZZaGNicTlMTVJuTEg3Ry01QlZOQnBWRTE5d25TVGQ0WGZ5MGhENW5YMl9LTlA1REtOWmlRLVFpd0ltN2FHeURqYmzSAfwBQVVfeXFMTjRmUFZUMmJ6N0VkNlE2empIUGlEaXNOakp5SjRYZTVWSHowT2lWREhYc3RqcEJrcE5wZ3hyMEdORjNqY2lvZ1NndEtBb0hDbGRRQ1gybzhNZFZhdXpWZ3hJeDc1R05tQ3J4bEZMVTczZmh2RGJUZjlqT2REbnF3b2ZtNDJVLWQ1MktUUTl5NWVWWkZpNFBmYTFuYXljc1JkQVNOenYyZE1uZmVPenFoRW1oRlFyRl83NkRxU0F4WklSd0VBYXVNdGxYLUZEaV84Y2FIMl83a18teGNCN0ZjLU9aY3RkanNVa1VXN0xqSV9OdFl1SHVsb0c4Q2Zh?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Reforma: Caída de Outlook podría costarle hasta 500 mdd a Microsoft",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEtHUHc0amJ4Z1EweFNHZ1l4Z2p6eU5KWU5YeEhaSnJ2SHJVV0owRG1iSV9MbFFXSTFEUngzTlVuMUN3NzhxM3ZWT281b1dwVzYtb0hXNldTVzU5NHVKTm9wSTBISXhLTjRwRF85RnZ2YUlQWUFLYVJEUUhCc19ILXdQVHp1THptM0dkTTlWSjFEODlLWlNn?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "PC Master Race Latinoamérica: TLoZ: Echoes of Wisdom recibe un Port Nativo para PC y Mobile con Ultrawide, K&amp;M, 240 FPS y más - Guía y Video",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LeE5oLWVrMXpTU2lWYVRpeTQ4VUJkM2x6Vm03a3F0cTliRlJMaTNZTUdJR2tLc3B3QVpqdEVSdFl4cFppY3pROGZ6WXlFUng5Qk1XWHlTdTZFY1JfdktFWWExTENVTm45V0Zua0k2aFVPMHZBa2k1MEVyQ2N5Zw?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Xataka: Anthropic y OpenAI ya tratan algunas matemáticas como material sensible. El cifrado de Internet depende de ellas",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS1BGWnpud3B1eFJtbG1fcWlmOFpIaEt3N2Zab2s2dGkwT1dOeVFsZVlBLXU5NHFvazlGNWtLbW91UFVpUUFXS0pBbDYzdVBqVFFLblZXLVY4TUVJTGxHNk9oQUI5MTFPcGlwMkRGb01URnBBQmZOd3dzcG1FVFNIZTlSNWhWSU1FeUtZSUtJUTRDZG5BVjNwbjR2SU9zNlZIQjBieXoweEhkcFVEbUVCdGlycktsaFNWZWplTzdyWEhkVHY2NTVnZmJveHNzdjQ?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=-MiRHveQRCk"
+  },
+  {
     "id": 1796234406259,
     "fecha": "2026-12-02",
     "categoria": "Farándula",
