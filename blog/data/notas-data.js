@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796234406259,
+    "fecha": "2026-12-02",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Frida Sofía denuncia penalmente a Alejandra Guzmán por presunto abuso infantil",
+    "descripcion": "La hija de la cantante revela una denuncia formal ante la Fiscalía de la CDMX por hechos de violencia y abuso ocurridos durante su infancia. El caso trasciende lo mediático y coloca bajo escrutinio legal a la industria del espectáculo.",
+    "narracion": "La industria del entretenimiento mexicano enfrenta un nuevo capítulo de escrutinio legal y ético. Frida Sofía, hija de la cantante Alejandra Guzmán, reveló públicamente la existencia de una denuncia penal por presuntos hechos de violencia y abuso infantil ocurridos durante su infancia. De acuerdo con la información difundida por La Chispa, la denuncia habría sido presentada ante la Fiscalía General de Justicia de la Ciudad de México, lo que implica la apertura de una investigación formal que podría derivar en consecuencias penales para la artista.\n\nEl caso, que hasta ahora se había mantenido en el terreno de las declaraciones mediáticas y los conflictos familiares, escala ahora a la esfera judicial. Según las declaraciones públicas de Frida Sofía, las agresiones habrían comenzado cuando era menor de edad, lo que activa protocolos de protección a la infancia y obliga a las autoridades a investigar bajo el principio de interés superior del menor. La cantante Alejandra Guzmán, por su parte, no ha emitido una declaración oficial sobre el proceso legal, lo que mantiene un manto de silencio que contrasta con la gravedad de las acusaciones.\n\nEste conflicto familiar trasciende lo mediático para convertirse en un asunto judicial con posibles consecuencias penales para la artista. La industria del espectáculo mexicano, acostumbrada a los escándalos de farándula, se enfrenta ahora a un debate de fondo sobre la protección de menores y la responsabilidad legal de las figuras públicas. No se trata de un simple diferendo entre madre e hija, sino de una denuncia que pone en la mesa el papel de las instituciones y la necesidad de que los procesos legales se desarrollen con transparencia y apego a derecho.\n\nEn un segundo hecho relevante para la agenda cultural, el sindicato CATEM Yucatán celebra quince años de presencia en el estado con un evento gratuito el próximo cuatro de diciembre en el Poliforum Zamná de Mérida. La organización espera miles de asistentes y ofrecerá música, comida y premios, consolidando su influencia en la región. Este tipo de celebraciones sindicales, aunque alejadas del litigio familiar, reflejan la diversidad de actores que conforman el ecosistema del entretenimiento y la organización social en México.\n\nFinalmente, la conductora Laura G despidió a su compañero “El Conejo” durante su programa en vivo en La Mejor FM, tras conocer su fallecimiento. El hecho conmocionó a la audiencia y generó muestras de solidaridad, evidenciando la cercanía entre los locutores y su público. Estos tres acontecimientos, disímiles entre sí, configuran una jornada donde lo legal, lo sindical y lo humano se entrelazan en la crónica de la farándula mexicana.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "Quién: Muere Michael Caine a los 93 años, fue una de las grandes leyendas del cine británico",
+        "url": "https://www.quien.com/espectaculos/2026/12/01/muere-michael-caine-a-los-93-anos-una-de-las-grandes-leyendas-del-cine-britanico",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "La Chispa: Frida Sofía revela denuncia penal contra Alejandra Guzmán por presunto abuso infantil",
+        "url": "https://lachispa.mx/frida-sofia-revela-denuncia-penal-contra-alejandra-guzman-por-presunto-abuso-infantil/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "La Chispa: CATEM celebra 15 años en Yucatán con regalos, música y mototaxi sorpresa",
+        "url": "https://lachispa.mx/catem-celebra-15-anos-en-yucatan-con-regalos-musica-y-mototaxi-sorpresa/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Laura G despide a “El Conejo”, su compañero de La Mejor FM; se enteró de su muerte durante programa en vivo: “Hoy estoy llorando tu partida”",
+        "url": "https://www.eluniversal.com.mx/espectaculos/laura-g-despide-a-el-conejo-su-companero-de-la-mejor-fm-se-entero-de-su-muerte-durante-programa-en-vivo-hoy-estoy-llorando-tu-partida/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Aislinn Derbez y Mauricio Ochmann desatan la euforia; se besan en la boca durante concierto de Yuri",
+        "url": "https://www.eluniversal.com.mx/espectaculos/aislinn-derbez-y-mauricio-ochmann-desatan-la-euforia-se-besan-en-la-boca-durante-concierto-de-yuri/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Joaquín Cosío, captado en las actividades del EZLN en CDMX: \"causas que tienen, con las que yo coincido\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/joaquin-cosio-captado-en-las-actividades-del-ezln-en-cdmx-causas-que-tienen-con-las-que-yo-coincido/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Michael Caine, el actor que sedujo al tiempo",
+        "url": "https://www.eluniversal.com.mx/espectaculos/michael-caine-el-actor-que-sedujo-al-tiempo/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Fernanda Castillo vuelve al teatro… y Erik Hayser aplica el “método papá”",
+        "url": "https://www.eluniversal.com.mx/espectaculos/fernanda-castillo-vuelve-al-teatro-y-erik-hayser-aplica-el-metodo-papa/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: ¡Es oficial! Luis Miguel lanzará nuevo sencillo tras casi una década alejado de los estudios; esto es lo que se sabe",
+        "url": "https://www.eluniversal.com.mx/espectaculos/es-oficial-luis-miguel-lanzara-nuevo-sencillo-tras-casi-una-decada-alejado-de-los-estudios-esto-es-lo-que-se-sabe/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Alejandra Guzmán aclara su estado de salud tras sufrir una luxación de cadera en pleno escenario; la cantante se despide del baile",
+        "url": "https://www.eluniversal.com.mx/espectaculos/alejandra-guzman-aclara-su-estado-de-salud-tras-sufrir-una-luxacion-de-cadera-en-pleno-escenario-la-cantante-se-despide-del-baile/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Maribel Guardia obtiene resolución favorable en la denuncia por amenazas interpuesta por Imelda Garza; esto es lo que se sabe",
+        "url": "https://www.eluniversal.com.mx/espectaculos/maribel-guardia-obtiene-resolucion-favorable-en-la-denuncia-por-amenazas-interpuesta-por-imelda-garza-esto-es-lo-que-se-sabe/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Reggie Absolom casi fue \"Harry Potter\"; por qué el actor de \"Club Kid\" prefiere la experiencia con el director Jordan Firstman",
+        "url": "https://www.eluniversal.com.mx/espectaculos/reggie-absolom-casi-fue-harry-potter-por-que-el-actor-de-club-kid-prefiere-la-experiencia-con-el-director-jordan-firstman/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Sandra Bullock dedica emotiva despedida a Michael Caine: \"fue un honor pasar algo de vida contigo\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/sandra-bullock-dedica-emotiva-despedida-a-michael-caine-fue-un-honor-pasar-algo-de-vida-contigo/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Michael Caine y su experiencia en dos guerras distintas; una como testigo, otra como soldado",
+        "url": "https://www.eluniversal.com.mx/espectaculos/michael-caine-y-su-experiencia-en-dos-guerras-distintas-una-como-testigo-otra-como-soldado/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Univision: Muere el querido locutor Javier 'El Conejo' a los 29 años",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTlZnVWNsazVDc00yeG1USExfN0FrdDZmM2ZXanBBY3ZsQmFXMGZ1cWUxMEVJSTFrMkQ4MU1PWnF3cFoyWV9sODM4QkFqRHZ5YUY3OUY4dWd0c2hJZlAwYVNoZVFGb2JwZDJSUVFuN2k5X21RUzQ1ZDVrLW5IaGtSMVVR?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "PLAYERS of Life: ¿Cuándo sale el Spotify Wrapped 2026? Guía para ver tu resumen musical en México",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZC1PbG5Jb3E5cHdnTzJCMS1sVjNLaHVVMWpYY1l3ZmZIYU9oUkkzRnozUEpUcFNndERRVHJqMkpoRk43M3BUb1hjZnUxR3RaSnBPeEpjZ2tNeWJnNW9NdWl3bzFCdUJxTkpYNzRGS2h3Y09hMnVSRTJ4Mk4tbFhHd1FfMllvX253VFFnUl9uYl85N215cG5XVmt1Ujh4MDJ2S3c?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "HOLA: Luis de Llano confirma divorcio de su cuarta esposa en medio de la situación legal con Sasha Sökol",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQU9mUFRJZ3dJM2dKOFBzQmxQa2lUQVZ3VlZ3TFlybkNHbXphbFRXOVAxdWFKQnRRNXJaVlVsbXBwNzVSZ0ZqUnpyVHJyQjJXOWFoUDg1VUNuSjAzTlFXdm04M3BFc3ZXVGhtRlpqVS1OdDBVdnZnUDE0TWQ4LXBhWm5uUlh3T1BqTUJGbTlYb0g3c0xFdEJETmdrTm9qNkNYTW9wZEVsTWpBQUpp?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "ESPN Deportes: Murió Michael Caine, quien actuó con Pelé y era fan del Chelsea",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmFkalJWTVJUUW1WRGhXN2xvLWRJWklqLTFXOXNvcUFXRnR4WW10a2JiWHA0M1E5M1prLS1wUC1kbGpFUGY0dXlPTmtsTWZqeWJnbmdHUnlNSGY0RHlVM3hwVXExQ1pVVWxXdVo3YTRneDlEOWlrZnBsQVlEdldZNm5xbVgwY25VZVlObHJfczJJdHcyS1p1NzVBRFFXRXhYTmgyNkdLeWMzc2E5eXlKZWc2d0hFclk?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: “Los abuelos son los sabios, pero el capitalismo anula esa función”: Ímaz",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51eE1hTjhxR2NGT0FtR19RTE5BbGNyY2psY0EtWXRyMDAwaXRIWjZuRVpQWjNTT1NoYzF0NEhaYURMQS1zdnRnSTA3SlR5dnJyTjVBZjVoalc1ZXUzZlZvOUlrUWpIRFpuSzNn?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Reforma: Revela Frida Sofía denuncia penal contra Alejandra Guzmán",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmRHOUNZd0wyN091bk5pa19TM01KUmZCemwwdUlkOGN5VGU2WjRLUG5pd2EzS0t4R3YtTWNZYmRpa0FtQWtDc01VM2RuME9ISkNYNjNudGs5a3l4YUktYUI0SjUxUFVfTTZINF9wVlJQOHV3WGd6cHZPa0M3UG5WRHBiRnRaQkpUX0VfUElzcGNBNEFZYmc?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "López-Dóriga Digital: Luis Miguel confirma su regreso a los escenarios con una gira en 2027",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWJKM0xVUUlsMVhoVmY4RkZMd01wWUhSMjZwMGUtdEY2WWJweUhSUjlfTURDWWRyaWtpVlBNNkdMLXUyWko0ODNaS3RxcWZNWlU1WWt3YlY1VDg0cjFxa1B6XzQzWDhFSFBPREQwT2pEOWlnZzh1SWxUUDg5am85SC1uVXJQZGF6SUZfejlGTEZkNDROMTlJeDl6ZVBTQnYwMEJ6NDh4VWN4VXNCeU1v?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: Un furor llamado Isabel Allende: “No me va a alcanzar la vida para escribir las historias que tengo adentro”",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNFNnTmVzY3RpWHJvcmIyS3R1YnAwdVhvMnBsTlVubjlDWG9CRl84dmpvTGVuSmF4TGpiY3d3TjQwQnpZREVqYnl3Q2hhTUdKLW1oSDFYWHg5MzFKMmhxTGVzcVR3NUVhX2ltR0IzRmJRQU5SdjR3dVRyV1FZdkJJNHF3VXRYcUluYWtQRmxIZXJxQ0s2U0lacFhwcmNhY1p5bnJpMXZDSDlPQTByTHFrQWxzOUl3ZmhXblZheVJEd2RWSEdkc1JoQXlzaE5nRGhsbWZLeTZzY1g3aWtqdjI3S9IB9AFBVV95cUxPRTBxSUdPRzlVWEROMEFpeTZjUGQ0bUtRdXIzWGhEUFctTU9JTmJ1Q0JOUy1Xb0hoWXFsMEZHWENqUkNGSXJkMTRXbkxicmlWY05xYkdHTmxMWEZJdk1QMzFlR3JYNTJxTDNQcWtsdFBsNjBKNFpHalFwbjQ0Vzd1dUk0NHc0bDlBTkZEVE1CX0VjZldpTmNfZkstZnpaRVZqbHVzVHhrSTZYb2RBcXd6UTI4Tzh5V010bnRhNGc1YUNlZlVXVUItelRJOVRlQk05eE4xdU9mTnpGVjdHOXZGcjJRZzBuMWFEUW5jcG1EWFZGcTUy?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=SlVy6ak6Oc0"
+  },
+  {
     "id": 1796173207513,
     "fecha": "2026-12-01",
     "categoria": "Noticias México",
