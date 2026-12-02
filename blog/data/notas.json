@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796173207513,
+    "fecha": "2026-12-01",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Congreso aprueba Universidad de Defensa y regula seguros médicos; inflación y migración en la mira",
+    "descripcion": "La Cámara de Diputados aprobó la Ley de la Universidad de Defensa Nacional y una reforma exprés para regular seguros de gastos médicos mayores; el gobierno renovó el Paquete Contra la Inflación, la FGR rescató a 360 migrantes en Puebla y Promtel tomó control de Mexsat.",
+    "narracion": "La Cámara de Diputados aprobó este martes la Ley de la Universidad de Defensa Nacional, iniciativa enviada por la presidenta Claudia Sheinbaum que unifica la formación militar y abroga la ley que creó la Universidad del Ejército y Fuerza Aérea. El dictamen, avalado en el pleno y turnado al Senado, busca actualizar el sistema educativo castrense e integrar al Ejército, la Fuerza Aérea y la Guardia Nacional bajo un marco jurídico único. La oposición expresó dudas sobre la centralización de la educación militar, pero la mayoría respaldó la iniciativa. En paralelo, los diputados aprobaron en fast track, en solo trece minutos y sin presentación del dictamen, una reforma para regular los seguros de gastos médicos mayores. La minuta, enviada al Senado, contempla multas de hasta dos millones de pesos para aseguradoras que incumplan la ley y busca proteger a los usuarios ante negativas de cobertura y abusos en pólizas. La Comisión de Salud había advertido sobre prácticas desleales en el sector, y la aprobación exprés generó críticas de legisladores que exigieron mayor debate.\n\nEn materia económica, el gobierno federal y empresarios renovaron el Paquete Contra la Inflación, manteniendo la canasta básica en 910 pesos. El acuerdo incluye mesas de trabajo con productores y dependencias para estabilizar precios y contener el impacto en el poder adquisitivo de las familias. La inflación anual se ha moderado, pero persisten presiones en alimentos y energéticos; la Secretaría de Economía supervisará el cumplimiento de los precios acordados. Analistas señalan que el éxito dependerá de la coordinación con estados y municipios.\n\nEn seguridad, la Fiscalía General de la República rescató a 360 migrantes hacinados en un tractocamión y una bodega en Puebla, y detuvo a siete personas por su presunta responsabilidad en el traslado ilegal. Las víctimas reciben atención integral del Instituto Nacional de Migración y autoridades estatales. El operativo se derivó de una denuncia ciudadana y labores de inteligencia; la FGR investiga posibles redes de trata y tráfico de personas, y atraerá la investigación para deslindar responsabilidades.\n\nFinalmente, la Promtel tomó control del sistema satelital Mexsat y eliminó a los consejeros independientes. La decisión busca centralizar la operación de telecomunicaciones del Estado, pero expertos advierten sobre riesgos de opacidad y falta de contrapesos. Mexsat provee servicios de banda ancha y telefonía en zonas rurales y marítimas, por lo que la medida podría afectar la competencia y la inversión privada. El Congreso deberá revisar el marco legal de la Promtel para validar la medida. Estos cinco puntos configuran un tablero nacional donde las instituciones legislativas, de seguridad y de telecomunicaciones avanzan en decisiones de alto impacto cívico.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Diputados aprueban Ley de la Universidad de Defensa Nacional para unificar marco jurídico; iniciativa pasa al Senado",
+        "url": "https://www.eluniversal.com.mx/nacion/diputados-aprueban-ley-de-la-universidad-de-defensa-nacional-para-unificar-marco-juridico-iniciativa-pasa-al-senado/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Diputados avalan en fast track multas para regular seguros de gastos médicos mayores; envían minuta al Senado",
+        "url": "https://www.eluniversal.com.mx/nacion/diputados-avalan-en-fast-track-multas-para-regular-seguros-de-gastos-medicos-mayores-envian-minuta-al-senado/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Diputados avalan en comisión reforma para regular Seguros de Gastos Médicos Mayores; pasa al pleno",
+        "url": "https://www.eluniversal.com.mx/nacion/diputados-avalan-en-comision-reforma-para-regular-seguros-de-gastos-medicos-mayores-pasa-al-pleno/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: Diputados aprueban Ley de la Universidad de Defensa Nacional",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/1/diputados-aprueban-ley-de-la-universidad-de-defensa-nacional-2926073.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Saúl Monreal pide a la FGR atraer investigación por coche bomba en Zacatecas; pide descartar más incidentes",
+        "url": "https://www.eluniversal.com.mx/nacion/saul-monreal-pide-a-la-fgr-atraer-investigacion-por-coche-bomba-en-zacatecas-pide-descartar-mas-incidentes/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: FGR rescata a 360 migrantes hacinados en tractocamión y bodega en Puebla; hay siete detenidos",
+        "url": "https://www.eluniversal.com.mx/nacion/fgr-rescata-a-360-migrantes-hacinados-en-tractocamion-y-bodega-en-puebla-hay-siete-detenidos/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Gobierno de México y empresarios renuevan Paquete Contra la Inflación; mantienen canasta básica en 910 pesos",
+        "url": "https://www.eluniversal.com.mx/nacion/gobierno-de-mexico-y-empresarios-renuevan-paquete-contra-la-inflacion-mantienen-canasta-basica-en-910-pesos/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Integrantes de la 4T reaccionan a plantón INE; \"nosotros no hicimos esa ley\", dice Noroña",
+        "url": "https://www.eluniversal.com.mx/nacion/integrantes-de-la-4t-reaccionan-a-planton-ine-nosotros-no-hicimos-esa-ley-dice-norona/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Promtel toma control del sistema satelital y Mexsat; eliminan a consejeros independientes",
+        "url": "https://www.eluniversal.com.mx/nacion/publican-modificaciones-al-organismo-promotor-de-inversiones-en-telecomunicaciones-eliminan-consejeros-independientes/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: \"La confianza del pueblo está con nuestra coalición\": Bolaños-Cacho; pide mantenerse cercanos a la ciudadanía",
+        "url": "https://www.eluniversal.com.mx/nacion/la-confianza-del-pueblo-esta-con-nuestra-coalicion-bolanos-cacho-pide-mantenerse-cercanos-a-la-ciudadania/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Diputados aprueban inclusión de educación ambiental obligatoria en planes de estudio; turnan al Senado",
+        "url": "https://www.eluniversal.com.mx/nacion/diputados-aprueban-inclusion-de-educacion-ambiental-obligatoria-en-planes-de-estudio-turnan-al-senado/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: FGR catea cinco inmuebles por caso INE; halla urnas, mamparas y copias de contratos en uno de ellos",
+        "url": "https://www.eluniversal.com.mx/nacion/fgr-catea-cinco-inmuebles-por-caso-ine-halla-urnas-mamparas-y-copias-de-contratos-en-uno-de-ellos/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: UNAM colaborará en proyectos estratégicos del Plan México; Sheinbaum se reúne con rector para afinar detalles",
+        "url": "https://www.eluniversal.com.mx/nacion/unam-colaborara-en-proyectos-estrategicos-del-plan-mexico-sheinbaum-se-reune-con-rector-para-afinar-detalles/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Diputados aprueban crear condecoración \"Por la República\" para generales en retiro; los beneficia con pago extra por su labor",
+        "url": "https://www.eluniversal.com.mx/nacion/diputados-aprueban-crear-condecoracion-por-la-republica-para-generales-en-retiro-los-beneficia-con-pago-extra-por-su-labor/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "EL PAÍS: El INE ignora a la oposición y aprueba un acuerdo de sobrerrepresentación que beneficia al oficialismo",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb2lqZ2E0U0NRUW5TaDRTck5rRzRfRGwyakJ1ZTlvbTBfM0kzOEhzazI4YUx6Z2ppN0lIRmU5RklhRE42ZXhLSmJ3eW11S19WbGJST0RkaG16OWRMamFUNlBoa3V3NnVlVnRMOF9fZTVBUTZoYjVhOEdmTGJNVnlHV2FHd0hZNExmaFdCa2FxLXZieGF3bzJtRXZ4NGN0WnJyVjcxMERaOTRVcUdya2s0R3NVdWtBYnlrMU1sLVFmdU1UaS1FbDRiWllIRHFBUUloMll2OVdxTjhjUWdj?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Presuntos criminales incendian vehículos en autopista Tepic- Guadalajara y Santa María del Oro, Nayarit",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQa2wwTTRYUF8zVl9ZZkdJRU1qUFBiVURHUXdxQkpwWlM5eW95VUJrZzJMb3VHZTdkb0tzT2piOEc0N2xfNVR5VXNFMkhEaXNkY3RFSVJ5SF9LZjBkSFE4V1FNenhsYU9ZMVZDSUVaVk8xaFpoTkNwdkw1SFRjbEwwd3R3ZGZVbzZrZ1FaZW1mVW5oek44bVlxMEo0dkh3aXkwS0UyVHBidVdzaHFrMGh2VFR5cnZKUVhNNUs1ejlKOXhvNFh2RzhHWUFuQUtLNjdlMUNLYnBiR0NtTmVIQ0tnWEUtMWw0bXgzeEdR?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: ‘Alito’ Moreno amenaza con no ‘soltar’ las instalaciones del INE: ‘Aquí vamos a estar el tiempo que sea’",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbExPRER2Y1FKQ1N1ZmM1bkVfNTZGdExueklKNVNFQWZGU0FqX2t3WE1mcFRmcUpmbmRfRzNFVkU3WmktWU0xcXZwUi1KMi1wM1QySXp4Q1FCTDlPUk5jcGhkZFlBdFR5ekFFazE4Xy1Hak02cTlaRDRHUlM2WFBlanJXMUpNcGpMUUtMcHE4MjVOR0szR2NCWTdSQkNsVndXY3RrWjRqU1FQZEhnTllaNHpxXzlCaHBqOXhoYy1VU3VkQmNBanBZUUVWUTdYVkFFWk5WeE9JTzFuQnZ0R2puLTEzdVQ?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Sheinbaum pacta renovación de Pacic con 43 empresas: canasta básica será de 910 pesos",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdjdoa29lZFNXWVZ4QnU4Nk5tQVFwNUE1T1RsYXgyWUQ2OW1UMGVHM0hiRFA4RGVvdlRaNmQ0UDVVdUVsLWQyb01xRGVvUmQxWG8xRGFldnRiaHMxMFFpUFM5aC1ERmRLX21pNzh4cG8tU2g0dDR6b2FFQU5VQm0wb3g5LV9Fc1pCY0g5UFpnQlpsSmlSMG9fZ2hYRWRlMWdJS1RaQWJUbXVPeGZMY0NfQkM1RW4xTEptN3p5WU9Pd0Zxam0xeVhUcjlDM2VjNDA3OWk5eWphaHkwRkdCeFJWcVh3?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Universal: Explosión de un coche provoca alarma en Villanueva, Zacatecas",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTElFSTVmM3EwWVRuYklnczJlUkNrcldyck4wNlBxbTJHTWx0ak5wSkVBem8tWVZSZUxvRldZdTVVd2k3RVZLNXJZaW1LSmtzaGJZdFdrdTRlYnRaVG5HT3lJWWg3a0k5dXYydjRodHVSR2pRZFAyMXJRZVFRMXlZNi02ZGNVUklyTFhVc3ZuU19wTnNlN1ZPVlRtRW1jclJiVWhKTFpTLTA3YW5Fd0lwOTNoejlnTmdHNExQeGVGVUp5ZThDWmFYeVpZdXYxb1Bk?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: UIF indaga a Guadalupe Taddei: Sin pagar impuestos al SAT, apuestas en casinos y pagos con vales",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUUdGcGhSU2dpZTNsMXV1TjI3TnVjdDFxYVNjQVZEMDNMN1NDTk5ocFdFbFl3cVFHS1A0S1RSVTA3S1d5d2J1eS05dVRlWHJlYXVzczUxeHd0WUdGZG91amF0aDhXYTNoUGU5cDlMQi12SHdVcXE2czFXb1FuRXFoTFY1ZDF3QXNMejJVWUQ3ZC1NZThLbGU3VTkyR0o5UXViWDFOVzN3SjNqRktmb3VZUDgyUFYzbkVVWEdyQk1rQWl4RzRMcGcwRVdXZHpOVjN2N0RuXzVOVjJudVZ2Y3ZJZA?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: Claudia Sheinbaum resume en 30 logros los ocho años de la Cuarta Transformación",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR3BhNWh3MDN5VXV1UERZeHBLMWhsOG1SNHg2b2hpTGZKTFg5Q1BPRjNvd19aT053a3B0UFgtMVRZVFUxbFp6czVlaGk1N0dreHJ4ZThjdVFBbGR4QUptVTNuaTdjTTVuSG9YWkc1aXlHdDlqeU8zNnZoZTZ3dzV5ZnlqTGxQUDMwcGI5N2FEeFFUQVJhRlUwSExjNXNfbDV2dWlHQmlvSDM2U2FESzBoR01ybmJnTmxzSUlhTm5B?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Presidente del Senado recibe en privado a Francesca Albanese, relatora de la ONU para Palestina",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc25hX3IydTBPaVp0elMyVFR5TV9sREdIYzZvbXp3TjJQVXFUZnRxX3Z3UzRRZV9nTHAxTnFPNl9CTFlhOHFDYnN5MFl2Vkw3WWQ3RnBuYjc1ZlFVbVQtTlhVcy1jb2FBMVRVcU01ZkE4MFVHc25vMElnS2twWWtoMk9FdVVUWE1GSGVIdmtTbVJ4SzR2R0c2X1loNGs2ejEtWG9wWHpwcC0yVGpraXJmcDgxUTJraDMwWnJnQ0hCekp6dmstQzJHN1B0QlBzSnI2OHRNeFFBUzVVVFpLaUpKb3Rzbw?oc=5",
+        "tipo": "Prensa Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=NWSh2gHqiQY"
+  },
+  {
     "id": 1796166007061,
     "fecha": "2026-12-01",
     "categoria": "Gaming",
