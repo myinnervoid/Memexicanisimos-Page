@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796252409596,
+    "fecha": "2026-12-02",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "TIME corona su top 10 de 2026: GTA VI y Resident Evil Requiem lideran, Zelda fuera",
+    "descripcion": "La revista TIME publicó su lista de los mejores videojuegos de 2026 con ausencias polémicas. Mientras tanto, Xbox convierte cada consola en kit de desarrollo y EA revela el primer vistazo a Marvel's Iron Man.",
+    "narracion": "La revista TIME ha desvelado su esperada lista de los diez mejores videojuegos de 2026, un listado que ha generado un intenso debate en la comunidad. Según 3DJuegos México, los títulos más llamativos son GTA VI, Resident Evil Requiem y The Blood of Dawnwalker, que lideran las menciones. Sin embargo, la polémica ha estallado por la exclusión de The Legend of Zelda: Ocarina of Time, un clásico de Nintendo que muchos consideraban un fijo. Nintenderos recoge que la ausencia del juego de 1998, relanzado en 2026, ha provocado reacciones inmediatas en redes sociales, avivando la discusión sobre los criterios de la revista. Atomix también confirma la lista, que llega en plena temporada de premios y anticipa la conversación rumbo a The Game Awards.\n\nEn paralelo, Xbox ha anunciado un movimiento que podría transformar el desarrollo de videojuegos: cada consola de venta al público funcionará como kit de desarrollo. Yahoo detalla que la medida busca eliminar barreras técnicas para estudios independientes y acelerar la certificación de parches. La actualización se distribuirá por canal oficial sin costo adicional para los usuarios, reduciendo la fricción entre creadores y plataforma, un reclamo histórico de la industria. Esto permitirá a pequeños equipos probar sus juegos directamente en hardware retail, agilizando los procesos y fomentando la innovación.\n\nAdemás, Electronic Arts y Motive han roto cuatro años de silencio sobre Marvel's Iron Man. IGN Latinoamérica informa que publicaron un teaser y confirmaron el tráiler oficial para el 3 de diciembre. El anuncio original data de 2022 y desde entonces el proyecto permaneció sin material audiovisual. La expectativa crece entre inversionistas y jugadores por igual, especialmente tras los recientes tropiezos de EA en el género de superhéroes.\n\nPara los jugadores en México y Latinoamérica, estos anuncios tienen implicaciones directas. La lista de TIME influye en las decisiones de compra y en la percepción crítica de los lanzamientos, mientras que la medida de Xbox podría abaratar los costos de desarrollo para estudios locales, que a menudo carecen de acceso a kits oficiales. La revelación de Iron Man, por su parte, reactiva el interés en una franquicia clave para el mercado hispanohablante, donde los superhéroes tienen una base de fans sólida. En conjunto, estas noticias reflejan una industria en constante evolución, donde las decisiones editoriales, las políticas de plataforma y los anuncios de grandes estudios marcan la agenda y el bolsillo de los consumidores.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: La revista TIME eligió los 10 mejores videojuegos de 2026: GTA VI, Resident Evil Requiem y The Blood of Dawnwalker son los más llamativos",
+        "url": "https://www.3djuegos.com.mx/industria/revista-time-eligio-10-mejores-videojuegos-2026-gta-vi-resident-evil-requiem-the-blood-of-dawnwalker-llamativos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: ¿Nintendo abandona el formato físico? – Atomix Podcast 598",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82MnZtMGk0ZmQ5OUtUd3ZJcldXWkk0VXZzdlVrTmd0U2lNSDI5VGFrNnpLSmNZSm5OTV9aVng3aURlZ3doc0ctRzB5OWVPSEpBMFN3WE50NzljUlFKNjQ0bTlTdzl5MmxHZU9hSWcxMWo3S1NyNTJIVFZLYng?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Crítica de 'La Psicópata': Maika Monroe brilla en este slasher gótico con humor negro",
+        "url": "https://latam.ign.com/victorian-psycho/115562/critica-la-psicopata-victorian-psycho-maika-monroe",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintenderos: La revista TIME deja fuera del top 10 mejores juegos de 2026 a Zelda: Ocarina of Time",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdUVBZmtISEVzSTcyWVNnRHA1aE5lY0RQd2hHdks5NFNpbHhieFh1WC1IYXd3X2JnejRPYmRueG1sMEZTUHJyeldNcG1Gb0NWQmZSLU1WemJVZ0hmTmNjUjUwd0M3WVRoSDh2cE9kUVBMOHR1c081MmRybUc1SWpuUlhYemRmZ3hKS3Fya1Z1NjJLbEpmSWdyYVozbmptd0lxQnprNHdDQUwyV1hsbEVjS1k1QnVYTXVqZkhocFYwcmtmZzVFSDhGX0xDSQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Era uno de los bugs más queridos de GTA VI y Rockstar lo ha eliminado: el famoso error para poner el juego en primera persona",
+        "url": "https://www.3djuegos.com.mx/accion/era-uno-bugs-queridos-gta-vi-rockstar-ha-eliminado-famoso-error-para-poner-juego-primera-persona",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: La revista Time elige a sus 10 juegos favoritos del 2026",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jeFZ5azZicmVyWlh6UWdhN3I0NWJ0eV9TMUIwT1hobkRwM1NQSkVRenpmT2cxc2JrRWE4T2xDdGVoU3p5eXNJSEp2VEU4NW9CVFFQeVcyUG4wUzAzdGlRekNGeS04LXpDMmF1MjBWTHVMVzUtTnZwRXlNYlZCLWM?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Marvel's Iron Man de EA lanza primer adelanto y confirma tráiler oficial para el 3 de diciembre",
+        "url": "https://latam.ign.com/marvels-iron-man/115559/marvels-iron-man-ea-teaser-fecha-estreno-trailer-oficial",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Yahoo: XBOX anuncia cambios importantes en pro de los desarrolladores y los jugadores también se beneficiarán: cada consola de venta al público será un kit de desarrollo",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0ptWEtQalpmdnRXUTJheVJCR2w5cXBpT1lCRjByLWdWUDJVNXRQWEt1blB2VmtmdGYtWXpzSWM3SlhvRDllUmJOdVg2NFBpUWhOZElaQUx4dnNGWEdBOENDdDZ3WnNPT0RNckp4QkE2WnRHWElQbFU0bzNyb3R1dUtjbFVHVi15UDRnVA?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Es uno de los juegos de WarHammer con las criticas más positivas que encontrarás, y lo puedes obtener en Steam por menos de 200 pesos",
+        "url": "https://www.3djuegos.com.mx/accion/uno-juegos-warhammer-criticas-positivas-que-encontraras-puedes-obtener-steam-200-pesos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Creador de la saga GTA anuncia juego nuevo de calidad AAA",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVdMWl8tbWpUNU9hdktzVzhPUkc2SzFySXkyYlMwZG4tMk01ZTA0RjMzdV8yT21FMVVReEJWQWZEUzJ0ak56WUdydnMzMFJqNTlMNWtMQ1p3TzFsRHhmcGJfNmhCdHd2NVMyZnVYUnByQjM4QWg5S0RxMk9Xa3lmVQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: State of Decay 3 confirma nuevo publisher y fecha de lanzamiento en Early Access tras su salida de Xbox",
+        "url": "https://latam.ign.com/state-of-decay-3/115556/state-of-decay-3-confirma-nuevo-publisher-y-fecha-de-lanzamiento-en-early-access-tras-su-salida-de-x",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Infobae: Headup confirma ‘Second Stone’ para PlayStation 5, Xbox Series, Switch 2 y PC",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTJlR083QzM1anpOc3BLb1lEa1dEUnZvZmdDdndvU3lxaGxwZkZJMEd6NTZXWGg1S2dTZFRxTGVEN0xMX0VudXVIejdlLVlIeWlmLThHZkZlUkVPTVpBb1hYOHJxXzVRN2lIcHBNRjZsV2lURTU2YXZyX05objlaaHYyNUwtSE9pVmk2UFdSUmh4ZHQtNDZWR2Rja1pCQV8tR3VIaFg4YWRCQ1ZGZC1ERW5ad2kxVkt3dVc1M3BSMlVIUdIB3AFBVV95cUxNOGl1YWdFS2xKREJXeWQ4bUI2enhqU2otaWVCa1otWkRZdEMzNFU3c1o4c1RHaUJkNVFpeWhfeFJ1b3k3RkJEREFReFR5Z1EyR1Z2dDVsOWJsRk5Ra2Nhc3A1TTFhRGIxOG5aWDBpRGgzdHBwR21fRGgwaS03V3p2VXp6UElZXy00dUNHb2dxaE15eU9yaDdXY0JnVTRMMmJpVkQ4SkUwSFg1dlFJbmRxOWpxQVVfMDJLUE5MaUVTWUZQel9FUmx0UUZKMXdQOWR5b3NtVVlaMGJuRFB2?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Llega el primer tráiler de la película live action de Voltron",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEpLYXZzaUc5SDdwU1k2SUp3YkdCdm1ENGliYU12RzRyalpXX2dYZEFaRnBHcEY2Z2NtbUd3UzlpRWhmeXVWcUZoYkpjSkluUzYteUlEdWpfUFV0SlBHMzVYY2Q0RWI1RWJCTkJaSHNWWVlYYWk0RnF0Q0RpcmpYOVAxamJSZw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Nintendo lanza comunicado relacionado a la Game-Key Card de Kirby and The World Beyond",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTVlGR3k0d2VIZW5fNGV4Y1k4b3ZZRUpyanJZY3VOdzBYQjJ4RnJxaXZpcGJQVXpjaXhmaXZuWDRiZFVYQlFVVnQ4T2U4XzRVam5sdnVQY3JIVloyNG5FN1RUQl9uWDRia2N2b0NjS1dNcVBOQTlIR2IzaE9UTEtXM2VTblI5RlBPZ09NQm1mMWFDRktTejNpQU9aRWxFa0lYNnV1Yy1tZw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintenderos: La revista TIME deja fuera del top 10 mejores juegos de 2026 a Zelda: Ocarina of Time",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdUVBZmtISEVzSTcyWVNnRHA1aE5lY0RQd2hHdks5NFNpbHhieFh1WC1IYXd3X2JnejRPYmRueG1sMEZTUHJyeldNcG1Gb0NWQmZSLU1WemJVZ0hmTmNjUjUwd0M3WVRoSDh2cE9kUVBMOHR1c081MmRybUc1SWpuUlhYemRmZ3hKS3Fya1Z1NjJLbEpmSWdyYVozbmptd0lxQnprNHdDQUwyV1hsbEVjS1k1QnVYTXVqZkhocFYwcmtmZzVFSDhGX0xDSQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Yahoo: XBOX anuncia cambios importantes en pro de los desarrolladores y los jugadores también se beneficiarán: cada consola de venta al público será un kit de desarrollo",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0ptWEtQalpmdnRXUTJheVJCR2w5cXBpT1lCRjByLWdWUDJVNXRQWEt1blB2VmtmdGYtWXpzSWM3SlhvRDllUmJOdVg2NFBpUWhOZElaQUx4dnNGWEdBOENDdDZ3WnNPT0RNckp4QkE2WnRHWElQbFU0bzNyb3R1dUtjbFVHVi15UDRnVA?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Infobae: Headup confirma ‘Second Stone’ para PlayStation 5, Xbox Series, Switch 2 y PC",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTJlR083QzM1anpOc3BLb1lEa1dEUnZvZmdDdndvU3lxaGxwZkZJMEd6NTZXWGg1S2dTZFRxTGVEN0xMX0VudXVIejdlLVlIeWlmLThHZkZlUkVPTVpBb1hYOHJxXzVRN2lIcHBNRjZsV2lURTU2YXZyX05objlaaHYyNUwtSE9pVmk2UFdSUmh4ZHQtNDZWR2Rja1pCQV8tR3VIaFg4YWRCQ1ZGZC1ERW5ad2kxVkt3dVc1M3BSMlVIUdIB3AFBVV95cUxNOGl1YWdFS2xKREJXeWQ4bUI2enhqU2otaWVCa1otWkRZdEMzNFU3c1o4c1RHaUJkNVFpeWhfeFJ1b3k3RkJEREFReFR5Z1EyR1Z2dDVsOWJsRk5Ra2Nhc3A1TTFhRGIxOG5aWDBpRGgzdHBwR21fRGgwaS03V3p2VXp6UElZXy00dUNHb2dxaE15eU9yaDdXY0JnVTRMMmJpVkQ4SkUwSFg1dlFJbmRxOWpxQVVfMDJLUE5MaUVTWUZQel9FUmx0UUZKMXdQOWR5b3NtVVlaMGJuRFB2?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "VidaExtra: State of Decay 3 encuentra nueva editora tras su salida de XBOX y pone fecha a su acceso anticipado en PC",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVRxdmpZakp3UkdrdUItOUFBQmp5OHFzR0VfMHZ4bHhvOHBjdjZHQkd3RHk3SzZrYUdfTm1VbnNreU1JZXhLLXFwNFVyaHUxOFVDZHNEaHZiX3JURGVBWF9FNzlKX2NBa2ZuTXJOalFHbXpfaG9fZ3JPeU9ocFAtUWF4Y1B1R1FPeGhkYzZZYXdQZHRjRUFJRWtud3VmQmRqU0g0VzJNYUFKTWoxcUhOZ3pZR3c4TUVidmRQVmZLSWxnVGc?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Xataka México: El día que uno de los mejores videojuegos de todos los tiempos llegó a la plataforma menos esperada: celulares",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWdHQ0VUOGxXTkVJZVFaZ19taGFKU3NUQ3pJUDlxclVKckRrRzlVMzVwM01OQlZKQUVnYTFmejIyRURaczdqY0pocHlCZHZjei1iMXJSd0lRc2ZNR3VYVWhVNVRfZG4tYkVjZjl0X25SXzc5THY2UWw1ZVdLbS1fSWpNOHptTG1DTXpoaGttbHNTY2VRbjZzS1psOTVIbkdMMW1OQWlpSWduTVk4ME4wbmRvRktTZjF3bEpRd2dB0gHDAUFVX3lxTE8xVVlqZ01EeTlQMkFQS2RSTVM4X003RUxWU1I4bl9IZnRDSmFPSlJ0Z1g2UWRUZ3lLV0NyeGNjRXpIdzN4SVBDUjZuR2NaOXBpMS05TkVmaVhVUmdMNVJsOHZvRmtZZUNFTm1Pa1l0eHBWSnZtZWxKaEZ4SDdHQnpVOEFNeVZoV2RFZS1MbkRHcnBhUGNEZWF5MzVCOWRnbjRydmxHRnA3OFI1bEVtSkdpREJoQVU5bjJoR3FaNmNLZVNZNA?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintendúo: Análisis de Rayman Legends: Retold para Nintendo Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pM2JjOEJGUWlfM0xKTUtVZmRpU0FyOUZHczkxZUFPRjVteUxEWWgya0lnQnJfbXhRZWs3cG9JOVl5aDdQbW42ekdMdkJzMms3VjFVM1JZNmtDN2M0SkJ3ZlhkOFZaMHBHdmpRYzIzRElmOFk2cTM3MjBQMA?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintendo: Próximos juegos – Diciembre de 2026",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTndHNG81Mm1FYV9ZZGJRMkgwMjRNcERONWgtaC1VTk5RRmZqaU5fRjVEZEY2NmtHRHdEeC1hNmNLNVBrSjF5S0J2UkpFTnZYZmszanFxMjYzblUzaUZZQU1PLVFfX2xWWVJ4QjEwbHdPWE16ZGVlU1F2NjBWMS04RThZaVpmaHZtOEhNMEJLRktrTXp0MW5KUHZ1ZjZna1hKbVNF?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Geeknetic: Acer Predator Atlas 8 Review: El Intel G3 Extreme es el nuevo rey del rendimiento en consolas portátiles",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQS11c0MwR0JJZHNBOUhmMTNHZTI0MzctMmJzMjlJTVVnOTQwZlNDdWZLaTRzSHd2MlVYc2RpWGlnaG9udEJRRnBRaUVoRjc1Vm5nN1V5eUV5NXA0MHN5SE56VVQtR0E5ZW1QSVUyXzkwOU1RRG9laXRTXzdkSkJwbkZjV1NyV3BacmV0X3k4dl84MF9TQndnM3Y3UEdicm44S1l2ekhtajY1ZElTemNMOVZJTzF3dlEtYXo4UGItcFhsLTIwX01PS2RCVmtDeERLd1dKWlpWbDYyVHlrRVE?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=Zy6aX6iuM9Q"
+  },
+  {
     "id": 1796238008363,
     "fecha": "2026-12-02",
     "categoria": "Tecnología",
