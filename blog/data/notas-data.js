@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796324405887,
+    "fecha": "2026-12-03",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "NSA exige migración inmediata a criptografía poscuántica; Apple, Google y OpenAI respaldan",
+    "descripcion": "La NSA advierte que la inteligencia artificial acelera la amenaza cuántica y urge a migrar a criptografía poscuántica. Apple, Google y OpenAI respaldan la medida. México carece de lineamientos.",
+    "narracion": "La Agencia Nacional de Seguridad (NSA) de Estados Unidos emitió una directiva sin precedentes que exige a las agencias federales y proveedores tecnológicos migrar de inmediato a criptografía poscuántica. La razón: los avances en inteligencia artificial publicados por Anthropic y OpenAI han acelerado la capacidad de romper el cifrado actual, según la advertencia oficial. Algoritmos tradicionales como RSA y ECC quedarían obsoletos en menos de una década, lo que representa un riesgo no teórico: cualquier dato cifrado hoy puede ser almacenado y descifrado en el futuro con una computadora cuántica.\n\nEl respaldo de Apple, Google y OpenAI no es menor. Estas empresas ya trabajan en la implementación de nuevos protocolos resistentes a ataques cuánticos, lo que acelera la carrera por la soberanía digital. La NSA insta a iniciar la transición hacia estándares poscuánticos, y la industria global responde. Sin embargo, en México, la banca digital y las telecomunicaciones dependen de estos cifrados, y la Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) no ha emitido lineamientos al respecto. Esta omisión deja a sectores estratégicos expuestos a una vulnerabilidad que podría comprometer datos sensibles de millones de usuarios.\n\nEl contexto técnico es claro: la criptografía actual se basa en la dificultad computacional de factorizar números grandes o resolver logaritmos discretos, problemas que una computadora cuántica podría resolver en tiempo récord. Los avances en IA, según la NSA, están acelerando el desarrollo de algoritmos cuánticos capaces de romper estos esquemas. Por ello, la migración a criptografía poscuántica no es una opción, sino una necesidad impostergable.\n\nLas cifras oficiales no se han hecho públicas en detalle, pero la directiva de la NSA establece plazos concretos para que las agencias federales estadounidenses presenten planes de transición. Apple, Google y OpenAI han confirmado su compromiso con la implementación de los nuevos estándares, lo que marca un precedente para la industria. En México, la falta de acción regulatoria contrasta con la urgencia internacional. La banca digital mexicana, que mueve miles de millones de pesos anuales, y las telecomunicaciones, que manejan infraestructura crítica, quedarían rezagadas si no se adoptan medidas similares.\n\nLa causa y efecto es verificable: a mayor avance en IA, mayor riesgo de que se desarrollen capacidades cuánticas para romper cifrados. La respuesta de la NSA y las tecnológicas es la migración acelerada. México, al no emitir lineamientos, enfrenta un escenario de vulnerabilidad que podría afectar la confianza en sus servicios digitales y la protección de datos personales. La comunidad digital mexicana, incluyendo PyMEs y usuarios finales, depende de infraestructuras que no están preparadas para la transición. La criptografía poscuántica es la nueva carrera por la soberanía digital, y México aún no ha tomado el banderazo de salida.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "Xataka México: Acaba de llegar a Netflix y ya es uno de los animes de ciencia ficción mejor valorados: tiene 8.36/10 de calificación",
+        "url": "https://www.xataka.com.mx/cine-y-tv/acaba-llegar-a-netflix-uno-animes-ciencia-ficcion-mejor-valorados-tiene-8-36-10-calificacion",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Expansión: Spotify Wrapped 2026 ya está disponible y esta guía rápida te ayudará a encontrarlo en la app",
+        "url": "https://expansion.mx/tecnologia/2026/12/01/spotify-wrapped-2026-como-ver",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: El aguinaldo podría llegar antes y con el doble de dinero: proponen que las empresas paguen un mes de sueldo en México",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/aguinaldo-podria-llegar-antes-doble-dinero-proponen-que-empresas-paguen-mes-sueldo-mexico",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: A sus 79 años trabajaba como repartidor apoyado con un bastón para completar su pensión: una clienta lo ayudó a recaudar 2 millones de pesos",
+        "url": "https://www.xataka.com.mx/otros-1/a-sus-79-anos-trabajaba-como-repartidor-apoyado-baston-para-completar-su-pension-clienta-ayudo-a-recaudar-2-millones-pesos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Terabytes en lugar de 1.44 MB: el disquete se vuelve a poner de moda décadas después, aunque no puede almacenar nada",
+        "url": "https://www.xataka.com.mx/accesorios/terabytes-lugar-1-44-mb-disquete-se-vuelve-a-poner-moda-decadas-despues-no-puede-almacenar-nada",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: La NSA pide migrar \"de inmediato\" a la criptografía poscuántica: Apple, OpenAI y Google respaldan la urgencia",
+        "url": "https://www.xataka.com.mx/robotica-e-ia/nsa-pide-migrar-inmediato-a-criptografia-poscuantica-apple-openai-google-respaldan-urgencia",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Estos audífonos alámbricos Sony con estilo retro se estrenaron hace menos de un mes y ya tienen 20% de descuento",
+        "url": "https://www.xataka.com.mx/seleccion/estos-audifonos-alambricos-sony-estilo-retro-se-estrenaron-hace-mes-tienen-20-descuento",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Farmacias Guadalajara ya tiene un robot que lee recetas a mano y entrega medicamentos en siete segundos",
+        "url": "https://www.xataka.com.mx/robotica-e-ia/farmacias-guadalajara-tiene-robot-que-lee-recetas-a-mano-entrega-medicamentos-siete-segundos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Una histórica marca de autos alemanes recorta 650 ingenieros y usará tecnología china para fabricar sus nuevas camionetas",
+        "url": "https://www.xataka.com.mx/automovil/historica-marca-autos-alemanes-recorta-650-ingenieros-usara-tecnologia-china-para-fabricar-sus-nuevas-camionetas",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Las laptops de entrada tienen un nuevo competidor en México: Positivo llega con modelos de 15.6 pulgadas y una minipantalla de notificaciones",
+        "url": "https://www.xataka.com.mx/ordenadores/laptops-entrada-tienen-nuevo-competidor-mexico-positivo-llega-modelos-15-6-pulgadas-minipantalla-notificaciones",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Prime Video reúne las películas clásicas de Dragon Ball Z: estas son las 15 historias que ya puedes ver en México",
+        "url": "https://www.xataka.com.mx/anime/peliculas-clasicas-dragon-ball-z-regresan-al-streaming-prime-video-reune-sus-aventuras-anos-90",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Anders Bell, ingeniero de Volvo: \"El problema del auto eléctrico no es la autonomía, es la ansiedad por el hot dog\"",
+        "url": "https://www.xataka.com.mx/automovil/anders-bell-ingeniero-volvo-problema-auto-electrico-no-autonomia-ansiedad-hot-dog",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: La era del ladrillo terminó: la IA y los chips crean a la nueva élite de multimillonarios en China",
+        "url": "https://www.xataka.com.mx/robotica-e-ia/era-ladrillo-termino-ia-chips-crean-a-nueva-elite-multimillonarios-china",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Samsung tiene una tecnología en sus electrodomésticos que ayuda a gastar menos luz: así funciona Digital Inverter",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/samsung-tiene-tecnologia-sus-electrodomesticos-que-ayuda-a-gastar-luz-asi-funciona-digital-inverter",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "PC Master Race Latinoamérica: Fortnite llega a Linux con Easy Anti-Cheat v2, pero Epic Games culpa a Valve por la falta de soporte para Steam Deck y Steam Machine",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3JCcnBhajRlenN4NXBWdGU0WjEwWTA2LTNvb3ZzbGpRQXdSUVRqbHk5eHIyNEQzbm9HMHhfdkNPemRVZGYyNXRCRV80VzBDX0pwMVJyVlpFbnA4N0U3Z3RzdDN1V0Z2QWVuSXFrUjNtQ0plSFBPcGF3dHJVUjhONQ?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Financiero: De la billetera digital al CFO virtual: la nueva competencia Fintech",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYk1VeFF2NEZxUXNoVFpGWlV3alpnU21ZUVd1bWRJOUE0QVY1SDZ5eVNWM25NelFMdEdLM09RZHFTWWtKWG9TdU9YNTNaVU1PS0VRcnM0VGd4YlR1M09mejkzOE1ORUxjQXZ0RlJQejRsYWRPQmpvMml5Nl94RTJQQUwweE1VZXJYU1pwVFVHZG1VQjRwam1pQjZkdzJEQ2hkV1doSTlwYUdGWUh3YVZSUjBvM1pyd0VRTDFweXQwd19iTUFDSFYxTXJMYllZM00?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Economista: CFE peleará a Telcel y Televisa la telefonía móvil con una red estatal de 2,400 establecimientos",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbnotelRsakdOcUFLNkcxTko3b2tXZ2p3RVZ0ZF9sd0ZuMU8wSFJlNFVHT19uQVlsMkZobXZyZ3JhX2RlVDNFV1E1cDF4ZzB1M0dKMVFXYmdCc0xUems1b0JIekFMYkJJNUpSckdyOWVkMHlQd1pEY1MyeDFyVDh2QXBhSF9GTkJmVlh5aTZRQmRkclZmSHhUV0hWdEwzRkRmQ0U5MVhENmM0TGRlQXVPaXJGZVZPcTFFQ0hIM0RyalFMNXJyNjBCcVEzb3RuVVZHNDVNR0UzRdIB3AFBVV95cUxPZUZLWWxXOG5ZbHhyUnMxMWlIRmZIem9kMWtZcWMtbE4yN2QxczIzNW9TVUN1am1RWmtnaDBKeUk4djBGMkhoWjVUNjdpM0VXOTR0Wm1lNlg5SVBfd2lkLWRYcWNOYzk1RjUtU1FIMUpKX0lKd2dCcWVjeVh5ZDBMZFp5aVRkaDQwVEJjdUQzLWhRekZrQnoxbFQxUkdDZTMySjNvQ0IyRjBpcTRjWWh1N2hRZmNIZjlMNF8wVU4tdUlGT0JHbWtWTUdEQUE1RWlWNnh5dmVORmIyUjZx?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "DW.com: Un dron ruso se estrella con una fuerta explosión frente a la Embajada de Alemania en Kiev",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYmRFdzR5VU5xb2pRRG5JRnEyUGdOUjlfR3Zxa05WeWZGMXNZenNGY0Y2NlRwQnpXZGtEbDhiZnBmaFIzYmtBb3VmU1dmdWZ4eHZyOURVWDFXeWxTeFBxYUhzdHNaZ3F1RklmWUt1aGtiMm9XMXByMTF6RWdlaGtqWG56MzIxc0E1OWVveXlZeS1zSW80RVVNc0xpUWc4bGx2MXk1ZUpUTFljY1p3bVlxQWFXT3pZR1luUmZZaGNicTlMTVJuTEg3Ry01QlZOQnBWRTE5d25TVGQ0WGZ5MGhENW5YMl9LTlA1REtOWmlRLVFpd0ltN2FHeURqYmzSAfwBQVVfeXFMTjRmUFZUMmJ6N0VkNlE2empIUGlEaXNOakp5SjRYZTVWSHowT2lWREhYc3RqcEJrcE5wZ3hyMEdORjNqY2lvZ1NndEtBb0hDbGRRQ1gybzhNZFZhdXpWZ3hJeDc1R05tQ3J4bEZMVTczZmh2RGJUZjlqT2REbnF3b2ZtNDJVLWQ1MktUUTl5NWVWWkZpNFBmYTFuYXljc1JkQVNOenYyZE1uZmVPenFoRW1oRlFyRl83NkRxU0F4WklSd0VBYXVNdGxYLUZEaV84Y2FIMl83a18teGNCN0ZjLU9aY3RkanNVa1VXN0xqSV9OdFl1SHVsb0c4Q2Zh?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "DW.com: Apple, Google y OpenAI advierten: adversarios ya roban datos cifrados para descifrarlos con IA cuántica",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcmZYS0w3M3k5RENkWXk4UUtja0tfRmRTRlpMRExFZmxGV2dNeXFvNHV3bU9fNFVjenlJaXh2Mm9RYXNodzlJc2lnS3FOLXVEYU1OeEs5RExjM0psWFRlVTlMd3N4cTc1bW1kRmhackpreUhJYTNpOW9pSlFTQzlxcFhJMEUwTjlNU0h5LXlGNW5PTEVsUmdZX3lZMHByN1ZLMTBZVWp1WmpXb3g0UlB0SUN4UnRuUdIBtgFBVV95cUxOYjh3R2hfUnhFRWJ1RlZQUXZSVWR2TzIwZkd5Qm1PN3Vtc2hCYTEwWktSMmQ4NEJwd0NoRTZOOC0wczBoM0FqcW84UjB3Yk9IS2NQN0tmUnFhcjhlUnRMMzV2ZWJHdENhcTdEUUk5YUNaeFRPV0c1NVZRVnBHSjFKU1g2MnkzMkI5ek1PVzVzTEpQRGxuOHg2dXZRRlY4MnFBbVlUallYdndwbGNrRGRvSkl6MW90UQ?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Universal: SRE asegura que atiende permanentemente seguridad de diplomáticos de Israel",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdXlXQ3AtUnNmdWlndDJZRTV2VmpnRjVhU21LOTQ4eW5UT3Nhc2Fzd1BuVktrY3I0clhxcW9YbVBKUjZGUk5PMkk2Qk45TXFrN1BMWGlUcXJFOUM1YzRvWVp0WkZXMHgwQ0tMUnpoSlZrMXo2RTh2SUdoTUgyMmZxX3BqaUdEcHJWWlBjNkRyR3h4cmhyZFd4UWtRVjFoWlFSc0VnVnhUdUcyVlVPcVY1Q2FMbk4zZ1c3cnBnbkpsMzRtbHc3UEJPaEZISy1maXBpR0cwMTNFV2JiTG12aUxZU1daeGU?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Reforma: Encuentran chips Nvidia en empresas vinculadas a Alice Huang",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHB4ckdiVTFoT0VfTG5uS3RrV0RvVG5vMkIwNVV6UkVjSHB4REVrWEtLVTVydkpIaGthaDgwMDZVWHNZckd0NHBiWElsTXRLeFZDR2l6ay1zTU9GWjZCUnpSVnBiR0FCcWFIMk9mOTdGbnNDR3J6RmttX3NvSFpnX3lGbXVsWnZ5STl1SjcyMVJtbDFINnROdkJR?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Infobae: Meta se prepara para lanzar Muse Charm en tiendas: el dispositivo de USD 299 que busca reemplazar al celular",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR194dFBjY1dxeXRxeHZHbzlSd1N4X3NkcEdjUWpaallGUEhpVEltZC1tM2twRmZ1V094RGJkckNDRTM5eHN5UnhWMmgtR2V2eXRVMFpCd182QkJQYTlSNlhxWTg3TGtBVDBGRkdJWEc1Ym9ONWlGdlI0VndTdWdzQTIzZlFUVGh3YVUzR2wzWFFYUWwtYjZwSkZ3bzdDRW5sMkhxRjJsSDNJRHpQZGsxUkExV1EzNllUa3VKTkltakZTeVQxSG4tQW9VTFp6ZGVwbmEzS0lpU1FUY3RnNVJuUGktMNIB_gFBVV95cUxNSWFTVHQxLWhLeW9iSDN2SW5pSGQ5dVd0MkZwSHJ5M0pVd2FTR21Pc3B3b0Y4VjVvMU9xdEs0MjAyTVJ4a3VjS25MYlhtYkt1Yks2VHJnbkhwRmJpVzQxMTYySEFIa1htMkpiQ2lqU3dkSVQ4aEwydjNIV29SY241WW1qTUU5blVHbU9ab2Nrbm1xNkpjQVNxNlY4ZmFkOE83LWJmYkFsMGJVdENzXzJ0YnZ2WUZhcUFhck5ncnE3ZU42NURVT2VFckdtY3E1UDdNUjRTM3N6MHhjYTNDV2ZsaDRJY0NUWEpmam13Mld2YTRuZlY2cXNxWllRR3NwZw?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=vlw0wEpvai0"
+  },
+  {
     "id": 1796320804603,
     "fecha": "2026-12-03",
     "categoria": "Farándula",
