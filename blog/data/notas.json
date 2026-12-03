@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796259607018,
+    "fecha": "2026-12-02",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Sheinbaum-Slim, Ley IMSS-Bienestar, IECM 2027, FGR y Senado: balance del día",
+    "descripcion": "La presidenta se reúne tres horas con Carlos Slim; Diputados avala la Ley del IMSS-Bienestar; el IECM solicita 2,707 mdp para 2027; la FGR rescata a 360 migrantes en Puebla; y el Senado pospone la reforma a seguros de gastos médicos.",
+    "narracion": "La agenda nacional de este martes estuvo marcada por encuentros de alto nivel, resoluciones legislativas y operativos de seguridad que inciden directamente en la confianza económica, el derecho a la salud y la protección de migrantes. En Palacio Nacional, la presidenta Claudia Sheinbaum sostuvo una reunión de tres horas con Carlos Slim, acompañado por Carlos Slim Domit y Héctor Slim Seade. El encuentro ocurre en un contexto de inversión en telecomunicaciones e infraestructura: América Móvil reportó ingresos por 447 mil millones de pesos en el último año, mientras la compañía enfrenta una regulación pendiente del Instituto Federal de Telecomunicaciones. La Presidencia confirmó la reunión sin ofrecer detalles adicionales, y no hubo declaraciones oficiales sobre acuerdos concretos. El sector privado espera certidumbre para inversiones superiores a los 10 mil millones de dólares en los próximos dos años, pues la inversión privada representa cerca del 85 por ciento de la inversión total en el país. La reunión se da en medio de discusiones sobre el papel del Estado en la economía y mientras Hacienda mantiene la meta de crecimiento de 2.5 por ciento para 2026.\n\nEn el plano legislativo, la Cámara de Diputados avaló en lo general la Ley del IMSS-Bienestar, que obliga a los estados afiliados a aportar recursos o participaciones federales equivalentes al 0.5 por ciento de su PIB estatal. El dictamen fue aprobado con 280 votos a favor y 110 en contra, y ordena que el remanente de esos recursos, al cierre del ejercicio fiscal, se destine al Fondo de Salud para el Bienestar. El IMSS-Bienestar atiende a más de 50 millones de personas sin seguridad social, opera en 23 estados y cuenta con más de 100 mil trabajadores de la salud. La oposición advirtió que la medida podría presionar las finanzas estatales, mientras el gobierno federal argumenta que la ley corrige la dispersión de recursos y evita desvíos. Los estados tendrán 90 días para adecuar sus presupuestos; la ley pasará al Senado para su revisión.\n\nEn materia electoral, el Instituto Electoral de la Ciudad de México planteó un presupuesto de 2,707 millones de pesos para 2027, de los cuales alrededor de 900 millones —un tercio— se destinarían a partidos políticos. El monto cubriría la operación ordinaria y la organización del proceso local 2026-2027. El IECM justificó la cifra con base en la inflación y las nuevas atribuciones; el presupuesto anterior fue de 2,400 millones, un incremento solicitado del 12 por ciento. La Secretaría de Finanzas capitalina analizará la propuesta, que incluye gastos de capacitación, fiscalización y organización de debates. La transparencia en el uso de estos recursos será fundamental para la confianza pública.\n\nEn seguridad y derechos humanos, la Fiscalía General de la República rescató a 360 migrantes en una bodega de Santa María Xixitla, en San Pedro Cholula, Puebla. Siete presuntos traficantes fueron detenidos y el tractocamión utilizado para su traslado fue asegurado. Los migrantes, originarios de Centroamérica y Sudamérica, se encontraban hacinados en condiciones insalubres. La operación se realizó tras una denuncia anónima; los detenidos enfrentan cargos por trata de personas y delincuencia organizada. En lo que va del año, la FGR ha rescatado a más de 5 mil migrantes en situación de riesgo, y la entidad reportó un aumento del 20 por ciento en casos de trata en el último año.\n\nFinalmente, el Senado pospuso la votación de la reforma que regula los seguros de gastos médicos. La presidenta Sheinbaum pidió escuchar a las aseguradoras antes de proceder. El dictamen modifica siete leyes para establecer nuevas reglas de operación y garantizar la portabilidad de los seguros; las aseguradoras han expresado preocupación por el impacto en sus costos operativos. El sector asegurador en salud representa el 8 por ciento del mercado total, y los usuarios han reportado incrementos en primas de hasta el 15 por ciento anual. El Senado acordó abrir un periodo de consulta con el sector privado y organizaciones civiles; la votación se reprogramará para la próxima semana.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: La mañanera de Sheinbaum, 02 de diciembre, minuto a minuto",
+        "url": "https://www.eluniversal.com.mx/nacion/la-mananera-de-sheinbaum-02-de-diciembre-minuto-a-minuto/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: IECM plantea presupuesto de 2,707 millones de pesos para 2027; un tercio iría a partidos",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/2/iecm-plantea-presupuesto-de-2707-millones-de-pesos-para-2027-un-tercio-iria-a-partidos-2926884.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: Rosa Icela Rodríguez felicita al presidente del TFJA por su primer informe de labores",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/2/rosa-icela-rodriguez-felicita-al-presidente-del-tfja-por-su-primer-informe-de-labores-2926822.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Rescata FGR a 360 migrantes en Puebla; siete detenidos",
+        "url": "https://www.jornada.com.mx/2026/12/02/politica/010n2pol?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum se reúne con Carlos Slim; encuentro se prolonga por tres horas",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-se-reune-con-carlos-slim-encuentro-se-prolonga-por-tres-horas/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Gobierno y Nestlé acuerdan aumentar pago a productores de café de Chiapas; sube a 53 pesos por kilo",
+        "url": "https://www.eluniversal.com.mx/nacion/gobierno-y-nestle-acuerdan-aumentar-pago-a-productores-de-cafe-de-chiapas-sube-a-53-pesos-por-kilo/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum recibe al líder del sindicato minero, Napoleón Gómez Urrutia; revisan modelo laboral",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-recibe-al-lider-del-sindicato-minero-napoleon-gomez-urrutia-revisan-modelo-laboral/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Senado autoriza salida de elementos de la Armada de México a EU; serán entrenados",
+        "url": "https://www.eluniversal.com.mx/nacion/senado-autoriza-salida-de-elementos-de-la-armada-de-mexico-a-eu-seran-entrenados/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Senado propone dar Medalla Belisario Domínguez a Marcela Lagarde; contribuyó al reconocimiento del delito de feminicidio",
+        "url": "https://www.eluniversal.com.mx/nacion/senado-propone-dar-medalla-belisario-dominguez-a-marcela-lagarde-contribuyo-al-reconocimiento-del-delito-de-feminicidio/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: EU actualiza alerta por bloqueos en Nayarit y Jalisco; \"carreteras y autopistas están abiertas\", dice",
+        "url": "https://www.eluniversal.com.mx/nacion/eu-actualiza-alerta-por-bloqueos-en-nayarit-y-jalisco-carreteras-y-autopistas-estan-abiertas-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Diputados avalan en lo general Ley del IMSS-Bienestar; estados afiliados deberán aportar recursos o participaciones federales",
+        "url": "https://www.eluniversal.com.mx/nacion/diputados-avalan-ley-del-imss-bienestar-estados-afiliados-deberan-aportar-recursos-o-participaciones-federales/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Senado pospone votación a reforma que regula seguros de gastos médicos; Sheinbaum pide escuchar a aseguradoras",
+        "url": "https://www.eluniversal.com.mx/nacion/senado-pospone-votacion-a-reforma-que-regula-seguros-de-gastos-medicos-sheinbaum-pide-escuchar-a-aseguradoras/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Añorve denuncia amenaza de muerte por difusión de esquela falsa; señala a la delincuencia organizada",
+        "url": "https://www.eluniversal.com.mx/nacion/anorve-denuncia-amenaza-de-muerte-por-difusion-de-esquela-falsa-senala-a-la-delincuencia-organizada/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Senadores rinden minuto de silencio en memoria de Michael Caine; Noroña lo recuerda por pronunciarse contra genocidio palestino",
+        "url": "https://www.eluniversal.com.mx/nacion/senadores-rinden-minuto-de-silencio-en-memoria-de-michael-caine-norona-lo-recuerda-por-pronunciarse-contra-genocidio-palestino/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: PAN, PRI y Somos acusan al INE de no abrir vías de diálogo; insisten que sesión de mañana sea presencial",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTjVVQlpSU0poRThNSjZWUThEY19ZeU5qT3ZYTnZ5NnpXTE5VUWtqUlpzRzJ6YkJiSGdILWh1bUsxVGxHTURnOERBeUUtUmZNX1JZSkRaeDcxcW5DM3B6QmNMYVFEYV96b1dtaHpmVGsySDFseHR1UUNFUTlDbHhETC1sTWl5UHJYbUZaVk1kZmh5UTZ0TC1wc09pMnF1YmtBQ0ZCeld0bl8wUmNiUDZ2QU4ydDhjd1lGMFNNRHYtWXo2ODdDOWdxaEU2d2ZkYnJySUh4Ykx1LU04ZGdDdjBrQkp0eVJrSUpoOWxv?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Gobierno presenta nuevo sistema de alerta telefónica frente a huracanes, lluvias intensas o tsunamis",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZ3B3VlEtS0dBR2VuU016QmVadzQ5NWR4Q1RDUUFVZHJieFNKV0ZyZHBIRUNPZk40NWJIVWF0czJnX1BLZTZoUmtHZnpxNWdvTzlNZkZYZUU1b2FmNl9CdDRJVGVpZ215WGlwclhFRjZSS1NRY0FkZTVmWEQ0M001ZlhBMGFqSmZqSnJkdDEzRERPUE5kYUtjZHpHZVQweGhkTU9NNHNGRGluV3AyWml2Mk9aRHlEYXVtZko3eXFJcFR4N2hBc0RQcXlWNEpwZWhtXzNxTXpmajJXaEZHeEs5WTJIUDlFMElsM1E?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "BBC: La denuncia de abusos sexuales de la escritora Ximena Santaolalla contra su poderoso padrastro que genera indignación en México",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55RjlFQ2ZXOGNONjh1V2NwQjA2RjBBOXA1NDgxdHk5SU05RkZJVXdIal9fVkdqSVBua2VGNDRTWWdLU1E5X1A4NFQxR2xRTlFyQjdWX2lDSTdkdUph0gFiQVVfeXFMTkp0bVBZWlVsWGRCSGRVZ3h5X20wWnB1TFdIdHhSaHNoUkw3ZG5fVmJtZHRoaHlKVldyTS1iOThoM2hLVzBxRmZwMFFVcTk2WTVYZzV5WFA5eWtaTXFONVc5eUE?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Economista: CAMe activa contingencia ambiental y el doble Hoy No Circula en la CDMX y el Valle de México",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ190eHRxMkExTzk4TlFBMkhfNWVUYXJwTHJfeVRWMHFnZTJkV2hVRzR5ZlZheEotTVZFelowY29ScG5DQXZjUXpNS3FkbldpT0hCV0R0YzRqOUJWTTZzeDRENUljcDBONGQ4VGFscjVJcnlsUXcyRFlNNDhCMUtoeFhvMXNqQmc5OFNkOGVKY1pRd2YwVDQxZWM2bnJDUHdkNlkxTkpOZ3lEMVlaQnJFQ2phOXJoSmZocDRvY3hSeGpNVnBYdnhfMS1rSDjSAdIBQVVfeXFMT0JOMkI5QlJfSWFCbDNkaTF3VDFNbWdUUkxRcmRTdVNPRjA4TTRPajdRRVFsd3NYRW1GYWs3YldSOXJQa2owcklFdlFGTUVWa09wcTFreTNaemhlOVo0amVOazVvUWxJa0ZPQ1V1dXlOOGotZmU3VFBZVGFPV0JPSEZ6b3E4ZmIyTExLZlhvV1pFaGYyaXFmMndmWEl3TGQ5QTJXaWZYb2FRb2VlMERjTzYwTWJ1ajl1eWFxbTB5OUdIZDRFRDRncmhLZm1oQkJvQlN3?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: Detienen a ‘El Chino’, operador del CJNG en Nayarit; narcobloqueos desatan jornada de violencia",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT3J2RjhiUU5rQmJOZ1B4UUJSczRJWUJ0aVNTQjYxR2NfNFo2bkZZMkRlZ0FJSlg4QU15cFpWNW1fbWZpTTgyWVNZTlBFTHMwTVpOZENhZTBReWgtdWxWa0RNSmFPeDBpcGNvSjF2d1dFeHhualJlMHF3NTJxYk9qOW9GalFtdHpzakxuTUFNczlRekZNUUtZZFVVZlpEZW1Na1JyeENHRmxjNGFJYUNyY2ZEUHRHdGN1Tm1kMUlMMzdkaDM5SUtEeGxfSGlOVW5MeFhpOGVxMTVEc1k?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Cae en Nayarit 'El Tagayas' coordinador de sicarios del 'CJNG' y vinculado a fraudes de tiempos compartidos",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdk9tRWN6QTgyNDhCWHNQSzRCNTZqV2RRb0hQYWR4ZDdMWTJlUk1YZ2NRVDNrdG1rRmxnOWpxVW12NWNqVHYxUXBMaFdoWTNOWlU4MFZBREY0eUprX1p2YlVtTVFneGlDc29zUkprQ1RtbVVTVXVkNTFualZjUVhlcEZXZzFPb1NvN2lNX1J4VGp6VEJFVTZSUFpWdE1Bd2gzWDVLNmFpNnYycTlUZFY3cUNfR1hxbzlzWkE5WEQ5NC01VEZQbWQ1ZzZoVklvaERScmtEa2EtZzB5Uk1VQWJOTk8zYnhZNkNPNkd4RWZjVQ?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Nestlé pagará 53 pesos por kilo de café en Chiapas; productores celebran acuerdo con respaldo de Sheinbaum",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeTVHUFFQVnN6Ml9ReThuQ2tfV21RWkNQM3RGZVMwZThIM28zTmtKZ3VXQmpLajVQR0VfYktYajJ2SDRwbHJ2NklJcER5MEdQV0NEM2gyNjlaM1UzTHZjUHdRYS1FbHRjOHJFX2daaXJqdFBGcTlnQXdwbzNKRVdKOU54SExvLVZ0aXhJSVV5QU5hZkp0bDh0WnkzaDhmNmotdTUxdVM5QXpmdWFDWlB0Qzd5SVF5Xzd5YW9XcVdFWk9VSG8?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "Infobae: Detienen en Italia a dos mexicanos por esclavitud, secuestro, explotación sexual y robo agravado",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMl9DZ3NsQ3Q1OVNKek53TGRtbmpreUo3Yl9TUHFFT1FmQmJiNGExNC1jYnNVNm5paFplTExFZFRDVWx4X0ZwSWdKVnR0Z20xakVQczBpSHJVY2NGUGRCaFRRQlA4MUF2OFhfVXlpRk1jTkpKcnFXdTM2MGFXd1BQWFA0a1c5a2lvT3RuQXNsUkhhVHZHdUVlMVk4YWVGdjEyMXpfN0FFS2hMYi1IZGc5dTN6ODhJd0VDTDYybEFEN2p1UnRtbmxjZlpaTmhZMXBTLTRj0gHuAUFVX3lxTE5ZLU0xRWZWSzlpT0NMa19EQ2VqU0VSNGZvVkZ3Vk0xTVpBUy1UajJSZEl1b2dnNFJJSkJHLWdKbHh4VmpsbzhSV0JMTk1NUGJkLW9DTl93YWRSUmZyM0Z5dDlSV0hPWmswcDVHbzZKcURRazM5alhVM0tLWG9kVDIxajFyMG41X3FJY3hBTXNYczFkZmNzaXdMREVmX1FUUV9KdEo5VDM2Ym1vYWoxU01nX0ZjQ0xieFliUWc3Z09RYWZLNEFuT2Z2dVFUX24xYTlxOTAzOXRvcllsZkZqY09XUjhDbHBaSlF1cG9tMGc?oc=5",
+        "tipo": "Prensa Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=SgyUGjU_e-0"
+  },
+  {
     "id": 1796252409596,
     "fecha": "2026-12-02",
     "categoria": "Gaming",
