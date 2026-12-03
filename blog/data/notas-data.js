@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796320804603,
+    "fecha": "2026-12-03",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Nodal vs. Grupo Forajido: batalla legal por la marca; Taylor Swift blinda su música contra la IA",
+    "descripcion": "Christian Nodal presenta contrademanda contra Grupo Forajido por el uso de la marca registrada en los años noventa; la banda responde que no cederá. En paralelo, Taylor Swift anuncia acciones legales para proteger sus grabaciones y composiciones de la inteligencia artificial.",
+    "narracion": "El conflicto por la marca 'Grupo Forajido' escaló a los tribunales. Christian Nodal presentó una contrademanda ante el Instituto Mexicano de la Propiedad Industrial (IMPI) alegando que utilizó el nombre antes de 2023, año en que la banda volvió a solicitar el registro que había obtenido en los años noventa. Según la fuente VF4 de El Universal, la banda respondió con un comunicado: 'No vamos a ceder'. El pleito involucra derechos de propiedad industrial y podría definir el uso comercial del nombre, con posibles indemnizaciones millonarias.\n\nLos antecedentes contractuales se remontan a la década de 1990, cuando Grupo Forajido obtuvo el registro de la marca. Sin embargo, Nodal sostiene que su uso del nombre es anterior a la resolicitud de 2023, lo que genera un debate sobre la vigencia y alcance de los derechos marcarios. El IMPI será el árbitro final en un caso que sienta precedente para la industria musical mexicana, donde las marcas de agrupaciones son activos intangibles de alto valor.\n\nEn paralelo, Taylor Swift declaró a The Hollywood Reporter que hará 'todo lo necesario' para proteger su música de la inteligencia artificial, según VF6. La cantante busca salvaguardar sus grabaciones y composiciones ante herramientas generativas que clonan voces sin autorización. Su postura podría sentar precedente en la industria musical global, donde los derechos de autor enfrentan desafíos tecnológicos sin precedentes.\n\nAdemás, Julia Roberts recordó la boda de Taylor Swift y reveló que la celebración fue sin celulares, un acuerdo de confidencialidad que evitó filtraciones, de acuerdo con VF5. Este tipo de contratos estrictos refleja una tendencia hacia la protección legal de marcas y creaciones en el entretenimiento.\n\nEl caso Nodal-Forajido evidencia la creciente judicialización de las disputas por nombres artísticos en México, mientras que la postura de Swift subraya la necesidad de actualizar los marcos legales frente a la IA. La industria cultural avanza hacia contratos más rigurosos y una defensa férrea de la propiedad intelectual.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Joaquín Cosío, captado en las actividades del EZLN en CDMX: \"causas que tienen, con las que yo coincido\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/joaquin-cosio-captado-en-las-actividades-del-ezln-en-cdmx-causas-que-tienen-con-las-que-yo-coincido/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: ¿Regresaron? Aislinn Derbez y Mauricio Ochmann protagonizan inesperado beso en el concierto de Yuri",
+        "url": "https://www.quien.com/espectaculos/2026/12/02/regresaron-aislinn-derbez-y-mauricio-ochmann-protagonizan-inesperado-beso-en-el-concierto-de-yuri",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Muere Michael Caine a los 93 años, fue una de las grandes leyendas del cine británico",
+        "url": "https://www.quien.com/espectaculos/2026/12/01/muere-michael-caine-a-los-93-anos-una-de-las-grandes-leyendas-del-cine-britanico",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Christian Nodal contraataca legalmente a Grupo Forajido; \"No vamos a ceder\", dice la banda",
+        "url": "https://www.eluniversal.com.mx/espectaculos/christian-nodal-contraataca-a-grupo-forajido-la-banda-no-cedera/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Julia Roberts recuerda la boda de Taylor Swift; así fue la celebración sin celulares",
+        "url": "https://www.eluniversal.com.mx/espectaculos/julia-roberts-recuerda-la-boda-de-taylor-swift-asi-fue-la-celebracion-sin-celulares/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Taylor Swift dice que hará todo lo que haga falta para proteger su música de la IA",
+        "url": "https://www.eluniversal.com.mx/espectaculos/taylor-swift-dice-que-hara-todo-lo-que-haga-falta-para-proteger-su-musica-de-la-ia/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Laura G comparte la causa de muerte de su amigo locutor \"El Conejo\" tras especulaciones; tenía 29 años",
+        "url": "https://www.eluniversal.com.mx/espectaculos/laura-g-comparte-la-causa-de-muerte-de-su-amigo-locutor-el-conejo-tras-especulaciones-tenia-29-anos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Daniela Romo y Mijares vuelven a cantar juntos tras 40 años; interpretan tema de la nueva telenovela de Rosy Ocampo",
+        "url": "https://www.eluniversal.com.mx/espectaculos/daniela-romo-y-mijares-vuelven-a-cantar-juntos-tras-40-anos-interpretan-tema-de-la-nueva-telenovela-de-rosy-ocampo/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Elle Fanning se casa: la actriz presume anillo de compromiso y anuncia que será \"para siempre\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/elle-fanning-se-casa-la-actriz-presume-anillo-de-compromiso-y-anuncia-que-sera-para-siempre/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Muere Kenneth \"Chi\" McBride, actor de \"Yo, Robot\"; su hijo revela que su muerte fue inesperada",
+        "url": "https://www.eluniversal.com.mx/espectaculos/muere-kenneth-chi-mcbride-actor-de-yo-robot-su-hijo-revela-que-su-muerte-fue-inesperada/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Emmanuel celebra 50 años de ser el soundtrack de la gente",
+        "url": "https://www.eluniversal.com.mx/espectaculos/emmanuel-celebra-50-anos-de-ser-el-soundtrack-de-la-gente/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Muere Alfredo Ordaz, padre de Gomita; reportan conflicto familiar tras su fallecimiento",
+        "url": "https://www.eluniversal.com.mx/espectaculos/muere-alfredo-ordaz-padre-de-gomita-reportan-conflicto-familiar-tras-su-fallecimiento/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Inde Navarrette, de los papeles secundarios a ser nominada en los Spirit Awards; la historia detrás de la protagonista de “Obsession”",
+        "url": "https://www.eluniversal.com.mx/espectaculos/inde-navarrette-de-los-papeles-secundarios-a-ser-nominada-en-los-spirit-awards-la-historia-detras-de-la-protagonista-de-obsession/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Backstreet Boys regresa a México; fechas, preventas y todo lo que debes saber sobre sus conciertos",
+        "url": "https://www.eluniversal.com.mx/espectaculos/backstreet-boys-regresa-a-mexico-fechas-preventas-y-todo-lo-que-debes-saber-sobre-sus-conciertos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "PRENSA OCESA: BACKSTREET BOYS ANUNCIA LOS SHOWS DE ‘INTO THE MILLENNIUM – HOMECOMING: LIVE IN MEXICO CITY’ EN ABRIL, QUE SERÁN SUS ÚNICAS FECHAS EN LATINOAMÉRICA EN 2027",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQc19PU1hxUThNV1NUZ0NOeTQ3aW41a2s0LUxrMHAyYXBJN2RLRVRPa0RpcExXZzhwM1FFMldUUGxHcnRvNm84MHo2N3JWaEQtYnhNNUx6U2Nvd0lFajVEelBrTXpsU09aeEdWS2lPMzVCOTVnNlJpZjRLbjRWTkh1ZGxTT2UtZWNYTGN2NEY2OEpZdi1nWnJnUTRsVnd3al9zY2JiR0NIeXVRNzVITUtCUEtQZnpVS1FSdkZWcjB0OHRzZ2s2cV95Wm91LUFCTktwcnJJSm81QWJteVRMUDEzT0hkUU5xbEQyaWxCb0lkandFUmZ0OVowSXBZdXFXVDlvZHdhZms4NTBIanlrZDVKcWR1dEo1dw?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "CNN en Español: Spotify Wrapped 2026: Bad Bunny impone un récord al ser el artista más escuchado por quinta vez",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUJDLU5GalhwZnNzbG5yaGRndmhYNGxEUHZWVkVxYlZEbFNtbDVpSS1ja0ZsZ0VaNUxHYUoxMzllUGh0dVJZbGhiMVJpdmJlczY1V1Q1c21BQkNxSE0zZnVYN29IUEEtZmR4ajdqQUpuY0VPZGhMSld4dkVHUzd0OW92WjA1RU44RGJYRjJXbDhOQXM?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Radio Fórmula: Sobrina de Luis Miguel revela detalles de su traumática infancia y responsabiliza al cantante y a su hermano: \"me abandonaron\"",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQUlRYRmRvTkVHSW1tamhvRFJkbEF5RE9CVFBFaDRZQmJyREdsYm9jOVB5QVhTSmp4UmpjS2ZMZWN0S3VDWjJ0cE9SZDNGYldPREhJaEFqelNtR0ktX1I5OE55N2xtSjNNdThPYS1OTFRJLWRYeWtidmM4aUxtVDkzTzAtWkRGOHJyWm5kSzZHUzdoV0pDdGVaeTgwdEJwWXZnalFiN2tBdEVCbnZfTmFubDdfVEttZHVDdjgwM19FZDJmRjhfOUxEN2JoN1NSMWZYdTE5dHFwT0RSZU1fR1lyOFNBcWRhVkt1TVJVdlNyY1hxWGhJZE05OUlBWUh4Y0FSa2pNMDY0c295UG5HekliX3ZBZy1vUdIBmwJBVV95cUxOdXlUMjZneXNTNElkMXZWeVRsT3ZSc2c0YUhqSU5XbGxoQUs3SlhaNVJ1Wmd3SEpxdmFMbXlRNXlMaGJKUU5KclRrLUthcTNfajFaRXFUTTItREt3ak1vaUVLaVVURFIzUTZ0Mnp1SnJuU2YxSG9GN1MxZXhvTzZzcmVWQXF4TkpIdjVaNDN4OXViWGlCd0xobm5fak5BaXpWNGRKR1JmMTcyZ3BnNG5jdWRTbkVrbWtVWWdpbGVQbHUyN3pRQWhzYTU4aGNpZ211UVJMSUVzdnFCSFczdHo3QUpMZzAwbXY4NUdGcjhaak9xaG5xWGEzNi1BN056MFZ3S2ZZekkxMEZ5ZmRBRndmTjAzRk1zUEo0Mmtn?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Infobae: Murió Chi McBride, estrella de ‘Hawaii Five-0′",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOElkM3dvWDhHbDZJYk1WYjVSZko4c0xkUkxtX3hxVXZwM0NvRW5ibEF1VzRncV9tWll3cVdkQ2hTZTRqWHl4S3FJNmNKRFhpSVJGSzFDQVF6VVp2b0JmUXVWQzlhR0dKaldEVGRrYXhZSC1mcjIyRE5LZkgzSWdlaUR4TFZYMjVZQkZfTFBObmJwc1BTT2xVT25mTdIBtgFBVV95cUxQMlZPZDNsWWtrZkhrdmxuMjQwNEFrZVVsQXAyM18zSVc4SmUzTXhFUkNDTXNUdjNlOEhhX2tXS0F5ZU8yREE1ZWx0b3dueWVuUFRLUng5WU9fY3NURkVVb3dtNnVGelE4UGFrT2x1Ukk5T3cxYWdCdjkyOHB6cWJBN3hSTGJZUXo1cWYxQ1JrMGdhOVBJcXZFLUFvaFcyb0M0Znl4R242R2o1VUtVaEpvc1JmUXUtdw?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: El zapatismo llega a Netflix: “Me interesa ver a Marcos más quijotesco que guevarista”",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbkpSdzdNLVEtR2k1YThBNmlETU5VQnFfZzNhOEdsQThjQld3VThMNlVXSFhvOW5hdnlrMDUtZEdNQmdMTkhtSGtnOVd0OUJUaTYtTENsNFdJeG5tTUlXeHJwcG9UclEtemhvVU5GQTdWYVpLVkd0RHVidjRkbkRTeG5RTndBS0oxaUQyUlEtdjFTRkJVbDVKVHFfXzB2Tzhmcm5ROUFNMVpVdTJ1dEM5LUNwZXFBYjB2T1dXd19yWDNpMENvajQ1ZnJuY9IB3wFBVV95cUxPcGVKaDdYQ3V0RXRMelcyd0RMOV84aGd4eWgydzRLRlB4OHN6TG0tYy1Taldyd2xNeF9VRVBqMUZlNUdEWmVYbElJVlVWYTRWRUVlSlpRdFJGTjFzam5xekVhXzZzZERZV1JNMVk1OUhFeW5MbWZVYUdfbXR4YllsbThiVjRERjZlSFNFbEFfb3ZDRl9Ubm9Nb0FZWFFHZHlCVkxXdWNsRTFLMHRaX1dZa1Z5aEpEeW9PMm9nbXBkaTZaWEljMW50V1dDQXdEUjV1VGllX3VoVU5GS0FZeW44?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Yahoo en Español Vida y Estilo: La muerte de Michael Caine: de Sandra Bullock a Andrew Lloyd Webber, la despedida de sus colegas",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzNJVURyVWZhVHpyc19SZXNoZFhPZG9zOFJ0QmZDLVY4djZsTUYxaG5iSXJVRDkybHgybnRITC1RaHkzTnhPUk5iMExiMG1HOWdCaWNGRUE4a240ZUVZSUpnSmFrVkRDTko1al9OQXJzeDg3bjVzU1FoQ0JuVWZnalAtSGtDNExyMDJQMXJsOA?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "MARCA: Muere Javier Gómez ‘El Conejo’ a los 29 años: Revelan detalles de la sorpresiva muerte del locutor de La Mejor FM",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOHV5b011ZTdnc0JISGkyYnhzLWJoUTBqbTM3TXVFYnVsWjJQSF9uWmJxdjNyUlFuN2xnbF93Sm5DWWc5QjlZbm5pOVViR0I2ZnhYTl8wdHg1elNmVnZtdFMwTGg4bUxzYkJSYk9MZTFlZzkxUlhxWWRFX0hvemJsU3ZCUG00dDhrYVRrTy15bTZKakFrbHhFMm9fNjEyc09tanBNV2ZnUzZ6Ul9lUjFXOU84b0VRRHNNN24zek5FUm9VRVgtT3pCNGFmcmN1YXp0a0JTczkzVTZiWWZSak42NtIB4AFBVV95cUxQcVJ2S1hlblF4WlhOWjVPSVV5WUlWZXBYaVBJSW1hQ29YVHRka0pnaEdhOTRxS2pwMF9kSV9ScW5CWC1kZXN1MmdyU1Bfc2x1YmxuSjJDaTZKMGtBS3ljSUpRT2VOUU9XMmRqSXNyaW02SUdSV3hZMDZkdUtlMUNyRFJfb3kzX2gweVlPRktrTnlISFB0RVZZRjZYdTBiQWpNdXJWeWhlcHYwRkVfcHJZc3hnYTVsb0drLUF5MlZZUmpuSVdsYkk5OGduRnNDYUpiWXNXTElGc2pkZWNkSFBfYw?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "UnoTV: Sasha Sokol responde a entrevista de Luis de Llano con Pati Chapoy sobre el abuso sexual que sufrió; denuncia revictimización",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZHhOVnpJT2czUW96UGw2Und3a0ZkcUtfYXU0LWZldTIxdVJKeUZGcVY1QW5xLVgxSHdsVDRkMlZLOHJIaDM2QkZxZWV5el9PSlc5ZUd4cGZHZ3ZUaTR3Qjh0amdyZnV3WlBMN1JWemxUb3pWdzB5RkZPZHJ6UWRQM3hNQk56a0RTOUtJbkV1ZzhqaFdWajAwNDdvbGJmMWI2R1dPXzdQSkt5a05KR09aeUIwajd3MFJzTzg0MEdzQkxXOWhTd0theEVwVlhlcUM3ZkNKV3NTYVQ5clNEMmlCLWZLY0xMZzE2cENheXlKYmJDQ0lDaFE?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=aWSmNQo64ao"
+  },
+  {
     "id": 1796259607018,
     "fecha": "2026-12-02",
     "categoria": "Noticias México",
