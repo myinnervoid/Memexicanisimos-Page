@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796338806563,
+    "fecha": "2026-12-03",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Helldivers 2 x Dune: Warbond legendario llega el 15 de diciembre",
+    "descripcion": "Arrowhead confirma colaboración oficial con Dune mediante un Legendary Warbond temático para consolas y PC, con lanzamiento el 15 de diciembre y precio aún por revelar. En paralelo, Xbox sorprende al añadir Arc Raiders a Game Pass Ultimate, Premium y PC Game Pass sin previo aviso.",
+    "narracion": "La industria de los videojuegos vive una jornada de movimientos estratégicos. Arrowhead Game Studios oficializó la colaboración de Helldivers 2 con la franquicia Dune a través de un Legendary Warbond que llegará a consolas y PC el próximo 15 de diciembre. El anuncio se realizó con el adelanto en video titulado Premonition, que muestra el nivel más elevado de los pases de batalla dentro del título. Este paquete de contenido de élite tendrá un precio que la desarrolladora aún no ha revelado, pero que se espera sea superior al de los warbonds estándar, que rondan los diez dólares. La alianza con Dune representa una jugada estratégica para Arrowhead, que busca mantener la relevancia de Helldivers 2 tras su lanzamiento en 2024. La comunidad especula con la inclusión de armaduras, armas y estratagemas inspiradas en la saga de ciencia ficción. Según IGN Latinoamérica, la colaboración fue confirmada oficialmente, lo que disipa rumores y establece un precedente para futuros crossovers en el shooter cooperativo.\n\nEn paralelo, Xbox sorprendió al añadir Arc Raiders a Game Pass Ultimate, Premium y PC Game Pass sin previo aviso, sumando un evento activo y un nuevo modo exclusivo JcE. El shooter de extracción en tercera persona, uno de los lanzamientos más destacados de 2025, llega así a un público más amplio. La decisión de Microsoft de incluir un título de este calibre en su servicio de suscripción de forma repentina refuerza su estrategia de valor añadido frente a la competencia. Para los jugadores en México y Latinoamérica, esto representa un acceso inmediato sin costo adicional para los suscriptores, aunque plantea interrogantes sobre la sostenibilidad del modelo y el impacto en las ventas tradicionales.\n\nMientras tanto, Metro 2039 entró en fase Gold y mostró un extenso gameplay, confirmando su lanzamiento para el próximo año. El estudio 4A Games celebra la finalización del desarrollo principal, lo que asegura su llegada a las tiendas en la fecha prevista. La franquicia, conocida por su ambientación postapocalíptica y su narrativa inmersiva, busca recuperar el terreno perdido tras entregas anteriores. La fase Gold implica que el juego ha superado las pruebas de certificación y está listo para su producción masiva, un hito que tranquiliza a los seguidores ante los retrasos habituales en la industria.\n\nEstos tres acontecimientos reflejan la diversificación de estrategias en el sector: colaboraciones de alto perfil para mantener la relevancia de un live service, inclusión sorpresiva en servicios de suscripción para ampliar la base de jugadores y la consolidación de desarrollos largamente esperados. Para el consumidor mexicano, la noticia de Helldivers 2 x Dune implica un desembolso adicional en un contexto económico complejo, mientras que la llegada de Arc Raiders a Game Pass alivia la carga financiera. La industria sigue apostando por modelos híbridos entre compras únicas, pases de batalla y suscripciones, dejando al jugador en una encrucijada de opciones que exigen una gestión cuidadosa del gasto.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Mira la transmisión en vivo de los Premios 3DJuegos México 2026: conoce al GOTY de este año y gana premios y códigos gratis en el directo",
+        "url": "https://www.3djuegos.com.mx/industria/mira-transmision-vivo-premios-3djuegos-mexico-2026-conoce-al-goty-este-ano-gana-premios-codigos-gratis-directo",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Metro 2039 entra en fase Gold y muestran extenso gameplay",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjhvWW1QVWJ5NHZ0U0g5UDFsUkljSzVDVlloX290cXR2SzBlZ3EwcEdrUzAtWEd3c1BNZU4yY09QeUZKS3F2N05abDI3OUZFamRCdS1VRlo1eF82NnZSZ3o4MlZRVjhST0Zqal9Cd0tkeWIzTDh0UU90SlE5VFhEcg?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Helldivers 2 confirma una colaboración oficial con Dune",
+        "url": "https://latam.ign.com/helldivers-ii/115575/helldivers-2-dune-colaboracion",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "VidaExtra: Confirmados los seis videojuegos para descargar gratis con Amazon Prime Gaming en diciembre de 2026",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVLTkRmSktjVUxLZmVnbEhSd0FIbUZpblpDeXpteEFMbGxIanRORDJaYThlM0REYlFGX20yN0Rlbm5DcFBteEJhRHFPdzlSc1V4V0ZfNVNYeVJXbDBwbDNnOUhRRU1aSjhJMkhodEg1TDBvaTNFTi1ra2I4RTBLNmR5ZkZvVFB2cEp5UlJldjZTMXp1TUNpeFdOMTRSaTlvdUJsX1hOTUdWb1ZLS0h6Wk90b3o?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: MindsEye acaba de perder una de sus misiones más polémicas sin previo aviso: sus creadores hacen cambios en plena crisis por demandas millonarias",
+        "url": "https://www.3djuegos.com.mx/sandbox/mindseye-acaba-perder-sus-misiones-polemicas-previo-aviso-sus-creadores-hacen-cambios-plena-crisis-demandas-millonarias",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Star Wars Zero Company podría llegar a Nintendo Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGNnpreUJ3c1F3cVM2TjhEaXI0SzE1ajR4V2ZsQ1JKZEI4MmtDWGtYSU9IbnRJTjRCQUU4YVE4R0ZIQXBZV3NvTDA1VGJrTzRsVkdPYVZoaEVuWUhrN0o2aXFUdUF3akZ6bDdMNWFRekdneVh6VWtvTG9wTG82SDg?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Arc Raiders llega por sorpresa a Xbox Game Pass en consola y PC con novedades de temporada",
+        "url": "https://latam.ign.com/xbox-game-pass/115573/arc-raiders-llega-por-sorpresa-a-xbox-game-pass-en-consola-y-pc-con-novedades-de-temporada",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintendo: ¡Ya salió a la venta Xenoblade Chronicles 3 – Nintendo Switch 2 Edition! Vive para luchar. Lucha para vivir.",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTzY0SGxGaDFYRHNQZThBMEtESlM0cEJPdk0zRWNHRWRvakVPRmxBeVZ0eHhTYlJuU3Y3RkhXR3F4QXVSWU12RnY3VzRKRjV3QjljdFhzeV9vWEV5eUFRRk5saUlyWjh0T2RST25vVGNSeHNwN3lEVkhqWk1LZzVDUGdsajQ1X2c0VUw4Z21MWllkTFlTY2pFbV91NjBiNGJtSklOX2hXcVdlV3AzclNlUTZUWXFKX2hGNV9PMXY3LThPS1J5MDVib2lndkFNOVpOTzFTbGxieGZtX2M?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Es oficial: los nuevos creadores de Halo ya tienen nombre y apellido. Estan conformados por veteranos de Call of Duty y Fortnite",
+        "url": "https://www.3djuegos.com.mx/shooters/oficial-nuevos-creadores-halo-tienen-nombre-apellido-estan-conformados-veteranos-call-of-duty-fortnite",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Nintendo estaría presionando a las compañías para que saquen sus juegos en Game-Key Cards",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUzhyMGZJcEdYR1pvNmQyUXpGalFyOXZxSkhMbVgtbnFVX0kzUzF4b3pfaFlFd2hBcXZjS0NXUWpjTk9tb0FtdEpjU2ZaQWlGNGQ2aDcxdGFiTVFwVDlXUEpfV1FnYXQ3RndVX0JMcndrWERoWlg3LXlRNDhqUzhLX2VzWGd6RzJmYkdzWXpaUUFkb0xNeTlDT18zcjMtbTlFNi05NXFMcEdwbjg?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Rockstar consideró un tercer protagonista para GTA 6 y fans reportan posibles referencias",
+        "url": "https://latam.ign.com/grand-theft-auto-vi/115572/rockstar-considero-un-tercer-protagonista-para-gta-6-y-fans-reportan-posibles-referencias",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "DiarioBitcoin: Backbone entra al gaming de PC y presenta el control Neo junto a Sony",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM2FnWXU1RkppWTk3NERCczVUTW84bmtoV09OWFRmbUlRUmpSbjJMZ01PZURDZTNzNWc5YVpqajZJQlF4UFc3MVRGaXhUQXR3bHllc0daT1NBNUhvOVI1VERhMjlMY0FZTlpQNU5wMlVWTFByOXg4V0xpZWpDbFpkWFFDS1NwWHR2Z1Qzb0ZBRHhrdGtRa0M4SzNHTFNzMWNpMzdzT3ZfZVJ2a3p2dkNYdA?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: EA Motive presentará el primer tráiler de Marvel´s Iron Man esta semana",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVVrcWNwanA0Qmk3RVFHdFNKOEVDeWpRY05wdmZYZXN2clVJLWpDaVpxOWx2Q1Vzd2JoWUl1OEJMSHpQX3p4U0UwMmxZVllOUU1wZVIzX1pDaWlPV1d6UmpjVGNqZ1g1bU54NUVCLTgtNGtpNEdZR3BRc0VpVzdDcUlZeFdCMnVhandUbDN2b3hUQQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Xbox Game Pass: estos son los juegos que llegan y se van en la primera mitad de diciembre",
+        "url": "https://latam.ign.com/xbox-game-pass/115545/xbox-game-pass-estos-son-los-juegos-que-llegan-y-se-van-en-la-primera-mitad-de-diciembre",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "VidaExtra: Confirmados los seis videojuegos para descargar gratis con Amazon Prime Gaming en diciembre de 2026",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVLTkRmSktjVUxLZmVnbEhSd0FIbUZpblpDeXpteEFMbGxIanRORDJaYThlM0REYlFGX20yN0Rlbm5DcFBteEJhRHFPdzlSc1V4V0ZfNVNYeVJXbDBwbDNnOUhRRU1aSjhJMkhodEg1TDBvaTNFTi1ra2I4RTBLNmR5ZkZvVFB2cEp5UlJldjZTMXp1TUNpeFdOMTRSaTlvdUJsX1hOTUdWb1ZLS0h6Wk90b3o?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintendo: ¡Ya salió a la venta Xenoblade Chronicles 3 – Nintendo Switch 2 Edition! Vive para luchar. Lucha para vivir.",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTzY0SGxGaDFYRHNQZThBMEtESlM0cEJPdk0zRWNHRWRvakVPRmxBeVZ0eHhTYlJuU3Y3RkhXR3F4QXVSWU12RnY3VzRKRjV3QjljdFhzeV9vWEV5eUFRRk5saUlyWjh0T2RST25vVGNSeHNwN3lEVkhqWk1LZzVDUGdsajQ1X2c0VUw4Z21MWllkTFlTY2pFbV91NjBiNGJtSklOX2hXcVdlV3AzclNlUTZUWXFKX2hGNV9PMXY3LThPS1J5MDVib2lndkFNOVpOTzFTbGxieGZtX2M?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "DiarioBitcoin: Backbone entra al gaming de PC y presenta el control Neo junto a Sony",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM2FnWXU1RkppWTk3NERCczVUTW84bmtoV09OWFRmbUlRUmpSbjJMZ01PZURDZTNzNWc5YVpqajZJQlF4UFc3MVRGaXhUQXR3bHllc0daT1NBNUhvOVI1VERhMjlMY0FZTlpQNU5wMlVWTFByOXg4V0xpZWpDbFpkWFFDS1NwWHR2Z1Qzb0ZBRHhrdGtRa0M4SzNHTFNzMWNpMzdzT3ZfZVJ2a3p2dkNYdA?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "LEVELUP: PlayStation Plus será gratuito y podrás jugar online con tus amigos sin pagar el servicio de suscripción, ¿cuándo inicia la promoción en PS5 y PS4?",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQnBLRnFHWTBCXzZOVmlmQTZyUDdKM2ExZVZPa1NMek92cnV5QmNUR2VIbHJuYVlsRUxTZUtLNjEyOW9UNDdXU3h3Y2JpUWhtRko1aUdwUzV1cm9HbjZoNndPS0UtNUpTOUh1dHh4WjR2ZkEzaWxJSDFmemYwSV9yTi1DaE5uSllFNDBTS281aktFMkZsMFV5RFhFV3ViakZ4cWZPSmJQUTFVSTZmd3FuLXhtRDF1QUlwMGVLeGNKVjJUa3p0NlBmbnZHellIZ2dFenI0Mm9jdk9TcUpfTWJfNGFzYzhVUFJRbm5PWnJXcmdEU1I5eEJUcjRaVUI2RHUyN29IaVRxcG5sZw?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "PlayStation.Blog LATAM: La tecnología inalámbrica PlayStation Link se expande a más accesorios para juegos",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWUtYZWZVM2pUNkcwNV9jOGZ3N3ZpZUdvYjFJRGFIN1NXUE5XUmJPN1lJc2J2ckFYSG1SRFAyUWg2MUJKaEJfM3dxY09ZblRuRzZGelNHcFN4NWFBRTRTQW1Kd2duVDJ0SDZkOXI2WjJnY2t4MlE2YjFkVHVpaTdLakYyT0toaEJkY1VlVThDZzJxLU5ibW5POGFaMldrcWZJREE1amFUeWZ4QzNBRGhjS2tyS05lbUR2VnVIU3d2UUZIMkZqTnlXMQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "3DJuegos: ¡Sorpresa! Uno de los shooters más destacados del 2025 llega a XBOX Game Pass sin previo aviso. Si eres miembro, ya puedes jugar a ARC Raiders",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNX09CZFBQSnp6cjdMVXpNTE5kVkpXRTMwckhzcEtCRGNaX1UwSEZVWUFIeDMtbHhNcVd6RzJyWkE1ZjNBc0M1bjByazZXbnI4WTJxZnJ0NXVXSUMwdUxOSzJsZXNsVkIzNGZNVjM0YjljTmtLUDk5UHprMmx0M193cWRMTHVVTzJqWHdlb1BtWFlLYTFCQktFX3VfeU45OE5INzd3TkRMNm1keVNXQ1J4ZnZET0lySGNLdzR2XzQzenRBR3JHY0M4S1lYZHEyNFZqOWNHT0RfTHFMQW5kXzdWVU1CX01OMGhGLTBkVG96c2ZkMVl3Ny1SLW930gH_AUFVX3lxTFBTcUdUT3FFOEFuaGhoajRKSEt6bGk4X0F2VXZrRlpsbXNCUlZYOEFsb3BheXI5QnB0WTBzWENSZTM5d2t6eDRyenhpWWtCTXVOM2lFWG9LZUltOVp2YTRiZjhIOXhxUXNQS1ZScTdCc2xlQS1VdU9wNTNBNTlHVXhfN2NuNTFDMU8wVVY1cVhyX3hQZjhXT2pfaFJtNV9EVkstVHhjTFhPellOOG1EUk1YT2RtYzJTeTFfREhDem9fREZFTG05NHR1U1EyczhmN1hNOF9QQVpfV1AyWDBGSWJTMTZDdExJOF9hNWFCNVBQbXN0VVQ2Nmo5dWlseUpaOA?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Sopitas.com: El nacimiento de una leyenda: 32 aniversario de PlayStation",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRGpCaExqQU51SExZU2lCSGxOTl9FY190V05CUmlrcUNZZTZPcU5ya0JyYllzLTRKWmE3TUJuRFZ1SmNlRU9zR2xlR3BhNWtjUU1EclpXSWI1T0s0cjgyRUdnNHZXcmRPWGZVaTlFdGFJbFpwejBRUUxQT3hnNTk3ZjVPbkRnaHpzZ0xYQXh5eDlCQUk?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "UnoTV: ¿Descargas videojuegos gratis? Nayarit advierte sobre fraudes y riesgos para tu información personal",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTkJwVHN0Sl9yUm4wT29DYk9RdVdEY2xNYXhMdnF2R3BVd1pNNFpYRC00Mkt1VGNxV0RhTFRQUktoZjJscFFkWmd5SHZQU3RYazZyazN5aXBBZmJacmt3bnI0WFBMdkNxVUZUOUx1dnc1WGE2NVNIUEFReGVXNzhDN2hfSTlTcnVqWEl0RTRja3BjSGVHVk8zSUkzMVJfOHU3R2ZEMDkzZFhndjdta0JzcVJNazJxV25rRmlpcVRR?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=OQlVnq4G-KY"
+  },
+  {
     "id": 1796324405887,
     "fecha": "2026-12-03",
     "categoria": "Tecnología",
