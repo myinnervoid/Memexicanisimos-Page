@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796410805655,
+    "fecha": "2026-12-04",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "CFE expande red de 2,456 puntos para competir en telefonía móvil",
+    "descripcion": "La CFE amplía su red comercial con Finabien y Correos de México para ofrecer telefonía e internet, aprovechando infraestructura pública y reduciendo la brecha digital. La estrategia busca competir con Telcel y Televisa en el mercado móvil mexicano.",
+    "narracion": "La Comisión Federal de Electricidad (CFE) anunció una alianza estratégica con Financiera para el Bienestar (Finabien) y Correos de México para desplegar una red de 2,456 puntos de venta móvil en todo el país. El objetivo es comercializar servicios de telefonía e internet, aprovechando la infraestructura pública existente y reducir la brecha digital. Según Xataka México, la CFE busca plantar cara a Telcel y Televisa, que dominan el mercado móvil mexicano. La red de distribución permitirá llegar a zonas donde los operadores privados tienen poca presencia, con tarifas potencialmente más competitivas. La inversión inicial no fue revelada, pero se espera que genere empleos y fortalezca la soberanía digital.\n\nEl despliegue de estos 2,456 establecimientos representa un movimiento técnico y comercial significativo. La CFE, como empresa estatal, utiliza su capilaridad nacional para transformar oficinas de Finabien y sucursales de Correos de México en puntos de venta de servicios de telecomunicaciones. Esta infraestructura pública ya existe, lo que reduce costos de expansión y acelera la cobertura en regiones marginadas. La estrategia se alinea con el objetivo gubernamental de reducir la brecha digital, aunque no se han detallado los aspectos técnicos de la red móvil ni los acuerdos de interconexión con operadores establecidos.\n\nEn paralelo, Spotify lanzó su Wrapped 2026 con la función Audio Twin, que empareja a usuarios con gustos musicales similares en todo el mundo. Según WIRED en Español, esta herramienta utiliza inteligencia artificial para analizar patrones de escucha y crear conexiones sociales. Expansión detalla que Audio Twin revela tu alma gemela musical del otro lado del mundo y ofrece una guía para encontrarla en la app. La plataforma busca ampliar su atractivo más allá del resumen anual, integrando experiencias sociales basadas en datos de consumo.\n\nAmbas noticias reflejan cómo la tecnología y las telecomunicaciones transforman la economía y la sociedad. La CFE apuesta por la infraestructura pública para reducir la brecha digital, mientras Spotify innova en experiencias sociales. El impacto en usuarios mexicanos es doble: por un lado, la posibilidad de acceder a servicios de telefonía e internet en zonas desatendidas; por otro, la exposición a nuevas formas de interacción social digital. Sin embargo, persisten interrogantes sobre la viabilidad técnica y financiera de la red móvil de la CFE, así como sobre la privacidad en las conexiones que propone Spotify. La causa y efecto verificables son claros: la expansión de puntos de venta busca aumentar la competencia en el mercado móvil, mientras que Audio Twin busca retener usuarios mediante funciones virales. En conjunto, estas acciones configuran un tablero tecnológico donde el Estado mexicano busca recuperar terreno en telecomunicaciones y las plataformas globales compiten por la atención social.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Spotify Wrapped 2026: qué es “Audio Twin” y cómo encontrar a tu gemelo musical",
+        "url": "https://es.wired.com/articulos/spotify-wrapped-2026-que-es-audio-twin-y-como-encontrar-a-tu-gemelo-musical",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Expansión: Spotify Wrapped 2026 revela tu alma gemela musical del otro lado del mundo y así puedes encontrarla",
+        "url": "https://expansion.mx/tecnologia/2026/12/02/spotify-wrapped-2026-alma-gemela-asi-puedes-encontrarla",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Expansión: Spotify Wrapped 2026 ya está disponible y esta guía rápida te ayudará a encontrarlo en la app",
+        "url": "https://expansion.mx/tecnologia/2026/12/01/spotify-wrapped-2026-como-ver",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: CFE busca plantar cara a Telcel y Televisa en telefonía móvil. Ampliará su red de distribución con una red de 2,400 establecimientos",
+        "url": "https://www.xataka.com.mx/telecomunicaciones/cfe-busca-plantar-cara-a-telcel-televisa-telefonia-movil-ampliara-su-red-distribucion-red-2-400-establecimientos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Dakota Johnson, sobre Antonio Banderas: \"quiso tanto a mi madre, a mí y a mis hermanos que cambió nuestras vidas para siempre\"",
+        "url": "https://www.xataka.com.mx/cine-y-tv/dakota-johnson-antonio-banderas-quiso-a-mi-madre-a-mi-a-mis-hermanos-que-cambio-nuestras-vidas-para-siempre",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Cuando tengas un mal día, recuerda que un astronauta entrenó 14 años para ir al espacio y lo reemplazaron por una actriz",
+        "url": "https://www.xataka.com.mx/espacio/cuando-tengas-mal-dia-recuerda-que-astronauta-entreno-14-anos-para-ir-al-espacio-reemplazaron-actriz",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon está rematando el accesorio con pantalla que cuida tu celular de las altas temperaturas: Cargador Anker de 100W",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-esta-rematando-accesorio-pantalla-que-cuida-tu-celular-altas-temperaturas-cargador-anker-100w",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Las bajas temperaturas no perdonarán a México: dos frentes fríos mantendrán las heladas matutinas en 15 estados durante el fin de semana",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/bajas-temperaturas-no-perdonaran-a-mexico-dos-frentes-frios-mantendran-heladas-matutinas-15-estados-durante-fin-semana",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Este ranking eligió las 50 mejores series animadas de la historia: Dragon Ball Z no está ni entre las primeras 30",
+        "url": "https://www.xataka.com.mx/cine-y-tv/este-ranking-eligio-50-mejores-series-animadas-historia-dragon-ball-z-no-esta-primeras-30",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: HBO Max y una de las películas más queridas del siglo XXI: cumplió 25 años y en 20 días se estrena su nueva versión",
+        "url": "https://www.xataka.com.mx/cine-y-tv/hbo-max-peliculas-queridas-siglo-xxi-cumplio-25-anos-20-dias-se-estrena-su-nueva-version",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: El nombre de John Wayne llevaba casi cinco décadas en un aeropuerto de California. Ahora lo retirarán por sus comentarios racistas",
+        "url": "https://www.xataka.com.mx/otros-1/nombre-john-wayne-llevaba-casi-cinco-decadas-aeropuerto-california-ahora-retiraran-sus-comentarios-racistas",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: La próxima forma de hablar con una IA podría ser en silencio: estos audífonos interpretan lo que dices sin voz",
+        "url": "https://www.xataka.com.mx/otros-dispositivos/futuro-hablar-ia-podria-ser-hacerlo-silencio-estos-audifonos-convierten-tus-gestos-texto",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Todo el mundo está en pánico por la encriptación postcuántica. Te lo explicamos para que tengas de qué hablar en Navidad",
+        "url": "https://www.xataka.com.mx/robotica-e-ia/todo-mundo-esta-panico-encriptacion-postcuantica-te-explicamos-tengas-que-hablar-navidad",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: México reduce cupos de importación de carne de res y cerdo para países con los que no tenga tratado comercial en 2027",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/mexico-reduce-cupos-importacion-carne-res-cerdo-para-paises-que-no-tenga-tratado-comercial-2027",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Financiero: Bitcoin alcanza hito negativo: Pérdidas de inversionistas superan a ganancias por primera vez desde 2023",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdWlmZEo0aXVCTHFTak1qN295NDRUcDdWb1lGbERLc1ZNRjVOREd0ay1ZQ3RINXB0TmRnRHEzWWtPMXBsa21BSlkzMHphVG5wbDA2cXRqNGhkd19OQjQ1VUk0akxUbVpJWm10Ri1xY2doQTMtT1ZleFBXWm1kWmx4UTl0X2xjOS1wMy02cV9VemR6MG9FVW9BQ0hXVVppVG9WUUg3X3JsbTdnUUdhZ1cxelhMWlI3Zmt5aElpR2lOVklDdmlJbFNVbGZVVlJKbXg3TzVfbHZpRFR3Uzd0M0tFei1xb2lCclRmeWtpSw?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "EL PAÍS: Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3BSdi1rUnF1QXJzbGlnYkYzMjZtMlNUcEJhMlE0OVFJbVlrUXdRNVNMU25kbUw3ZzRHNVBJRG5aYXJEMGVaTDJSbHJVTUNRTzJGeVlxdXZrUS1oQjl4VkJUcXVfTnlrWEdyOXZoX1RiLW11RDVDaEMzS1k3dGxqSmlFbE5XRU5COE1icnpLckl4TTE5Tm50eVpOLWdlWkdNOGJLbGdIbE9ZWVZsYk9pcVJzRUI4ckhOUlpVem02SXMtY0NjMGNNRA?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Financiero: Jensen Huang tenía acceso a secretos nucleares de EU: ¿Qué pasó con su autorización?",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQai1WRElCLWRFNy0wZUJreUwwNE8tZFJkSmZ2bTRucmlBSTZON0FYRUFzWXIyWW9zd2JfUDhGUC1vRWM2aW5jM2pXZENlWWh5cUZJcWhtaTNTeUV2ZDltaUhzdHpOdHZxVEszYzZlZ0ZoVVVMTU9vcHVQczEtdWgxckgxMTNTeWEzbTBTNHBRVHlLTGlQUDBjM1I3X2tDWjBlRWticC1VR21LX3NUbUlyNUpnQjZ3M0p0YzRFaFZkN09VbHVJSHFURFNBMA?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "CNN en Español: Resumen de noticias de la comparecencia de Jensen ante la Comisión Bancaria del Senado, del 3 de diciembre de 2023",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzYyYjQ3Y08yMWxFT3BEWFNxLU9aUFhjVEl3NDNocDBzbGhWOEcxSjZnaElXM2NEQTFycDFFekdOSzdnWVRZY0UwNU5TV1FFbEZNcUJpY25aejhlMklWM21UcGZZQXZrcjBYTGdPRnY3NnM1ZXduWjZGZ1U5eHhWajJrV1Q1WXhneDU0UHV5YndyRm0yX3ZOWk9n?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Tiempo La Noticia Digital: Perdió bitcoin casi 11% tras alerta de ciberseguridad",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXhfSGcxRFdnOFpFNHB4T1UwSWw3SUpOWXpzRUluZ3M1YWZ0SVlDR0Y2N2lRcnVGSlY4bm1xbDNMTGt0ZDFlNW9KcnRCOWRjQWxUcEgzRENTaFpwWHhlWjVZMjdxekdZUE5HTlJYME9aWmxaQUtYbnRQdlZya1VGS1hld3BXRWxtSkQtX0szNHI3eFYyMnNCZTljX1NIVDJOSGc?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Infobae: Uno de cada cuatro jóvenes dice que hace algo peor desde que usa IA",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZm1saHFjZ2Z3UFJhazNFYjZwM3luaTEzYkVlUkFhczV2eldnR29VeVlhdzVzcE1QVl9UVWMxRHV4bkdCdWwxY1hhcnl6WGFVVjhrZUdNVjdDR2xYNlY1U2hRSXNNTE9tbW9HZFlaeWZLWk5EVnUyMWM4eGd0b1M2RC1YdTkwYXdHcXhxWGFEWjVSdDdJVzBEVHpfakdORDVHWTV6T2Z3TzEwcEY1WGxfSExpNWtjYTNwd1HSAdQBQVVfeXFMTktDeWdoV3lzU200MTQwaWRKcUhRdGctU0RjVVNkTTdtaVVKVFM5VndDbTJkeGVYcFJmVHdGcms4RUhDNTJkcGk3YnNVcUR1SkpKXzFCeVZ2OU1NSUpnZmlKdko4VkVaLWw1TkJHSlhnaWdJYW0yajJPOGxEN3JNaFEtN0NTU09RZGU1dVRVanFOZk1DQ1NLVjlZMU9SWHNsRFpIRlBrQVpDdExoNDVkOHdyV0Zsa1BpU3hiZXpMZnkxeWpzVXFiOWZEdmw1ckNYMmVId2U?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Universal: Operativo Enjambre registra un centenar de detenidos",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWmVCcVU0a0NBMTlhTlVTMEx6VlRiM2NSNmszZzcxQkIxa1d5VGJ5XzM3eHZ2OVktMmtLRnl2ZG43SndnMURsa3JZV00wcHVZT1Y2ZlNwLUNRdGp1aFdtLUY2d0lfVXI3cWMtYWJKWkVHaVo2MVVDc2c0RDg2RUt0WVVzb2Jja24xN2g3VDhocG9uSDAxRXpEeHBqZ3RlbkxnSXd1Y3N0N3Q2bDlVZFY5Uk1OU0pyd212cHVtV1Nkb2VPejFqMmllYzRDYzhfbW1tNW9ockFSUk9YRlpzSTlfRGtieWVFNzM5NlV0Mjg1Y0dTd1HSAYcCQVVfeXFMTkYzLWlFYkpGZXM5eENUekc0V1FWVUFrbmJHRlZnWWZDRXlyc1JhZWpza21BM1J3eVNrcGxubE5VQzZDRXR4ZllON2xoOXlTdnB1dlBYc2JhdWR2cEhBOEhzY2NHblo1UlNrTUdhaXNWVmlnbE52aFdTbXo2M0pnSkNiQ0FDZGVfdWtKeDVDODVZcDROT3BnWGVYRkJyRDM5bVhIOVhOdGRqWjZIN1pqa2VwTnA3QU9oUkE4R183NWZuRldRSjhIUkNsSHVPeDlHcGFYcDZGc2lvcUVwUG5fU0owRlJWZUQyVHliOC1qa0hTVkFvU1JnTXFkeWVaYlF5RDhaN3BmeE0?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Cointribune: Brian Armstrong acelera la Bitcoin respuesta cuántica en Coinbase",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM21MbnRkVTVKSkxIVVE2cmF0OHlONElwS3M2cjZ1djB5WUpRNC04QjdEQ0JpcDFSSVc0LXFweWpfX2dMMjl2dVBxWFlpbTVBampSNW5wV21WX29pbXU2X0hUWmQta3AwcU4teWVGTEF1SGVJSDdEQnZjUU15bENURWF3M3BpU1l3MTlXSWN5bnVaYWJhTW55eE9ON2FPZw?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=568QExbGLTA"
+  },
+  {
     "id": 1796407204887,
     "fecha": "2026-12-04",
     "categoria": "Farándula",
