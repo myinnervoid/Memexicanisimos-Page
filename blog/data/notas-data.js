@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796346007415,
+    "fecha": "2026-12-03",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Sheinbaum-Slim, cuarta reunión; Senado aplaza ley feminicida; Enjambre detiene alcaldes",
+    "descripcion": "La presidenta Claudia Sheinbaum sostuvo su cuarta reunión con Carlos Slim para revisar inversiones. El Senado pospuso hasta 2027 la ley contra el feminicidio. El embajador Johnson celebró las detenciones de presidentes municipales en la Operación Enjambre. La SEP prevé entregar 20 millones de tarjetas de becas antes de que termine 2026.",
+    "narracion": "La presidenta Claudia Sheinbaum Pardo sostuvo su cuarta reunión con Carlos Slim desde diciembre del año pasado, un encuentro centrado en inversiones y el rumbo económico del país. América Móvil y Grupo Carso concentran miles de millones de pesos en infraestructura de telecomunicaciones y energía. La periodicidad de las reuniones refleja un canal directo entre el Ejecutivo y el mayor inversionista privado de México, sin que se divulgaran montos específicos de los compromisos. La agenda incluye proyectos de conectividad y obra pública, en un contexto de revisión del tratado comercial con Estados Unidos y Canadá. La inversión privada representa cerca del 85 por ciento de la formación bruta de capital fijo, por lo que el gobierno federal busca certidumbre para los capitales nacionales y extranjeros. Esta cuarta reunión consolida un mecanismo de diálogo sin precedente reciente en la relación gobierno-empresarios.\n\nEn el Senado de la República, la discusión de la ley contra el feminicidio fue pospuesta hasta 2027. La iniciativa, enviada por la presidenta Sheinbaum el 15 de julio pasado, busca precisar la definición del delito antes de dictaminar, según argumentaron los legisladores. México registra más de diez feminicidios al día, de acuerdo con datos oficiales del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública. La postergación generó críticas de organizaciones civiles que exigen tipificación clara y penas severas. El retraso legislativo contrasta con la urgencia de las cifras de violencia de género. La ley propuesta incluye protocolos de investigación con perspectiva de género y reparación del daño, pero la presión social exige resultados inmediatos.\n\nEn materia de seguridad, el embajador de Estados Unidos en México, Ken Salazar Johnson, celebró la detención de presidentes municipales en la Operación Enjambre, que desarticuló una red de corrupción y vínculos criminales en varios estados. Johnson afirmó que nadie está por encima de la ley y pidió mantener los esfuerzos contra las redes criminales. Las detenciones incluyen alcaldes de municipios con altos índices de violencia. La cooperación bilateral en seguridad se fortalece con acciones contundentes contra la impunidad, y la operación representa un golpe a la colusión entre autoridades locales y grupos delictivos. Las autoridades mexicanas continúan las investigaciones para desmantelar las estructuras financieras de la red.\n\nLa Secretaría de Educación Pública prevé concluir la entrega de 20 millones de tarjetas para becas antes de finalizar 2026. El funcionario acudió a la planta de distribución en Tlalnepantla, Estado de México. Las tarjetas benefician a estudiantes de educación básica y media superior mediante la beca Rita Cetina, uno de los programas sociales emblemáticos del gobierno actual. La entrega masiva busca garantizar la permanencia escolar y reducir la deserción. La SEP confirmó que el calendario escolar 2026-2027 establece el último día de clases el viernes 18 de diciembre. La distribución avanza conforme al padrón de beneficiarios y representa una inversión de miles de millones de pesos en educación.\n\nFinalmente, la Cámara de Diputados aprobó por unanimidad una reforma para impedir abusos de aseguradoras y hospitales en seguros de gastos médicos. La iniciativa no contempla topes de precios ni límites a incrementos anuales en el costo de las pólizas, y carece de mecanismos que impidan la arbitrariedad en la fijación de deducibles y coberturas. La reforma fue aprobada sin discusión en un contexto de polarización política. Los usuarios de seguros médicos enfrentan incrementos anuales superiores a la inflación. El dictamen pasa al Senado para su revisión y posible ratificación.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "La Jornada: Cuarta reunión Slim-Sheinbaum",
+        "url": "https://www.jornada.com.mx/2026/12/03/economia/019n3eco?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Santiago Creel se suma a plantón contra sobrerrepresentación de Morena; acusa al INE de “fraude electoral”",
+        "url": "https://www.eluniversal.com.mx/nacion/santiago-creel-se-suma-a-planton-contra-sobrerrepresentacion-de-morena-acusa-al-ine-de-fraude-electoral/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Somos acusa al gobierno federal de intimidar a consejeros del INE; advierte peor crisis de credibilidad del organismo",
+        "url": "https://www.eluniversal.com.mx/nacion/somos-acusa-al-gobierno-federal-de-intimidar-a-consejeros-del-ine-advierte-peor-crisis-de-credibilidad-el-organismo/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Oposición condiciona entrega del INE; exige a Sheinbaum no intervenir en la elección",
+        "url": "https://www.eluniversal.com.mx/nacion/oposicion-condiciona-entrega-del-ine-exige-a-sheinbaum-no-intervenir-en-la-eleccion/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum se burla del plantón opositor en el INE; “estuvo muy chistoso”, dice sobre las casas de campaña",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-se-burla-del-planton-opositor-en-el-ine-estuvo-muy-chistoso-dice-sobre-las-casas-de-campana/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Embajador Johnson celebra detención de presidentes municipales en Operación Enjambre; \"nadie está por encima de la ley\", dice",
+        "url": "https://www.eluniversal.com.mx/nacion/embajador-johnson-celebra-detencion-de-presidentes-municipales-en-operacion-enjambre-nadie-esta-por-encima-de-la-ley-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Senado pospone al 2027 discusión de ley contra el feminicidio; argumenta que busca precisar definición del delito",
+        "url": "https://www.eluniversal.com.mx/nacion/senado-pospone-al-2027-discusion-de-ley-contra-el-feminicidio-argumenta-que-busca-precisar-definicion-del-delito/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum reconoce que existe reclutamiento de Rusia a jóvenes mexicanos; hay contacto con la embajada, asegura",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-reconoce-que-existe-reclutamiento-de-rusia-a-jovenes-mexicanos-hay-contacto-con-la-embajada-asegura/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Senadora Mariela Gutiérrez se deslinda de protestas en el IMSS; niega cercanía con vocero de los trabajadores",
+        "url": "https://www.eluniversal.com.mx/nacion/senadora-mariela-gutierrez-se-deslinda-de-protestas-en-el-imss-niega-cercania-con-vocero-de-los-trabajadores/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: SEP prevé concluir entrega de 20 millones de tarjetas para becas antes de finalizar 2026",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/3/sep-preve-concluir-entrega-de-20-millones-de-tarjetas-para-becas-antes-de-finalizar-2026-2927410.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: ¿Cuántos días duran las vacaciones de diciembre 2026? SEP confirma fechas sin clases",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/3/cuantos-dias-duran-las-vacaciones-de-diciembre-2026-sep-confirma-fechas-sin-clases-2927351.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Editorial: Seguros médicos: frenar el abuso",
+        "url": "https://www.jornada.com.mx/2026/12/03/opinion/002a1edi?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Asegura EU que China probó una nueva arma en el espacio exterior",
+        "url": "https://www.jornada.com.mx/2026/12/03/mundo/025n1mun?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Destaca el embajador de EU incautación de 98 toneladas de coca",
+        "url": "https://www.jornada.com.mx/2026/12/03/sociedad/035n3soc?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "EL PAÍS: La oposición desmantela el campamento en el INE y abre un nuevo frente de batalla",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1FPaEI4SFNCaXpUNU4tbFkwdFVWQUFmWEV1M3A3aTNzeDdVZlVfcW9kYTU2dDVFbTI1bERkdnF4T0ZwbzBNSFc4U0U3ekNxWC1KempHZldQZ2VXZzVlWFRXNlJqZHhGVXRiOWR0aVVGQ3NHRWdKRFZiVHQ2RGlDTGN6NVZSbzdldFc1WjZpRE9kS3BfWG5yb2U3SlZ2NTAtU1HSAbYBQVVfeXFMUDRfWWstcmhYcGhJVWZsUGh3NU9KajROalNGMG9wQWg1alY4NFFON1hVSThBMTR0OEhyM0JNbGtwR3BQai1DazdDVG5qaDhjZ2E2MHBzYUJJQkVycTEwcWFUd1k5VzNJSkl2UjVueGY5ZVpEel9NaGNkQnF3Q2RmSk9ldzM1NVZyVDB6aHpaLXhTeFFuRG1tRy05cFZaSzl5THFDUFpOczZvSmRqVTdDMTA5SzF0VFE?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: Harfuch apunta a La Nueva Familia Michoacana con la detención de cuatro alcaldes y otros funcionarios",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN0xUZi1vam45UTU4MHFjaHAwc296bm84NGMzRXplMEhINjRrME9MRDkwbjg4RFp1aVF2Sm1obGpzbHIyZjZGNlg5cFFrTTF3enZPYlVUajRxU0F1N3RxVHQ0WnRYdWNxX3Vvd2FiZHdQcm1nVjJCZ1ZOalRHSE5hbU00QUdoQlRLc0piU3dCaUdFSnVZLUdQa1VtcmkwNm9fc3hxNnU3OFdZOGNRUGo0RWhYc3ZsS1ZoWFZpRXlFbC0zZFFtQkhSTk0tMzkwUURvSmNnaW5iTE1NemVDbXl3YmpzY1dvVFlod2M4?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Confirma Sheinbaum reclutamiento de mexicanos para guerra Rusia-Ucrania; SSPC trabaja constantemente en bajar sitios",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbUVBSjJpenFFalZrV2VCcFJlTGtJYl9ZMzBTT1JMRzVjd1FqS3p0cHo3OFl5RWtsMTN5VjZkNHFFbnFzXzlfRFpHbnpxdFRFcU1kdXp0eVJQLXhCMHBhbUdZM1MyS291ZExuUUZYTXJMV3lHNUMxbEhFMmFXbTlqWkllVnNpN1NnWlpkNUNlNW5VUWFqUWNqLUREaWpNWlQxLUx4Q2ppRjJKYjBvdUtEZVJ6d2ZLT0ZwQ25HQlBkVTlGZGt6U2psdnk0NmlJVGZLWDNqdm50OXpmSnROQy16dWJpVHNoa3VCUWFJYnBENDFLbE9BTGtrZHRpMk4?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: Renuncia Roberto Félix López, secretario ejecutivo del INE; Guadalupe Taddei lo trajo desde Sonora",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ2JsNFB5QWRJY3ZMemdzcVlEQU82UHZ3OTJRXzhNYk1KYUhENVMtWndGd21vd1pNYzZaR21jcXhJNGlQZnFrYm9CeXAyZk5rRklyT0swdHVMR0psSmZqVm1CbTI4Z3g0eVJXdXpMUU1oN1JXdWRmamlqdS1qbWN2NzNlcy04TlYtdEdla3RZWndRYUhmcFNvVnZORzlOaVpGNnQ3ZFdfOFBkYWJyQ3FnS2ktZk9QUnNBVTlQS1c1amk1STNJUV9SMkFaRV84NXdRNUdFcWxBY1I1dTJCSXFVUEhPcw?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Comentario: Mantienen contingencia ambiental para el Valle de México",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9QMkc1bkhYdmJSc3pYQkxsN3RXODZCdjlmMlZCSTJzZWY3WkwyMThpd0pGQ0I4TE9LY0NVS0Q0czlkdlJsMWtmOE5jN3RtMTg?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Adolescentes desaparecidos en Iztapalapa fueron localizados en Acapulco",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWFSU0c5eVNvTnVCa0Z1R25sVmxudzdiTWFobEY4UlBsSHU3aURLMkpmZUdyeXNXaF9KRFdPLVBPQzhxQnhkMTRadDhKUjVTdWVBVmlmbXNyc0NsWVBHTWJQUDV4ek9ia1hOZi1HcDZiZVY2RlNkM1dvS1lva0RPd2tjcUNGR0NBSGhXSS1sVGxZbXJmdDQ3WVNwUVlfblhoWGExbVp2Y2ptZ0RuOTBhbDdwcFI0THRLQUxMVXhPUQ?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum pide investigar a jueces que presuntamente favorecieron a \"Chapo Isidro\"",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT0JaUThsUGNBRm16N29rZlkxR0pFbzYzZDM1dy1JWThPX0theHVrQ2ZaTHo2RnpsS2lWNUc0ZFVJeDlCYmVFVFljN2lxQlpxWlZlQzRKMmdmZXRLVnlwb3ZXcGdvaEZ1R25OTDBBXzBhekhEYXNZekRDMC0wc3daMTlCQThWUHJaOFdYWUtRNlY4X3BGMnhNN3Q3NlZ1RUxFWlBnQWQwLXZMS0h2S1JCR0lXbkc2VEJRR3VDd3lOR2JvbXg5LUFiWldKaTBMZ1BQYkZGaFpmYTZreWxocGNjRjRCLWNqZkRheWhNWXRGSdIBgwJBVV95cUxNWTgzQ1hnbl9NY1FlRHg2WGdlQ2l1S2FFTDdlVE4xNUJuQlBnYVJJV1BmcDVWX2s0c244MkFvSGpKc1ZFdlRNVXlyeVZ6dmZFN2ZjSTYtRnZQNUFhRDY5ektOcUVFNGUxQl94cGpjemZHeDVCODlqbEVvaUlMR0hySUFmRUE1OGk1NlUwbEVMZVMzOGJkWVlyN05QSXpjZG1rQ3Zxcmo5RGNzQ1RNS01TNDZxYXBkRE1seHRfdjJGdDBpV3hXTmRLbURMOUI2LTZ6Qlg1Y1k5UnlFM1pQTncwT1UzcGJIRkZmWkY0WEhBOXM5OXZVLWJnUXBfLWxYYU1wd3ZV?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: “¿Y su nieve de limón?”, ironiza Sheinbaum ante petición del PRI, PAN y Somos de cancelar las mañaneras",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUEJFbG5wNUQzc2xfQUVPZ3FSdzFaMWlOckpseURSVjBqWjJBbmh6SnhvWFBtSy1Gc1UtNFlOYV83TDd6dnVhRHdGOUptRE91QVgzU2ZLNmVpMk5kY3VpUzlrNmhyNHBTQnlZMGI4TzhERUprSTRJNzVGbzhqVHhaM2x2MEZtUFNOc2lxQnRaOUo4X095RlJ1NWVYNUlJb2JLSmVSQmVjdWYwNG1KYVJQM0F4OEJzTHVnSFZ6d3dKYjJIRW1NZUVUY1RpMW00RUlSdkNLOThRMFlCSnJTTmNLeWg3M0VxdGc?oc=5",
+        "tipo": "Prensa Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=oPi1Ule_sc0"
+  },
+  {
     "id": 1796338806563,
     "fecha": "2026-12-03",
     "categoria": "Gaming",
