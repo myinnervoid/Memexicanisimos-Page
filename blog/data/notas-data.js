@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796425204991,
+    "fecha": "2026-12-04",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Steam colapsa con 5.467 juegos en un mes y Sony recurre a PS5 reacondicionadas",
+    "descripcion": "La saturación de lanzamientos en PC alcanza un récord histórico en noviembre de 2026, mientras Sony enfrenta la escasez de PS5 en Estados Unidos con reservas de consolas reacondicionadas.",
+    "narracion": "La plataforma Steam, operada por Valve, registró en noviembre de 2026 un total de 5.467 lanzamientos de videojuegos, la cifra mensual más alta en la historia de la tienda digital. El dato, difundido por 3DJuegos, evidencia una crisis de saturación en el mercado de PC que fragmenta la visibilidad de los estudios independientes y complica la curaduría de los usuarios. Este volumen desmedido supera por mucho los lanzamientos mensuales de años anteriores y plantea un desafío estructural para la industria: la sobreoferta diluye la atención del jugador y reduce las posibilidades de éxito de los desarrolladores, especialmente de los pequeños equipos que dependen de Steam para llegar a su público.\n\nEl fenómeno no es aislado. La facilidad de publicación en Steam, combinada con herramientas de desarrollo cada vez más accesibles, ha multiplicado la cantidad de títulos disponibles. Sin embargo, la consecuencia directa es una competencia feroz por la visibilidad en la página principal y en los algoritmos de recomendación. Los jugadores enfrentan una biblioteca abrumadora que dificulta el descubrimiento de propuestas originales, mientras los estudios independientes ven diluidas sus posibilidades de recuperar la inversión. En México y Latinoamérica, donde el acceso a PC gaming ha crecido pero el poder adquisitivo es limitado, esta saturación se traduce en una paradoja: más opciones que nunca, pero menos tiempo y recursos para explorarlas.\n\nEn paralelo, Sony abrió reservas de PS5 Slim reacondicionadas en Estados Unidos ante la escasez de consolas nuevas, según reportó Fanáticos del Hardware. La medida busca cubrir la demanda tras los problemas de suministro que afectan al mercado desde el lanzamiento de la consola. Sony no especificó el precio exacto, pero estas unidades suelen ofrecerse con descuentos frente al modelo nuevo. La escasez de PS5 ha sido un factor constante en la industria, y esta estrategia de reacondicionamiento podría aliviar parcialmente la presión sobre los minoristas. Para los jugadores latinoamericanos, la disponibilidad de consolas reacondicionadas representa una alternativa de acceso, aunque la región queda fuera de estas reservas iniciales, lo que profundiza la brecha de precios y disponibilidad.\n\nAmbos hechos reflejan tensiones opuestas en la industria: mientras el PC se inunda de lanzamientos, el hardware de consola enfrenta limitaciones de oferta. La actualización gratuita de Marvel’s Wolverine, que añade combate expandido y modo de muerte permanente, responde a las críticas de los jugadores y muestra cómo los estudios buscan mejorar la experiencia tras el lanzamiento. Insomniac Games busca así recuperar la confianza del público. En conjunto, la industria se debate entre la abundancia descontrolada en digital y la escasez física de hardware, un equilibrio que impacta directamente en la economía del jugador y en la sostenibilidad de los desarrolladores.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: La lista completa de ganadores de los Premios 3DJuegos México 2026: GTA VI, Resident Evil Requiem y más grandes juegos se llevaron los aplausos",
+        "url": "https://www.3djuegos.com.mx/industria/lista-completa-ganadores-premios-3djuegos-mexico-2026-gta-vi-resident-evil-requiem-grandes-juegos-se-llevaron-aplausos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: TGA 2026: una noche para celebrar los videojuegos",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4eDd2VDZNQ3BkSUtiMEl0WUprSGhjVVdadjNkeXVCdzZzQ2dyMzllaGptamZvS2xpNDBiOHdYcDdJQ0xQTGowb0RzLXdEZGhwd3hYd25KZFdyVkxNQzhZTVV3dUVSZUVVb2lnaUpLbXE4bjZU?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Epic Games amplía las Horas del Tesoro en Fortnite tras la presión de la comunidad con el hashtag #ExtendTheTreasureHour",
+        "url": "https://latam.ign.com/fortnite/115596/fortnite-token-pirata-horarios-ultimo-dia",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Fanáticos del Hardware: Sony abre reservas de PS5 Slim reacondicionadas ante la escasez de consolas en Estados Unidos",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQTJGOWlwclZsQWlGMWw4ZEstR2FYOVBtSFFtRXZRVG4yLXBERUlqemJzay1Ua1FGeXprQS1mZXJ6X3drNWNGWlRtZGhMNWNpWVpVMzV5SHNid0tPVDdqWU80bTNMOG1OeFc3MW5mTGVkaFdoOHRKRGMzVWt4bXloeU9EVHVFcWZwTk1DYVdrcjczLTIwTHNfVUVNUllic2dSX2kyQXBtb2paeGkwaEczN2x1dlg0WkRHRTZZcU1sa1ZIM2NGUnc?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Un detalle que nadie notó en el comienzo de GTA VI: los colores de las pinturas para decorar nuestra casa son los mismos que las de los tres protagonistas de GTA V",
+        "url": "https://www.3djuegos.com.mx/sandbox/detalle-que-nadie-noto-comienzo-gta-vi-colores-pinturas-para-decorar-nuestra-casa-mismos-que-tres-protagonistas-gta-v",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Monster Hunter Wilds – ¡En Switch 2!",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50TDdYVlE5cmJPTTdqM0Z3bVQwb010LWhPQWxFcFlDYzBkTWo0UklPbXBTdmdzU3lZeWNGRDlNTVUzTEV5YTl4dUtTajhEQldwbGhQU0dId1I0WGg2ZHAw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Marvel’s Wolverine recibe una actualización gratuita con nuevo traje, modo muerte permanente y combate expandido",
+        "url": "https://latam.ign.com/marvels-wolverine/115590/marvels-wolverine-nuevo-contenido",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos: Ya es alarmante que Steam haya recibido 5.467 juegos sólo en noviembre de 2026, pero hay otro dato que desvela una realidad más preocupante en PC",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWUpaVGYzUU9CdVY1bElyMFBaMWRCTFJNdHduVWpuek1Wazh2dnFzbVdyYTJ0bU5vVTB4OF9KNXNUUTB4VHlVcnExQ0xfSDBGczFtZHJJbW1fS1Q2X19XTmVpa1pKVEE4ekNJMFdqeFppNGhVeDhBV2MybXRWX01kVndqZU5mTzRTbXpxdW1YUlMwYmd6MGszUmxkMjRkYm9DdW9GeEZMWVBRWl9mVThtNVpsaWtKR3hITF8xOWJXZFcwRGxmYTJBcV9JenNuNzBWZ0pCdjFrRkIwRzZLMDlENFFjVTduV3JU0gHuAUFVX3lxTE9vVmVKVFVLbTRhRk44bXJDQjdPc3lFTW5IenBGWEdCT1QybEhTVnJzYThNT1ZvdVFwNEpzX09DZFNvbjI4aWt2d3l1MkdtRWt5N3NyYUkyWXFUdHM0N2g2SWNiSnhiOERvYU5ZcFRtX1VJS21reUlrOHRuTTNaUVdOSkJaa1BreVFIQ3A5UUQ5VnN0MzhianlYR1V3b2pUNGw4WF9FejJORG1vRmctNWZrd2JzWGFwZjR4bFcySHctVkV6MHZOVWtIQk9EUUNTS09PTHFwX2RPcS11ZThaQlF6aXBnN3lxMkRXc2ZYakE?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Dispatch tendrá una segunda temporada, pero tus decisiones podrían cambiar lo que viene: el DLC tendrá en cuenta todo lo que hiciste en la primera entrega",
+        "url": "https://www.3djuegos.com.mx/accion/dispatch-tendra-segunda-temporada-tus-decisiones-podrian-cambiar-que-viene-dlc-tendra-cuenta-todo-que-hiciste-primera-entrega",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Tags > The Witcher 3 DLC",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44aWNfQWFSemJIT1hNZkh0UjhNUEZHLV9WUW9KakJEc0VjMHBkeEp1SzBUZTFKU3lHVU1qOTRNS1Q4S21VajlMR1gxbXNLdGJuVHA3aWNOSHo?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Warhammer 40,000: Dawn of War 4 - Review",
+        "url": "https://latam.ign.com/warhammer-40000-dawn-of-war-iv/115584/warhammer-40000-dawn-of-war-4-review",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintendúo: Nintendo venderá la edición especial de Metroid Ravenous sin juego y con código de descarga como opción adicional",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOXZtLWdtX1hDcTk2ZjhwQi1zT1l2S2U1enU2RkQ5QkgzRHVRaU5nRWFvU0k4U0g0c2VXeEdjZ2ZmMElJY2ZPQ1dkN1ZNSW1IVEpjSGpsZzR1czd2b0Z4WXFBQjVpb21LT3VrTXp6blJkZVhDUEFxcUNBR21acm43aDBtaTBqQQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Primer tráiler y fecha de Marvel´s Iron Man",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VX2RwV2ZFajRvLXhzVkt5XzVXc04wNV9ENGRUOURGQTdwZ2ZrZ2lLOHQ4Z1IzOE1vYi1yNHVZU0dteElLRDdERFMwTmFnNmFYbWdoSFNJQktXRl9fSlIyLU9WQU80SVZUYWlzMg?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Imparcial: Xbox Game Pass anunció 14 juegos nuevos para diciembre, pero quitará 13 títulos en dos fechas diferentes",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcmFIWFVlTkRQSFp5aTBvMWJKUnlKNUVpOXZabnVseVRLdEtkYTBkb1QtWWg3d18zdTFLNWExZU1FektGdXBCS3gzWnl3QXNXNnhuWGZrRkNnRzVzdHd3alNRUWVxWXlCMjl2UzNvQnowenh4eUREbHNXbTlQdHowUUQtX1hrM213bldaTU55ZXI5SWZuaFo2YnUxR0llYkZGWVdMZXRsQWZHaUw0VnJHTmhJb2hYcEJiWmMxSjctaG5uS0ZUdGkyNnJKLXpWOE1pSFdWSk1tMHVtQkFoT0pBUWVlRU5xNjBGUXfSAYQCQVVfeXFMUDViWVZQakV0eXdhUDgtaVM0algzajRxaEhiSXpsVXpnTjRjcFBUVkUzRTFVLWxqZi0yQ0I2NEJOT0JxV2hqZjVZNm5YRDV3eFlKZEhBSUd0ZGpzYXAtejRpYUh0TkxLaE52NGp2b05fSHRuX0pEY2JtdlZVSEtYb2VmX2dfZ3ptejYybkI4TUZSWVRqV2VuMXFId0t2OE5TRGpXR0RXVFlZcUFoRXlNZS15S3dXUlBMSFJwdnZPcmpLUFR6ZEoxdDc2bndYbHl6SEUtdjQzMVhfMzhpS3NLV1g4TmwzMlBabHBXdG5kOUtfVnczY3NzcDdRX3ZRV1N2Y3ptNVU?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintendúo: Nintendo venderá la edición especial de Metroid Ravenous sin juego y con código de descarga como opción adicional",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOXZtLWdtX1hDcTk2ZjhwQi1zT1l2S2U1enU2RkQ5QkgzRHVRaU5nRWFvU0k4U0g0c2VXeEdjZ2ZmMElJY2ZPQ1dkN1ZNSW1IVEpjSGpsZzR1czd2b0Z4WXFBQjVpb21LT3VrTXp6blJkZVhDUEFxcUNBR21acm43aDBtaTBqQQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Fanáticos del Hardware: Sony abre reservas de PS5 Slim reacondicionadas ante la escasez de consolas en Estados Unidos",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQTJGOWlwclZsQWlGMWw4ZEstR2FYOVBtSFFtRXZRVG4yLXBERUlqemJzay1Ua1FGeXprQS1mZXJ6X3drNWNGWlRtZGhMNWNpWVpVMzV5SHNid0tPVDdqWU80bTNMOG1OeFc3MW5mTGVkaFdoOHRKRGMzVWt4bXloeU9EVHVFcWZwTk1DYVdrcjczLTIwTHNfVUVNUllic2dSX2kyQXBtb2paeGkwaEczN2x1dlg0WkRHRTZZcU1sa1ZIM2NGUnc?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "IGN España: XBOX se ha dado cuenta de que los jugadores se están aprovechando de su sistema de logros, y es un problema más grande de lo que parece",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcHZJUldmX05YdzZZWks4UnBRaVZPNTV2Qi13SUZUb0dGWkxCUG44TmJ6VEF3Z0M5SjNkRS1kTHltYmRfUDdqSU1VbHhBcHpKYWdWT1lLOUJETDBaYUpFQ0Z4RVBEanZlT2Y1eHRsbTRsNUZONkZ4RGNRYnIzUjNBQXJhZ0x4RFlIZ296Z0pTSDBDeXlvbF9haWRxRWJzTHdOTFhVckhNRllfWW9MWld0Z1VmMm4wWXJnUF9McHZTak9zeGVzSlNlYUE2RQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintenderos: 10 juegos han concretado sus estrenos en Nintendo Switch / Nintendo Switch 2 en las últimas horas, incluyendo Cassette Beasts 2002, Broken Sword - The Smoking Mirror: Reforged y más",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTTdadjRrRGh2bUFXeGRHVy1jdW9DOTV5MmlPNkJ2Vk94MWR3MjNOZVlyS3IyM2RfRDFsV1FtVHpGUWRnb1pNVUZpM3N5eWxoMlE2a3hPalZNSGtMdm5nTnAyNjBMRFNtcFJwY01hZFh1UXB3eWR1X2otakM4dmpZWWUwbFdlbGM0SVE2ajBpdWhiNmV4LW13cWtUNkMtN2ZndVJzOC1PZkVTdW9DZDJLazUxdDl3MjJNbTFDcWpfV3paV1R6czZvT2dxRHh2Z2paWXJNczE1T1lFem1ILXJnaDFsZEg2X3pkZm53Z0t0NkNUT0UwXzRTeE5RUnJndFYtem9hMmx4TndwNlIwWi1XV0N6RUhXa2hRVW9FUGM0eENiY3BCZFBYZDlQbTkzRG9yN29nWkhXLWNfcEN1SHNDdThn?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "3DJuegos: Ya es alarmante que Steam haya recibido 5.467 juegos sólo en noviembre de 2026, pero hay otro dato que desvela una realidad más preocupante en PC",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWUpaVGYzUU9CdVY1bElyMFBaMWRCTFJNdHduVWpuek1Wazh2dnFzbVdyYTJ0bU5vVTB4OF9KNXNUUTB4VHlVcnExQ0xfSDBGczFtZHJJbW1fS1Q2X19XTmVpa1pKVEE4ekNJMFdqeFppNGhVeDhBV2MybXRWX01kVndqZU5mTzRTbXpxdW1YUlMwYmd6MGszUmxkMjRkYm9DdW9GeEZMWVBRWl9mVThtNVpsaWtKR3hITF8xOWJXZFcwRGxmYTJBcV9JenNuNzBWZ0pCdjFrRkIwRzZLMDlENFFjVTduV3JU0gHuAUFVX3lxTE9vVmVKVFVLbTRhRk44bXJDQjdPc3lFTW5IenBGWEdCT1QybEhTVnJzYThNT1ZvdVFwNEpzX09DZFNvbjI4aWt2d3l1MkdtRWt5N3NyYUkyWXFUdHM0N2g2SWNiSnhiOERvYU5ZcFRtX1VJS21reUlrOHRuTTNaUVdOSkJaa1BreVFIQ3A5UUQ5VnN0MzhianlYR1V3b2pUNGw4WF9FejJORG1vRmctNWZrd2JzWGFwZjR4bFcySHctVkV6MHZOVWtIQk9EUUNTS09PTHFwX2RPcS11ZThaQlF6aXBnN3lxMkRXc2ZYakE?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "VidaExtra: Nintendo quiere arruinar la diversión de los speedrunners de Zelda: Ocarina of Time al corregir sus mayores fallos",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNm5fYzBoSkVUSlpINzlyRjUwWHBidW8zaW9TaGVNTm1ZSzF6cnBGN1dKYUhKRGVOVDdRZ0xHRmpuSjdMZEotSkV4ZDF4Q0tIWnlSbTRnSE04RkJzRjVjUUUyal80RjZtMWdXZkpReTlpWnkwcjZMRW1LRG45MWxTSVJCOGQ2czJzY25sN0hYWkJhLWtRR0xQZ1Nmb0Z5dWdTbVdpZVdtTnNNOHRqbmJHOXV5bGZQd3Vla0o4MEE0d0ZudzJMa2xGZzJLN2NqU3VTNEZzcWV2VTVMcXd6Vl9OZA?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Diario AS: Sony pone a la venta PlayStation 5 reacondicionadas a 499 dólares para atajar los problemas de demanda",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlRKakd1ZFhaSVR0Y1BVaHBiLXhhNFhOSTl1ZUxzV2dxZnRIX3l5Y1BBYzhMVUJYSkxub3ZEQ0Zybm5yOHN0X280cDdQdWhGakc1Q1FDWHFUa1RGUHBuOXFveGdRZHp4cHA2Q3FGbm1ndjdzT01qdDBZUnRFTDZjUzdkOW5XSWVCRWhLdDFaRVhvdkVMd1FzOUQ5Z05SSUtZUDNrX09UbVUwcHJrRFZQb3VrcGJiWjZOT3FtVmMxZExFWlBLZUFPQ2pJcEZGNEZnNEJHazBrRGxTaFc2X0hwOFBiTdIB9wFBVV95cUxQNmVPTG15ci0tbTNpcC1FNGxkU0lyQXhHNzg3YmpXYWtuY01aYVhHQlNBRy0tS0VZSVJFcUJIdTNBSXdqXy1WV1pLbGZYamdFdFFfYXR1WFIzZmVkbTBWcW1wSlpvb004X1pSSjFteUJqV2VrLW9yckJ4RndwWFJpS2J6cXdPRXpnV0N0b09mdzl4aFpHY1FhbDFOaExQVmZNSm9EVUN3Y2o3WmxPa0lKNXF5NnRtNTJZekdxUzRKYVJPemE0MUc4NmtzZ3p5NGROZnNfZWpNVVNidUtIejhyUzJ4UGxscGRZNmI0bk11VldNLUVQZ2hj?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "PlayStation.Blog LATAM: Share de la Semana: Estilo",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQkhlbmZaeXltLUVyUEZrZThlNlkwVGIzUEZGSTNBT1k0blR1TndPeVJqbUlEc0pyTGE0UlVDbHZ3NGlpdEFXV19ERUYyQkdOZlN0YXhXdi1UeE83bTdLeXN1U09hNlEtVkxoYWozc3VNUTYtT1FqaGxRN0s?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=E9j61QV5-S0"
+  },
+  {
     "id": 1796410805655,
     "fecha": "2026-12-04",
     "categoria": "Tecnología",
