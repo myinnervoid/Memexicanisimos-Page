@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796407204887,
+    "fecha": "2026-12-04",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Nodal contraataca a Forajido por la marca; Taylor Swift blinda su música de la IA",
+    "descripcion": "Christian Nodal impugna ante el IMPI la solicitud de registro de la marca Grupo Forajido, mientras Taylor Swift anuncia acciones legales contra el uso de inteligencia artificial en su música. El pleito por la titularidad podría redefinir contratos y presentaciones.",
+    "narracion": "El conflicto legal entre Christian Nodal y Grupo Forajido escaló esta semana con la presentación de una contrademanda del cantante ante el Instituto Mexicano de la Propiedad Industrial (IMPI) para impugnar la solicitud de registro de la marca 'Grupo Forajido'. La banda alega que utilizó la denominación desde antes de 2023, año en que volvió a solicitar el registro tras haberlo obtenido en los años noventa. Según El Universal, los representantes de Forajido afirmaron: 'No vamos a ceder'. El pleito podría definir la titularidad de la marca y afectar futuras presentaciones y contratos de ambos, en un sector donde el registro oportuno es clave para la explotación comercial.\n\nEn paralelo, Taylor Swift declaró a The Hollywood Reporter que 'hará todo lo que haga falta' para proteger su música de la inteligencia artificial. La cantante busca salvaguardar sus derechos de autor y evitar el uso no autorizado de sus grabaciones. Su postura podría sentar precedente en la industria musical, donde la IA generativa plantea desafíos legales sobre samples, voces sintéticas y obras derivadas. Swift, conocida por su defensa de la propiedad intelectual, refuerza así un frente que otros artistas podrían seguir.\n\nEn el ámbito de los espectáculos, los Backstreet Boys anunciaron dos conciertos en el Estadio GNP Seguros de la Ciudad de México para el 17 y 18 de abril de 2027. Serán sus únicas fechas en Latinoamérica y la preventa requiere membresía del club de fans, cuyo costo y guía de acceso han sido difundidos por medios como Quién y La Chispa. El recinto, con capacidad superior a los 65,000 asistentes, ha sido sede de artistas como Bruno Mars, quien inauguró su primera noche con una 'fiesta de amor, baile y romance', según El Universal. La logística de preventa y la demanda anticipada sugieren un impacto económico relevante para la capital.\n\nEstos tres frentes —propiedad industrial, derechos de autor y gestión de recintos— evidencian tensiones estructurales en la industria cultural mexicana. Mientras Nodal y Forajido dirimen la titularidad de una marca que incide en contratos y giras, Swift marca un precedente global sobre IA y copyright. Los Backstreet Boys, por su parte, ponen a prueba la capacidad de organización de un estadio emblemático y el modelo de membresías. La cobertura rigurosa de estos hechos permite entender cómo las disputas legales y las decisiones comerciales moldean la oferta artística y el acceso del público.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Christian Nodal contraataca legalmente a Grupo Forajido; \"No vamos a ceder\", dice la banda",
+        "url": "https://www.eluniversal.com.mx/espectaculos/christian-nodal-contraataca-a-grupo-forajido-la-banda-no-cedera/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Taylor Swift dice que hará todo lo que haga falta para proteger su música de la IA",
+        "url": "https://www.eluniversal.com.mx/espectaculos/taylor-swift-dice-que-hara-todo-lo-que-haga-falta-para-proteger-su-musica-de-la-ia/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Backstreet Boys en México 2027: fechas, sede, boletos y todo sobre su regreso a la CDMX",
+        "url": "https://www.quien.com/espectaculos/2026/12/03/backstreet-boys-en-mexico-2027-fechas-sede-boletos-y-todo-sobre-su-regreso-a-la-cdmx",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: ¿Regresaron? Aislinn Derbez y Mauricio Ochmann protagonizan inesperado beso en el concierto de Yuri",
+        "url": "https://www.quien.com/espectaculos/2026/12/02/regresaron-aislinn-derbez-y-mauricio-ochmann-protagonizan-inesperado-beso-en-el-concierto-de-yuri",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "La Chispa: Backstreet Boys en México 2027: precio de la membresía, fechas en Estadio GNP Seguros y guía de preventa",
+        "url": "https://lachispa.mx/backstreet-boys-en-mexico-2027-precio-de-la-membresia-fechas-en-estadio-gnp-seguros-y-guia-de-preventa/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Tristán, hijo de Yahir, se lanza contra el cantante; le reclama falta de apoyo; \"Ojalá te quedes sin ningún hijo, sin ninguna familia\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/tristan-hijo-de-yahir-se-lanza-contra-el-cantante-le-reclama-falta-de-apoyo-ojala-te-quedes-sin-ningun-hijo-sin-ninguna-familia/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Jesse Huerta, una estrella en pleno renacer",
+        "url": "https://www.eluniversal.com.mx/espectaculos/jesse-huerta-una-estrella-en-pleno-renacer/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Bruno Mars inaugura su primera noche en el Estadio GNP; entrega una fiesta de amor, baile y romance",
+        "url": "https://www.eluniversal.com.mx/espectaculos/bruno-mars-inaugura-su-primera-noche-en-el-estadio-gnp-entrega-una-fiesta-de-amor-baile-y-romance/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Regresa \"La familia P.Luche\" en playeras del Cruz Azul",
+        "url": "https://www.eluniversal.com.mx/espectaculos/regresa-la-familia-pluche-en-playeras-del-cruz-azul/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Christian Nodal y Ángela Aguilar estrenan cuenta de pareja, pero la desaparecen minutos después",
+        "url": "https://www.eluniversal.com.mx/espectaculos/christian-nodal-y-angela-aguilar-estrenan-cuenta-de-pareja-pero-la-desaparecen-minutos-despues/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: El romance de Bruno Mars conquista el Estadio GNP; fans presumen sus mejores looks",
+        "url": "https://www.eluniversal.com.mx/espectaculos/el-romance-de-bruno-mars-conquista-el-estadio-gnp-fans-presumen-sus-mejores-looks/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: ¿Qué ver?: \"A la Mala\" la película que enamoró a Aislinn Derbez y Mauricio Ochmann dentro y fuera de la pantalla",
+        "url": "https://www.eluniversal.com.mx/espectaculos/que-ver-a-la-mala-la-pelicula-que-enamoro-a-aislinn-derbez-y-mauricio-ochmann-dentro-y-fuera-de-la-pantalla/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: ¿Qué ver?: \"Mejores enemigas\", la serie que convierte las batallas de baile en una historia familiar",
+        "url": "https://www.eluniversal.com.mx/espectaculos/que-ver-mejores-enemigas-la-serie-que-convierte-las-batallas-de-baile-en-una-historia-familiar/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: ¿Qué ver?: La historia real de un exnarcotraficante que se convirtió en pastor",
+        "url": "https://www.eluniversal.com.mx/espectaculos/que-ver-la-historia-real-de-un-exnarcotraficante-que-se-convirtio-en-pastor/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Billboard: Luis Miguel lanza ‘Mi Gran Amor’, su primera canción inédita en años: Escúchala aquí",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFFoSXZxTnR0c2R5Y0N3bHI1RGZYMks5RU41SUN3aE1Hc3ZUUk1iNlY5SE5fNE80WE9vRjE1QUhwYmpUUzIwdnBRRUNKR3pNcWNPYWZ1UzFDeFI2VmxLVHprWXplUjhpMUZBM1R6SVA0QmR6OHYzSFpKUzI1aWFOdTgtTVR3YWVGdU9MTHdqNFEydkpmQmtfUHk1dWU4RDdteXI4UndnY0pXUQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "CIONoticias: BRUNO MARS REGRESA AL ESTADIO GNP SEGUROS",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcHpwSFhBa3E3d29NTGNBQUJOMDlTaFR5amlnandZOG5XYlVnYmNBZHpvQ1BXREtUUXp1QU84OFVaWmxjUG9xN29CNmhUSUtjTWN0S0s2OFV1UnQ1c21jT1R0WE0ta3VtdVEzV0MxMDVad0tJOVFBSHhMZzdYSk5HSUNn?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: Rebecca F. Kuang, la autora superventas que deslumbró a la FIL Guadalajara con su genialidad y su generosidad",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQm1XLTJpbGNOUEYtYW9Ga01EVmJ1bmdIWU13ckx2OWM4Tm1FRkw3TGZaQ25SVTlXUXdnd3dVNEFlYm9KS09aZHA1YWctSWdnT0d6ZjU4bHIxSzloQkUwRDFaMGN5YmUtcDljZktkaU9pbWZuT0t4eHdENkxWSFJZODRwaXUzblBVVkE3d3F5YzY2bG1vM2VXVlpxNDdMOUltS2ZjTmZZUnA3V1ZacE1nUk5Gbmx1bnI0X2lrN09GTHR6MXUwbE1RWHJ4cTlLcHFTbFVPSVdhTVJzR2M1d1IyUnREd9IB9wFBVV95cUxNNEVaUkN1UWJwMmdRbzdmUWQzSjc3RGpUYWQxaGNHVkxLMHhBWmlUVnQtZXlCMC1GSGRoUTFIRnVXZ2xrYUloc2ZyblJJbUNOcDVjUFNYczVJVUFfVV96RWgzaGZIT0ZGMFVXdzZGRm5JWUstU1hLWTVOU0YwZmFpS29xOC01U0FxREJEVWgwSU5WVk40T2hXVS1ZcFBnNTNqR2RDcm9lVzNPSzJoMWlUc05PSnVJYk45TENQLWplUVZCU0ZfeW5iVGFQZDF3cmljcDFENnBuS09JNWZ5SktvZmZwbFloeDFBZklGek1wYjM3MzdLNGd3?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: LOS TIEMPOS CAMBIAN Fisgón",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hRmgwbEF1emRJbzZ1QTkyaG91V2NOTS12RlUxMy1sUEg3ZHRXYVYtazhPbnhpVDZxVUFmaG9MSWZpeEFxR1ZDWTNnbnlWcW53Q3RQU1Jlc01rUmpJ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Informador: Para Palacio, ¿una incómoda visita?",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdGtOMTR6SmFQcnZuTUVNcFRwenhkZE9IRlBEYUxnanlfZUNWMlNUSnY2cVZfYkpicE1GSEc3ZG9rdzB1QXh1Yk9QTFk1anJBd25Zd0pPcXV1cVoxZ0h6MTlDNE8wbGFqRXJzNjFlQnRQc3FDMTdXWEppSnVWOHFBOC1ETk5uN1QzcWQ00gGQAUFVX3lxTFBnVFkybUJ5NllGVGVGNmhFRUdabXp6V05jS3VPenZDN1RXaFJXRk5BVC1zYXVKZFJlaUtOR0loRHl0UDNFX2UzOGcwRG9IbXRuUmIySFN0cE1Vcm5qa05iaWR1dXh3QjN6S2RjVEtqWTBZT3FydWRXRUJjMjhYTHllcm9NZHhHZkE2S0J4UTBsRQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Ambito: Luto en Televisa: la estrella de la televisora que fue golpeada con una reciente muerte y revela los últimos minutos de vida",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU1o4aVhPeVNPUHViN202dDRXR1lzZVp1UkFnOVcxMEdlYmlPT2JKV3RYMHoybTB2OHdWcll6WWtXcEdFblRHeWo5ZkxtQ29YMlZXUnVLQkJMUzhwV2pYWmpBYWdFR1QtUlhvOWNfRUZvZ25UTFh3bmdMenBoWkJnam5PRW50NDNkUGswcmFoaEFBUlNWZVIyWlZHeDJicU1fT1ZydHVSNWJtUXl3VHV0bXdvT0Vtc09ZMlBmYy0yVUtSRGQyaFRhcEhFLVg1NFBEby1aLXpubDRpUdIB3wFBVV95cUxNdjNDbms5T3k3WFB1ZFkwRERIeW1tMHhnbDBERWFHcTU3ZS1PS0ItYUFqN1JvR2d0TE9sRlJmQVhpRGNXNHlGb0t5V3R4dlk2a2QzMVVIS1Y4UmpTczBMVDNMSVR2SXRuaUtpQUFGdW02SmtJSGRkYmJ5cXpNLTNGMmlqZXk5cGNYZ085YlhUQ05laWVZeTRoZmNMc2pGQVN6djl6ZzZnZ1YzOWx2RXZiY1plU3BsS3lhRlFPMnhJQXVFRjZBMkQwT2dSVWFEaDlkM2llOXBKSUt0TXVRQS00?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "TV Azteca: Horóscopo de Mhoni Vidente del fin de semana: predicciones en el amor, salud y dinero de hoy viernes 4, sábado 5 y domingo 6 de diciembre",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNazQ2alAxUGl6ZzVUUFhUSVpUa3hRN3dwanhLQzh6VGNMUVc3Y2pDeVFUUFdZb1F1UVE5RDVqTkRNUFp5ejhIMk9EMXpMeU9CT1VxNkszTWVPbVhYemJCVnFjdm5MLTdtRnRpQ3Y2RWdNdFpnd01oU2pFTkNPSTl3VENzSW4zeGxMQkpfak5HdU1wUHE4RDZNTW03Zm9yUVNhR2ZfaFVlMmcwcG05MEZrM3JuVmV4UXNIOHlKRlkyUjZLalpLSmhQcUM1VHVZa3M0WENqMmY3d0hXNS1IdTUxNnVqR1MyeWpUV2JnamNMd3MxaFVmZ2MzbDcxSnBmb1UtRmUwdmpWY3FIVkFQUkE?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "CNN en Español: Spotify Wrapped 2026: Bad Bunny impone un récord al ser el artista más escuchado por quinta vez",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUJDLU5GalhwZnNzbG5yaGRndmhYNGxEUHZWVkVxYlZEbFNtbDVpSS1ja0ZsZ0VaNUxHYUoxMzllUGh0dVJZbGhiMVJpdmJlczY1V1Q1c21BQkNxSE0zZnVYN29IUEEtZmR4ajdqQUpuY0VPZGhMSld4dkVHUzd0OW92WjA1RU44RGJYRjJXbDhOQXM?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=L2EHz7X7k84"
+  },
+  {
     "id": 1796346007415,
     "fecha": "2026-12-03",
     "categoria": "Noticias México",
