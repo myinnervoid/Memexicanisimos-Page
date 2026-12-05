@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796511604426,
+    "fecha": "2026-12-05",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Steam colapsa: 12 mil lanzamientos en un mes y la IA generativa inunda las búsquedas",
+    "descripcion": "Alinea Analytics reporta un récord histórico de lanzamientos en Steam durante octubre de 2026, impulsado por la IA generativa, mientras el hardware se encarece y las ventas se concentran en franquicias como Gran Turismo 7.",
+    "narracion": "La plataforma Steam de Valve enfrenta una crisis de saturación sin precedentes. Según el informe de Alinea Analytics, en octubre de 2026 se registraron casi doce mil lanzamientos, la cifra mensual más alta en la historia del servicio y superior al total de todo 2025. El principal detonante es la avalancha de títulos creados con inteligencia artificial generativa, que están sepultando la visibilidad de los juegos independientes. La consecuencia es tangible: los algoritmos de descubrimiento priorizan volumen sobre calidad, y los desarrolladores humanos compiten contra miles de productos sintéticos que copian estilos y saturan las búsquedas. Valve no ha implementado filtros obligatorios de divulgación de IA, lo que agrava la opacidad para el usuario, tal como reporta 3DJuegos México [VF5].\n\nEste fenómeno no es aislado. La sobreoferta sintética coincide con un encarecimiento del hardware. Reportes recientes de la industria, recogidos por UDG TV [VF8], anticipan consolas más caras y una migración acelerada hacia la nube. Sony y Microsoft ya ajustaron sus proyecciones de precios para la próxima generación, citando costos de componentes y logística. En paralelo, las franquicias consolidadas resisten la saturación: Gran Turismo 7 se consolidó como el juego más vendido de la saga, con cifras que superan los dieciocho millones de unidades globales, según Atomix [VF2]. Este dato confirma que los grandes estudios mantienen su poder de convocatoria, pero los pequeños enfrentan un embudo comercial sin precedentes.\n\nPara los jugadores en México y Latinoamérica, el impacto es doble. Por un lado, la dificultad para descubrir propuestas originales en Steam crece cada día, afectando a estudios locales que dependen de la visibilidad orgánica. Por otro, el encarecimiento del hardware y la transición a la nube plantean barreras de acceso en una región donde el precio de las consolas ya es un obstáculo. La combinación de sobreoferta sintética, costos crecientes y concentración de ventas en pocos títulos define el nuevo campo de batalla de la industria. La falta de transparencia sobre el uso de IA en Steam agrava la desconfianza del consumidor, que exige filtros claros y políticas de divulgación obligatorias. Mientras Valve no actúe, el ecosistema seguirá premiando el volumen sobre la calidad, y los desarrolladores humanos, especialmente en Latinoamérica, quedarán en desventaja.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: GTA VI tiene a todos fascinados, pero pocos recuerdan dónde comenzó su revolución: GTA IV fue el juego que convirtió los encuentros aleatorios en historias inolvidables",
+        "url": "https://www.3djuegos.com.mx/sandbox/gta-vi-tiene-a-todos-fascinados-pocos-recuerdan-donde-comenzo-su-revolucion-gta-iv-fue-juego-que-convirtio-encuentros-aleatorios-historias-inolvidables",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Reportan que Gran Turismo 7 es el juego más vendido de la saga",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWW9CQnVnYjlYQnN3R2JzZ1JpdnVhLUQyU29IRkhrRTA3UGJBNXVLanZ5U0Z3ekpCcjNKWXEtZTJvWGZuUnZMVEgtc0w3TDBmb1htVHFzWG8xQnBGSHphY1p6elNpZUtaNTFxM0p4Xzh1MHE0V1M0ZEQ1VHBLbmVnb052YU1PaHM?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Spider-Man: Beyond the Spider-Verse estrena adelanto que conecta la escena postcréditos de Un Nuevo Día con Miles Morales",
+        "url": "https://latam.ign.com/spider-man-beyond-the-spider-verse/115605/spider-man-beyond-the-spider-verse-estrena-adelanto-que-conecta-la-escena-postcreditos-de-un-nuevo-d",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintendúo: Nintendo Switch va a recibir 11 juegos gratis en diciembre… ¡Y te los quedas para siempre!",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vVmd2YkZLc2xFdTh6UGNiZ2VKVHZ5SmQtVjdFSDBvYkJvTGhXbHFJSjVkTmJzQW5IXzVfbjZtZks3a0puMkVraE9CLTZEeTBod1hZdXFMN1ZGM20yd0I5VDRBTzE3R0dNOTFQdTZlOHJCU0duakFpUnhybHE?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Descubrir juegos en Steam se ha convertido en un problema para sus usuarios: títulos hechos con IA generativa están abarcando todas las búsquedas",
+        "url": "https://www.3djuegos.com.mx/industria/descubrir-juegos-steam-se-ha-convertido-problema-para-sus-usuarios-titulos-hechos-ia-generativa-estan-abarcando-todas-busquedas",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Éstos son los juegos que se han beneficiado con el lanzamiento de GTA VI",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd2FtTlRwcUgtSEl0b3BNanFOYWY1LXE5UXV0Q3I1ekktX1UxZEJPdFV4c2dDUjBGa05UckhMUEVIN0lISlFxVTBkLWlUaHZXUzdMRm15Z1BoUGo1RkhkYzFUcFhfSGxpdEtKN2tQVjZ3aXk4dEFLWDE0dTkwX2UxYmVzNzZ0Y2RBRDlZdkJTYjVaSjgx?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Spider-Man: Beyond the Spider-Verse – Tráiler de avance oficial: «Ubicación encontrada»",
+        "url": "https://latam.ign.com/spider-man-beyond-the-spider-verse/115604/spider-man-beyond-the-spider-verse-trailer-de-avance-oficial-ubicacion-encontrada",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "UDG TV: Videojuegos: un futuro de consolas más caras y en la nube",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmxmdjlwZXhBdnZnRV82bVJLUUM0WWJEY3F0R21TeTEzUm5nSEpERlc4MHY2dk1xbDBXMGU5WkdZX085TXdmd3dpZDZIU21FWFZHZmthc1dGQnJMQVo5UlU3SnNOcVZ4SkpoZDYxSGZRMkhVVE10T1VqNWRNbThGZ2xfckFaWGF2NXJOY29UMm5WZlR5?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Werevertumorro lanza su propio videojuego basado en una de sus series de YouTube: es gratis en celulares",
+        "url": "https://www.3djuegos.com.mx/industria/werevertumorro-lanza-su-propio-videojuego-basado-sus-series-youtube-gratis-celulares",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: GTA VI tendrá un nuevo disco de música",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NbjhlcFZZUnlnNU9mbmxxYTV2RXNJZ1hJSURZdkFVVS1VallZYV9IcDBMNGp4VXlZYW1icG90eVBrT1VwOTVON2toc2szaEdMTXNfVTBIQWw1Q183dlpqOG1NRQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Denis Villeneuve espera que el duelo entre Dune: Part 3 y Avengers: Doomsday sea una \"celebración del cine\"",
+        "url": "https://latam.ign.com/dune-part-three/115601/denis-villeneuve-espera-que-el-duelo-entre-dune-part-3-y-avengers-doomsday-sea-una-celebracion-del-c",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintenderos: ¿Merece la pena comprar Nintendo Switch 2 esta Navidad 2026 o es mejor esperar? Packs, precios y el aviso por la subida de la RAM",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTndSYjBCQTZySE9aR3VBalFwdWNtN0dYa1dMMkQ1aGc0T3NmUmtHMWVaU3NIaU10TkU3MmdIQ3FhMkluMWU0WEZsLXVzeVh5Ni05X1oxVnBBQll4d1RwTFNWcG9scnhoM0NYS3REa0dySXNGSVlIb3Z2U0NCeVhHajFWckt0ZG5UNHFNdURUcVc1TWROTmxfR1JSaFlqV0QtQmN4NFpKZnVUZk40WmxveC1FVGJkRGJBanQ5UEExOGJxbDlpOFI0Mk5WVG8zWWFjdVZObE1qN3RJSVdaSVpOS0gxXzdyYlQzX0gycm8yUXZpbVAzNEE?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Desarrolladores se quejan de los juegos basura en Steam",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZN0pLeWNaeVZDTWVKYlRlOXFrTkkyVS10NkdjNVJTQnhCeHlyVmVOdXJibm9naWItY2l4c0U2S1RFRWdDbnlsTkxWZnhyNlZ4RVppcFVxYUhTNXJEdTlkZk1DWVI4MWZFVWlxNjJiTHZ2cGZWUU1aUE11TW1IQQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Marvel's Iron Man First Trailer Screenshots",
+        "url": "https://latam.ign.com/ea-motive-project/115599/marvels-iron-man-first-trailer-screenshots",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintendúo: Nintendo Switch va a recibir 11 juegos gratis en diciembre… ¡Y te los quedas para siempre!",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vVmd2YkZLc2xFdTh6UGNiZ2VKVHZ5SmQtVjdFSDBvYkJvTGhXbHFJSjVkTmJzQW5IXzVfbjZtZks3a0puMkVraE9CLTZEeTBod1hZdXFMN1ZGM20yd0I5VDRBTzE3R0dNOTFQdTZlOHJCU0duakFpUnhybHE?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "UDG TV: Videojuegos: un futuro de consolas más caras y en la nube",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmxmdjlwZXhBdnZnRV82bVJLUUM0WWJEY3F0R21TeTEzUm5nSEpERlc4MHY2dk1xbDBXMGU5WkdZX085TXdmd3dpZDZIU21FWFZHZmthc1dGQnJMQVo5UlU3SnNOcVZ4SkpoZDYxSGZRMkhVVE10T1VqNWRNbThGZ2xfckFaWGF2NXJOY29UMm5WZlR5?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintenderos: ¿Merece la pena comprar Nintendo Switch 2 esta Navidad 2026 o es mejor esperar? Packs, precios y el aviso por la subida de la RAM",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTndSYjBCQTZySE9aR3VBalFwdWNtN0dYa1dMMkQ1aGc0T3NmUmtHMWVaU3NIaU10TkU3MmdIQ3FhMkluMWU0WEZsLXVzeVh5Ni05X1oxVnBBQll4d1RwTFNWcG9scnhoM0NYS3REa0dySXNGSVlIb3Z2U0NCeVhHajFWckt0ZG5UNHFNdURUcVc1TWROTmxfR1JSaFlqV0QtQmN4NFpKZnVUZk40WmxveC1FVGJkRGJBanQ5UEExOGJxbDlpOFI0Mk5WVG8zWWFjdVZObE1qN3RJSVdaSVpOS0gxXzdyYlQzX0gycm8yUXZpbVAzNEE?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "3DJuegos: Action liquida juegos de Nintendo Switch a 9,95 euros justo antes de Navidad",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVYyMEItT3lXcktlT2hQclZKcTJrZ2RPLTg1VXRzY1V2UThwLWsxcVZJZE5ySXVxakl1U2gyYzlpM19OclRsX1BMdmg0NTR4b0NzSVVITmlNMTFFUWFXWFo1ZXlkUUszWEl1ZjZEaGFyTGNaU3k4TldleFg4bEdmTjdITWp1dDhBLXFBZVc3VkhEbkhVajh2VHJPZ1E3M3dCdEN1cjNiM2R2QmlUUUZMMS0wc3nSAboBQVVfeXFMTTV4WEdlZlpiZjZIcUdLcFE4aFk1eFBVVXBQZk9LOHQzb3BuZFBYRXhBQkZWUFcxb1hTU2cxLWVMeHRtNEU5YVJqRWxLTHY5RndySkZ4eE5BX0JKTFQyXzdKWUZZbG8wU2pPNmI2ODlLUEJxUTZheTlhNGt6SkZsSl9yd0RYSGxnMHdfaVY2SGc0U3pTaFl4UFVMa3B2NmRTR1JxMDc2dENVenFUd05YUDB3S3RkZC1FanlR?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Generacion Xbox: Primer sábado de diciembre con 4 nuevos juegos gratis de Steam: Rol, estrategia y cooperativo",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS3BKWS1BY2tzMGIxYXh3eGhoZWRnNjNzRTBxc1MwVDZVLV9qcnp1ZUl1X2hiRUhHRk54Q1dWYVp0M0I4eDc0SktOZXFEYzUycmpDX0lmemp6SDdtRDVweHA1aDJXaDBCeTA4YkJ2MlViUk5iZWtsTEJRazFvSm1WMlB6Z0M3dEh6cHNvckktbFZJRERuVHhPOTY5aXB0LU1DRTh6MnZVaEg2bTgxUWhDenY2TDY5ZHc2UDZN?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "VidaExtra: Confirmados los seis videojuegos para descargar gratis con Amazon Prime Gaming en diciembre de 2026",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMDVLTkRmSktjVUxLZmVnbEhSd0FIbUZpblpDeXpteEFMbGxIanRORDJaYThlM0REYlFGX20yN0Rlbm5DcFBteEJhRHFPdzlSc1V4V0ZfNVNYeVJXbDBwbDNnOUhRRU1aSjhJMkhodEg1TDBvaTNFTi1ra2I4RTBLNmR5ZkZvVFB2cEp5UlJldjZTMXp1TUNpeFdOMTRSaTlvdUJsX1hOTUdWb1ZLS0h6Wk90b3o?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Récord: ¡PlayStation Plus gratis! Así puedes jugar online sin pagar este fin de semana en PS4 y PS5",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSDRjeFkxM1BaUlk1TG9USGpnakowNGhFZk90Wmh3SkpFcUZDcktuUi1kZ1Vpc29qN3h6SC1NeHZCckNUdGJxZDV5cW54bE41M0RtUW9fQWFJZHpnWl90akVXLUVYUU9rNW8zOS0xeWxtTk13UjZ4WHgzVVJDYnc3ZlBYSGhCSjVKUkNaMms4S3k3M1Z0RnlXQ2gxampvYlEzeGZCdXV0ZHFIS1NVblo4Wm4wNUI4bnRIaWpETHBEQk1RWkxBNGFNX1lZX1ExY3Y1Tk9ZWkpuLWctOWVx?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Diario AS: Sony pone a la venta PlayStation 5 reacondicionadas a 499 dólares para atajar los problemas de demanda",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlRKakd1ZFhaSVR0Y1BVaHBiLXhhNFhOSTl1ZUxzV2dxZnRIX3l5Y1BBYzhMVUJYSkxub3ZEQ0Zybm5yOHN0X280cDdQdWhGakc1Q1FDWHFUa1RGUHBuOXFveGdRZHp4cHA2Q3FGbm1ndjdzT01qdDBZUnRFTDZjUzdkOW5XSWVCRWhLdDFaRVhvdkVMd1FzOUQ5Z05SSUtZUDNrX09UbVUwcHJrRFZQb3VrcGJiWjZOT3FtVmMxZExFWlBLZUFPQ2pJcEZGNEZnNEJHazBrRGxTaFc2X0hwOFBiTdIB9wFBVV95cUxQNmVPTG15ci0tbTNpcC1FNGxkU0lyQXhHNzg3YmpXYWtuY01aYVhHQlNBRy0tS0VZSVJFcUJIdTNBSXdqXy1WV1pLbGZYamdFdFFfYXR1WFIzZmVkbTBWcW1wSlpvb004X1pSSjFteUJqV2VrLW9yckJ4RndwWFJpS2J6cXdPRXpnV0N0b09mdzl4aFpHY1FhbDFOaExQVmZNSm9EVUN3Y2o3WmxPa0lKNXF5NnRtNTJZekdxUzRKYVJPemE0MUc4NmtzZ3p5NGROZnNfZWpNVVNidUtIejhyUzJ4UGxscGRZNmI0bk11VldNLUVQZ2hj?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=pANllfWuuN0"
+  },
+  {
     "id": 1796497205898,
     "fecha": "2026-12-05",
     "categoria": "Tecnología",
