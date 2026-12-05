@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796432404903,
+    "fecha": "2026-12-04",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Sheinbaum: aranceles, Enjambre, Conagua, UACM y el IMSS en la noche",
+    "descripcion": "La presidenta negocia un acuerdo arancelario con Estados Unidos; la Operación Enjambre suma 138 detenidos; Felipe Zataráin deja Conagua por irregularidades; la UACM solicita más de 2 mil millones de pesos; y el IMSS de San Luis Potosí enfrenta el caso de un recién nacido hallado en una camioneta refrigerada.",
+    "narracion": "La presidenta Claudia Sheinbaum confirmó que su gobierno negocia un acuerdo de largo plazo con Estados Unidos para reducir aranceles, en paralelo al T-MEC. La mandataria recordó que México ha buscado resolver la imposición de aranceles desde el inicio del conflicto comercial. La negociación ocurre mientras el T-MEC enfrenta su revisión sexenal programada para 2026. El comercio bilateral supera los 700 mil millones de dólares anuales, según cifras oficiales de la Secretaría de Economía. Cualquier acuerdo arancelario impactaría a sectores como el automotriz, el agropecuario y el manufacturero. La Secretaría de Economía encabeza las mesas técnicas con la Oficina del Representante Comercial de Estados Unidos. Sheinbaum insistió en que la relación comercial debe basarse en reglas claras y reciprocidad. El resultado de esta negociación definirá la competitividad de las exportaciones mexicanas en los próximos años.\n\nEn materia de seguridad, la Operación Enjambre suma 138 detenidos desde 2024, informó la presidenta. Entre los detenidos hay 26 presidentes municipales y 11 expresidentes municipales de distintos partidos políticos. La mandataria reconoció la presencia de La Familia Michoacana en el Estado de México. La Fiscalía General de Justicia del Estado de México y la Secretaría de Seguridad federal coordinan los operativos. Sheinbaum llamó a que, una vez que exista denuncia y pruebas, se solicite la orden de aprehensión correspondiente. La operación ha derivado en procesos penales por delitos como extorsión, secuestro y vínculos con el crimen organizado. El despliegue incluye municipios como Amatepec, Tlatlaya y Tejupilco, donde se han ejecutado detenciones de alto perfil. La estrategia busca desarticular redes de protección política y financiera del crimen.\n\nFelipe Zataráin se separó del cargo tras irregularidades detectadas en la Comisión Nacional del Agua. La presidenta Sheinbaum sostuvo que la decisión fue personal y que la investigación está en manos de la Secretaría de la Función Pública. La Conagua enfrenta señalamientos por manejo irregular de recursos y contratos. El organismo opera con un presupuesto federal que supera los 60 mil millones de pesos anuales. La separación ocurre en un contexto de presión por la gestión del agua en el centro del país. La Auditoría Superior de la Federación ha emitido observaciones previas sobre ejercicios fiscales anteriores. La dependencia coordina la distribución de agua para el Valle de México y el sistema Cutzamala. La investigación por Anticorrupción determinará si existen responsabilidades administrativas o penales.\n\nLa Universidad Autónoma de la Ciudad de México solicitó más de 2 mil millones de pesos para el ejercicio fiscal 2027. El crecimiento de la matrícula fue uno de los motivos expuestos para reforzar el presupuesto. La UACM atiende a más de 20 mil estudiantes en sus planteles. La institución ha operado con recursos limitados y ha enfrentado críticas por su gestión financiera. La solicitud se presenta ante la Secretaría de Educación Pública y la Cámara de Diputados. El presupuesto actual de la universidad ronda los 1,500 millones de pesos. La ampliación permitiría cubrir nuevas plazas docentes y mantenimiento de infraestructura.\n\nEl caso del recién nacido hallado en una camioneta refrigerada del IMSS en San Luis Potosí motivó la reacción de la presidenta. Sheinbaum lamentó los hechos y garantizó que la Secretaría de Salud dará más detalles sobre la investigación. El IMSS enfrenta cuestionamientos sobre protocolos de manejo de restos y atención neonatal. La Procuraduría de Justicia del estado inició una carpeta de investigación. El hospital involucrado opera bajo la delegación regional del IMSS en San Luis Potosí. La Secretaría de Salud federal revisa los protocolos de las unidades médicas. El caso ha generado demandas de transparencia por parte de organizaciones civiles.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: La mañanera de Sheinbaum, 04 de diciembre, transmisión en vivo",
+        "url": "https://www.eluniversal.com.mx/nacion/la-mananera-de-sheinbaum-04-de-diciembre-transmision-en-vivo/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: UACM solicita más de 2 mil millones de pesos para 2027",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/4/uacm-solicita-mas-de-2-mil-millones-de-pesos-para-2027-2927813.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Rosario Piedra convoca a garantizar los derechos de las mujeres; asegura que no basta con plasmarlos en las leyes",
+        "url": "https://www.eluniversal.com.mx/nacion/rosario-piedra-convoca-a-garantizar-los-derechos-de-las-mujeres-asegura-que-no-basta-con-plasmarlos-en-las-leyes/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Felipe Zataráin se separa del cargo tras irregularidades detectadas en la Conagua; es investigado por Anticorrupción",
+        "url": "https://www.eluniversal.com.mx/nacion/felipe-zatarain-de-separa-del-cargo-tras-irregularidades-detectadas-en-la-conagua-es-investigado-por-anticorrupcion/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum lamenta muerte de bebé recién nacido en IMSS de SLP; restos fueron hallados en una camioneta refrigerada",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-lamenta-muerte-de-bebe-recien-nacido-en-imss-de-slp-restos-fueron-hallados-en-una-camioneta-refrigerada/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum responde a Enrique Krauze por dichos en la FIL Guadalajara; \"se acostumbraron a vivir muy cerca del poder\", señala",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-responde-a-enrique-krauze-por-dichos-en-la-fil-guadalajara-se-acostumbraron-a-vivir-muy-cerca-del-poder-senala/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum busca acuerdo de largo plazo con EU para reducir aranceles; negociación es paralela al T-MEC",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-busca-acuerdo-de-largo-plazo-con-eu-para-reducir-aranceles-negociacion-es-paralela-al-t-mec/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum recibe a Gabriel Boric en Palacio Nacional; hablan sobre la \"unidad de las fuerzas progresistas\"",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-recibe-a-gabriel-boric-en-palacio-nacional-hablan-sobre-la-unidad-de-las-fuerzas-progresistas/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum lanza dardo al PAN por críticas al INE; \"que ya se pongan a hacer campaña, que propongan algo\", afirma",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-lanza-dardo-al-pan-por-criticas-al-ine-que-ya-se-pongan-a-hacer-campana-que-propongan-algo-afirma/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Repatriación del penacho de Moctezuma aún sin revisión, informa Sheinbaum; descarta conflicto con Austria",
+        "url": "https://www.eluniversal.com.mx/nacion/repatriacion-del-penacho-de-moctezuma-aun-sin-revision-informa-sheinbaum-descarta-conflicto-con-austria/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Operación Enjambre suma 138 detenidos desde 2024; Sheinbaum reconoce presencia de La Familia Michoacana en Edomex",
+        "url": "https://www.eluniversal.com.mx/nacion/operacion-enjambre-suma-138-detenidos-desde-2024-sheinbaum-reconoce-presencia-de-la-familia-michoacana-en-edomex/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum destaca Operativo Enjambre tras captura de alcaldes; asegura que hay detenidos de todos los partidos políticos",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-destaca-operativo-enjambre-tras-captura-de-alcaldes-asegura-que-hay-detenidos-de-todos-los-partidos-politicos/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Se autorizó alcaldesa de Valle de Bravo sueldo de 2.6 mdp",
+        "url": "https://www.eluniversal.com.mx/nacion/se-autorizo-alcaldesa-de-valle-de-bravo-sueldo-de-26-mdp/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Operativo Enjambre registra un centenar de detenidos; desde alcaldes hasta policías, uno a uno los nombres de los capturados",
+        "url": "https://www.eluniversal.com.mx/nacion/operativo-enjambre-registra-un-centenar-de-detenidos-desde-alcaldes-hasta-policias-uno-a-uno-los-nombres-de-los-capturados/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Michelle Núñez, alcaldesa de Valle de Bravo, recibe prisión preventiva por extorsión agravada",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPakN0b1FkRWxNWXVxN1pSUHFiaThHUzV2MHoxWlgzM3JHaWQ2Z0l6WDMtYnpMeWtfOWZwMHJubUhENHBVNmdna1hLWnJ5aE5VWTF4S0J2Nzd4MTd4LW9VN1FUR3VndWFhbGFOaDdaeXpUTXhCZXVsalZJd3ZxR1hqX0w5NzlZM3dWOFpSTmhGdURYSzNzdGRsYWQyaHQ4NV9fRGs4RnB6eFVjUjFNeE1scjMzc3VIRi1HVmxKc3dlM2pnTDlyY1ktQWVCRWxDTHhaRjZsdTZTWXdpV2czckhqaWRFQms?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: Se acerca el Sábado de Doble Hoy No Circula: CAMe advierte que calidad del aire no mejorará en la tarde",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUnpXVjJIbGhuVnpwbW14TWFiRzZiTWFTbTRlcFpFTVpISW9NaS00eTR1VVRNTHJieGN4cjM1VGlDUExKN2xXZy1DNlRlZDYyVlFYSENCZm1vT1NjY3RWbFZObHdDb1E4VEVhWi05WWZ3dnVqMmIwcllEQ0wweWZnN1MxV3djMjJDeGJfVDN5UVk3N0t5UzFRQ0I1M2l4RzZfZHhaN0hHYzBRVDZfV3ZpU1dkQkxyMk1mbWduY3FqT2VIZEk?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: Detenido por fraude en Monterrey el director de Tim Hortons México",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd3gzbnZuWWdhS09LWlRqX0R1bHhjanJrMEkzSERjNGZ1QXZpQ2VuUFVoemdPT2RZcEdwMDRTcXJUempuZ2x5d2UwN2RsS2s2VUQ0dEk1d1d2VWhWRGpBZGowc0ZmNkd3MEpONE9RU0RVU3I2Nk5ZajVqYTNxdWp1amwtelZMZThPMlpNNFlpSEZPMGFSRHgtcmE3VUV0WUVSZDluOGktMjg2Sy1FWEpCZmw2dkFMbFM4?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Mexicanos han sido reclutados para pelear en Ucrania, confirman",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fQXFuMHA1Tmt5X1VRR0psZUNxa1lxNm9kOVJvU25yRXFwWjZSbGpseWtZWUlwVVVrQThxSC1OUkxVbHF0QlNzNWhOSHZ6T3g2RG5OeEZsWnNudGFrM1JvcFgzTFlRUQ?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: El subdirector de Conagua deja su cargo tras los señalamientos de posesión de autos de lujo",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd19qRDBrLW02Q0R0aHdKQk9McFZmd2ZxMUhTdXVITENYanpRV0ZVWElGeWw3Y2IwbThkZHVXWHltYUI0Y21JbnBNbmVQYUJWZFJLbk5JX3F5WDU5d0UxVDJTU18zX29PUGxxcWZfSW8xenMxTHpiS2ZnMXA0Q2hzQ21vTWZUYWZUX01SQ1d1NE5tTlNsRVVLVzU3VUh0bVh0VldSRUdOZ25IbU5NcFRid1BLSW1ZcGRlUUREdGxRWmp1b09JNGlSb2dn?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Acuerdo comercial a alcanzarse con EU sería bilateral, T-MEC se negocia de forma paralela: Sheinbaum",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObFI3SS1UWXFYd19JLURmbGZqa0ZQdTF2MHk0b3pPUk1HRG9yd3RubTBVVnVpdXE4c1JwUmpSd0hUdDhGTFdKaF9IVnhKN3dZaGs4NXdDakdXRk1nTDc1ZkJlMFhPRjZFbUc4VEd3WGxjUzQ4NTV4VFVMbzhaS2JscklFQjVCY251VFRQeW45UGhpTGYtRGp0WW9DUE5aR3l6R0tSWjMtcnh5bU03ZkhUQ2RRR2x5c3JFRHJ2Mm1CQkE0X2dRY1kwSVY0Tjk0OTlvNm9GbHVWRHgyVWJTZ2FxZFktdDA4N0E?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "Reforma: Impugna MC reparto plurinominal del INE",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwSk5sSTY5cUJ1SXh2VXJpMml3ak0tMi1nc0V0ZFB3TTU2cGxyREttSDFPeUlqR3YxSDhjYXBEbkp4b3JpZ1UyRXJiMTR0cXE5ZXJSOUlLMDBNV21faDNiMzZxZzlucmdzTk8ybEtEMXhSUV9oWGlxMHlHTTZJUQ?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Norte: Deja Arratia Igualdad; buscará candidatura de MC",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS3NBR2hOU1VWSGZuUEZSMGhZendTOXFqNkdtVnloX255WEpKTWEzNVV3S212cUt2SjQ3VktqN3BYMHdtVUg2bnViN0dyanJmY3Brb2pIeDRQMWJHYTlPZms2cmtXazJIbTlyREdROHdCZFAwZ05GYTBiSVFzWG5ITlk3MTlmMkVp?oc=5",
+        "tipo": "Prensa Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=zLtiycJKOvk"
+  },
+  {
     "id": 1796425204991,
     "fecha": "2026-12-04",
     "categoria": "Gaming",
