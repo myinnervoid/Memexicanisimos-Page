@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796493604598,
+    "fecha": "2026-12-05",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Cardi B enfrenta demanda de 10 millones por cancelar Summer Jam en Jamaica",
+    "descripcion": "La rapera es acusada de incumplir un contrato de 10 millones de dólares tras cancelar su presentación en el festival Summer Jam. El caso, que se ventila en Nueva York, pone en jaque las cláusulas de fuerza mayor y las penalizaciones por cancelación en la industria del entretenimiento.",
+    "narracion": "La industria del espectáculo enfrenta un nuevo capítulo de tensión contractual con la demanda interpuesta contra la rapera Cardi B por presunto incumplimiento de un acuerdo para encabezar el festival Summer Jam en Jamaica. Según la promotora, la artista recibió un anticipo de dos millones de dólares y se comprometió a cumplir con especificaciones técnicas y de promoción para un evento programado el pasado mes de julio. La cancelación, ocurrida a menos de una semana de la fecha, habría generado pérdidas superiores a los cinco millones de dólares en ventas de boletos y patrocinios, de acuerdo con la demanda que se ventila en una corte de Nueva York.\n\nEl caso pone sobre la mesa la complejidad de los contratos de transmisión y las penalizaciones por cancelación en la industria musical. La promotora argumenta que la artista incumplió un contrato firmado por diez millones de dólares, mientras que la defensa de Cardi B alega problemas de salud y logísticos no imputables a ella. Este tipo de litigios podría sentar precedente sobre las cláusulas de fuerza mayor, un aspecto crucial para festivales internacionales que dependen de la presencia de grandes estrellas para asegurar patrocinios y ventas.\n\nEn paralelo, Netflix anunció que dejará de funcionar en televisores inteligentes antiguos, afectando a millones de usuarios que deberán migrar a dispositivos como Roku o Chromecast para acceder al catálogo. La medida responde a actualizaciones de seguridad y derechos digitales que impactan la transmisión de contenidos, un recordatorio de cómo la tecnología y los acuerdos de licencia moldean el acceso al entretenimiento.\n\nEn el ámbito nacional, Benny Ibarra desató la nostalgia en el Festival Artístico de Otoño, donde mujeres le declararon su amor con globos, consolidando su vigencia tras décadas de carrera. Este tipo de eventos refuerza el vínculo entre los artistas y su público, y demuestra que la música en vivo sigue siendo un motor cultural fundamental.\n\nLa demanda contra Cardi B no solo afecta su imagen, sino que también evidencia los riesgos financieros que enfrentan promotores y artistas cuando los acuerdos no se cumplen. La industria cultural en México, aunque lejana al caso, observa con atención las implicaciones legales que podrían influir en la forma en que se negocian los contratos internacionales. La resolución de este litigio será clave para definir los límites de las cláusulas de fuerza mayor y las responsabilidades de las partes en la organización de eventos masivos.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Jesse Huerta, una estrella en pleno renacer",
+        "url": "https://www.eluniversal.com.mx/espectaculos/jesse-huerta-una-estrella-en-pleno-renacer/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Christian Nodal y Ángela Aguilar estrenan cuenta de pareja, pero la desaparecen minutos después",
+        "url": "https://www.eluniversal.com.mx/espectaculos/christian-nodal-y-angela-aguilar-estrenan-cuenta-de-pareja-pero-la-desaparecen-minutos-despues/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: El romance de Bruno Mars conquista el Estadio GNP; fans presumen sus mejores looks",
+        "url": "https://www.eluniversal.com.mx/espectaculos/el-romance-de-bruno-mars-conquista-el-estadio-gnp-fans-presumen-sus-mejores-looks/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: ¿Qué ver?: \"A la Mala\" la película que enamoró a Aislinn Derbez y Mauricio Ochmann dentro y fuera de la pantalla",
+        "url": "https://www.eluniversal.com.mx/espectaculos/que-ver-a-la-mala-la-pelicula-que-enamoro-a-aislinn-derbez-y-mauricio-ochmann-dentro-y-fuera-de-la-pantalla/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "La Chispa: Netflix deja de funcionar en televisores antiguos: qué hacer",
+        "url": "https://lachispa.mx/netflix-deja-de-funcionar-en-televisores-antiguos-que-hacer/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Benny Ibarra desata la nostalgia en el Festival Artístico de Otoño; mujeres le declaran su amor con globos",
+        "url": "https://www.eluniversal.com.mx/espectaculos/benny-ibarra-desata-la-nostalgia-en-el-festival-artistico-de-otono-mujeres-le-declaran-su-amor-con-globos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Danna termina doblada al español por sus burlones fans de Spotify",
+        "url": "https://www.eluniversal.com.mx/espectaculos/danna-termina-doblada-al-espanol-por-sus-burlones-fans-de-spotify/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Cardi B enfrenta demanda por 10 millones de dólares; la acusan de cancelar un concierto en Jamaica",
+        "url": "https://www.eluniversal.com.mx/espectaculos/cardi-b-enfrenta-demanda-por-10-millones-de-dolares-la-acusan-de-cancelar-un-concierto-en-jamaica/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Sylvester Stallone recibirá el premio Cecil B. DeMille 2027; los Globos de Oro reconocerán su trayectoria en el cine",
+        "url": "https://www.eluniversal.com.mx/espectaculos/sylvester-stallone-recibira-el-premio-cecil-b-demille-2027-los-globos-de-oro-reconoceran-su-trayectoria-en-el-cine/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Graciela Mauri revela cómo se encuentra Toño Mauri; el actor enfrenta un hongo en los pulmones",
+        "url": "https://www.eluniversal.com.mx/espectaculos/graciela-mauri-revela-como-se-encuentra-tono-mauri-el-actor-enfrenta-un-hongo-en-los-pulmones/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Bruno Mars reúne a sus fans en una kermés en la CDMX; así es la experiencia inspirada en el cantante",
+        "url": "https://www.eluniversal.com.mx/espectaculos/bruno-mars-reune-a-sus-fans-en-una-kermes-en-la-cdmx-asi-es-la-experiencia-inspirada-en-el-cantante/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Mía Rubín y Tarik Othón tenían planes distintos; revela qué fue lo que no funcionó en su romance",
+        "url": "https://www.eluniversal.com.mx/espectaculos/mia-rubin-y-tarik-othon-tenian-planes-distintos-ella-no-queria-renunciar-a-sus-suenos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Spider-Man regresa a los cines de México con un adelanto de \"Avengers: Doomsday\"; ¿cuándo es el reestreno?",
+        "url": "https://www.eluniversal.com.mx/espectaculos/spider-man-regresa-a-los-cines-de-mexico-con-un-adelanto-de-avengers-doomsday-cuando-es-el-reestreno/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Emma Watson rompe en lágrimas al agradecer a Chris Columbus por \"Harry Potter\": \"Soy quien soy como actriz gracias a ti\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/emma-watson-rompe-en-lagrimas-al-agradecer-a-chris-columbus-por-harry-potter-soy-quien-soy-como-actriz-gracias-a-ti/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Yahoo en Español Vida y Estilo: El resentimiento del hijo de Yahir aflora de la peor manera en un nuevo video y evidencia la dolorosa realidad de la relación con su padre",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSHd0UDh5MUk1UjJjMlFVSThIR0lYTXhsbk9qTzBMVFZMWnZJNElQT3hxSDZjWkk2eE5CWEFkVlpMWWZuSzluSFBSWFE3UkRpUFNOdWFtSDN1VGYtUHBLWFdlSEs0cGxtekFkT09qWndpeGdnYmZfY1hPOXJrMGsxRURNSDNHRWNqc2toRg?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "EL PAÍS: Rebecca F. Kuang, la autora superventas que deslumbró a la FIL Guadalajara con su genialidad y su generosidad",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQm1XLTJpbGNOUEYtYW9Ga01EVmJ1bmdIWU13ckx2OWM4Tm1FRkw3TGZaQ25SVTlXUXdnd3dVNEFlYm9KS09aZHA1YWctSWdnT0d6ZjU4bHIxSzloQkUwRDFaMGN5YmUtcDljZktkaU9pbWZuT0t4eHdENkxWSFJZODRwaXUzblBVVkE3d3F5YzY2bG1vM2VXVlpxNDdMOUltS2ZjTmZZUnA3V1ZacE1nUk5Gbmx1bnI0X2lrN09GTHR6MXUwbE1RWHJ4cTlLcHFTbFVPSVdhTVJzR2M1d1IyUnREd9IB9wFBVV95cUxNNEVaUkN1UWJwMmdRbzdmUWQzSjc3RGpUYWQxaGNHVkxLMHhBWmlUVnQtZXlCMC1GSGRoUTFIRnVXZ2xrYUloc2ZyblJJbUNOcDVjUFNYczVJVUFfVV96RWgzaGZIT0ZGMFVXdzZGRm5JWUstU1hLWTVOU0YwZmFpS29xOC01U0FxREJEVWgwSU5WVk40T2hXVS1ZcFBnNTNqR2RDcm9lVzNPSzJoMWlUc05PSnVJYk45TENQLWplUVZCU0ZfeW5iVGFQZDF3cmljcDFENnBuS09JNWZ5SktvZmZwbFloeDFBZklGek1wYjM3MzdLNGd3?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "TV Azteca: OFICIAL: Lista FINAL de Clasificados para ser el Primer Finalista en La Granja VIP; vota por tu favorito ahora",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVDNHOUJiNEZ2VzkzcUpHRXk2LW9JV3hsajg4STdpci1lNU4wMnMwN3JlWUxjYnBRVW51T09ZMWg2SnREWVZoQl82clYxbVlncTVuNWxRUVliVUNGYi1sY3dFYWZ0SWd5SzEtTFdic3NQc0V0S1dJTzN6SzVpTWQ1WW1DajBOREYyLWR5aWZYWEZUZW02MHhLeGJNb0pib1JDZ3NTeldkTlA3bF9NQUhBVGJQbnlsR200T1M5Z2w2TFJWSDZTdS1CWU1taHVqUzFUQjZ3bV9nN2lLaWVLRllFMTBsajMxVTZjbVVlUUR2VQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: Espectáculos",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Xd0dlX2g1dHdIYjExUHZjR05EVktFSGJsOTBmYjFhdjE1NDhocmZyalg4U05oRHpIWnpoRWJkOUtvd2dWY0pnYjZvZnM5RzBya25ZYVhwYlpMVjQ3cnFJ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Vatican News: El Papa: Acercarse a los más necesitados es una forma concreta de vivir la Navidad",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUh1M2FuRm5lYkNMMWhZcFBva1Z0OUF0dHBqMURRQ0VXdDJhdGlxZC05Ri1iVk1xa0UyZV85OWpzUkp6VkpvcWF1czc5Q1FGNHBnT2JWNEczdW5ldWN2X1JqMHdZMC1SZVVIR2g1bXhUdVVFTF9IR043RjZ4VnVkUTVkRFlaMnFmc1Z0ZkFPc2t1Vy1saGVxUWQ4eGVTaHlTdGRJZzJraGtteWo4ZHVrNWxOUG9Ndw?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Informador: Para Palacio, ¿una incómoda visita?",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdGtOMTR6SmFQcnZuTUVNcFRwenhkZE9IRlBEYUxnanlfZUNWMlNUSnY2cVZfYkpicE1GSEc3ZG9rdzB1QXh1Yk9QTFk1anJBd25Zd0pPcXV1cVoxZ0h6MTlDNE8wbGFqRXJzNjFlQnRQc3FDMTdXWEppSnVWOHFBOC1ETk5uN1QzcWQ00gGQAUFVX3lxTFBnVFkybUJ5NllGVGVGNmhFRUdabXp6V05jS3VPenZDN1RXaFJXRk5BVC1zYXVKZFJlaUtOR0loRHl0UDNFX2UzOGcwRG9IbXRuUmIySFN0cE1Vcm5qa05iaWR1dXh3QjN6S2RjVEtqWTBZT3FydWRXRUJjMjhYTHllcm9NZHhHZkE2S0J4UTBsRQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Infobae: Así reaccionó Paloma Cuevas a “Mi Gran Amor”, la nueva canción de Luis Miguel",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVkRnaTRMNEhfbHhuMEhuVFNfdFltZGZpdkExeER5OUhYVzVJb0ZFY0laNUJrdmY3ZDFmNGZ1T2tVZ3p6b1JjMEgtRElxUUlTSy1vdFFteF9hdFNtMGNQTUREaXdZUFBfUFEwQlRvVGdLTU1BZUdFd0lKczdOMmRDWUtJRGdNYUtHVllPV2ZhUzUzZThDbVdtaXcwVmxoLVc0NlBiNjAzWG5rM1B6MGhhbDR6Y2JRVG9h0gHTAUFVX3lxTE5VbDdNTUoyZGUwS2VVRW12RWQ5dTVYMjRaZUZTdXpmYk1lejlYSjd1cXZidHBGZFdvQ1RvQlVzMFVsMUtHQlZFam1ndGdTMExMZjM2czR3WExSWVFBMENUa3A1Y2JuengzaElpZE5wdTE0S29QaE5na2NhekRhSnAzdjZpOEJnMndJNTdnVWVCdGp2VmdlbzVmVVd0eU9jbGMyd3hQa05BbnItc04xY3F1Q3dMRDhnSWRjQWpORGdEV2ZiM3JnYWwwYzkxakROZHN1QjQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Tiempo La Noticia Digital: Estos artistas cantarán en el SimiFest 2026",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzducl9ZM1h2X2pFRUhERUw4UUd6THNSTV9kd2psd3lieFc2TS03dzVILW5pbmZia2JDSzFfbEtEaDFabDgtTTJjMVFlZ0o2SjVqNUtQSXBlSTZUaVQzQkJDVmtBR05INmk2TEUwZEVaN0hsaXppcmNFOXdSTndHTDJuT1d1cDdUUVQ3QS1BOWlNTE9sTGItdkln?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=6dhZNvYzXQw"
+  },
+  {
     "id": 1796432404903,
     "fecha": "2026-12-04",
     "categoria": "Noticias México",
