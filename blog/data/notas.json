@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796497205898,
+    "fecha": "2026-12-05",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Ley Silla 2026: pausas obligatorias cada 2.5 horas y multas de hasta 500 mil pesos",
+    "descripcion": "La STPS publica en el DOF las nuevas disposiciones que obligan a pausas de 10 minutos y prohíben más de dos horas y media de pie continuo. Empresas deberán ajustar jornadas o enfrentar sanciones.",
+    "narracion": "La Secretaría del Trabajo y Previsión Social (STPS) publicó el 3 de diciembre de 2026 en el Diario Oficial de la Federación (DOF) la actualización de la denominada 'Ley Silla', que establece por primera vez la obligación de otorgar pausas periódicas de al menos 10 minutos por cada dos horas y media de trabajo continuo de pie. La medida, que impacta a sectores como comercio, manufactura y servicios, donde millones de trabajadores permanecen de pie durante turnos completos, busca reducir riesgos de fatiga, lesiones musculoesqueléticas y accidentes laborales. Según el texto oficial, ningún empleado podrá permanecer de pie más de dos horas y media seguidas, ya sea en tareas casi inmóviles o con caminata continua, y la disposición también aplica cuando la jornada incluye horas extraordinarias. Las empresas que incumplan enfrentarán multas que van de 50 a 500 salarios mínimos, es decir, hasta más de 500 mil pesos, y la STPS tendrá facultades de inspección para verificar el cumplimiento en centros laborales de todo el país. Los empleadores deberán reorganizar horarios y áreas de descanso antes de que concluya el primer trimestre de 2027. La actualización de la Ley Silla, que originalmente se enfocaba en la obligación de proporcionar asientos a los trabajadores, ahora incorpora este nuevo requisito de pausas activas. De acuerdo con la fuente verificada VF8 de Xataka México, 'La Ley Silla ahora establece descansos obligatorios: nadie podrá trabajar más de dos horas y media seguidas de pie'. La nota periodística detalla que la medida fue publicada en el DOF y que las multas oscilan entre 50 y 500 salarios mínimos. El impacto en la comunidad digital y en las PyMEs mexicanas es significativo: muchas empresas deberán invertir en la adecuación de espacios de descanso, implementar sistemas de rotación de personal y ajustar sus procesos productivos, lo que podría representar costos adicionales en un contexto económico ya complicado. Además, el cumplimiento de la norma requerirá de una gestión más sofisticada de los recursos humanos, posiblemente apoyada en herramientas digitales para el control de horarios y pausas. La STPS ha señalado que la medida también aplica a trabajadores que realizan horas extraordinarias, lo que obliga a las empresas a revisar sus esquemas de turnos y a garantizar que las pausas se respeten incluso en periodos de alta demanda. La ley busca alinearse con estándares internacionales de seguridad y salud en el trabajo, y su implementación será supervisada mediante inspecciones laborales. Para los trabajadores, representa una mejora en sus condiciones de trabajo, pero para las empresas, especialmente las pequeñas y medianas, implica un desafío operativo y financiero. La fecha límite para adecuar las jornadas es el 31 de marzo de 2027, por lo que las empresas tienen poco más de tres meses para implementar los cambios necesarios. La STPS ha anunciado que ofrecerá guías y asistencia técnica para facilitar la transición, pero las sanciones por incumplimiento serán aplicadas sin excepción. Este tipo de regulaciones refleja una tendencia global hacia la protección de la salud de los trabajadores, y en México, la Ley Silla se convierte en un ejemplo de cómo la tecnología y la legislación laboral se entrelazan para mejorar las condiciones de trabajo en la era digital.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "Xataka México: Amazon está rematando el regalo ideal de Navidad para la cocina: Freidora de aire digital de 6.5L con recetario",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-esta-rematando-regalo-ideal-navidad-para-cocina-freidora-aire-digital-6-5l-recetario",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Mercado Libre está rematando uno de los audífonos más vendidos de Soundcore: más del 50% de descuento y con envío gratis",
+        "url": "https://www.xataka.com.mx/seleccion/mercado-libre-esta-rematando-uno-audifonos-vendidos-soundcore-50-descuento-envio-gratis",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "WIRED en Español: Spotify Wrapped 2026: qué es “Audio Twin” y cómo encontrar a tu gemelo musical",
+        "url": "https://es.wired.com/articulos/spotify-wrapped-2026-que-es-audio-twin-y-como-encontrar-a-tu-gemelo-musical",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Los estudiantes japoneses quieren trabajar en la industria del anime, pero hay algo que les preocupa: los sueldos",
+        "url": "https://www.xataka.com.mx/anime/estudiantes-japoneses-quieren-trabajar-industria-anime-hay-algo-que-les-preocupa-sueldos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Gratis en streaming: la epopeya medieval de hace 30 años que es uno de los mejores animes de todos los tiempos. Sus remakes no lograron superarlo",
+        "url": "https://www.xataka.com.mx/anime/gratis-streaming-epopeya-medieval-hace-30-anos-que-uno-mejores-animes-todos-tiempos-sus-remakes-no-lograron-superarlo",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: La próxima semana, Santader, BBVA México, Banorte, Banamex y otros bancos cerrarán todas sus sucursales y esta es la razón",
+        "url": "https://www.xataka.com.mx/banca-digital/proxima-semana-santader-bbva-mexico-banorte-banamex-otros-bancos-cerraran-todas-sus-sucursales-esta-razon",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Samsung anuncia The First Look 2027: nuevos televisores, electrodomésticos y robots para el CES",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/samsung-anuncia-the-first-look-2027-nuevos-televisores-electrodomesticos-robots-para-ces",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: La Ley Silla ahora establece descansos obligatorios: nadie podrá trabajar más de dos horas y media seguidas de pie",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/ley-silla-ahora-establece-descansos-obligatorios-nadie-podra-trabajar-dos-horas-media-seguidas-pie",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Prime Video y dos de las mejores películas de ciencia ficción distópica: recaudaron más de 1,400 millones de dólares",
+        "url": "https://www.xataka.com.mx/cine-y-tv/prime-video-dos-mejores-peliculas-ciencia-ficcion-distopica-recaudaron-1-400-millones-dolares",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Jensen Huang tenía acceso a secretos nucleares durante su 'affaire' con presunta espía; Wired dice que es hora de que se vaya",
+        "url": "https://www.xataka.com.mx/robotica-e-ia/jensen-huang-tenia-acceso-a-secretos-nucleares-durante-su-affaire-presunta-espia-wired-dice-que-hora-que-se-vaya",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Samsung quiere poner a flotar los centros de datos para construirlos más rápido y enfriarlos mejor",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/samsung-quiere-poner-a-flotar-centros-datos-para-construirlos-rapido-enfriarlos-mejor",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Una capibara terminó en el mar, sobrevivió a las olas y encontró una nueva familia junto a otros 30 ejemplares",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/capibara-termino-mar-sobrevivio-a-olas-encontro-nueva-familia-a-otros-30-ejemplares",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: \"Me siento muy afortunada de haberlo conocido\": Mara Wilson, la estrella de Matilda, recuerda a su padre en la pantalla, Robin Williams",
+        "url": "https://www.xataka.com.mx/cine-y-tv/me-siento-muy-afortunada-haberlo-conocido-mara-wilson-estrella-matilda-recuerda-a-su-padre-pantalla-robin-williams",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Roblox llevó sus herramientas de creación a estudiantes mexicanos: así aprendieron a diseñar sus propios videojuegos",
+        "url": "https://www.xataka.com.mx/videojuegos/roblox-llevo-sus-herramientas-creacion-a-estudiantes-mexicanos-asi-aprendieron-a-disenar-sus-propios-videojuegos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "UnoTV: VIDEO: atacan con drones explosivos a un sacerdote y niños en Guerrero",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjlKS2s5Sl84VUVnQUl4WGhvODNCaUdaTlRySV8xV2hQU3FrZnhzcmJPRUNSWkVfU0o1bm90Z29sZE5hRlhMeE1EY09wSkdRT3RuaGJsTVFTVDhWMW9jNDM0UHJLQTJLMjBNdEtRNVRrcUVvOTU1Ym5IOHJtQWc4Z2NIWTF5MEF2QW8xUGtkU3RUUFYyT3k0VnlrNEwtcjNIRUstdDl2OXJEbC1ZLWc?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "BBC: Jensen Huang: 4 grandes revelaciones que realizó el fundador de Nvidia durante sus comparecencias ante el Congreso de EE.UU.",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2QTVZTy1DQXZDcWFfSlNnZEl5U0xQRmNvVGJqa1U1cldhQkc3UVhkUkZ4Q1Nxay1mSXBobGtxbzdPLUFVUERvM3d4dDJ3UXowWVY4NzJidE5pcTJi0gFiQVVfeXFMTUg1VEhGWjNQRC1wWkRuZnRZZ2JDOVlOaU50Tl80Z3R3dllHQXhIRk1IM0FZNnJ1V08zVWxUWEt3clRZMzJVam44NmZyU05haEhPRDZNNU41RE90LUZ5Z2FycVE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "EL PAÍS: Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd3BSdi1rUnF1QXJzbGlnYkYzMjZtMlNUcEJhMlE0OVFJbVlrUXdRNVNMU25kbUw3ZzRHNVBJRG5aYXJEMGVaTDJSbHJVTUNRTzJGeVlxdXZrUS1oQjl4VkJUcXVfTnlrWEdyOXZoX1RiLW11RDVDaEMzS1k3dGxqSmlFbE5XRU5COE1icnpLckl4TTE5Tm50eVpOLWdlWkdNOGJLbGdIbE9ZWVZsYk9pcVJzRUI4ckhOUlpVem02SXMtY0NjMGNNRA?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "UnoTV: ¿Vas a cambiar tu iPhone por uno nuevo en esta Navidad? Tu celular viejo puede comprometer tu seguridad",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQVBsdmYwdkM0cWNoOTlfeDNOTHVuMlgySFpoRHYyTElyTVlhdXhFVGtUUTk1ZlVrWF9UUFZlTFBGN1Vhb2tlR0haN1FGcTh1aGI1akttMDUyZTlnUDdxMDdEajBCUGR3dl80SFJrWWdUeDlULVd6VnhIcmtDYm5TbkNhalJIbGk2VzJIMVVZOWNzeXFKUDdqcUVhM3VTdktkd21ERmthd1lXYkNQdFA0VWFTNTZkaTljV1dvNG1yZ2JDM3dlVzRRdF9TMl95T0FuNDYwczQ3YV9XUmRSekE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "La Jornada: Refuerzan Semar y SSPC seguridad en Valle de Bravo tras detención de alcaldesa",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOGdtNE95T19kX3BFeGJTSWozTlhkU3k4OFFxNEtRUTBPTVdFZlFCUlhibWRkT083d3ZGdkJ0WkhCQzR4M2RvcFNQRmhmei1hWE1UcFl1WHpzeGlOakdyRW9fRDdoZlZ4WTBETEtXVEU4RmhRMWcwcHp0MzNvNlNWSlplUnVMUnN5QUEycGFjUmFSck13Y0QxTV9DNllrWE5EdzNCN1JwTDVyWU16RHVqVy1uNjl2Y0RTYnhIQzNyNkRISVMzZGd0SXZtOXh6bFNoc3o3aV9R?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Mundo Xiaomi: HyperOS 4: qué móviles Xiaomi, REDMI y POCO no lo van a recibir y se van a quedar con HyperOS 3",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMVk5SWY3RWFxaTJTSG9hT1JPWGlka1BuaGJpMFF4Z3hCMmJocDRDbzNqdnhDdWJGUzltTTFsUGg3RjRic2FnY2Z6bzg2Mjlray1CSWdxaXdZNEgxVUxxQWs2dFJnTjdjUm5keV9UZlF5NzB3dnVXbFltVmNfeVZVYVlVZlJiTWF6ZUpYMGVWdEV1YU9KZVR3eGNESl9pcUNIY1RrdkFfYmVrTHVtMGMzdUdsYkdldjlvc1HSAb8BQVVfeXFMUDdEX1czSENpb2dTVmlXQndjelVfTDlDTk1Ma2ljOHZjTXlDSTFMaFh4RGMwcHFHTU1UNW0yM2tKa1A1UlZ2VXNIbEktUm5DYVNMdzZZMWw2LW1DQWN1bUJPZEpUQk03UUtxeDBzUUstVkI5UHhSMzhUUVNDN09QOWxGdnpnOUdINExOU2UyMTN3NTJ0YS01VnhRY1gxNmllUkRLSzhBMkNCbllKdjd1NWRKMWdXNHF6dzZwbVotS00?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Cointribune: Bitcoin cae un 32 % y desata liquidaciones por 3.620 millones de dólares",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ3NMSktzTGZnWXd6MWs5NU1STWQwLVVWQmNDMmQ5MFhaN2ZFSnZ2Q040b0ZyVUpibk1iUnZIYUstQTMyWGpIbDhDbU8tU2pCb1FjWVVmVmhCNEZIWDE4VlB0UkViWnZFb2NnRzg5Q1pwcjl5dWp3ZXNwVWxFTTV6MzVpc2Vkc1hWN1hYancxSDAxTllpTFAxMkQ4TkJZQjRZRGhaRQ?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Cointribune: Binance alerta de un fallo de seguridad en Chrome para Android",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUY4OGdFeXlWMTRmMEhubkRfZWFEajBjc3VPUkRsdG1iWlc2NkNjYUYyWHVFLXVIdmJ6SGZjTXJkOFhNWUs4NDVWZW5TODlQb3dhNndSdTc1V1M0SXdvcVdmQ0p3LUxUYlhPVjZka0pHSWxCczBWbzRqei1mRl9BX1RjQmM5elVGVVdCSGo4RGlvejdsTlJ3aUl3?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=PbntOp8R5Ts"
+  },
+  {
     "id": 1796493604598,
     "fecha": "2026-12-05",
     "categoria": "Farándula",
