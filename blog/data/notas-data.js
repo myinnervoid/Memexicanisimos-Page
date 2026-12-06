@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796518805248,
+    "fecha": "2026-12-05",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Sheinbaum separa a titular de Conagua; impugnación electoral y golpe a laboratorios",
+    "descripcion": "La presidenta confirma la salida de Felipe Zataráin de Conagua por irregularidades; Somos impugna el acuerdo del INE sobre sobrerrepresentación; fuerzas federales desmantelan dos laboratorios clandestinos con mil 800 litros de metanfetamina.",
+    "narracion": "La presidenta Claudia Sheinbaum confirmó la separación de Felipe Zataráin al frente de la Comisión Nacional del Agua (Conagua), luego de que la Auditoría Superior de la Federación (ASF) detectara irregularidades en el manejo de recursos. De acuerdo con la mandataria, la decisión fue personal y la Función Pública ya investiga el caso. Zataráin había sido señalado por presuntos desvíos en la compra de pipas y contratos de emergencia por sequía. La Conagua opera con un presupuesto cercano a los 60 mil millones de pesos y enfrenta una crisis hídrica en el norte del país, sin cumplir metas de rehabilitación de presas. El relevo deberá rendir cuentas ante el Senado en el próximo periodo ordinario, mientras la oposición exige transparencia sobre los contratos auditados.\n\nEn el ámbito electoral, el movimiento ciudadano Somos impugnó ante el Tribunal Electoral del Poder Judicial de la Federación (TEPJF) el acuerdo del Instituto Nacional Electoral (INE) que avala la sobrerrepresentación de Morena y aliados en la Cámara de Diputados. El recurso solicita una nueva interpretación del artículo 54 constitucional, argumentando que el voto ciudadano debe tener el mismo valor y que la sobrerrepresentación distorsiona la representación proporcional. El INE aprobó la distribución de curules con base en la votación de junio pasado. Analistas advierten que el fallo del Tribunal podría redefinir el equilibrio de fuerzas legislativas, un asunto central para la gobernabilidad y la calidad de la democracia.\n\nEn materia de seguridad, el Gabinete de Seguridad informó la inhabilitación de dos laboratorios clandestinos de metanfetamina en Sinaloa y Durango. En los operativos se aseguraron mil 800 litros de metanfetamina líquida y más de cinco mil litros de precursores químicos. Las fuerzas federales detuvieron a siete personas y aseguraron equipo de síntesis. Los laboratorios se ubicaban en zonas rurales de difícil acceso y operaban con energía eléctrica irregular. La Secretaría de la Defensa Nacional coordinó las acciones con la Fiscalía General de la República (FGR). El gobierno federal sostiene que estos golpes reducen la producción de drogas sintéticas y afectan las finanzas de los grupos criminales.\n\nEn el ámbito social, la presidenta Sheinbaum inauguró un centro de salud del IMSS-Bienestar en San Pablo Yaganiza, Oaxaca, con una inversión de 70.7 millones de pesos. La obra había iniciado en 2008 y permaneció inconclusa por más de una década. El centro atenderá a más de cinco mil habitantes de la Sierra Norte y cuenta con consultorios de medicina general y área de partos. La mandataria pidió a los niños evitar la violencia en las escuelas y calificó los programas sociales como conquistas del pueblo. La inversión proviene del presupuesto federal reasignado en el sector salud.\n\nFinalmente, la alcaldesa de Valle de Bravo, Estado de México, fue detenida por presunto uso indebido de fondos federales en obras fantasma. La ASF interpuso una demanda penal ante la FGR por aportaciones no comprobadas. El gobierno federal envió 286 elementos de las Fuerzas Armadas para reforzar la seguridad en el municipio. La detención ocurre en medio de tensiones por la administración de recursos hídricos y obras públicas. La Fiscalía estatal investiga si hubo desvío de recursos para proyectos turísticos. El caso se suma a las auditorías pendientes en varios municipios conurbados, lo que subraya la necesidad de fortalecer los mecanismos de rendición de cuentas y transparencia en el uso de recursos públicos.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Rosario Piedra convoca a garantizar los derechos de las mujeres; asegura que no basta con plasmarlos en las leyes",
+        "url": "https://www.eluniversal.com.mx/nacion/rosario-piedra-convoca-a-garantizar-los-derechos-de-las-mujeres-asegura-que-no-basta-con-plasmarlos-en-las-leyes/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Felipe Zataráin se separa del cargo tras irregularidades detectadas en la Conagua; es investigado por Anticorrupción",
+        "url": "https://www.eluniversal.com.mx/nacion/felipe-zatarain-de-separa-del-cargo-tras-irregularidades-detectadas-en-la-conagua-es-investigado-por-anticorrupcion/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum lamenta muerte de bebé recién nacido en IMSS de SLP; restos fueron hallados en una camioneta refrigerada",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-lamenta-muerte-de-bebe-recien-nacido-en-imss-de-slp-restos-fueron-hallados-en-una-camioneta-refrigerada/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum responde a Enrique Krauze por dichos en la FIL Guadalajara; \"se acostumbraron a vivir muy cerca del poder\", señala",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-responde-a-enrique-krauze-por-dichos-en-la-fil-guadalajara-se-acostumbraron-a-vivir-muy-cerca-del-poder-senala/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Somos impugna acuerdo del INE acerca de sobrerrepresentación; \"el voto ciudadano debe tener el mismo valor\", dice",
+        "url": "https://www.eluniversal.com.mx/nacion/somos-impugna-acuerdo-del-ine-acerca-de-sobrerrepresentacion-el-voto-ciudadano-debe-tener-el-mismo-valor-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Programas del Bienestar son \"conquistas del pueblo\", afirma Sheinbaum; pide a niños evitar violencia en las escuelas",
+        "url": "https://www.eluniversal.com.mx/nacion/programas-del-bienestar-son-conquistas-del-pueblo-afirma-sheinbaum-pide-a-ninos-evitar-violencia-en-las-escuelas/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Inhabilitan dos laboratorios clandestinos en Sinaloa y Durango; hallan mil 800 litros de metanfetamina",
+        "url": "https://www.eluniversal.com.mx/nacion/inhabilitan-dos-laboratorios-clandestinos-en-sinaloa-y-durango-hallan-mil-800-litros-de-metanfetamina/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: ¿Sin plan durante vacaciones decembrinas?; Semar invita a recorrer sus dos museos navales en Veracruz y Puerto Vallarta",
+        "url": "https://www.eluniversal.com.mx/nacion/sin-plan-durante-vacaciones-decembrinas-semar-invita-a-recorrer-sus-dos-museos-navales-en-veracruz-y-puerto-vallarta/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Alcaldesa de Valle de Bravo asignó fondos federales a obras fantasma",
+        "url": "https://www.eluniversal.com.mx/nacion/auditoria-denuncio-a-alcaldesa-de-valle-de-bravo-por-transar-fondos-federales/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Refuerzan seguridad en Valle de Bravo tras detención de alcaldesa; envían a 286 elementos de las Fuerzas Armadas",
+        "url": "https://www.eluniversal.com.mx/nacion/refuerzan-seguridad-enn-valle-de-bravo-tras-detencion-de-alcaldesa-envian-a-286-elementos-de-las-fuerzas-armadas/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum inaugura centro de salud del IMSS-Bienestar en Oaxaca; inversión asciende a 70.7 mdp",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-inaugura-centro-de-salud-del-imss-bienestar-en-oaxaca-inversion-asciende-a-707-mdp/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Muere Libertad, zapatista e integrante del EZLN, en la CDMX; suspenden temporalmente encuentro con buscadoras",
+        "url": "https://www.eluniversal.com.mx/nacion/muere-libertad-zapatista-e-integrante-del-ezln-en-la-cdmx-suspenden-temporalmente-encuentro-con-buscadoras/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Comisión del Senado pide INM permitir llamadas telefónicas a migrantes detenidos; \"disminuye la incertidumbre\"",
+        "url": "https://www.eluniversal.com.mx/nacion/comision-del-senado-pide-inm-permitir-llamadas-telefonicas-a-migrantes-detenidos-disminuye-la-incertidumbre/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: Columna de humo negro: feroz incendio consume bodegas en la alcaldía Cuauhtémoc",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/5/feroz-incendio-consume-bodegas-en-la-alcaldia-cuauhtemoc-2928170.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Gobierno del Edomex calla sobre ‘Operativo Enjambre’ durante informes en Cuautitlán Izcalli y Neza",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdHgzNUE4YWZ0WlYtR2RwY3VoaHVyQWtzRFVHYTc4QnVTWHdnaF9POHlfZFV2WkVEczV0MV84dTY2T2l4Z2xtYXdhbHJBWlpCT3p1NXhpNzJscnRsVWZqMTRZN05SNlptMUtCWG1rcU5vb2p5NHhXR3dtSnh1UkR3eExmODBvdmtRWXFKRGpxenJuVWhDMGZIMW11ZlZweUV3X2o1TWJtMXZIWm1Id3lkNlY3SHc1M05Hb19oV0JTZkNJdkpSMU01WUtjZUtMSXNSNnNGZGdOVjlJV2Z2UXBxclo1MXM?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: Desarticulan célula de ‘El Doctor’, ligado a ‘Los Chapitos’, y abaten a ocho presuntos delincuentes",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcGd4SHJRSnZTOWREUm9Oa0xQQXdXQ2hhNHptcC1CYzZIUFk3aHFGOGRfWFRsLW9FQUxCZEFwNnJBMnNwNHgzQ0p3aS1xOGozaHBOeERLWThYZmxqTkNiOUVCbU0zcjM3bWdUVGlPRE1ya2toaWV0a2d5dWNZMzdoUFNKOWxzSDFsMS16UWNTUE9Dd3JhSjhIbVFzVkxZOGxsM0tsUlRIdVZDUjZrV1RPWkxBQi1vZS11bWg2SXplekNTejJDTFh1dnhRaXFYSk5FNi05a3JxV3dQV1BmR2c?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "Tiempo La Noticia Digital: Sesiona Consejo Nacional del PAN; Maru al lado de Romero🎦",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRFNlV6dU0wR2kzeUs5Yk1aY0pGdXdUbHk4bjFJektVQlV3d2RFQ2doZE9IbG9sVlRvX1l3eGtUMVFuOUdhTFh6OEllVlk4ZVFLMzdQWEFSZ0hvUVBpZ3p6QjZYU3BScGROWnZwNnN6enVxWDczbzIteHlkTng3SVZCQmpxdXBIUUlyQWVR?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "Reforma: Indagan a Edil de Malinalco y escapa",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12U1R1ZGJDSV9JMi1Gd1Z5REx1c1k2ZzdSYTlrOE41MmxESjVjYnY3SERhQlRRVEVmX0dpMmJuMnNwNUsyNGh0VGJ6NGVKMUlHODBrVllobU85T0FBeklYbUN3bVlXa1o1LWlRT3BreUg5czhPLXhqVkdR?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Norte: Confirma Mariana registro en MC; calla por contratos del DIF",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTnZMMm4wT3NSY0xyVk5mMVB3Si01aWRHWXViRlZvQ1FoOUJ1MGFwT0IxdjFHanpoYm11bkNPV18tU3plMHBwdmo0eEFzNzZGcWVWOHZhNWNZWlplQ3lTRGJrOWFNcUVEcGJrR01CQ1dqTkd5VzBGRXNlQTVrbWZBVkc3SVZoMnh1YjJMelhqcXpZRTUtNjdsNw?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Acuerdo comercial a alcanzarse con EU sería bilateral, T-MEC se negocia de forma paralela: Sheinbaum",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObFI3SS1UWXFYd19JLURmbGZqa0ZQdTF2MHk0b3pPUk1HRG9yd3RubTBVVnVpdXE4c1JwUmpSd0hUdDhGTFdKaF9IVnhKN3dZaGs4NXdDakdXRk1nTDc1ZkJlMFhPRjZFbUc4VEd3WGxjUzQ4NTV4VFVMbzhaS2JscklFQjVCY251VFRQeW45UGhpTGYtRGp0WW9DUE5aR3l6R0tSWjMtcnh5bU03ZkhUQ2RRR2x5c3JFRHJ2Mm1CQkE0X2dRY1kwSVY0Tjk0OTlvNm9GbHVWRHgyVWJTZ2FxZFktdDA4N0E?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Universal: Activan alerta amarilla por frío en siete alcaldías; se prevén temperaturas mínimas de entre 4 y 6 °C",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRmFXQ3RuQk5UUmtHV3Ztd1pUbWxPLUg3Q3c3ZjlINHQ0di1RYVM4VktwRC16MkZUWlVmVkwyVWI3S2MxNzBmem9BRGpWUG5ndDZMVkthaHp0Y29nU05Kb1k1U2VPVm41VGpZSUt3dEdtSGgzTmNsVjgtNnJnWEhGdzEyV3BxTldXa2NEdlVweEcxcV9qazV3Mm5MNFBYaUVSWTM3eWY5NDM3YVRrNTNJb00zSGtzWld0LTdzUk55UW9laVpYQ1BkOW9kX0V6RXJJTFotRjg4d1U?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Financiero: ‘Compañeros, no se peleen’: Sheinbaum para enfrentamiento entre policías y maestros de la CNTE en Oaxaca",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOGYycFJrWERYNlZLNTR0cUdXMnU3YUJ5aWhjZ0pRMUx0cGVEazF1RFhxMHpjNWtwQnNzRTlBby1ZT3lNOXowNnBYYzM0Z3VqdUV1VzQ0YjFjQmQ0MkdLT1o5MExKanpkOFRUYzByQ21qS041YnNScVU3VG9sM19WaS0tdEdjNDg0MmVXV2VwSTNQa1JvNDZud2daLVU4V3ZrWExaanNldkV1WmpUcmwycDRXb3BOS0NOQXlyNXV0SUlXRUZ2Wmd2Q1psQ2hGT0xIUGNPRFFtV0V1cTdMejl6NmI0ZF9oTVY0?oc=5",
+        "tipo": "Prensa Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=hN7Ls7V4RWQ"
+  },
+  {
     "id": 1796511604426,
     "fecha": "2026-12-05",
     "categoria": "Gaming",
