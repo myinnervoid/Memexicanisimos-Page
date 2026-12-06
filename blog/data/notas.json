@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796583606369,
+    "fecha": "2026-12-06",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Fortunas multimillonarias en México crecen 60% y evidencian brecha tecnológica",
+    "descripcion": "Informe de UBS revela que las fortunas de los 24 multimillonarios mexicanos aumentaron 60% en un año, superando el promedio mundial, mientras la economía creció solo 1.5% y la inversión extranjera en tecnología cayó 12%.",
+    "narracion": "El más reciente informe del banco suizo UBS sobre riqueza global ha puesto en evidencia una tendencia que preocupa a analistas y economistas: las fortunas de los 24 multimillonarios mexicanos se incrementaron un 60% en tan solo un año, al pasar de 167 mil 100 millones a 267 mil 300 millones de dólares. Este crecimiento supera con creces el promedio mundial y refleja una concentración extrema de riqueza en el país. Según el documento, el alza se atribuye a la recuperación de los mercados financieros y al dinamismo de sectores como telecomunicaciones y comercio minorista, donde operan algunos de los empresarios más acaudalados de México.\n\nEl contraste con la economía real es stark: mientras las fortunas multimillonarias crecían a doble dígito, el Producto Interno Bruto (PIB) de México avanzó apenas un 1.5% en el mismo periodo, de acuerdo con datos del INEGI. Esta brecha entre los más ricos y el resto de la población se amplía, y plantea interrogantes sobre la distribución del ingreso y la movilidad social. Además, la inversión extranjera directa en tecnología cayó un 12% en el último trimestre, según la Secretaría de Economía, lo que limita la creación de empleos mejor remunerados y la transferencia de conocimiento.\n\nEl informe de UBS también destaca que el número de ultrarricos en México apenas subió de 22 a 24 personas, lo que indica que el incremento patrimonial se concentró en quienes ya poseían grandes fortunas. Este fenómeno no es exclusivo de México, pero en el contexto nacional adquiere particular relevancia debido a la dependencia de infraestructura extranjera para servicios en la nube y otras tecnologías críticas. La soberanía digital del país está en riesgo, pues la falta de inversión local en innovación y la caída de la IED tecnológica profundizan la vulnerabilidad en ciberseguridad y la pérdida de talento.\n\nLos sectores que impulsaron el crecimiento de las fortunas —telecomunicaciones y comercio minorista— son intensivos en capital y tecnología, pero su expansión no se ha traducido en un derrame proporcional hacia la economía formal. La concentración de riqueza en unos pocos actores limita la competencia y la innovación disruptiva, y puede perpetuar estructuras oligopólicas que frenan la adopción de tecnologías emergentes por parte de PyMEs y startups.\n\nAnte este panorama, expertos coinciden en la urgencia de una política industrial que promueva la innovación local, la transferencia de tecnología y una distribución más equitativa del ingreso. Sin embargo, el informe de UBS no menciona iniciativas concretas en México para revertir esta tendencia. La brecha entre los multimillonarios y el resto de la población no solo es económica, sino también tecnológica: mientras unos pocos acumulan activos digitales y financieros, la mayoría enfrenta barreras de acceso a herramientas productivas y conectividad de calidad.\n\nEl caso mexicano ilustra cómo la recuperación de los mercados financieros puede beneficiar desproporcionadamente a los estratos más altos, especialmente cuando las políticas fiscales y regulatorias no contrarrestan la concentración. La caída de la inversión extranjera en tecnología es una señal de alerta para la soberanía digital: sin infraestructura propia y sin un ecosistema de innovación robusto, el país queda expuesto a dependencias externas y a riesgos de ciberseguridad.\n\nEn suma, el crecimiento del 60% en las fortunas multimillonarias mexicanas es un dato que debe analizarse a la luz de la stagnación económica y la disminución de la inversión tecnológica. No se trata de un logro colectivo, sino de un indicador de desigualdad estructural que requiere respuestas de política pública integrales.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "Xataka México: Hoy en HBO Max: la brutal y violenta película de Navidad que triplicó sus ganancias; es como ver John Wick y Mi pobre angelito",
+        "url": "https://www.xataka.com.mx/cine-y-tv/hoy-hbo-max-brutal-violenta-pelicula-navidad-que-triplico-sus-ganancias-como-ver-john-wick-mi-pobre-angelito",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Los estudiantes japoneses quieren trabajar en la industria del anime, pero hay algo que les preocupa: los sueldos",
+        "url": "https://www.xataka.com.mx/anime/estudiantes-japoneses-quieren-trabajar-industria-anime-hay-algo-que-les-preocupa-sueldos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Gratis en streaming: la epopeya medieval de hace 30 años que es uno de los mejores animes de todos los tiempos. Sus remakes no lograron superarlo",
+        "url": "https://www.xataka.com.mx/anime/gratis-streaming-epopeya-medieval-hace-30-anos-que-uno-mejores-animes-todos-tiempos-sus-remakes-no-lograron-superarlo",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon está rematando el regalo ideal de Navidad para la cocina: Freidora de aire digital de 6.5L con recetario",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-esta-rematando-regalo-ideal-navidad-para-cocina-freidora-aire-digital-6-5l-recetario",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: México tiene 24 multimillonarios y sus fortunas crecieron mucho más rápido que las del resto del mundo",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/mexico-tiene-24-multimillonarios-sus-fortunas-crecieron-mucho-rapido-que-resto-mundo",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: En México llevamos nueve años disfrutando a una de las mejores protagonistas de videojuegos de la historia. Arabia Saudita empezó hace solo uno",
+        "url": "https://www.xataka.com.mx/videojuegos/mexico-llevamos-nueve-anos-disfrutando-a-mejores-protagonistas-videojuegos-historia-arabia-saudita-empezo-hace-solo-uno",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: En 12 días se estrena el nuevo \"Guitar Hero\": Stage Tour Game para PS5 todavía se puede apartar en Amazon",
+        "url": "https://www.xataka.com.mx/seleccion/12-dias-se-estrena-nuevo-guitar-hero-stage-tour-game-para-ps5-todavia-se-puede-apartar-amazon",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Cómo tramitar la CURP Biométrica usando la credencial INAPAM como identificación oficial: guia para adultos mayores",
+        "url": "https://www.xataka.com.mx/legislacion-y-derechos/como-tramitar-curp-biometrica-usando-credencial-inapam-como-identificacion-oficial-guia-para-adultos-mayores",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Tu Samsung Galaxy Watch puede sonar o aparecer en un mapa si lo pierdes: así puedes localizarlo",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/tu-samsung-galaxy-watch-puede-sonar-aparecer-mapa-pierdes-asi-puedes-localizarlo",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Los supermercados se preparan para una nueva era: los códigos QR quieren tomar el lugar de los de barras",
+        "url": "https://www.xataka.com.mx/otros-1/supermercados-se-preparan-para-nueva-era-codigos-qr-quieren-tomar-lugar-barras",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Este control de XBOX con diseño de DualSense para PS5 ya tiene precio de remate en Amazon México",
+        "url": "https://www.xataka.com.mx/seleccion/este-control-xbox-diseno-dualsense-para-ps5-tiene-precio-remate-amazon-mexico",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Hoy en Netflix: Tom Holland y Robert Pattinson se enfrentan en uno de los mejores thrillers de los últimos 10 años",
+        "url": "https://www.xataka.com.mx/cine-y-tv/hoy-netflix-tom-holland-robert-pattinson-se-enfrentan-uno-mejores-thrillers-ultimos-10-anos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Uber quiere que más conductores usen motos en México y tiene un plan: dar créditos para adquirirlas y cobrar según las horas que manejen",
+        "url": "https://www.xataka.com.mx/automovil/uber-quiere-que-conductores-usen-motos-mexico-tiene-plan-dar-creditos-para-adquirirlas-cobrar-horas-que-manejen",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "WIRED en Español: Botones para apagar las emociones de tu pareja robot, rastreadores y consentimiento explícito: las nuevas reglas de China para robots humanoides",
+        "url": "https://es.wired.com/articulos/botones-para-apagar-las-emociones-de-tu-pareja-robot-rastreadores-y-consentimiento-explicito-las-nuevas-reglas-de-china-para-robots-humanoides",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Chivos expiatorios en la bancaria y corrupción en seguridad, escribe Raúl Rodríguez Cortés",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbUJSVXVlWG1TY0w5Z1JfRnFtV3lMUUljY0dWOGFwZy1tUnpha25RTXpNc2xMZlV4dmVBSEVDd0pzVDNNdXBrcTcyUW8xd0pvX0JGaTA5NzNwR0p2bEg3a0lhYVZKTVhfTDZfMjIzNzRvNVhKSTFFVlZRbjdiSkY2YktyUU1tdDdDSnpsazlCRVBDd2xWVEs5TEhGdW1aX3owNGNzU3pYdWZRaHJqQUM1ZWxKRXYwSDNSTTA3cmt3?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Universal: El rostro de la guerra: soldado ucraniano pierde ojos y manos por impacto de dron ruso",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTEQ2U2FDNUJtcnFVWUJpekF4ZnhudU1wcW5wN3MxcFJlU29sMnpFWGlLNzdwbjU1cDJ3bHpudWdVc2JvX1JMYXVKZFRJV1hmcmVTQ05mNENQXzE4MWV0ZWttdURsR1pQNVllaGo5dzRQenZub0pzS3NIUGxaR2ZSUmJOUlJJVTlpWmJDVGsyZThLX3hwQ2wzU29FbG9MVnpMeS1UVjgwQzFKZ0d2VjhIY1FFNWhKNC04b1A1cWJ5VVZhY1N4NG5rZ29TRGVMSzk4eTcxQWphSlh3MHU0dUhYdTdpaFo0alpDLVZMR3Y0ZUpoenRGM0ZfRUNjTVlXZ9IBkgJBVV95cUxPNzdXeUFpeWtaV2o5T3hzbTQyc2picF9OZW00VjVrNlhXeno2U0lQSV9PUXlJS0Fmd0pmVi1qNnUzbUpIWld6OGZVakdzcVpMcU1qNjZSdU9qRWZUalNEbVk3WE94SVZCSjR5d0RNS2NZeXZZMUdXV3dxNDF4QWFITFRYc0ZXbm91VU1TUkpCOThBMkhrdTgtbzdreUFNWFVJaTRzSi1YXzdEMUQxNTJHWjZhdGp4WXhTcURMQjU4dnJWWkdvUTBQRzY2Q0RGaVdKZmhHbFhVY3pxa1NJWGhmbkJrVThpRWFBM25kYllSYllTR3V3MmpKSTBMQU0yWU9LQ2p1ZEhUS0k5YnhTT3ktREVn?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Mundo Xiaomi: HyperOS 4: qué móviles Xiaomi, REDMI y POCO no lo van a recibir y se van a quedar con HyperOS 3",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMVk5SWY3RWFxaTJTSG9hT1JPWGlka1BuaGJpMFF4Z3hCMmJocDRDbzNqdnhDdWJGUzltTTFsUGg3RjRic2FnY2Z6bzg2Mjlray1CSWdxaXdZNEgxVUxxQWs2dFJnTjdjUm5keV9UZlF5NzB3dnVXbFltVmNfeVZVYVlVZlJiTWF6ZUpYMGVWdEV1YU9KZVR3eGNESl9pcUNIY1RrdkFfYmVrTHVtMGMzdUdsYkdldjlvc1HSAb8BQVVfeXFMUDdEX1czSENpb2dTVmlXQndjelVfTDlDTk1Ma2ljOHZjTXlDSTFMaFh4RGMwcHFHTU1UNW0yM2tKa1A1UlZ2VXNIbEktUm5DYVNMdzZZMWw2LW1DQWN1bUJPZEpUQk03UUtxeDBzUUstVkI5UHhSMzhUUVNDN09QOWxGdnpnOUdINExOU2UyMTN3NTJ0YS01VnhRY1gxNmllUkRLSzhBMkNCbllKdjd1NWRKMWdXNHF6dzZwbVotS00?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Yahoo: Wallet de Satoshi mueve 50 BTC de 2009: ¿es realmente él?",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHJCdjBJZk9HNHh5VHNoWUZfdzNhSzBjbk9RbXJnMW94NG9EOTFyU0M2UzV0NzF3Z1F0RXdqWmZRbXVaWmV1XzYyQUl3VWZaU0tKWGppZk5rdmhEQk44aEk1QXNhRHFrbzhfUEtXNi1QanFwMVNMeTg0SHZ0Uml6WWJERGJQa00?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Universal: Detienen en Miguel Hidalgo a tres presuntos escoltas con armas y más de 2 millones de pesos; no acreditaron portación legal",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaXZHMXl0NVd1Rm1hejd1NFlYc3lUYUozR3U1dFg0WER5aGpkLTdkWkt4MTZNckh5ZkEtWnhpamZHU0NmaEN6aGZKSDUyOWJfQkVwM0xGVnpvZVJva3hnWGt5WEg1M3hSN1hPQzhXVDFyUkVCMzRFUkdBWjRsM3ZsWEFUd1RyUHRNcU9fOURoek5XQ0tncXFabnNaVGFVcXMxVmJzRDJNVV9uVGx2X21TTlJweEduM1FrTFFwbmJzeE4wQ0otTWlYY0xRdEpWVjZEX1NaOVlCREtPYlVUTnVxMVo5RFc3R2hDUERBZVRySTM2WWlWODFF0gGLAkFVX3lxTE56Umo4NTctUm5pai1SVnprNDFIMENVZmNfenA2cEJzQ2thd2RuN1lFZHVlOHFOclRjNS16ZzJyRGplX1R2bEl1U2c3VF94a3NQV3ZXUUpqVmNnMHJSanhlRXEtNHEtNERfSzJlbERsNnJMMXpHcU9LQXNodmItV083Qzc5a1MwdXVVWlhvYVYxbnRfRGx2VU42U0ROelJGZ0VKSzBVVHA5RWRLWDAxRXRXWXh0Ri1JMHZMZi1uVWptM0dWLTM4aElCWmhwckxXV2UtZHRBNl93Q3ZtenpybWY2MlJmc2FIbGpieGR6YnVDOWhuTmd6VFh5V05qYXctX0E1c1RqTUlIS1FJNA?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "UnoTV: Entre luces verdes y un amanecer: NASA capta aurora boreal desde el espacio",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLS14MHBjMXVtZVl2dnJpNTk0MVlyODM2QmdyRDg1VXIzQTZqX3FkRWFvZm5Sd0F0WE42LTcyT1h3dURWUmp4R1JJSS1jWVpMTHZ3YjRTX0xhTFlQTHVVMi1xMTNqaENNVFhKWEd1TWpDaTNfOU5TSlJ3ODNQd1YyMDlsUkR1cHdXUFpGdTdqbUpoZEdQLUhPTmV3Sl9BYVRiNjZ0SzRUdnhjaXVoZDhmZENDUTE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "López-Dóriga Digital: ¿Qué cambiará al transferir dinero desde tu celular?",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWg0N2pFbnExWDdHaW9jbFV5eG1xZ2EwWDFnQ3RocENjeEM2ZnlWOWRzc0tkSFpqX21pWVR1bm1NMW1sa3RvUUNRY1pyc2hGaEdmY0xwRE40R3Mwand3TnNHWFd5YzI3aVhSS2JPWXZaUVJySTllY0hpUmViSUdPRFlEeWRFdm16dWhQZmszR3VsZ2RTMzRV?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Infobae: Un inversor de Anthropic advirtió que la IA puede llevar a la extinción si no se controla: “Ningún gobierno se da cuenta de lo que viene”",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNb28talBVV1hObnZWRmU2cXpGR2k5NEZIV0s0T2cwYU10RzRwemRfRG1IYmtZQTB4UUU4dVZkcTJPS0RzSXV1OF9nUUcwQk5vakxmM0JERGo0dGFwekxnSFpjZmdUaFlUemM5dXV4YkpkZUFKU0Q2a2hscmtKRVd4bjZEbWdtU3hxUlZMYlYwMlI1WTFjb0dGWE9XQ0ZnSU56VGFOR2NQdmgtaGpiRDJ3ZGs4VUhoSExUM1hLcEU0VVVZbHFDX1NGV2xNbEkzX3hFWjIycGxRRWxKUktCT3hWY3hnekQ0a24xOEhPZlIyY1dlMG9jYzRlMF82c3I2M01UUlVudlU2elJZTFZSTnluQm5R0gGsAkFVX3lxTE5UYUFFQ0hqb0Q1RzFhN1BKeWt4cnQtYXRRUHNTS2VSN21la3RtSlJySERDSXNwZFpMMWk5TGZnakZSem1udGpSbFlYbXp3b3BMV1NpTGphN0JuN3J3ZEtwTFVidndTbnVneUplX0ItZVN5QjFzN2ZBT2hqWWl5NHpmeFRqNDl6RXRsRnJKZ3FWUU84QnUwSVNHdkZZTzZUbXY4blEzQWY2Ym5tdzV6MjNtRXVXWFA5QmFxT0ZpazdiZDBPVHk4ODFRRHR5UWpFbTl4ZWQyYW9xT2d0cnJlZ0xLbHV3enRQU21LanBLR2l3VEpGcmd2aE9SXzlPdjloUmxsQnJLTHR2a3NnNTRuZzdxbXZsVjRkZkc5cnBZN2lNYWYwM1VRUWRmV25mYg?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=4RDByaSQeO4"
+  },
+  {
     "id": 1796580004729,
     "fecha": "2026-12-06",
     "categoria": "Farándula",
