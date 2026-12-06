@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796580004729,
+    "fecha": "2026-12-06",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Backstreet Boys agota preventa en el GNP; el Vaticano suma a Jennifer Hudson",
+    "descripcion": "La banda estadounidense agotó en menos de cuatro horas la preventa para sus dos únicas fechas en Latinoamérica, el 17 y 18 de abril de 2027 en el Estadio GNP Seguros. En paralelo, el papa León XIV encabezó un concierto benéfico con Jennifer Hudson en el Vaticano.",
+    "narracion": "La industria del entretenimiento en México registró este martes un nuevo hito comercial con el anuncio de las únicas fechas de Backstreet Boys en Latinoamérica. La banda estadounidense se presentará el 17 y 18 de abril de 2027 en el Estadio GNP Seguros de la Ciudad de México, recinto con un aforo estimado de 65 mil personas por noche. De acuerdo con la empresa organizadora, la preventa exclusiva para tarjetahabientes de una institución financiera agotó en menos de cuatro horas los boletos disponibles, con precios que oscilaron entre mil 500 y 12 mil pesos. La derrama económica proyectada supera los 400 millones de pesos, según estimaciones de la industria, y el gobierno capitalino espera una ocupación hotelera del 90 por ciento en la zona de Viaducto. La promotora confirmó que no habrá más fechas en el país, lo que convierte a la capital en el único punto de la gira latinoamericana. El antecedente contractual de la banda con el mercado mexicano se remonta a giras previas en recintos como el Foro Sol, ahora Estadio GNP Seguros, y a una relación comercial con promotoras nacionales que ha priorizado la exclusividad territorial. En paralelo, el papa León XIV encabezó el Concierto con los Pobres en el Vaticano, donde agradeció la participación de Jennifer Hudson. El evento recaudó fondos para programas de caridad, y la cantante interpretó tres temas. El pontífice pidió solidaridad global durante su intervención. La coincidencia de ambos acontecimientos evidencia la diversificación de la industria cultural: mientras el pop internacional apuntala la economía de recintos masivos, la Iglesia católica utiliza el mismo formato para fines benéficos. Para el público mexicano, la consecuencia inmediata es la presión sobre el mercado secundario de boletos y la saturación de la oferta hotelera en la zona de Viaducto durante abril de 2027. La empresa organizadora no ha anunciado mecanismos adicionales de venta, y la reventa ya opera en plataformas digitales con sobreprecios que duplican el costo original. La industria del entretenimiento mueve cifras récord en México, pero también enfrenta desafíos de transparencia en la distribución de boletos y de protección al consumidor. La crónica de estos dos eventos, el comercial y el benéfico, confirma que la música en vivo sigue siendo un motor económico y un espacio de disputa por el acceso.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "Quién: Backstreet Boys en México 2027: fechas, sede, boletos y todo sobre su regreso a la CDMX",
+        "url": "https://www.quien.com/espectaculos/2026/12/03/backstreet-boys-en-mexico-2027-fechas-sede-boletos-y-todo-sobre-su-regreso-a-la-cdmx",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "La Chispa: Papa León XIV llama a la caridad en concierto con Jennifer Hudson",
+        "url": "https://lachispa.mx/papa-leon-xiv-llama-a-la-caridad-en-concierto-con-jennifer-hudson/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Muere Marlyne Barrett, actriz de \"Chicago Med\", a los 48 años",
+        "url": "https://www.eluniversal.com.mx/espectaculos/muere-marlyne-barrett-actriz-de-chicago-med-a-los-48-anos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Cuando las mujeres replican el machismo, tema de \"Hombres íntegros\", la nueva película de María Aura",
+        "url": "https://www.eluniversal.com.mx/espectaculos/cuando-las-mujeres-replican-el-machismo/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Beto Cuevas quiere respirar en libertad",
+        "url": "https://www.eluniversal.com.mx/espectaculos/beto-cuevas-quiere-respirar-en-libertad/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Otto Sirgo sabía que era su última telenovela",
+        "url": "https://www.eluniversal.com.mx/espectaculos/otto-sirgo-sabia-que-era-su-ultima-telenovela/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Snoop Dogg demuestra su amor por México en el Simifest 2026; Miguel y Chet Faker completan la fiesta",
+        "url": "https://www.eluniversal.com.mx/espectaculos/snoop-dogg-demuestra-su-amor-por-mexico-en-el-simifest-2026-miguel-y-chet-faker-completan-la-fiesta/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: El \"Chavo del 8\" tendrá dos series y una película; Roberto Gómez Fernández anuncia nuevos proyectos",
+        "url": "https://www.eluniversal.com.mx/espectaculos/el-chavo-del-8-tendra-dos-series-y-una-pelicula-roberto-gomez-fernandez-anuncia-nuevos-proyectos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Mercurio anuncia su salida del 90's Pop Tour; cierra una etapa \"llena de grandes recuerdos\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/mercurio-anuncia-su-salida-del-90s-pop-tour-cierra-una-etapa-llena-de-grandes-recuerdos/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: José Ramón Fernández lanza duras críticas al futbol mexicano y los comentaristas deportivos",
+        "url": "https://www.quien.com/espectaculos/2026/12/05/jose-ramon-fernandez-lanza-duras-criticas-al-futbol-mexicano-y-los-comentaristas-deportivos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Es James Bond, no MacGyver: Robert Pattinson dice que Suki Waterhouse se quejó porque no pudo arreglar la calefacción",
+        "url": "https://www.quien.com/espectaculos/2026/12/05/es-james-bond-no-macgyver-robert-pattinson-dice-que-suki-waterhouse-se-quejo-porque-no-pudo-arreglar-la-calefaccion",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Sami Hayek, papá de Salma Hayek, revela la historia de la casa abandonada en Veracruz donde creció la actriz",
+        "url": "https://www.quien.com/espectaculos/2026/12/05/sami-hayek-papa-de-salma-hayek-revela-la-historia-de-la-casa-abandonada-en-veracruz-donde-crecio-la-actriz",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: “Sí, estaba drogado”: Pedro Pascal confiesa que consumió cannabis antes del show de Bad Bunny en el Super Bowl",
+        "url": "https://www.quien.com/espectaculos/2026/12/05/si-estaba-drogado-pedro-pascal-confiesa-que-consumio-cannabis-antes-del-show-de-bad-bunny-en-el-super-bowl",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: “No me siento el mismo”: José Ángel Bichir habla de cómo cambió su vida tras caer de un tercer piso",
+        "url": "https://www.quien.com/espectaculos/2026/12/05/no-me-siento-el-mismo-jose-angel-bichir-habla-de-como-cambio-su-vida-tras-caer-de-un-tercer-piso",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Infobae: Así reaccionó Paloma Cuevas a “Mi Gran Amor”, la nueva canción de Luis Miguel",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVkRnaTRMNEhfbHhuMEhuVFNfdFltZGZpdkExeER5OUhYVzVJb0ZFY0laNUJrdmY3ZDFmNGZ1T2tVZ3p6b1JjMEgtRElxUUlTSy1vdFFteF9hdFNtMGNQTUREaXdZUFBfUFEwQlRvVGdLTU1BZUdFd0lKczdOMmRDWUtJRGdNYUtHVllPV2ZhUzUzZThDbVdtaXcwVmxoLVc0NlBiNjAzWG5rM1B6MGhhbDR6Y2JRVG9h0gHTAUFVX3lxTE5VbDdNTUoyZGUwS2VVRW12RWQ5dTVYMjRaZUZTdXpmYk1lejlYSjd1cXZidHBGZFdvQ1RvQlVzMFVsMUtHQlZFam1ndGdTMExMZjM2czR3WExSWVFBMENUa3A1Y2JuengzaElpZE5wdTE0S29QaE5na2NhekRhSnAzdjZpOEJnMndJNTdnVWVCdGp2VmdlbzVmVVd0eU9jbGMyd3hQa05BbnItc04xY3F1Q3dMRDhnSWRjQWpORGdEV2ZiM3JnYWwwYzkxakROZHN1QjQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Récord: Dua Lipa sorprende con paseo por CDMX: visita la Biblioteca Vasconcelos y el Tianguis del Chopo",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSnhUSWs0a1g0RGxPZmpDaWc0RkxLb215VzNaSGJTZC1PcjVCanEzMkxzMnVEb0NPNTI5NzkzTVR4VVBjNjJCaG4zUUpFYWMyem8xUDNuUFJfYXdIcjNRTEZRWmxzRFh2Vk0yWmpTWU03cTN5LXpIQUtqS2ZBRngtbW1LWXNMejNBWjlEQW1PaGtuZi1ta2ZJT3lMUC1ZWG1VX05xSW1rTmFEMmdoV1NGZzJSRDhWQm90LUhCa1Y5ejIyNEl2Zkx6SGxmMmFJNjl1UmpfQzRqZm1laURwU1JDU09ZUQ?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Diario: Muere Marlyne Barrett, actriz de Chicago Med, a los 48 años",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDBUZXlReWMwUEMwU0VwUGhKRjVCTUlWRkg2WXV0WFltNkszN21VbEZvTjI0Tl9LclFDU1UyYWY0N0tmQUZvSmxVU29WcUZZeEZjQnFQd0otVWoxVUNRVXV3bVctT1hCR29ETG90WmR4U2U2eExDSEJYLXpqemFQMEVaeEZDVUUzNUV6ZE83UHFqaHdqTS1BWHpwQXhJYmRZZldyUkFpVTZDNTVvekxmYjZfc9IBuAFBVV95cUxQVjA5dEZNOUlPZHNSUHhzemloQzBpQ254V0xPOVExS3RpTXNzeUkySHQ5aUF4clY1SXY5MmlPaU9SV0lMOWdxTERHT3RKZnlSNkZCMmtyUHZ0bm56a2ZZeWxQOVFQXzBzWTFuRmQ2OXRkMG9Nd2lZNTZQZk9YaEFSclpsZmFPSGhVUC00TzZNcHJ0ZVhwb1g1eVlDdDVpRDlOY3BtQ3JXM01KclEycTdTbWN5b1BfN1p5?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Sol de México: Backstreet Boys en México 2027: precio y guía para comprar la membresía de preventa para boletos",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ1RTVjdqQlFlMUdYOFY0N25wbTlTS0VkclJsMmdva2RsUURCRk51SE5UUmp6LVhsLUxqWlFURWNTcFViTEEzcEwwaWsyeERmV05paF9lWm1ZMzVpRThNLW5IREMtZnhNb1dZNTh1N2xGaG9JcXUyRTlMYUZIeE0yblNoM2hNOWlIR1RucDIzOVF6aGhkS2ZCWlE5MU03RFFHOHJOVXVlVGkwaHA5WlUyU2tEcksxSWFfbkxvRFVSSmNGWWRLNDJyWXV4c01zNVZLZVNDM1QyR3dyU0lj?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Sol de México: SimiFest 2026: horarios, cartel y operativo de seguridad en el Autódromo Hermanos Rodríguez",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMmdnQlduRktrV0VFbUhOSFJYQ1U3ZHFGSldNQk55WG9OVGkyVjZYdjRFeE8yUGxLb3ZtMTBqRkFLUGJ3VUduMDREQWJjX3E1ZUhuUVo3YXhSeEtNRkRIaFJiLXBzODB1V1VVYUx0RGg0Qi1Wc3JCNkh0QnZTd0txYnVsQVRVa1hoeXh3Y01uU3hWaFpLbU1BNVhpdFV4dWN6ajhIMmpnSXNPZkVCQVN1LWFsdnRrZUdSdl9DSHREclBqOTJkN0xhaEZPZGh1bjBJeDU4?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Vatican News: El Papa: Acercarse a los más necesitados es una forma concreta de vivir la Navidad",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUh1M2FuRm5lYkNMMWhZcFBva1Z0OUF0dHBqMURRQ0VXdDJhdGlxZC05Ri1iVk1xa0UyZV85OWpzUkp6VkpvcWF1czc5Q1FGNHBnT2JWNEczdW5ldWN2X1JqMHdZMC1SZVVIR2g1bXhUdVVFTF9IR043RjZ4VnVkUTVkRFlaMnFmc1Z0ZkFPc2t1Vy1saGVxUWQ4eGVTaHlTdGRJZzJraGtteWo4ZHVrNWxOUG9Ndw?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "La Jornada: SALVAVIDAS PANISTA Jerge",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJRER5Wk8xYV9JVVpqNzlJbEMxdFFRbUtuakZ4amh3MEFjNjY2MDBSUlFvNnNPVUIwT3YwQTF5XzY3aHpyQ1V3dENfYjN1NUxlY0VfMzF3OUlMUmph?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "TV Azteca: Bruno Mars, extasiado por el Maestro lagunero Blue Panther; el artista se escapó a las luchas a la Arena Coliseo, muy cerca de Tepito en la Ciudad de México",
+        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNVndpOVAwOHdjVnRnVVgzdE1MS2pwSHA1SE9UQWV6REpWaTNWN3QtaDZPaUJzNExlWUZYNXpNZVBTRVdJSWUxMVJlVXRiNlloVjE0UzVlVlg3R0RNdGxXSTJUSnF1dkJjU2R5alJNTUVRb2hyUC1EWmtGMFZKc1E5SHZHSW5LQm1xNUtMZll3NGo4UlhkSzV6cFU5OWxybXo1ODBSRmR6NUtfQnF5RkZ6NGJfRGhCRFR0d09sbVFBOUY1c2VnOFdKQjNHNVBhRXMyZzdTclRwTDloRzZ6TTlEQkhWd1hjeTJFNXVSY3A2aWl1aXdLN1lOckZGTE5GbWUwUktRck5jRXg2UmRhdmxpbUR6SHJXNko5ZzEyR2dTVnFnY0psWU80MHpXTHRXZFp6?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=0XCwaVVtkaE"
+  },
+  {
     "id": 1796518805248,
     "fecha": "2026-12-05",
     "categoria": "Noticias México",
