@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796598005232,
+    "fecha": "2026-12-06",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Blasphemous 2 llega a iOS y Android: The Game Kitchen expande su metroidvania",
+    "descripcion": "The Game Kitchen lleva Blasphemous 2 a dispositivos móviles tras vender más de un millón de copias en consolas y PC. La versión incluirá todos los DLC y controles táctiles optimizados, con un precio estimado de 10 dólares.",
+    "narracion": "The Game Kitchen, estudio español responsable de Blasphemous 2, confirmó el lanzamiento del aclamado metroidvania en iOS y Android. El juego, sucesor espiritual de Castlevania, llega a las tiendas de aplicaciones de Apple y Google tras superar el millón de copias vendidas en consolas y PC, según datos oficiales citados por 3DJuegos México. La versión móvil incluirá todos los contenidos descargables y controles táctiles optimizados, además de compatibilidad con mandos Bluetooth. Aunque el precio no se ha revelado, se espera que ronde los 10 dólares, similar a otros ports premium como Dead Cells, que superó los cinco millones de unidades en móviles. Esta decisión responde a la creciente demanda de experiencias premium en celulares y representa una estrategia de expansión para el estudio, que busca alcanzar millones de dispositivos adicionales.\n\nEl movimiento de The Game Kitchen se produce en un contexto donde los lanzamientos móviles de pago buscan consolidarse frente al modelo free-to-play. La compañía ha optado por mantener la esencia del juego original, desarrollado con el motor Unity, y añadir compatibilidad con mandos para satisfacer a los jugadores más exigentes. En México y Latinoamérica, donde el acceso a consolas y PC de gama alta sigue siendo limitado por costos, la llegada de Blasphemous 2 a móviles representa una oportunidad para que más usuarios experimenten un título aclamado por la crítica sin necesidad de hardware especializado. La penetración de smartphones en la región es alta, y la posibilidad de jugar un metroidvania de calidad con controles táctiles o mandos Bluetooth podría ampliar significativamente la base de jugadores.\n\nParalelamente, la industria enfrenta un desafío con los costos de producción física. Según 3DJuegos, publicar un juego físico en Nintendo Switch 2 puede costar más del doble que en PlayStation 5 y Xbox Series X. Las cifras, que superan los 10,000 dólares por unidad en tiradas pequeñas, explican el auge de las Game-Key Cards, que reducen costos pero limitan la propiedad física. Esta situación afecta especialmente a estudios independientes que buscan lanzamientos minoristas, ya que deben elegir entre asumir sobrecostos o optar por formatos que no ofrecen el mismo valor al consumidor. En México, donde el mercado de segunda mano y la preservación física son relevantes, esta tendencia podría reducir la disponibilidad de juegos en formato físico y afectar a coleccionistas.\n\nFinalmente, Ken Kutaragi, creador de PlayStation, reveló que el nacimiento de Xbox fue parte de su intención secreta para impulsar la competencia, según declaraciones recogidas por 3DJuegos México. Estas palabras, aunque sorprendentes, subrayan la complejidad de las estrategias en la industria y el impacto duradero de las decisiones de los ejecutivos en el ecosistema de consolas.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Llega a celulares el sucesor espiritual de Castlevania: uno de los mejores metroidvanias de los últimos años finalmente estará en iOS y Android",
+        "url": "https://www.3djuegos.com.mx/aventura-plataformas/llega-a-celulares-sucesor-espiritual-castlevania-uno-mejores-metroidvanias-ultimos-anos-finalmente-estara-ios-android",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Encuentran referencias que confirmarían la conexión entre GTA VI y Red Dead Redemption",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGFFLV9IU2NwTlpGVWRxZDZlZWRWc0NHVDhLc2dLN2hFRTVPaHV6VFVxMERFSTdwLUxRRU5nV0YzMUhDUUJXbHhLdGlONTBBTmhTcmkwaE15Uktnd0x6VEk1d3NyTUJIcWhZYzRyU1JDZ3hoNEotaHpndkY3aEtRM0ZGM0dKbEFrS0FkY1ItTDFJWVlxT2xKdUFmcHBxdVUyc1FwUkNBbw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: En 12 días se estrena el nuevo \"Guitar Hero\": Stage Tour Game para PS5 todavía se puede apartar en Amazon",
+        "url": "https://www.xataka.com.mx/seleccion/12-dias-se-estrena-nuevo-guitar-hero-stage-tour-game-para-ps5-todavia-se-puede-apartar-amazon",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: La música de GTA 6 llegará en vivo a The Game Awards 2026 con una presentación especial",
+        "url": "https://latam.ign.com/grand-theft-auto-vi/115597/la-musica-de-gta-6-llegara-en-vivo-a-the-game-awards-2026-con-una-presentacion-especial",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos: Publicar un juego físico en Nintendo Switch 2 puede costar más del doble que en PS5 y XBOX. Las cifras ayudan a entender el auge de las Game-Key Cards",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOVYxVFR3ZjQ4UjZXMk5hQ0dPOVo2UWVLWm1NLTg1X1dBcFBsbGZnLVc5Rjk3VDJuOU1fS1RwTS0tZEU2eTluY1VFVnlBZWtxcUhSSFk5U09kdEZ5Qkx1Q04wblhiLUFNS2ZGOEljcE1KV0RuUmUyOWR0cTBrWURmM2F0YXdva2diWG9hcWkxQ0dGVEdEdjBOOUVTNmQ5Rkg1LW1LTkhGR2NpVWNsOG5LaXZLNTJqV0R3RkxQN2x2YW40eVBiZ3dJUHFRMko3bnVEVlZlcWIwMndhQ19oYnN3cm9QRlFuR0FncmdwRUdvYXF4cHNyQkcwcnJ30gH_AUFVX3lxTFBMbUY2X1NRcjNqVktremxtdnFvdFhrcW14YVVCSm9pQzhpTGlrSlVIWEt0dVRtUzFkLV9VU0t0NEozdndDMlJFd25qRVpXbVFacW1valZhMVdtSHhjUUJ6eUk0ZjR4VU51Q3k1WjZnOUVGNkZlU2VfalBManZXTEhGbnFIeGh4ZzRpVXVKSUlRMklnMTJWNVBxeGpuNEZhY1FXUEtNVUhlT1BKNF9kQjh0ZGR2d3NZMmt2Y3dmY2JFc1NyRGo3ZXp2d1hMYkRDMFNlT3FsMGFOOEtlbHRmdk5fS09ENVpVekZySm96ZGNjWjVsNXJKLUlLUXpoQmFvZw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Ken Kutaragi, creador de PlayStation, sobre el nacimiento de Xbox: \"esa era mi intención secreta\"",
+        "url": "https://www.3djuegos.com.mx/industria/ken-kutaragi-creador-playstation-nacimiento-xbox-esa-era-mi-intencion-secreta",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Estos son los ganadores de Juego del Año en The Game Awards desde 2014",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU2ZTcC1HZXJCc3VNZkRsczhQb2s2eTdNWG5NSG5rSE1qV19MVnN3SjJ5N1ZMaHd0TUVTRTZjODV6NnU1dnM3Y3h5MlZ6OFBibzh6MDRBNU91cDBKcDNSY3RvbmgzLWJlMTE3Skk1eERNUnV5bVRONTJOVFZEYkFWMmNZRDNuU2R2MjZ2aFlDVzZ4UQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "VidaExtra: El día que Brasil troleó a Nintendo con la NES y los japoneses no pudieron hacer nada",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVVtYnA0bDJITm1LR3k1d08wX1dIMGJSR1RwbkdnLU03RWMtVDRRUUhHcDk3MEpzTE90RVRfWXJmd2RQa2dJQ2ZpTTdOOE5KdG1Ndm55bGZhLVFFdS03WUdFZ0pYLVRneVB5NEFkQzN3ZHRYWE9fLU9FSnZaUnF2b1pVYUY0RDdDLXB0U3JDNGVHSk9Zd0p6M05yUnZ6a2psYW44QlhPSHBpV0hW?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: GTA VI reveló el destino de este personaje de la quinta entrega: Trevor se salió con la suya y Los Santos suma un nuevo criminal a sus cárceles",
+        "url": "https://www.3djuegos.com.mx/sandbox/gta-vi-revelo-destino-este-personaje-quinta-entrega-trevor-se-salio-suya-santos-suma-nuevo-criminal-a-sus-carceles",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Hacker usa Denuvo para piraterar muchos videojuegos",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54LTNWTGlzYTh0RW01T3V6bS02MHk4SGhGR0VlUWtpNEY0Yk8zWFVYVlNPVmo5Q0JJTXROZXd0aDRYT2FBSGYtZWhHSmdSYVZjN0V0NDloTlEwcm9HbTE4eGZEU2ZMNzdRNDVUUzBQNF9oVUxMVFk5ZQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "DiarioBitcoin: Steam canceló su Next Fest de febrero de 2027 y dejó a estudios independientes al borde financiero",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFZxbmNSN0hJQWozcGxDNGRjZG9JQXZRdjJDeWx1N21Cc05sclA2czRRZlZEWVFwQ2R1ZG5zd1BSZ3lLeFJYUlpzWVVvU1dFMWdCZWJNSUlHanQ2TnBkOVhranpKelpXMXBDNmNBMEtJWFViaEVFQlhSZ293VHUzc1FYYmV4NEE2MnFSTzJOTDBkR09Iam4tOFJMSW9BU2Q3UFdZai03dVNrbUlCcGJYOHk5bi15QUxfWXp4bEVBc0EwamNidGZwNFY5RU9TdDE2aEhPSm9nUQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Fortnite se reinicia con un nuevo capítulo: mecánicas, Pase de Batalla, isla inédita y cómo funciona el Infinite en el battle royale",
+        "url": "https://www.3djuegos.com.mx/battle-royale/fortnite-se-reinicia-nuevo-capitulo-mecanicas-pase-batalla-isla-inedita-como-funciona-infinite-battle-royale",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Spider-Man: Beyond the Spider-Verse estrena adelanto que conecta la escena postcréditos de Un Nuevo Día con Miles Morales",
+        "url": "https://latam.ign.com/spider-man-beyond-the-spider-verse/115605/spider-man-beyond-the-spider-verse-estrena-adelanto-que-conecta-la-escena-postcreditos-de-un-nuevo-d",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Marvel's Iron Man habría sido retirado de los Game Awards tras la filtración de gameplay del juego",
+        "url": "https://latam.ign.com/ea-motive-project/115598/marvels-iron-man-retirado-the-game-awards-filtracion-gameplay",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "The New York Times: Los mejores videojuegos de 2026",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeWVxTGdFN0l1MEpObjEtb2VLM215NUFwTW95M2lUYUFuejJyVmJVUU1HT0h2MHNBaXppSzRfRXd5Z181NGdJLTVORWNkcTQ4X1FVZ0o2MEF5djJoXzUyT3pKUjR1b0lIYWxqZk1vOEhmRjY1VTh0SXdoRjhDZkd5OG95bF9Id0JSVDNwVlE2Sk4?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "3DJuegos: Publicar un juego físico en Nintendo Switch 2 puede costar más del doble que en PS5 y XBOX. Las cifras ayudan a entender el auge de las Game-Key Cards",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOVYxVFR3ZjQ4UjZXMk5hQ0dPOVo2UWVLWm1NLTg1X1dBcFBsbGZnLVc5Rjk3VDJuOU1fS1RwTS0tZEU2eTluY1VFVnlBZWtxcUhSSFk5U09kdEZ5Qkx1Q04wblhiLUFNS2ZGOEljcE1KV0RuUmUyOWR0cTBrWURmM2F0YXdva2diWG9hcWkxQ0dGVEdEdjBOOUVTNmQ5Rkg1LW1LTkhGR2NpVWNsOG5LaXZLNTJqV0R3RkxQN2x2YW40eVBiZ3dJUHFRMko3bnVEVlZlcWIwMndhQ19oYnN3cm9QRlFuR0FncmdwRUdvYXF4cHNyQkcwcnJ30gH_AUFVX3lxTFBMbUY2X1NRcjNqVktremxtdnFvdFhrcW14YVVCSm9pQzhpTGlrSlVIWEt0dVRtUzFkLV9VU0t0NEozdndDMlJFd25qRVpXbVFacW1valZhMVdtSHhjUUJ6eUk0ZjR4VU51Q3k1WjZnOUVGNkZlU2VfalBManZXTEhGbnFIeGh4ZzRpVXVKSUlRMklnMTJWNVBxeGpuNEZhY1FXUEtNVUhlT1BKNF9kQjh0ZGR2d3NZMmt2Y3dmY2JFc1NyRGo3ZXp2d1hMYkRDMFNlT3FsMGFOOEtlbHRmdk5fS09ENVpVekZySm96ZGNjWjVsNXJKLUlLUXpoQmFvZw?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "VidaExtra: El día que Brasil troleó a Nintendo con la NES y los japoneses no pudieron hacer nada",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLVVtYnA0bDJITm1LR3k1d08wX1dIMGJSR1RwbkdnLU03RWMtVDRRUUhHcDk3MEpzTE90RVRfWXJmd2RQa2dJQ2ZpTTdOOE5KdG1Ndm55bGZhLVFFdS03WUdFZ0pYLVRneVB5NEFkQzN3ZHRYWE9fLU9FSnZaUnF2b1pVYUY0RDdDLXB0U3JDNGVHSk9Zd0p6M05yUnZ6a2psYW44QlhPSHBpV0hW?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "DiarioBitcoin: Steam canceló su Next Fest de febrero de 2027 y dejó a estudios independientes al borde financiero",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFZxbmNSN0hJQWozcGxDNGRjZG9JQXZRdjJDeWx1N21Cc05sclA2czRRZlZEWVFwQ2R1ZG5zd1BSZ3lLeFJYUlpzWVVvU1dFMWdCZWJNSUlHanQ2TnBkOVhranpKelpXMXBDNmNBMEtJWFViaEVFQlhSZ293VHUzc1FYYmV4NEE2MnFSTzJOTDBkR09Iam4tOFJMSW9BU2Q3UFdZai03dVNrbUlCcGJYOHk5bi15QUxfWXp4bEVBc0EwamNidGZwNFY5RU9TdDE2aEhPSm9nUQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintendúo: Rescatan el cartucho de lotería de la NES que Nintendo nunca llegó a lanzar",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qQndnTG1uc0VuVHp6MjFhWWNhLVRGNndiNDFtSWtJV1pZRWxSclR4cHBOaE9tZktYWUM2bGw0X19xSHFYVE9XMHlmX2pDRldUdzdOZXFTbXdzSGF2WnpUYUk3SQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintenderos: Más de 20 shooters rebajados en las eShop de Nintendo Switch 2 / Nintendo Switch que triunfan ahora mismo",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUUU5WUhZdGNESFpSMk5SZUZNMVJZaFpmYXNWR1U3NDd5Ukp3T0o4SW5JMVJMMWQ0MG5hU3p6cXdtMV94WlduVEFPMnlfYXN4bGQ2dlVhV1FTZXZjdXQxb09VSWplZUxBSjlHQ1hNSVdNQmo0Wm5jcTlGdHdtbjFQOUFvX1cxd3YwdWhzNjBubFB0RkhPOUY3Mk1JME94VDZybzE4TzIxWWdKWGRVYW9RRHY2eEpNNkZLQm1fVmo3ZnpvLTgxZ19yb2VOX19lWUpoUk5xQlZtY1RzWW92MENJUlhub1A?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "3DJuegos México: Ken Kutaragi, creador de PlayStation, sobre el nacimiento de Xbox: \"esa era mi intención secreta\"",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVViXzFLcEpYVTdCWGRmT3U0MjZRdHBEalk4YXZPendVeEtORTV6SjZmbkF5TzJWemxlekZ3VUI0bWpLUnRZS20xcmVQdmxIX2x0d2xnMlVDa0hPTUhyRjhpbHl2Zko0RUtpQ3czemlhLWVPbjEyREJGazRmSHRpc1FkUHFpZnhhWnRDaE9pQVo1MjNCeXVscXRPMHNJenBRT1dEOXgyXy0wQzBLUzNUN21Xd0Q1QdIBuwFBVV95cUxNdHplV05scFV5eGV4WjNJazk4aEZDOURUTVBVYzBubjFpVUx1Q1FKeVA3UVFLUUhtb0ticGwzS3dFQVpXT3FTNlNaTDBrSFVNa3VaeXdyTUszWmNmaTFlNUdOeDVaVUxCaDVYV1VmNEhLekd1UFVkdGxWcE51Y0hhZW9pZVg4dEtnRmV5X1NWMm1RcE56aVI2LUc2enA1YXhCVGZyNE5qUXREMTdlUUVSdE9kdUlxRGEwSDJF?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "LEVELUP: Tomb Raider: la reciente trilogía de Lara Croft tiene 90% de descuento en XBOX y PlayStation y puedes llevarte 3 juegazos AAA por un precio muy bajo",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQV184anh0UGNQY2M0S1pMNkhUUER2UTJMbFRtb1FCSUREQzlPNWlUUXZyaE00ZXRGUG9rVEtBLXdVMnJ2MFQ5UTRPYlY0aUZlR3hhU1FnZnAzYUZQQTRuc3dkQnQzS0xvRDdPcEZEX3hfaWx2d0JJSTEzRnNNVHF6d1RpUTM1ZTBEeXdXb2laR2VnQjl2LU9SVi1nOWhrYTVJdkVBVjBNQTh0eWNpQ3JXS2ZyRWNmLWQ3U3dMYWw4YzBSMmVaSGZvUl9NVjJKVTRuX0JHdXBYX2g3Z3U5ZVBmUWNJcVJURmxRODVhalB2SEhlcDBKTmlDODZwVWVfNE5ZVU1LZWQ4QlJtNmtX?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=373sz2Zk9QE"
+  },
+  {
     "id": 1796583606369,
     "fecha": "2026-12-06",
     "categoria": "Tecnología",
