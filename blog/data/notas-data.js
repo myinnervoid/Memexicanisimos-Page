@@ -1,5 +1,131 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796684405465,
+    "fecha": "2026-12-07",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Bungie insiste con Marathon gratis y Bethesda cumple sueño de fan terminal",
+    "descripcion": "Bungie abre acceso gratuito de Marathon del 8 al 15 de diciembre pese a solo 2,719 jugadores en Steam, mientras Bethesda invita a un fan con enfermedad terminal a probar The Elder Scrolls 6: Sentinel.",
+    "narracion": "La industria de los videojuegos vivió una jornada de contrastes. Por un lado, Bungie anunció una nueva semana de acceso gratuito para Marathon, su extraction shooter, del 8 al 15 de diciembre en PC y consolas, a pesar de que el juego registra apenas 2,719 jugadores conectados en Steam, según datos de la plataforma. La prueba incluirá el modo cooperativo permanente Expedición y nuevas variantes PvP, en un intento por recuperar una base de jugadores que no respondió al lanzamiento. La decisión corporativa busca retener comunidad antes del cierre del año fiscal, en un género saturado y altamente competido como lo es el de extracción de botín.\n\nEl movimiento de Bungie se produce en un contexto de presión financiera. Marathon, cuyo desarrollo habría requerido una inversión significativa, no ha logrado consolidarse frente a competidores como Escape from Tarkov o Hunt: Showdown. La cifra de 2,719 jugadores simultáneos en Steam es un indicador duro de la falta de tracción, y la estrategia de acceso gratuito recurrente sugiere que el estudio busca justificar la inversión ante Sony, su casa matriz. Para los jugadores en México y Latinoamérica, esta promoción representa una oportunidad de probar el título sin costo, aunque persiste la duda sobre la sostenibilidad del modelo a largo plazo y el posible impacto en la comunidad si el juego no logra retenerlos tras la semana gratuita.\n\nEn paralelo, Bethesda protagonizó un gesto que trasciende lo comercial. La compañía invitó a un seguidor con enfermedad terminal a sus oficinas para conocer a Todd Howard y probar The Elder Scrolls 6: Sentinel durante más de una hora. La versión temprana del RPG confirma avances reales en su desarrollo, según reportó IGN Latinoamérica. El jugador temía no sobrevivir hasta el estreno oficial de la entrega, y Bethesda convirtió una petición personal en un hito de relaciones públicas. Este tipo de acciones, aunque excepcionales, fortalecen la confianza de la comunidad y humanizan a los estudios en un momento en que la industria enfrenta críticas por prácticas agresivas de monetización y lanzamientos precipitados.\n\nAmbos hechos reflejan las tensiones actuales del sector: por un lado, la necesidad de las compañías de justificar inversiones millonarias mediante estrategias de retención agresivas; por otro, el valor de los gestos humanos que construyen lealtad. Para los gamers mexicanos y latinoamericanos, el acceso gratuito de Marathon es una invitación a evaluar un producto que aún no convence a las masas, mientras que la historia de Bethesda recuerda que detrás de cada lanzamiento hay personas y comunidades que merecen respeto. La industria equilibra promociones agresivas con gestos humanos que fortalecen la confianza, y en ese balance se juega su credibilidad futura.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Marathon se niega a morir y anticipa otra semana de acceso gratuito junto a nuevos modos de juego",
+        "url": "https://www.3djuegos.com.mx/shooters/marathon-se-niega-a-morir-anticipa-otra-semana-acceso-gratuito-a-nuevos-modos-juego",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Los creadores de League of Legends estarían desarrollando un juego de fútbol",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2FPZm9iQXJBZ2FJMnRFeDVVd1JZQzJEMnlGWmxMVHJaMnFLWkJMR2o4V0xzNjR1djNNb1BiNVRLNE9pNGhlUlhmaDUySzFiN0ZIdUhka3phRmdkRGhveU5mbXo0cXhaaWQwYkVnMlh1aHlIS1hGZDhPXzV6OVYtTFk5MnoyWUVIelVoOW83UkJMbndxYzZBUWhB?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Bethesda cumple el sueño de un fan con enfermedad terminal y lo invita a jugar The Elder Scrolls 6: Sentinel antes de su lanzamiento",
+        "url": "https://latam.ign.com/the-elder-scrolls-vi/115614/bethesda-cumple-el-sueno-de-un-fan-con-enfermedad-terminal-y-lo-invita-a-jugar-the-elder-scrolls-6-s",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Nintenderos: Comienza hoy la promo para conseguir 11 juegos totalmente gratis en Nintendo Switch: pasos a seguir",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHJSeVYxWF8zNFJVUEd6bTBnT0YtckFLQ3VzelhKUm5ZZzNzS3FHcG5MOVFxVVU4QUxnZDJfVjZfcV96dzBMMjNJSHQxQXJwRzVueGhzTGVVUWRKNG1kQlhQaGFYeHRaNXZ6bno2WHZfQmFvNUs3bXRPRFhqVXFZZ3dnVk9mY3BndENIaGNKelc0RDNVdFRDUkx6MmlMdHR6cFpDWHdSaG1KQlQ5OVF1REFnOWQzRFZUYjFNYmNuWkRoX2ZMVjljdTMwLThJeGdC?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: Uno de los responsables de los primeros Halo se ofrece a colaborar con Methodical Games: quiere ayudar a crear el nuevo capítulo de la saga",
+        "url": "https://www.3djuegos.com.mx/shooters/uno-responsables-primeros-halo-se-ofrece-a-colaborar-methodical-games-quiere-ayudar-a-crear-nuevo-capitulo-saga",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Tags > Nintendo Descuento",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lTHRsX2xxQWVVQUNkSldtbUpaZlRjTTlRTVVYYWF4UDdjdHVHRDYxVnJZaTVLY2xkOFNIVC1JZWRkT3QwRlJiTEVPMkE5M091MTJsclk0dEFFQQ?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Grave Seasons estrena nuevo tráiler de gameplay y anuncia edición física antes de su lanzamiento",
+        "url": "https://latam.ign.com/grave-seasons/115613/grave-seasons-estrena-nuevo-trailer-de-gameplay-y-anuncia-edicion-fisica-antes-de-su-lanzamiento",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "WIRED: Regalo de 11 juegos gratis para Nintendo Switch por Navidad: cuáles son y cómo obtenerlos",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlZRUXlseUdUdFRZSGUzQ3Z3YTNjLWtCUVQ2ZFVfbWhra1RLclN2Mzd6SG5mQlhBb3hZTXZ1Vy1DQmg0aFpwUDV2MmNGbVRMcUwzRHpBRmcwMEt6elpIc0tzY0E1dE93eXRTMTZFMmJUOUNOM0d1SVRUMEduZmRqMmFOYzJfQXNFdnBhQ2tQaHI3d2Z3T00yMVJNUzUyVkxnSG94aUY1NTNlZWlraG9tSnNWV1A2T3ROaHZz?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "3DJuegos México: GTA VI deja de ser el rey de Metacritic y Zelda: Ocarina of Time vuelve a recuperar su lugar como el mejor juego de toda la historia",
+        "url": "https://www.3djuegos.com.mx/sandbox/gta-vi-deja-ser-rey-metacritic-zelda-ocarina-of-time-vuelve-a-recuperar-su-lugar-como-mejor-juego-toda-historia",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Disney estaría cambiando su estrategia con los estrenos de cintas animadas",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3BNaXlfMjJ3TGJaclk1N3NfQ0VFcy04ajB1bGRTRVZjZHFwX3R5a19FZk1uOHpjOElMYlF3b2NmTElmMzl0T0QxMl9vRmR4LTl3R25LNzJ2b3Vuank0VGJLYTRPUG9CN2hXS2ZkalM5YkNCb2JOTUxYdnpZTDJLbjhkTXB3RVpLRWRXSGNsbmtyZnpVTzM0?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Fortnite rompe récord mundial de conciertos digitales tras reunir a más de 19 millones de jugadores con Drake",
+        "url": "https://latam.ign.com/fortnite/115611/fortnite-rompe-record-mundial-de-conciertos-digitales-tras-reunir-a-mas-de-19-millones-de-jugadores",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Nintendo Switch regala 11 videojuegos en diciembre; así puedes conseguirlos gratis antes de Navidad",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmlhRHJPcVRjejc1eDlOX3Rub3ZYQ0NJemUyYnJpVjNXNWMtZzlyc28ycmFaZDl1NXVMckdZTnJQZEk5X1pXVk1tUE9GS1l4UGhiRWgxdF9UNHJJMGVXaXBBN1R1NVJibDdRbFVuenUtNW82T29aaFcwcmNvNzNOX2h5SnNRRk5EUDExUjJtdXJBdzY2b2tiU1RheHNaaWFEMlAxUlVDT25KYm1JSExXMXM0dWtmbnF0MFVIZ1BZamozUVJwYWlGcE9zY1VIaFpuUzJsUDZxdVU?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Llega el primer tráiler de la nueva película de Los Simpson",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWG1hM2VmMzBBXzlua2lfdWZIQlZWLXA4TlVrNllMV0lLLTFPTG9fdjBLNVFxeFloSDc5amswMXByeHhGbkduZXlvZU1lNUpRQXpsX2pubDBHeE5oOHRlSW5Gc1FycVlpQ1dPUjEwa3FOcXpCSWxsVHhISXhJTmh0RkY2dw?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Atomix: Primer tráiler de Spider-Man: Beyond the Spider-Verse",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qRmlGdVp3dkh2Mmxjc3JneEs4dHlqRjBVbmQ3QUhtV09aVVlkWW1hd3NxNlVjSDNPNlk1QWZncWM5enUweXBqLWpndS1jWldDWkJtck5MNkw0bkxHR1VTMG1WVkx3N01McTgxRzBiUFhQUEtpMFp6cmhR?oc=5",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "WIRED: Regalo de 11 juegos gratis para Nintendo Switch por Navidad: cuáles son y cómo obtenerlos",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlZRUXlseUdUdFRZSGUzQ3Z3YTNjLWtCUVQ2ZFVfbWhra1RLclN2Mzd6SG5mQlhBb3hZTXZ1Vy1DQmg0aFpwUDV2MmNGbVRMcUwzRHpBRmcwMEt6elpIc0tzY0E1dE93eXRTMTZFMmJUOUNOM0d1SVRUMEduZmRqMmFOYzJfQXNFdnBhQ2tQaHI3d2Z3T00yMVJNUzUyVkxnSG94aUY1NTNlZWlraG9tSnNWV1A2T3ROaHZz?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Nintenderos: Comienza hoy la promo para conseguir 11 juegos totalmente gratis en Nintendo Switch: pasos a seguir",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeHJSeVYxWF8zNFJVUEd6bTBnT0YtckFLQ3VzelhKUm5ZZzNzS3FHcG5MOVFxVVU4QUxnZDJfVjZfcV96dzBMMjNJSHQxQXJwRzVueGhzTGVVUWRKNG1kQlhQaGFYeHRaNXZ6bno2WHZfQmFvNUs3bXRPRFhqVXFZZ3dnVk9mY3BndENIaGNKelc0RDNVdFRDUkx6MmlMdHR6cFpDWHdSaG1KQlQ5OVF1REFnOWQzRFZUYjFNYmNuWkRoX2ZMVjljdTMwLThJeGdC?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "DiarioBitcoin: La escasez de PS5 lleva a Sony a aceptar reservas de consolas reacondicionadas",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkxlYzdpeUlIdXBxeFlRNUNMM21HUDlTWXR1ZmpDc2ZvZkRGZ1RXVHdMWTc4WndGZDVJdUpVT29tb3RsOFJhUUotQ2kzbFVEYUt3cGNYcUZpLUk4eENiR0JkQmJUVWtnU0dwZV9JYjdCTklOcXR6QUpsUnpOOHkxZjBzeVdZN2ZHdUpNNHpHWHVET3VlQVhOT3Bial9FVVZZZjhfVVBZSlc2ZzFrZWc5YU80Wl9EcUhOOVBneA?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Ruptura360: Nintendo Switch regala 11 juegos gratis en diciembre 2026",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeG1wckxuWVR3QTJ5VlUyUUFudm5NZFZsMzExMkJ0cEpyWUg3NkRxT3V0dnZ5dzh2dl9IMzhkc0Z2eExYT2stb2NHczVPb2VWTXhNbXdLbXgzd21ZWGl0Y1AtRnV1M0pwcEZ6QkdhTFJKRktUU25fa09POERmOGp1SE5hVTc?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "El Informador: Juegos gratis para Nintendo Switch en diciembre de 2026; fechas y requisitos para conseguirlos",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZURkbXBCd0tJRk05cFlmUk54NGROTm9jRUZTRGdtc0ZxUGU2Z3FIbzN6OEZPVFctaWVhWXVhWUlSTUg3ZGdVUjRRRUI5U3U1T0podkNaMExET2Z0eWdjRmVCOF9kaGNkdnJfRC1nYmNJZGNJaENmNXo1VVd2X0dseFMwSGp1SnRIV285dEVyM2NQWWpMemgtRHlxaGtPYlk2TEczeGRNWGVVdERKMHRxMWhSeDFWcVYzUlI1ZmpXY1pELTMtNU1LT3lJcDg1cWFITmdZb25PN0NYMXJUNjUzcVEySdIB6AFBVV95cUxPT1pmN0NnWHNRWVVwY2ZUSS15a2VuQzY5eEtOMTVKRTE3ajJXNEFDems0SVNMQTZQZ1RrTE5XV1M1akdwazk4NHhkRk1iZ2Z2NDZfUzVEdWE0VVRKX2xyekppMVpsbjY1TUVYMHhvR2NfYlVfelhWNUQtc05SMUlRaTFpS3YwQXZ6aEUxM3FLbzIyQ3oydEtmX3hQTUlpdGNsbWVyLXdHbnFXWHg4RXJpcWN6YUxJWFFEMXYzZ1lwS1FUZkM1cjJBLTcxT2NtcUNIdm82TXhOekNuQ2o4ZDZKRGcwY1hPSFRQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Revista Merca2.0: Nintendo Switch tendrá 11 videojuegos gratis en diciembre de 2026, cómo conseguirlos y cuáles son los requisitos",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcXFrYmpaWFVmR0JfVHZ0Q1ZVSm50bTZLRW8yRmhxYXFjWjV0MkpuSnZ0cnFCbVc0aFRBWFdsSFZoOFBZalNFNU1Qc2tVazFxbUpsVjFaR2JKS3Z1ZExpV21pMk1YSEpvODBDajk3LURLdDgxMXlBLWJxcXc5Nkh2eXAwdVc3WFRQRVZFRVRUc0c4cndzSUNETVFWNThFY2RaNEdaMWwyUXJWM015eVpjVU5hYzVfR3pFU3UtZXdySkN1am16NjNEai1FMHBUNkV4N3c?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Fanáticos del Hardware: Análisis Persona 3 Reload en Nintendo Switch 2: la Hora Oscura también brilla en portátil",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZTJwRTdBQjlXVDI4QWRpT2ZJTm1idURVNzBGLTFBUzZEMFJ5R0t5eVd6OEd1OE4ycWJ4cERXcmpDTDJsMkNnSmxrbXJtU3ZrYjlMQXhxOE5hSFl3cExHQTNuVmp3ZGJkLUwySUtVUU85Q0w0WkJpWmFkRjl3d2staUltT0lCOTg5cnBLNTBSQnFWQW5kZWticU4xclhQd211NlFkVF94ZTlsUW1pZnFTOEFxelN3WTZNOE9WVzczRQ?oc=5",
+        "tipo": "Prensa Gaming"
+      },
+      {
+        "nombre": "Diario AS: Cómo jugar a GTA 6 en Xbox One a través de la nube gracias a Xbox Cloud Gaming: guía paso a paso",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTU9sd3BodDlOdTRKNTVMWm1nUl9tenNib1VjU0p3SXBaM2dZSXE3LUtGLThXdnZKUjlfeU44Q0R0NU5IU011TEV4Q2dSREs3d2Z0ME5fOTVfY1lMN0hBYW5GX2RyaE9JclRQdzVmOGxyWU04bFNpVjd0dWpDOFdhQXBNeHBlV3FsbHFrcGxObUU2T2dxd1NqVm5oRlFlVjY0X1FIcDhValBjQjVjZnRvNXhCRDlySmZ2U0JrVGZCTXVZZnZVaDdqNGxlMGNiR0NpcFVyUzZLRExRN25MX1HSAfIBQVVfeXFMT3JtS2prU0YtaVByWDRzcU0yNGY4YVh0dXFMV3FucUo3NW1SSjlCUVRLckNGNUhQQll1b0dsZ3MzMVR5UThWS3RYNTg1X084Yzk2Z256cW9uY1pDdGJVRDY4Wi1oQzdvZ3FkX2g0YkR6V3BkR1gtNDNTX0xMeVdrdF9uWTBnNEJhRF9VSEVpdk84Z2ZoZk9PdDRYUjlQT0ZMWGJBSjc4WEFsZlJoajNuOFZYcnctNnB2d1FKVDkxVTBSREtZN0UyWVdUSC1LMFNPVFFnM1lNNlYzcl9JbTk5UkFMRTNGT1hfZVZyQ2JkTldFX2c?oc=5",
+        "tipo": "Prensa Gaming"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=KWiOaRPaT2Y"
+  },
+  {
     "id": 1796670006211,
     "fecha": "2026-12-07",
     "categoria": "Tecnología",
