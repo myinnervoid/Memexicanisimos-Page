@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796670006211,
+    "fecha": "2026-12-07",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Fortunas mexicanas crecen 60% sin inversión en soberanía digital",
+    "descripcion": "El informe de UBS revela que el patrimonio de los 24 multimillonarios mexicanos aumentó a 267,300 millones de dólares en un año, mientras México sigue dependiendo de tecnología importada y no desarrolla industria propia de microchips o inteligencia artificial.",
+    "narracion": "El más reciente informe del banco suizo UBS sobre riqueza global confirma una tendencia que debería encender las alarmas en el diseño de política industrial mexicana: el patrimonio conjunto de los 24 multimillonarios mexicanos se disparó de 167,100 millones a 267,300 millones de dólares en solo un año, un incremento del 60% que supera con creces el promedio mundial. El número de ultrarricos pasó de 22 a 24 personas, pero lo verdaderamente significativo es la velocidad de acumulación de capital en un país que, paradójicamente, no ha desarrollado una industria propia de semiconductores ni de inteligencia artificial. La brecha entre la riqueza financiera y la capacidad tecnológica nacional se amplía.\n\nMientras estas fortunas crecen a ritmo de dos dígitos, México continúa importando la mayor parte de su tecnología. No existe una política industrial robusta en semiconductores, y el rezago en telecomunicaciones de quinta generación es evidente. La inversión en ciencia y tecnología, medida como porcentaje del PIB, sigue estancada y muy por debajo de los estándares de la OCDE. Este contraste no es casual: la concentración de riqueza en sectores tradicionales —telecomunicaciones, minería, retail— no se traduce en innovación tecnológica endógena. Los capitales no fluyen hacia la creación de propiedad intelectual ni hacia la manufactura avanzada.\n\nEl informe de UBS, difundido por Xataka México, detalla que el crecimiento de las fortunas mexicanas fue mucho más rápido que el promedio mundial. Este dato, por sí solo, evidencia una economía que genera ganancias extraordinarias en pocas manos, pero que no reinvierte en capacidades productivas de alto valor. La ausencia de una estrategia nacional de soberanía digital —que incluya desde centros de datos hasta diseño de chips— deja al país en una posición vulnerable frente a las cadenas globales de suministro.\n\nA esto se suma un factor externo que agravará la dependencia: Estados Unidos propone recortar los estándares de eficiencia de combustible para el periodo 2027-2031, una medida que favorece la venta de vehículos de combustión interna y que afectará directamente a México. La Administración Nacional de Seguridad del Tráfico en las Carreteras busca revertir los límites de la era Biden, lo que incrementará las importaciones de autos menos eficientes, elevará los costos en salud pública por calidad del aire y obstaculizará el cumplimiento de las metas climáticas mexicanas. Esta decisión, impulsada por intereses industriales estadounidenses, profundiza la dependencia tecnológica y comercial de México.\n\nLa falta de una política industrial propia en semiconductores y el rezago en 5G no son temas abstractos: impactan la competitividad de las PyMEs, limitan la creación de empleos calificados y perpetúan un modelo extractivo. Sin inversión en ciencia y tecnología, el crecimiento económico seguirá concentrado en pocas manos, mientras la soberanía digital se convierte en una quimera. Los datos de UBS son un espejo incómodo: México produce ultrarricos, no tecnología.",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "Xataka México: Amazon tiene a precio de remate el paquete de accesorios perfecto para encontrar tus objetos perdidos: UGREEN FineTrack",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-tiene-a-precio-remate-paquete-accesorios-perfecto-para-encontrar-tus-objetos-perdidos-ugreen-finetrack",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Netflix y la película de ciencia ficción basada en un cuento de 1956: tiene robots, a Hugh Jackman y está en el top 10",
+        "url": "https://www.xataka.com.mx/cine-y-tv/netflix-pelicula-ciencia-ficcion-basada-cuento-1956-tiene-robots-a-hugh-jackman-esta-top-10",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Las grandes fortunas de México crecieron mucho más rápido que el promedio mundial, según un nuevo informe",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/mexico-tiene-24-multimillonarios-sus-fortunas-crecieron-mucho-rapido-que-resto-mundo",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: En México llevamos nueve años disfrutando a una de las mejores protagonistas de videojuegos de la historia. Arabia Saudita empezó hace solo uno",
+        "url": "https://www.xataka.com.mx/videojuegos/mexico-llevamos-nueve-anos-disfrutando-a-mejores-protagonistas-videojuegos-historia-arabia-saudita-empezo-hace-solo-uno",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Diputada propone hasta 5 años de cárcel para robo de medicamentos propiedad de una institución pública en México",
+        "url": "https://www.xataka.com.mx/medicina-y-salud/diputada-propone-5-anos-carcel-para-robo-medicamentos-propiedad-institucion-publica-mexico",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Una pareja convirtió un autobús de dos pisos en una casa rodante con alberca y ya recorrió el 70% de su país",
+        "url": "https://www.xataka.com.mx/otros-1/pareja-convirtio-autobus-dos-pisos-casa-rodante-alberca-recorrio-70-su-pais",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Estados Unidos quiere vender más automóviles de combustión y tiene un plan: hacerlos menos eficientes para que consuman más gasolina",
+        "url": "https://www.xataka.com.mx/automovil/estados-unidos-quiere-vender-automoviles-combustion-tiene-plan-hacerlos-eficientes-consuman-gasolina",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: \"Es más barato que atender a 6 millones de camiones eléctricos\": Mercedes suma 600,000 km a hidrógeno y prepara su despliegue",
+        "url": "https://www.xataka.com.mx/automovil/barato-que-atender-a-6-millones-camiones-electricos-mercedes-suma-600-000-km-a-hidrogeno-prepara-su-despliegue",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon está rematando los audífonos tipo clip más cómodos y baratos de Anker: Soundcore C50i",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-esta-rematando-audifonos-tipo-clip-comodos-baratos-anker-soundcore-c50i",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: El salario mínimo en México subirá en 2027: así quedará el pago mensual y lo que recibirán los trabajadores de la frontera",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/salario-minimo-mexico-subira-2027-asi-quedara-pago-mensual-que-recibiran-trabajadores-frontera",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: El Niño reforzará condiciones invernales en México del 7 al 10 de diciembre: masas polares árticas traerán intenso frío, heladas y nieblas",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/nueva-masa-aire-polar-reforzara-al-frente-frio-11-esta-semana-20-estados-tendran-madrugadas-congelantes-10-c",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Amazon Prime Video hará historia con Chivas: la gran final de la Liga MX solo se verá por internet",
+        "url": "https://www.xataka.com.mx/streaming/amazon-prime-video-hara-historia-chivas-gran-final-liga-mx-solo-se-vera-internet",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Esta es, simplemente, la mejor película navideña que puedes ver en Netflix",
+        "url": "https://www.xataka.com.mx/cine-y-tv/esta-simplemente-mejor-pelicula-navidena-que-puedes-ver-netflix",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Xataka México: Días de sorpresas Amazon Prime: diferentes audífonos, bocinas, cargadores y hasta cámaras ya tienen precio de remate por Navidad 2026",
+        "url": "https://www.xataka.com.mx/seleccion/dias-sorpresas-amazon-prime-diferentes-audifonos-bocinas-cargadores-camaras-tienen-precio-remate-navidad-2026",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "La Jornada: Desafíos del “post-Shenzhen” tripolar y del cibercaos: de la “estabilidad estratégica” a la ciberseguridad - Bajo la lupa",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQUNZSzJqMWJ0LVVFTEQyb3FfMG9nOUZjX1AyN2ltZV9iRU5nbDhkeEJVbzVobWJFcVVDTmEwMGxJakhhbFBvZXJJMWNGbmVLazl5WlhtbTVMNG40cVNvelZKOHJFb3l0cEZHMWV4bjd2X1NBSnZVSDFZRDdJc2NFSE04aU01d1luWW5sSHZUYVRFYUdUQXZvN3Q2OHRWb29lM3V2VS1OazkwYUdQd25uQ283Q0RENHdjeGhNTkVlVzVVYTRUamhVWEdzaGUxQndYRkQwREdjVEFVRGJsQWdqT19yS0NnelZsM2p4ck5uTDBVOW5EVzgweU5lS3c?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Norte: Asfixia 4T a plantas de energía limpias",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MYm1PSzNXbGFZNmJiaFR3cWNoVV9DV0tFaFRRb0hvdkJVc0hFcldpUmZmUjRQRmYyVWNJekh5Z05aMUN5UkdzYk1nRm1OT25zN1hLNkVQN1ctLURXZkZxajIwNjNoVzlsS3lhcmxOTklBZUhUQjh6cDVfbjc1Zw?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Reforma: Suspenden Tesla y SpaceX negociaciones de fusión",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeFM0RHhjRGlhOURfR05kUGZMWk1JUGJOT1owMEh0VUU0RWVhckgyWlVpRXVVNnpycWZNOTFXZV9XdlV4blRtdjl4WnY2RnhRTjhMdzlTeXNJbmxJYzMyczIwbDRIN2V3Y19ZU1hoY04wblFHY0V1bkNCZWhybHlJRmUwcnZiUGhScnc?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Tiempo La Noticia Digital: Gates y Musk de pleito por la tecnología 🎦",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbXE2aHJWdXZ6ZkExYi1IT2Q4UUVYS1lIOEUySGpKUUR4cDllQ09meGI1bHg1MlVweXo4NE5FX0VMOE1vY0pnZmxuS0xIQjV0TENCbDZBWE9fYVVBa3J4SktWYW1SYUxsOEVtTnhsVndGVVBYSXBGYU10emdSalV2Yk4zbzNwQ1htTE1yVHRFVzhodUJGYzZWQUxvRWxJTzdfTGFuSzNKUFNYQQ?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Cointribune: Una falla de seguridad en Ethereum invita a estos usuarios de cripto a retirar sus fondos",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ05sR3dlQUJnUWFFdEZyemh2NG9VWWh6QzJEM3dXaFJIb3lDWjB1a2h3V2pJQ3NmeldMSFBCejRpVFhSWGxNNUxfMElIZ3NjNms2eVJ4eWFMd2tLQkVVQ1haeVJBTDl3TVUwRk1mZUY0am8yN05ZT1BHY1Z0UEpKV3VWOVA1dVM4dGNUQ2JWSG1tNlZhTEN1SlB3VFg5aHB1QW5mTEFZYmstQzJDUnFwdFFvTzdzMWo3TkRDTWl3?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Yahoo: Robert Kiyosaki menciona un precio de compra de Bitcoin que los datos de mercado no respaldan",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNFRfYWczZ0hPdkZ0S0hCWWVSQjVxOEh6OGJwbUtpU092cW9fZUVyNkpkdk9GTmwwMVFWbDFURUswMGtZd1c1N0Mxd19OUUxYQ0dJY1J0ZmVZb09GeEl2cWJpUEt5bV9YTEIxVUtUcVhPWC1oXzI3V0lhdWdfS2d2Z1doeWJsdTh3c2w0Tm5WZ0FoS1o2NVE?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "López-Dóriga Digital: ¿Qué cambiará al transferir dinero desde tu celular?",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWg0N2pFbnExWDdHaW9jbFV5eG1xZ2EwWDFnQ3RocENjeEM2ZnlWOWRzc0tkSFpqX21pWVR1bm1NMW1sa3RvUUNRY1pyc2hGaEdmY0xwRE40R3Mwand3TnNHWFd5YzI3aVhSS2JPWXZaUVJySTllY0hpUmViSUdPRFlEeWRFdm16dWhQZmszR3VsZ2RTMzRV?oc=5",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "El Universal: La creciente amenaza de la IA, escribe",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUzVqVTlobUttWmVaN0pMeG9aZkdNNHlTN0NjS1ZZbkRlckY3bU9ab1E1Z3gxdV9TeHZUakpQRnpnYzE2c1V3YlVkWXdDeWxfbm1MbVk1RzRrd2d0eEtWcjh4akpYek8yX0c5TElNODJzTEJqQ3NHNTNhdjI5ZzNnV3VnR0YtXzNW?oc=5",
+        "tipo": "Prensa Especializada"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=InlTDpsm5HU"
+  },
+  {
     "id": 1796666405009,
     "fecha": "2026-12-07",
     "categoria": "Farándula",
