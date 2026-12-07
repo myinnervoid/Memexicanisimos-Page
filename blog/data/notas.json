@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796666405009,
+    "fecha": "2026-12-07",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Delia Casanova: legado legal y contractual tras su muerte a los 78 años",
+    "descripcion": "La primera actriz de 'Cadenas de amargura' y ganadora del Ariel falleció sin causa oficial confirmada. Su trayectoria deja derechos de transmisión vigentes, regalías para herederos y un vacío en la industria audiovisual mexicana.",
+    "narracion": "La muerte de Delia Casanova a los 78 años, confirmada por la Asociación Nacional de Actores (ANDA), sacude a la industria del entretenimiento en México no solo por la pérdida artística, sino por las implicaciones contractuales y legales que su legado deja. La causa oficial del deceso no ha sido informada, pero la ANDA activó los protocolos de apoyo a la familia, según confirmó la institución.\n\nCasanova construyó una carrera de más de cinco décadas en teatro, cine y televisión. Su papel como antagonista principal en la telenovela 'Cadenas de amargura' la consolidó en la memoria colectiva, mientras que su actuación en la película 'Principio y fin', dirigida por Arturo Ripstein, le valió el Premio Ariel. Ese reconocimiento no solo prestigió su nombre, sino que abrió la puerta a contratos con productoras como Televisa y Argos Comunicación, según registros de la propia ANDA.\n\nEl aspecto legal cobra relevancia tras su fallecimiento. De acuerdo con la asociación, la actriz mantenía derechos de transmisión vigentes por las reposiciones de sus telenovelas. Estos contratos generan regalías que, tras su muerte, pasan a sus herederos legales. Además, las plataformas de streaming han adquirido derechos de varias de sus series, lo que representa ingresos millonarios para los beneficiarios. La industria enfrenta ahora un vacío en el reparto de producciones históricas, pues su ausencia deja sin una de sus figuras más representativas a proyectos que aún se transmiten.\n\nLa ANDA confirmó que se activarán los protocolos de apoyo a la familia, aunque no detalló montos ni plazos. Mientras tanto, el legado de Delia Casanova permanece en la memoria colectiva y en los contratos que aún generan ganancias. Su caso evidencia cómo el derecho de autor y los derechos conexos sostienen la economía de la industria cultural mexicana, incluso después de la muerte de sus intérpretes.\n\nEn paralelo, la industria mira hacia otros frentes. Rotten Tomatoes publicó su lista de las mejores series de 2026, con producciones que debutaron en pantalla y nuevas temporadas, lo que confirma la vitalidad del mercado audiovisual. Pero el fallecimiento de Casanova obliga a revisar las condiciones laborales y contractuales de los actores, especialmente en lo relativo a derechos de transmisión y regalías. La ANDA ha sido enfática en la necesidad de proteger estos derechos, y el caso de la actriz se convierte en un precedente para futuras negociaciones.\n\nLa causa de muerte no se ha informado oficialmente, pero la asociación confirmó que se activarán los protocolos de apoyo a la familia. Mientras tanto, Rotten Tomatoes publicó su lista de las mejores series de dos mil veintiséis, con producciones que debutaron en pantalla y nuevas temporadas. El legado de Delia Casanova permanece, en la memoria colectiva y en los contratos que aún generan ganancias.",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Beto Cuevas quiere respirar en libertad",
+        "url": "https://www.eluniversal.com.mx/espectaculos/beto-cuevas-quiere-respirar-en-libertad/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Snoop Dogg demuestra su amor por México en el Simifest 2026; Miguel y Chet Faker completan la fiesta",
+        "url": "https://www.eluniversal.com.mx/espectaculos/snoop-dogg-demuestra-su-amor-por-mexico-en-el-simifest-2026-miguel-y-chet-faker-completan-la-fiesta/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: José Ramón Fernández lanza duras críticas al futbol mexicano y los comentaristas deportivos",
+        "url": "https://www.quien.com/espectaculos/2026/12/05/jose-ramon-fernandez-lanza-duras-criticas-al-futbol-mexicano-y-los-comentaristas-deportivos",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "Quién: Es James Bond, no MacGyver: Robert Pattinson dice que Suki Waterhouse se quejó porque no pudo arreglar la calefacción",
+        "url": "https://www.quien.com/espectaculos/2026/12/05/es-james-bond-no-macgyver-robert-pattinson-dice-que-suki-waterhouse-se-quejo-porque-no-pudo-arreglar-la-calefaccion",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Las mejores series de 2026, según Rotten Tomatoes",
+        "url": "https://www.eluniversal.com.mx/espectaculos/las-mejores-series-de-2026-segun-rotten-tomatoes/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Natalia Sosa destaca la sororidad detrás de \"Mentiras, el musical\": “Mujeres que han tenido el corazón partido y, sin embargo, se unieron”",
+        "url": "https://www.eluniversal.com.mx/espectaculos/natalia-sosa-destaca-la-sororidad-detras-de-mentiras-el-musical-mujeres-que-han-tenido-el-corazon-partido-y-sin-embargo-se-unieron/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Joy habla de su distanciamiento con Jesse: “No voy a fingir cosas”",
+        "url": "https://www.eluniversal.com.mx/espectaculos/joy-habla-de-su-distanciamiento-con-jesse-no-voy-a-fingir-cosas/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Muere Delia Casanova a los 78 años, primera actriz de \"Cadenas de amargura\" y ganadora del Ariel",
+        "url": "https://www.eluniversal.com.mx/espectaculos/muere-delia-casanova-a-los-78-anos-primera-actriz-de-cadenas-de-amargura-y-ganadora-del-ariel/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Joy Huerta cumple su sueño navideño sin Jesse en el Auditorio Nacional; el público la respalda al coro de “¡No estás sola!”",
+        "url": "https://www.eluniversal.com.mx/espectaculos/joy-huerta-cumple-su-sueno-navideno-sin-jesse-en-el-auditorio-nacional-el-publico-la-respalda-al-coro-de-no-estas-sola/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Luisito Comunica debutará en el cine",
+        "url": "https://www.eluniversal.com.mx/espectaculos/luisito-comunica-debutara-en-el-cine/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Taylor Swift hace nueva aparición en público y aumenta sospechas sobre un posible embarazo",
+        "url": "https://www.eluniversal.com.mx/espectaculos/taylor-swift-hace-nueva-aparicion-y-las-conjeturas-de-que-estaria-embarazada-aumentan/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: Cierran investigación contra Katy Perry por presunta agresión sexual a Ruby Rose; policías no recibieron declaración formal",
+        "url": "https://www.eluniversal.com.mx/espectaculos/cierran-investigacion-contra-katy-perry-por-presunta-agresion-sexual-a-ruby-rose-policias-no-recibieron-declaracion-formal/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: ¿Qué pasó con la familia McCallister de \"Mi pobre angelito\" en la vida real?, así lucen los actores que los interpretaron",
+        "url": "https://www.eluniversal.com.mx/espectaculos/que-paso-con-la-familia-mccallister-de-mi-pobre-angelito-en-la-vida-real-asi-lucen-los-actores-que-los-interpretaron/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Universal: \"Avengers: Secret Wars\" inicia su rodaje; ¿cómo se conecta con \"Avengers: Doomsday\"?",
+        "url": "https://www.eluniversal.com.mx/espectaculos/avengers-secret-wars-inicia-grabaciones-como-se-conecta-con-avengers-doomsday/",
+        "tipo": "Insumo Central del Video"
+      },
+      {
+        "nombre": "El Financiero: Muere Delia Casanova, actriz de ‘La ley de Herodes’ y ‘Cadenas de amargura’, a los 78 años",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT0oxbTRZU0IxbjJLZ2g4aW9tVnlESDExemdXRVViUmY1VVRiRTZ0LXVoaW9MUzJ6V0JtMWR4RGtTczFTak12a09hcWNaMUt5UXpJcm9tcjF2TDdYMTdmd0luQ05BYWJhVnFpclI4QVNjYkVxWnY0QXZRck9ndXBrWHBINmVIRHJmUWtsVU1VcEt6OHFLeVRadHBub2M3dFlqMUNLV0RwSUp0UmlLQktVa3BEVDBTZkUzSGFQOUxVTnZLY3AzTWNxODEtbV80WnJxUTgtQmpKSEc?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "BBC: \"La Odisea\", \"La bola negra\" y \"La invitación\" dominan las nominaciones de los Globos de Oro: esta es la lista completa de candidaturas de 2027",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBISTBNc2VwRm8xNTYxVTNYMXZaeVdBdlFQOXlJSmZQaUdmTlVReG82UDQ1S09Xa0RJSDllbTlhZ3NNOHIzLW5zSlFhSThLY1VQQTByRldMeXlZNEJ20gFiQVVfeXFMTl9XVEVhSm5wZU80UFhLT1lVeGdnSENtdW1RbHhUb2ZsWkRISVJadEliaW1McVBOOTdnR0xBck5jZnpiUUtWMVJUWVAwWFNwLUlTTl81TzhibFRJaW1oZlYyNkE?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "TV Azteca: La Granja VIP: ¿Qué mensajes de apoyo recibieron los Clasificados, hoy 06 de diciembre?",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZmwxdHNRaC1zLWRwc1h5ODktZ2ZuS0Q1WUJrNFdFQlFZYm8ybS1KcUkxLUZQdmNLTTYwdU5BbWhHTFNEOFdHUWstRUk0WFdwUnptSlIzMDdUTUxkNHJCcnhCRkNGbW9aYmFkanhVdWphV2xWcXBJN24wWmJ1MEFZWG8xbUpDNC1sdE8xakV5c1ZpQlI3WFVfckhPTjdGMzRfci03Vi0teTJOMmhOUEZpYmhXM1pWY19kZFpiYW94RDFpbFNXc0x1bTlLU09vY091cVVtMHdDMWRUd1dQd3ZRTzQyckY5TF8zWGsxS25JVGxMdHhOQmJrcnZvVHVRY0gxM1A3a2R4RkRfbExxNGVWZE5B?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "Tiempo La Noticia Digital: Así va la tabla de La Mansión VIP 2 rumbo a la final",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUVVNVEpPNTZkREh0T0FnZU00REd6WU9kYzdSeVk0WW9oX3dNVk1Cb3hDNVZHSUFTM09jN3ZCOTFCUnk5UHU1eVBmVExFYjNOcEdCcHVqM0ZJTml2RWllaFZXdlFkNkExdHdRYnVwQVJtc1d6cThaY2d3eFRGc3JiSWNhdXkzeXl5YllfT0t5TVlESEM1clNCWi1XZ245blRGUExla0lHVDd6NXdQYTFQWC1mN050M0N4WVBzWjNn?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Sol de México: Fiscalía capitalina mantiene investigación contra Vadhir N; buscará que juez gire una nueva orden de aprehensión",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMGVnekFJYjhvN0w1eVFwRjR0X3liUUhGU1l1SU5od2NvemNtRWJWZ0k3SkVKaFlNOW9RaXRZbjZodVR0cGUwNHVhR240N25RbzQxVEFRUGhXV1V4cEhhLVB5Qy1CR2NsTjROSXF4bUxwTHl1TUhXS2txcnpNUnVOcTBFNXFCSThHTW84a2FkZVJPRWpiS1N4RHNzdldiYmlZVkVaSFUyUmg5bXRKODFicEx6QkU0MjNrNW15UHJDbHA3Z1hmTkhPMGE5cmllNlo5cjFfdFhkemhTdk1WcTNBOEREWFZhMlFaMnlkUnFiWTA?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "El Financiero: ‘Tell me why’... tan caro: Lista de precios oficiales para concierto de Backstreet Boys en México",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbXotc0NGLXd3WmlEMTdTZTFYS2t6TzQyQkhJa0NNZ19zQ1hhT0hGY3hOSnQ3OGRwUjFjUDcwS3hRbkV4bG5wcWh6aTExLUNxVEI2NkVvZlYzWEVmeVUxWW52VUI3aUxYeVZsQ3kwYmJmMDF5LVFBRkZpREw1bnR1TUZPeEloZlM5OGRSUW11LXppSXhhQ0RucE1DSHhlX0R2eGZLM08yZE5uWHJkRjBrUlpkWThfSlVheHJrYjk4Z3JKX1dPVzhiNTM2N2VtR3VITkJj?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "The New York Times: Skydance tiene un nuevo codirector ejecutivo. Algunos lo llaman el Terminator",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUp2M1JBTkVMRzJwaTZvUFB2NGVMOWNmbUpQaDhMRHVDOFduMGIyUURMa1o1eDRJUUVuMUNZM0FXV0ZwZE1YN0xoSWQtTU04TWpMYnNrb1FhOVVTeVdMZ0FWYWVMNUxZWW5jSFdpaFhTT3lQdUdSVkN1NmhCMU9TeDRZM1dRRXZBR3VmdXpSRFBnLVQy?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      },
+      {
+        "nombre": "TV Azteca: Horóscopo de Nana Calistar hoy lunes 7 de diciembre de 2026: Estos signos tendrán una semana perfecta",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbmxDa2RqZE1WQllDUTB0MDNRanljNjdnSXhRQmRuN01lblZkVnlDb1Y2WGd4VUpsTGs2OHNDd1FJTmMwSG91X3hBZkJYcXAzWWF6VXhlMUMydnAyWFFSR0VldjBhNnFBUWZncDJiS3Jwc2ROLXdFREVDNHNzeXM4b2g0OURySXU2c1FDa3lNWHNRai1mM0hiMGhhUmtIMVdTSkF5RV9XNFBKR3JnYXVmMGdkWUkySU9ENlRfYndYSlBKd2VpeUhUR2J2SklIUUVnVllMbUVPOXFGWWNoMUx6Qw?oc=5",
+        "tipo": "Prensa / Cobertura Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=j9ueNvttico"
+  },
+  {
     "id": 1796605206428,
     "fecha": "2026-12-06",
     "categoria": "Noticias México",
