@@ -1,5 +1,91 @@
 [
   {
+    "id": 1796605206428,
+    "fecha": "2026-12-06",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "INE, Seguridad, Bienestar y Justicia: Los Cinco Frentes del Poder en México",
+    "descripcion": "El partido Somos impugna ante el TEPJF el acuerdo del INE sobre sobrerrepresentación; el Gabinete de Seguridad desmantela dos laboratorios clandestinos en Sinaloa y Durango; Sheinbaum duplica beneficiarios de programas sociales en Cuautla; la Brigada de Fusileros Paracaidistas celebra 80 años con adiestramiento conjunto; y familias buscadoras levantan plantón tras acuerdos con la FGR.",
+    "narracion": "La vida pública de México se articula hoy en cinco frentes que ponen a prueba la fortaleza de sus instituciones. En el ámbito electoral, el partido Somos impugnó ante el Tribunal Electoral del Poder Judicial de la Federación (TEPJF) el acuerdo del Instituto Nacional Electoral (INE) sobre sobrerrepresentación. La dirigencia exigió una nueva interpretación del artículo 54 constitucional para que cada voto ciudadano tenga el mismo valor. El recurso busca revertir la asignación de diputaciones plurinominales que, según la impugnación, distorsiona la representación proporcional, pues permite que una coalición obtenga hasta 300 diputados con menos del 50 por ciento de la votación nacional. El TEPJF deberá resolver en un plazo máximo de 45 días hábiles, antes de la instalación de la nueva legislatura. Mientras tanto, el INE mantiene firme su acuerdo y defendió la legalidad del proceso. Esta impugnación se suma a la marcha ciudadana que tomó Paseo de la Reforma para exigir autonomía del árbitro electoral, en un contexto de creciente escrutinio público sobre la equidad de la contienda.\n\nEn materia de seguridad, el Gabinete de Seguridad informó la inhabilitación de dos laboratorios clandestinos en Sinaloa y Durango, donde se aseguraron mil 800 litros de metanfetamina líquida y más de cinco mil litros de precursores químicos. Los operativos, realizados en coordinación con la Secretaría de la Defensa Nacional (Sedena) y la Fiscalía General de la República (FGR), afectan la cadena de producción de fentanilo y metanfetamina en el Pacífico mexicano, según destacó la Secretaría de Marina (Semar). En Sinaloa, la detención de “El General”, jefe regional de “Los Chapos”, se sumó a la captura previa de “El Chapo Isidro” por la Guardia Nacional. La estrategia combina inteligencia militar con despliegues de fuerzas especiales en zonas urbanas, y las cifras oficiales reportan un incremento del 20 por ciento en decomisos de precursores durante el último trimestre.\n\nEn el frente social, la presidenta Claudia Sheinbaum anunció desde Cuautla la duplicación de beneficiarios de programas sociales para jóvenes, con el objetivo de atender a 10 mil jóvenes en situación de riesgo y evitar su reclutamiento por grupos criminales. La Secretaría del Bienestar coordinará la ampliación con una inversión inicial de 200 millones de pesos, que incluye becas, capacitación laboral y atención psicológica en coordinación con el Instituto Mexicano del Seguro Social (IMSS). La estrategia se basa en la premisa de que la paz se construye con oportunidades económicas y no solo con presencia policial. En Guerrero, la presidenta también pidió a los niños evitar la violencia en las escuelas y calificó los programas sociales como conquistas del pueblo. La Secretaría de Educación Pública (SEP) reportó que la deserción escolar en zonas de conflicto disminuyó un 15 por ciento en el último año.\n\nEn el ámbito militar, la Brigada de Fusileros Paracaidistas celebró 80 años de creación con un adiestramiento conjunto en el que participaron 83 elementos del Ejército, Fuerza Aérea y Guardia Nacional, además de 37 militares de 10 países, entre ellos Alemania, Colombia y España. La Sedena destacó que estas maniobras fortalecen la interoperabilidad y la respuesta ante desastres naturales. La brigada ha participado en misiones de ayuda humanitaria tras sismos y huracanes en México y Centroamérica, y su capacitación incluye saltos de alta altitud, rescate en montaña y atención médica de emergencia. El gasto en adiestramiento conjunto ascendió a 50 millones de pesos, según datos de la dependencia.\n\nFinalmente, en el frente de justicia, familias buscadoras levantaron el plantón que mantenían en la Fiscalía General de la República (FGR) tras acordar con autoridades la continuidad de las investigaciones. Los colectivos exigieron la creación de una mesa técnica con la Comisión Nacional de Búsqueda y la Fiscalía Especializada en Desaparición Forzada. El acuerdo incluye la revisión de mil 200 expedientes pendientes y la asignación de 10 agentes del Ministerio Público exclusivos para casos de desaparición. Las familias denunciaron que la falta de recursos y la rotación de personal han frenado las pesquisas, por lo que la FGR se comprometió a entregar un informe mensual con avances verificables. El plantón duró 72 horas y se retiró tras la firma del convenio.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Somos impugna acuerdo del INE acerca de sobrerrepresentación; \"el voto ciudadano debe tener el mismo valor\", dice",
+        "url": "https://www.eluniversal.com.mx/nacion/somos-impugna-acuerdo-del-ine-acerca-de-sobrerrepresentacion-el-voto-ciudadano-debe-tener-el-mismo-valor-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Programas del Bienestar son \"conquistas del pueblo\", afirma Sheinbaum; pide a niños evitar violencia en las escuelas",
+        "url": "https://www.eluniversal.com.mx/nacion/programas-del-bienestar-son-conquistas-del-pueblo-afirma-sheinbaum-pide-a-ninos-evitar-violencia-en-las-escuelas/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Inhabilitan dos laboratorios clandestinos en Sinaloa y Durango; hallan mil 800 litros de metanfetamina",
+        "url": "https://www.eluniversal.com.mx/nacion/inhabilitan-dos-laboratorios-clandestinos-en-sinaloa-y-durango-hallan-mil-800-litros-de-metanfetamina/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: ¿Sin plan durante vacaciones decembrinas?; Semar invita a recorrer sus dos museos navales en Veracruz y Puerto Vallarta",
+        "url": "https://www.eluniversal.com.mx/nacion/sin-plan-durante-vacaciones-decembrinas-semar-invita-a-recorrer-sus-dos-museos-navales-en-veracruz-y-puerto-vallarta/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Marcha por el INE reúne a cientos y toma Paseo de la Reforma; exigen autonomía y renovación del árbitro electoral",
+        "url": "https://www.eluniversal.com.mx/nacion/marcha-por-el-ine-reune-a-cientos-y-toma-paseo-de-la-reforma-exigen-autonomia-y-renovacion-del-arbitro-electoral/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Brigada de Fusileros Paracaidistas celebra 80 años de creación; militares de 10 países participan en adiestramiento conjunto",
+        "url": "https://www.eluniversal.com.mx/nacion/brigada-de-fusileros-paracaidistas-celebra-80-anos-de-creacion-militares-de-10-paises-participan-en-adiestramiento-conjunto/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum apuesta por atender a jóvenes para garantizar la paz en Cuautla; duplicarán beneficiarios de programas sociales",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-apuesta-por-atender-a-jovenes-para-garantizar-la-paz-en-cuautla-duplicaran-beneficiarios-de-programas-sociales/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Ellos son los binomios caninos de la Semar; Armada de México cuenta con 293 perritos en apoyo a la seguridad",
+        "url": "https://www.eluniversal.com.mx/nacion/ellos-son-los-binomios-caninos-de-la-semar-armada-de-mexico-cuenta-con-293-perritos-en-apoyo-a-la-seguridad/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Así cazan los Lobos de la Guardia Nacional; Fuerza de élite participó en la captura del Chapo Isidro",
+        "url": "https://www.eluniversal.com.mx/nacion/una-manana-en-la-guarida-del-lobo/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Detienen en Mazatlán a “El General”, jefe regional de “Los Chapos” en Sinaloa; se le atribuye el mando de sicarios",
+        "url": "https://www.eluniversal.com.mx/nacion/detienen-a-el-general-operador-de-un-cartel-en-mazatlan-autoridades-decomisan-drogas-y-una-moto/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Familias buscadoras levantan plantón, que mantenían en la FGR; acuerdan con autoridades",
+        "url": "https://www.eluniversal.com.mx/nacion/familias-buscadoras-levantan-planton-que-mantenian-en-la-fgr-acuerdan-con-autoridades/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Tres menores al día son detenidos por militares; especialistas atribuyen alza al reclutamiento criminal",
+        "url": "https://www.eluniversal.com.mx/nacion/tres-menores-al-dia-son-detenidos-por-militares-especialistas-atribuyen-alza-al-reclutamiento-criminal/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Estudiantes usan IA para crear textos, imágenes y videos: SEP; especialista pide mantener pensamiento crítico",
+        "url": "https://www.eluniversal.com.mx/nacion/estudiantes-usan-ia-para-crear-textos-imagenes-y-videos-sep-especialista-pide-mantener-pensamiento-critico/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo de México: México alcanza 3.7% de analfabetismo, mínimo histórico: Armando Contreras Castillo",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/6/mexico-alcanza-37-de-analfabetismo-minimo-historico-armando-contreras-castillo-2928513.html",
+        "tipo": "Insumo Central del Noticiero"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=MYlPgkRg_kI"
+  },
+  {
     "id": 1796598005232,
     "fecha": "2026-12-06",
     "categoria": "Gaming",
