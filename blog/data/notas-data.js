@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796756420700,
+    "fecha": "2026-12-08",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Semiconductores en México: diagnóstico del rezago y las tensiones fiscales y regulatorias globales",
+    "descripcion": "México carece de una estrategia sólida en semiconductores que limite su aprovechamiento de la IA, según EL CEO. Brasil propone gravar con 5% a las Big Tech y Nvidia enfrenta contradicciones internas ante el Congreso de EU.",
+    "narracion": "La carrera global por la inteligencia artificial tiene un eslabón que México no ha logrado consolidar: la fabricación y el diseño de semiconductores. Un análisis del medio EL CEO advierte que, pese a los esfuerzos de relocalización de cadenas productivas (nearshoring) y al impulso al talento tecnológico, el país carece de una estrategia sólida en este sector, lo que limita su capacidad para aprovechar la ola de la IA. El diagnóstico, difundido sin cifras de inversión, empleo o participación de mercado, contrasta con la posición de potencias como Estados Unidos, Taiwán y Corea del Sur, que dominan la cadena de valor de los chips.\n\nEl cable no especifica qué dependencia, empresa o funcionario emitió la evaluación, ni incluye declaraciones oficiales del gobierno mexicano. Tampoco detalla montos, fechas o instrumentos de política industrial. Sin embargo, el tema resuena en la conversación sobre soberanía digital y la dependencia de importaciones de chips, un asunto que preocupa a especialistas y que, según el análisis, podría relegar a México en la cadena de valor de la inteligencia artificial si no se corrige el rumbo.\n\nEl contexto es conocido: México ha apostado por el nearshoring como motor económico, atrayendo inversiones en manufactura avanzada, pero la fabricación de semiconductores —el corazón de la revolución digital— sigue siendo un pendiente. La falta de una industria desarrollada no solo implica dependencia tecnológica, sino también una menor capacidad para innovar y competir en un mercado global que mueve cientos de miles de millones de dólares. El texto de EL CEO, aunque breve, enciende una alerta: sin chips propios o al menos con capacidad de diseño y ensamblaje, el país queda a merced de las decisiones geopolíticas de otras naciones.\n\nEn el plano internacional, dos frentes concentran la atención tecnológica y regulatoria. Por un lado, Brasil avanza con una propuesta fiscal que contempla un impuesto del 5% sobre los ingresos de las grandes plataformas digitales (Big Tech). Según DPL News, la medida busca ampliar los recursos públicos para equilibrar las cuentas fiscales, en un contexto de reformas tributarias y déficit fiscal. El cable no precisa el nombre del proyecto de ley, el plazo legislativo ni el universo exacto de empresas alcanzadas, pero la iniciativa se suma al debate global sobre la tributación de las tecnológicas y la soberanía fiscal. Si se aprueba, Brasil se convertiría en uno de los países que gravan a las Big Tech, lo que podría influir en las políticas fiscales de la región y en las decisiones de inversión de las plataformas. No obstante, el extracto no incluye reacciones de las empresas ni de analistas críticos, ni el monto total esperado de recaudación.\n\nPor otro lado, en Estados Unidos, Nvidia enfrenta un escrutinio interno. Tim Teter, abogado general de la compañía, ofreció una versión más cautelosa que la de Jensen Huang, CEO de Nvidia, sobre los esfuerzos para cumplir con los controles de exportación de chips avanzados. La declaración de Teter se produjo ante el Congreso y fue publicada el lunes, según WIRED en Español. El cable no detalla las declaraciones textuales de ninguno de los dos, pero documenta una contradicción que podría derivar en mayor escrutinio regulatorio y cuestionamientos sobre la transparencia de los reportes de cumplimiento. La geopolítica de los chips es un tema candente: Estados Unidos ha impuesto restricciones a las exportaciones de semiconductores a China, y las empresas deben navegar entre el cumplimiento normativo y sus intereses comerciales. La versión divergente entre el abogado general y el CEO sugiere tensiones internas sobre cómo comunicar esas políticas.\n\nMientras tanto, el pulso social tecnológico del día refleja otras preocupaciones. Audible lanza su propio 'Wrapped' y los audiolibros impulsan la lectura en México, según Expansión, aunque sin cifras en el extracto. Mercado Libre bloquea a agentes de IA que realizan compras por los usuarios, de acuerdo con Quinta Fuerza, una medida que plantea interrogantes sobre la automatización y el control de las transacciones. Reporte Indigo alerta por stickers con audio en WhatsApp que podrían infectar el celular, una advertencia de seguridad digital que, no obstante, carece de detalles técnicos verificables en el extracto. En el ámbito del consumo, Xataka México reporta que la televisión Samsung ahora puede tener Instagram para ver Reels y Stories, llevando la experiencia de redes sociales a la pantalla grande. Y en el plano regulatorio, El Economista informa que Reino Unido prohibirá redes sociales a menores de 16 años a partir de mayo de 2027, una medida que podría marcar un precedente internacional, aunque el cable no incluye posturas de plataformas ni de grupos civiles.\n\nEstos temas, si bien no constituyen la sustancia de la nota principal, configuran el clima de conversación: la seguridad digital, la automatización de compras, el consumo de contenido y la regulación de redes para menores. Ninguno aparece en las tendencias de búsqueda de Google Trends MX del día, pero reflejan inquietudes latentes en la audiencia especializada.\n\nEl diagnóstico sobre semiconductores en México, la propuesta fiscal brasileña y la contradicción en Nvidia son las piezas de un rompecabezas global en el que la tecnología, la economía y la geopolítica se entrelazan. México, con su dependencia de importaciones de chips, enfrenta el reto de definir una estrategia que le permita insertarse en la cadena de valor de la IA. Brasil, por su parte, busca ampliar su margen fiscal con un impuesto a las Big Tech, mientras Nvidia lidia con las consecuencias de sus propias declaraciones ante el Congreso. El lector queda con los hechos sobre la mesa; las conclusiones, como siempre, son suyas.",
+    "narracion_video": "Te lo resumo: México no tiene una estrategia sólida, en semiconductores y eso limita su capacidad para aprovechar la ola de inteligencia artificial. El país ha impulsado la relocalización de cadenas productivas y el desarrollo de talento tecnológico. Sin embargo, la fabricación de chips y el diseño de semiconductores sigue siendo un eslabón débil frente a potencias como Estados Unidos, Taiwán o Corea del Sur. El cable de EL CEO advierte que sin una industria desarrollada, México podría quedar relegado, en la cadena de valor de la inteligencia artificial y depender tecnológicamente de otros países. El medio señala que la falta de una estrategia sólida en semiconductores es el principal obstáculo. No se detalla una postura oficial, en el extracto, pero se presenta como un análisis del rezago. El tema conecta con la conversación, sobre soberanía digital y la preocupación por la dependencia de importaciones de chips. Se espera que siga en la agenda pública conforme avancen las inversiones, en nearshoring y las políticas industriales. En Brasil, el plan fiscal contempla un impuesto del cinco por ciento, sobre los ingresos de las grandes plataformas digitales. La medida busca ampliar los recursos públicos para equilibrar las cuentas fiscales. Si se aprueba, Brasil se sumaría a países que gravan a las tecnológicas y podría influir en las políticas fiscales de la región. En Estados Unidos, Tim Teter, abogado general de Nvidia, ofreció una versión más cautelosa que la de Jensen Huang, sobre los esfuerzos de la empresa para cumplir con los controles de exportación. La declaración se produjo ante el Congreso y fue publicada el lunes. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: México carece de una estrategia sólida en semiconductores y eso limita su aprovechamiento de la IA, según EL CEO. Brasil propone un impuesto del 5% a las Big Tech para equilibrar sus cuentas fiscales. En Estados Unidos, el abogado general de Nvidia, Tim Teter, dio una versión más cautelosa que la de Jensen Huang sobre los controles de exportación ante el Congreso. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: “Argentina es un ejemplo del retroceso democrático que afecta a toda América Latina”: Civicus",
+        "url": "https://es.wired.com/articulos/argentina-es-un-ejemplo-del-retroceso-democratico-que-afecta-a-toda-america-latina-civicus",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil propone impuesto de 5% sobre ingresos de las Big Tech para equilibrar las cuentas públicas",
+        "url": "https://dplnews.com/brasil-propone-impuesto-5-ingresos-big-tech/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "EL CEO: Semiconductores, el pendiente de México en la carrera por la inteligencia artificial",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFVhLWpUTlJuYXlNaWx3SWplS19HU1JhQjVXSUFUdm9oRUExbEVpeXFwaXlPdDhIMUZNMHZCWUhYemJkNzF2Y2JUdlB0RXAxeS1kR1k2NHAzSG04aXNTVmNPeHp2Z01faUNoYU5BU0ZTWnlrZEhmbXlQUW84amtpamlVTW90ZU5tamh0UXdKNWpUTE4tTThv?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Trabajadores de Mercedes-Benz acuerdan trabajar 2.5 horas adicionales a la semana sin remuneración para evitar cierre de plantas",
+        "url": "https://www.xataka.com.mx/automovil/trabajadores-mercedes-benz-acuerdan-trabajar-2-5-horas-semanales-remuneracion-para-evitar-cierre-plantas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Un avión con 239 personas desapareció en el aire hace 12 años y nadie sabe qué pasó; hoy reanudan su búsqueda",
+        "url": "https://expansion.mx/mundo/2026/12/07/malaysia-airlines-mh370-avion-desaparecido-nueva-busqueda",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Jensen Huang y el abogado general de Nvidia se contradicen ante el Congreso",
+        "url": "https://es.wired.com/articulos/jensen-huang-y-el-abogado-general-de-nvidia-se-contradicen-ante-el-congreso",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Juscelino Filho promete atuar pela derrubada dos vetos presidenciais sobre o Fust",
+        "url": "https://dplnews.com/juscelino-filho-promete-derrubada-vetos-fust/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Economista: EY prevé que el gasto en IA lleve a empresas en México a combinar modelos",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS21JcGZjMDR3WjdydnJiakdObERNUWVQeXI1SzFuRjZZUkhvTDJ0Qm1HU3NrMjU4UTAyTmtJNnRiOUE3aUkwRlNoaGc4MlFMdTA3NWx0VEFrQ0s3UkZ2U2QtbWtTaW9HRGZmam1PemE4dTdMYlJ6bjl6NkIwcnZ6bVdncDAzM1pUbmVNN2hOS01qRFdxX3MydVpNbXFyRnRDODJrS2J3LXlPOWN0NmJaeEZJaWVQN3BXalRTTdIBwgFBVV95cUxPQnJ1UHdVblUycXYwUW9aVU85MTNVY1RPWGh2dHVKeDZxa1Zyb09BRHlUSUYxYmR3VE1EV0EtVHlLSVJLZGk4UXROYkhMSFZYdkpvMVhZY01PSU9aRjlvUlZ2bVp5Q1lPSERWMjh6dlZDNnJGSC1xdmpOTHMwbkFONGxvaWRmSzBZbEcxSzlhUmt6bnptcmhDNG9SRTdqM05zUkduUjIza2ZqUjM1M3hYRHJCdTdZTThOWVlPZV9QdHdPdw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Uno de los grandes fracasos de la energía solar está en el desierto de Nevada: ya no sirve y comenzaron a repartir las culpas",
+        "url": "https://www.xataka.com.mx/energia/uno-grandes-fracasos-energia-solar-esta-desierto-nevada-no-sirve-comenzaron-a-repartir-culpas-1",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: 7 de cada 10 empresas prevén un fuerte impacto por el alza al salario mínimo, dice Coparmex",
+        "url": "https://expansion.mx/economia/2026/12/07/salario-minimo-2027-impacto-en-empresas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: La tierra de tus macetas podría ser ilegal: el oscuro origen del suelo que llega a tus plantas",
+        "url": "https://es.wired.com/articulos/la-tierra-de-tus-macetas-podria-ser-ilegal-el-oscuro-origen-del-suelo-que-llega-a-tus-plantas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Juscelino Filho promete trabajar para revertir los vetos presidenciales al Fust en Brasil",
+        "url": "https://dplnews.com/juscelino-filho-promete-revertir-vetos-al-fust/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Líder Empresarial: ¿Cómo está aumentando la inteligencia artificial la productividad de las empresas en México?",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZzRxVDlRYjIxaEhHLWN4TEtSUTBOTmhMTTFDTTBlVXhJOHpLb1k1eUhNSWwtSURPYjdrQnNwTWJJTzB3SjRPc3Rrd3ZyaXhzNE1FZG1IVlZxajh6RGt3Q25pVHk3N193SzFGaUNyZHhkTnpybmVTa2wzcldIOGJ2VGdmbm1TM0JOSjlBaURJZHVCWENvVml4Qll6WTJZeGh1TlFyeVp2djgwcG5yVWxmamZzb3dVemxBdE5udFExVkxxSjZPeWZEX2MxZnlnb3l5dDB0eVJWaFkzNVJwQW5GWlFFWVk?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Por qué los idiomas nórdicos no tienen una palabra que signifique \"por favor\"",
+        "url": "https://www.xataka.com.mx/otros-1/que-idiomas-nordicos-no-tienen-palabra-que-signifique-favor",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=Z-RJkvDsKTs"
+  },
+  {
     "id": 1796752817005,
     "fecha": "2026-12-08",
     "categoria": "Farándula",
