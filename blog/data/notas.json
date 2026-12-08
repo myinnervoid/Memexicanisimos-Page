@@ -1,5 +1,131 @@
 [
   {
+    "id": 1796691604772,
+    "fecha": "2026-12-07",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Sheinbaum, INE, Seguros Médicos y Más: Los 5 Temas Clave del Día",
+    "descripcion": "La conferencia matutina de Sheinbaum, la marcha por la autonomía del INE, la incertidumbre en la reforma a seguros médicos, el 80 aniversario de los paracaidistas y el aplazamiento en el Senado de dictamen de magistrados marcan la agenda nacional.",
+    "narracion": "La presidenta Claudia Sheinbaum encabezó este 7 de diciembre su conferencia matutina en un contexto de cuestionamientos a la estrategia de seguridad. Durante la transmisión, la mandataria defendió la política federal y anunció revisiones a programas sociales, aunque no presentó cifras actualizadas sobre homicidios. Horas antes, Data Cívica había señalado que la reducción real de homicidios en 2025 sería de 14.3%, y no del 53% que el gobierno ha destacado. La conferencia también abordó avances en infraestructura energética y reiteró el compromiso con la austeridad republicana. Sheinbaum llamó a la coordinación con el Poder Judicial y ordenó a la Secretaría de Salud transparentar la producción de la vacuna Patria.\n\nEn paralelo, cientos de personas marcharon por Paseo de la Reforma para exigir autonomía y renovación del Instituto Nacional Electoral (INE). La protesta, que reunió a dirigentes del PAN, PRI y Somos, así como a organizaciones civiles y ciudadanos apartidistas, concluyó con un mitin frente a la sede del organismo. Los manifestantes entregaron un documento con demandas concretas, entre ellas la designación transparente de consejeros. La marcha ocurre en un momento en que el INE enfrenta un proceso de renovación parcial de su Consejo General y tras señalamientos de sobrerrepresentación y presiones políticas.\n\nLa reforma a los seguros de gastos médicos sigue en incertidumbre luego de que el Senado no definiera su futuro. La Comisión de Hacienda tenía previsto discutir el tema, pero los legisladores aún analizan la ruta que seguirá la minuta. El presidente de la Cámara de Diputados, Raúl Bolaños, reveló que la reforma avalada pasó en once minutos y sin intervenciones para evitar presiones, y pidió investigar a los cabilderos de aseguradoras. La reforma busca modificar las condiciones de cobertura y primas, pero enfrenta resistencias del sector privado y advirtieron que podría afectar a millones de asegurados.\n\nEn el ámbito militar, la Brigada de Fusileros Paracaidistas celebró 80 años de creación con un adiestramiento conjunto en el que participaron militares de diez países. En el ejercicio intervinieron 83 elementos del Ejército, Fuerza Aérea y Guardia Nacional, así como 37 militares de Alemania, Colombia, España y otras siete naciones. La brigada es una unidad de élite especializada en operaciones aerotransportadas y de respuesta rápida, y durante la ceremonia se destacó su papel en tareas de seguridad nacional y apoyo a la población civil en desastres.\n\nFinalmente, la Comisión de Justicia del Senado aplazó el dictamen de magistrados en tres estados luego de que el PAN denunciara vínculos políticos de los aspirantes. La bancada panista señaló presuntos vínculos con los gobernadores Rubén Rocha Moya (Sinaloa) y Américo Villarreal (Tamaulipas), así como con el senador Enrique Inzunza. El aplazamiento retrasa la designación de jueces en entidades clave para el sistema de justicia y refleja la tensión entre los poderes y la exigencia de imparcialidad.",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: La mañanera de Sheinbaum, 07 de diciembre, transmisión en vivo",
+        "url": "https://www.eluniversal.com.mx/nacion/la-mananera-de-sheinbaum-07-de-diciembre-transmision-en-vivo/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Familias buscadoras levantan plantón, que mantenían en la FGR; llegan a acuerdos con autoridades",
+        "url": "https://www.eluniversal.com.mx/nacion/familias-buscadoras-levantan-planton-que-mantenian-en-la-fgr-acuerdan-con-autoridades/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Marcha por el INE reúne a cientos y toma Paseo de la Reforma; exigen autonomía y renovación del árbitro electoral",
+        "url": "https://www.eluniversal.com.mx/nacion/marcha-por-el-ine-reune-a-cientos-y-toma-paseo-de-la-reforma-exigen-autonomia-y-renovacion-del-arbitro-electoral/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Brigada de Fusileros Paracaidistas celebra 80 años de creación; militares de 10 países participan en adiestramiento conjunto",
+        "url": "https://www.eluniversal.com.mx/nacion/brigada-de-fusileros-paracaidistas-celebra-80-anos-de-creacion-militares-de-10-paises-participan-en-adiestramiento-conjunto/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Data Cívica cuestiona reducción de homicidios con Sheinbaum; baja real en 2025 sería de 14.3% y no de 53%",
+        "url": "https://www.eluniversal.com.mx/nacion/data-civica-calcula-reduccion-de-cifras-de-homicidios-en-sexenio-de-sheinbaum-baja-real-en-2025-seria-de-143/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Comisión de Justicia del Senado aplaza dictamen de magistrados en tres estados; PAN denuncia vínculos políticos de aspirantes",
+        "url": "https://www.eluniversal.com.mx/nacion/comision-de-justicia-del-senado-aplaza-dictamen-de-magistrados-en-tres-estados-pan-denuncia-vinculos-politicos-de-aspirantes/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sacerdote Filiberto Velázquez presenta pruebas ante la FGR por ataque con drones en Tecpan; acude con testigos",
+        "url": "https://www.eluniversal.com.mx/nacion/sacerdote-filiberto-velazquez-presenta-pruebas-ante-la-fgr-por-ataque-con-drones-en-tecpan-acude-con-testigos/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Reforma a seguros de gastos médicos sigue en incertidumbre; Senado definirá futuro de la minuta",
+        "url": "https://www.eluniversal.com.mx/nacion/reforma-a-seguros-de-gastos-medicos-sigue-en-incertidumbre-senado-definira-futuro-de-la-minuta/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Pide presidente de San Lázaro investigar cabilderos de aseguradoras; se necesita regulación más estricta, admite",
+        "url": "https://www.eluniversal.com.mx/nacion/pide-presidente-de-san-lazaro-investigar-cabilderos-de-aseguradoras-se-necesita-regulacion-mas-estricta-admite/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Jorge Romero protesta durante informe del presidente del TEPJF; despliega lona con la leyenda “no a la sobrerrepresentación”",
+        "url": "https://www.eluniversal.com.mx/nacion/jorge-romero-protesta-durante-informe-del-presidente-del-tepjf-despliega-lona-con-la-leyenda-no-a-la-sobrerrepresentacion/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: CNDH se pronuncia tras liberación y recaptura de Ángel Aguirre; pide a FGR agotar líneas de investigación de caso Ayotzinapa",
+        "url": "https://www.eluniversal.com.mx/nacion/cndh-se-pronuncia-tras-liberacion-y-recaptura-de-angel-aguirre-pide-a-fgr-agotar-lineas-de-investigacion-de-caso-ayotzinapa/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Diputados del PAN exigen informes sobre producción de vacuna patria; “el gobierno no surte y esconde los datos”, acusan",
+        "url": "https://www.eluniversal.com.mx/nacion/diputados-del-pan-exigen-informes-sobre-produccion-de-vacuna-patria-el-gobierno-no-surte-y-esconde-los-datos-acusan/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum anuncia aumento al salario mínimo para 2027; destaca incremento general de 10.5% y de 5% en zona fronteriza",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-anuncia-aumento-al-salario-minimo-de-2027-destaca-incremento-de-105/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Sheinbaum evita pronunciarse sobre marcha de defensa del INE; “lo comentamos mañana”, dice",
+        "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-evita-pronunciarse-sobre-marcha-en-defensa-del-ine-lo-comentamos-manana-dice/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "EL PAÍS: El Gobierno de Sheinbaum anuncia un aumento del salario mínimo general del 10,5% para 2027",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUxya1lvNG9TcElFSnRKaDVzOUVjUXpDZHVVMUU5SmxFb3E3emJyNS1PVGxZN3BwTkRlTzFoWlRnbzMwbWI0ZmR4ZlZ0RmREbktjRGtVall1ZXJEd19xM3FFU2dKTEc5N2l0YVF6Y3I5MUE3dDByRGp2amN6UEpteGkxOTczWVNta3p1ek1CVGhGbW5PQ1FCREptMHJrbjgxZGhEWG5OQ2NLYUlUa0E?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Activan Fase 1 de contingencia ambiental por ozono en el Valle de México",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeENfb2pfSHNtLWxQVENvYWxXc1BNcjBSSWZuTjc5NlhONFVxaFVuQlZ1ZVJXalJVWEx4QVVETE04cDZ6ZFRVY3FTZDJzOUFqYWdEVDZWUUpxaDhfeGI5dXVvVFVCai1qcVN3bGpHdUlST3hLVjNHTkFQMHBZZm1DV1pIclFScUJtSzFQOUN4VUc2TW0zZEFDcWlGdXA3YURGcW5mam5xdE12SHlFUXFHUzJWRkFDaGhpRzdLUkxiRHFkVTZH?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: PAN interrumpe informe de labores del TEPJF para reclamar sobre sobrerrepresentación en el Congreso",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcV9wSFlBaDNIVGVudmx4STVvcWJ3YmM0Qm5fMXNQYlpJRHJDMWd4ZVhIMFBraWV1S2F6OTdVbDRTczZ5encxYzVnaFRxMVdMX1dQV1ZIdVItbDFfRzR0UENtVWd3U0x2OXh4dU4xaGYtQmM1QXJXTFpTekFpdHJfc0tQeWtjOHhQS1YtbW1pek5Gdjh1S2VMRW9PSDJCYXZ4RFE5ZnVkSHdnTUxJTlFMd19LTFdkOTBubGhJS1lCSnhWNDNzRDJfQkppWTlPcUFnYXJ6Rmd4YXZ1VFc1c0c0Z0RUelh3RTJHR3c?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: EU pide suspender envío de inspectores de aguacate por movilizaciones en Michoacán",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUDlwV21pUjVwcTkza2t0Y1hiN0NwcFlhbUdzZm5nb3dIWDNVS3otUkZBU0h2ZGRFOEJIbl8zZ3UybXh6NmM5T0h0MHhPRUlFMWxQY1FSWTFhOXpZWF9KUll3VkxXdnZtLTVpVE5Ob0xTVjF2OVhkYVlnZFpVTHFvVnZ3TWtOUGhxMk5MUGhvNE5OZG94QkZrTW1HdGtDRlZrQURveHFENFh6UEFKU3BnRERRSzhKLWlKVnhNQlJOVlUyUUZITTNz?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Kate del Castillo gana amparo para ser reconocida como víctima en la investigación por reunirse con 'El Chapo'",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYmU0UGJxaGRHMkhMRXFyQ001UUVVWjRaX1ZfRW1qOWhiRDVQenFCSHNNbzVaZHBNMFRVRFJER2xETWpBcXBUQl9EbzI1VGU0MnpwVFE1b1VDZkRJQU9Yb2tyTEpuMXR1ekRGUVFDWU5KYTlkM3EzRml5Z0wwX01IMzlNdW5lMGxYWHZVbzJuSGdfWWFSSWZSYnh5TkVaZFZxNDAtWmVxa2FPaHVqenlpQlQ5c0ZFVG5LOEJGOHhIb1hhQTEzRUd2TF9Lb3dQVzROTWtHVHRFUENVWmJCQVRnRmV1eFZDenJMWDFkUjN0aTk?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "Reforma: Admite juez amparo de Inés Gómez Mont contra extradición",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckFXR1daVjRyVGJrVWZlQVg0a09oSUR6cERDLTFqa3AzUVhXQnIzZGQtd2U0RkxFTnhNbzZKaC1ycnhiNlNrbVRaQXphQjRILTBTbHNHSU4zNUhIbHhxVjdGOHk0aVkwaHI0Vzd2cVRyWk9iMzNpeGhYUlVGamI0YlVZVjd4MkZydDNBLVBUNzNwWGZn?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "El Informador: Valle de Bravo: daños colaterales",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOExqYmxHZmt3ZkxaZUxuOHhHN2Rya3dOaDNMWnB4eHdTTXh4SHhSSXJmbVYwd1RPcE44NzlJY0hCbDhneFhzWnA5MDVER3dFV24yaF83aHo2MVF4THRHZkN6X0V1RDlyT0EtQ2huNEFCR181OUJHS0FPaVlzdGRucjR0YjJrMGhqQ0c3S1NMM2ZiVWdSNUlBdmVnQmN3clRvSXlrS2Ffc9IBrAFBVV95cUxNNjQtYWpsVnpHLWhMTko2ZHNHbjN5T3d6eDkwa3NHZDQ5a0x4emhIMWV4WFJrUXNYelk3cjhsTkptenZrNlk2R2YwaUJib0VaSHVIRTg0OTFKQjl2UXpuZEFJS3hrbHl1cXdLOG5XZDJVckYtb2l0eVBjdk9IQmtQa1NXcGVqeEcteExvMGhsVHNDd2p1eXlwejZjR2ZqSWU0NjZsMGZhZkY4VUot?oc=5",
+        "tipo": "Prensa Nacional"
+      },
+      {
+        "nombre": "La Jornada: Marchas para criticar al INE y exigir cambio de consejeros",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSX3V3NEVDaEs5dy1MaDZJemM1QS1ycl9wbG0ydm5FWTA4TjRGRzlFbEJsRjlUZmJVcHRxNlJNX3YwckRCal9Gc0Q3SFdlLV9zb0hzck9MRTR6M1FtQ1pPQXB6SkQxdw?oc=5",
+        "tipo": "Prensa Nacional"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=Qb8VUibzI8E"
+  },
+  {
     "id": 1796684405465,
     "fecha": "2026-12-07",
     "categoria": "Gaming",
