@@ -533,11 +533,76 @@ function initFrontpageNewsAutomation() {
 
   if (!cardFarandula && !cardTecnologia && !cardGaming && !cardNoticias) return;
 
+  const dialog = document.getElementById('frontpage-narration-dialog');
+  const dialogTag = document.getElementById('narration-dialog-tag');
+  const dialogDate = document.getElementById('narration-dialog-date');
+  const dialogTitle = document.getElementById('narration-dialog-title');
+  const dialogBody = document.getElementById('narration-dialog-body');
+  const dialogBlogLink = document.getElementById('narration-dialog-blog-link');
+
+  // Fallback progresivo de light-dismiss para navegadores sin closedBy nativo
+  if (dialog && !('closedBy' in HTMLDialogElement.prototype)) {
+    const isOutside = (e) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    dialog.addEventListener('pointerdown', (e) => { pressedOutside = isOutside(e); });
+    dialog.addEventListener('pointerup', (e) => { if (pressedOutside && isOutside(e)) dialog.close(); });
+  }
+
+  const openNarrationModal = (cardEl) => {
+    if (!dialog || !cardEl) return;
+    const tagEl = cardEl.querySelector('.news-card-tag');
+    const titleEl = cardEl.querySelector('.news-card-title');
+    const descEl = cardEl.querySelector('.news-card-desc');
+    const dateEl = cardEl.querySelector('.frontpage-card-date');
+    const blogLinkEl = cardEl.querySelector('.news-card-blog-link');
+
+    const fullText = (cardEl.dataset.fullNarration || (descEl ? descEl.textContent : '') || '').replace(/\s+/g, ' ').trim();
+    if (dialogTag) dialogTag.textContent = tagEl ? tagEl.textContent.trim() : 'NARRACIÓN DEL VIDEO';
+    if (dialogDate) dialogDate.textContent = dateEl ? dateEl.textContent.trim() : '';
+    if (dialogTitle) dialogTitle.textContent = titleEl ? titleEl.textContent.trim() : '';
+    if (dialogBody) {
+      dialogBody.textContent = '';
+      const p = document.createElement('p');
+      p.textContent = fullText;
+      dialogBody.appendChild(p);
+    }
+    if (dialogBlogLink && blogLinkEl) {
+      dialogBlogLink.href = blogLinkEl.getAttribute('href') || 'blog/index.html';
+    }
+    dialog.showModal();
+    dialog.scrollTop = 0;
+    if (dialogBody) dialogBody.scrollTop = 0;
+  };
+
+  // Inicializar texto completo desde el HTML estático (respaldo si notas.json aún no trae narracion_video)
+  [cardFarandula, cardTecnologia, cardGaming, cardNoticias].forEach((cardEl) => {
+    if (!cardEl) return;
+    const descEl = cardEl.querySelector('.news-card-desc');
+    if (descEl && !cardEl.dataset.fullNarration) {
+      const staticText = descEl.textContent.replace(/\s+/g, ' ').trim();
+      cardEl.dataset.fullNarration = staticText;
+      if (staticText.length > 300) {
+        descEl.textContent = staticText.slice(0, 297) + '...';
+      }
+    }
+    const openBtn = cardEl.querySelector('.news-card-btn-narracion');
+    if (openBtn) {
+      openBtn.addEventListener('click', () => openNarrationModal(cardEl));
+    }
+    const titleEl = cardEl.querySelector('.news-card-title');
+    if (titleEl) {
+      titleEl.style.cursor = 'pointer';
+      titleEl.addEventListener('click', () => openNarrationModal(cardEl));
+    }
+  });
+
   const updateDOMWithPosts = (posts) => {
     if (!Array.isArray(posts) || posts.length === 0) return;
 
     const norm = str => (str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-
     const findLatest = filterFn => posts.find(p => p.titulo && filterFn(norm(p.categoria)));
 
     const latestFarandula = findLatest(cat => cat.includes('farandula'));
@@ -547,14 +612,14 @@ function initFrontpageNewsAutomation() {
 
     const updateCard = (cardEl, post, catSlug) => {
       if (!cardEl || !post) return;
-      const linkEl = cardEl.querySelector('.news-card-inner-link');
+      const blogLinkEl = cardEl.querySelector('.news-card-blog-link') || cardEl.querySelector('.news-card-inner-link');
       const imgEl = cardEl.querySelector('.frontpage-card-img');
       const titleEl = cardEl.querySelector('.news-card-title');
       const descEl = cardEl.querySelector('.news-card-desc');
       const dateEl = cardEl.querySelector('.frontpage-card-date');
 
-      if (linkEl) {
-        linkEl.href = `blog/index.html?id=${post.id}&cat=${catSlug}`;
+      if (blogLinkEl) {
+        blogLinkEl.href = `blog/index.html?id=${post.id}&cat=${catSlug}`;
       }
       if (imgEl && post.imagen_plantilla) {
         imgEl.src = post.imagen_plantilla;
@@ -563,9 +628,17 @@ function initFrontpageNewsAutomation() {
         titleEl.textContent = post.titulo;
       }
       if (descEl) {
-        const rawNarration = post.narracion_corta || post.narracion || post.descripcion || '';
+        // Prioridad: narración real del video -> narración corta -> respaldo estático "Te lo resumo" -> descripción
+        const existingStatic = (cardEl.dataset.fullNarration || '').trim();
+        const rawNarration = post.narracion_video
+          || post.narracion_corta
+          || (existingStatic.startsWith('Te lo resumo') ? existingStatic : '')
+          || post.descripcion
+          || post.narracion
+          || '';
         const cleanNarration = rawNarration.replace(/\s+/g, ' ').trim();
-        descEl.textContent = cleanNarration.length > 260 ? cleanNarration.slice(0, 257) + '...' : cleanNarration;
+        cardEl.dataset.fullNarration = cleanNarration;
+        descEl.textContent = cleanNarration.length > 300 ? cleanNarration.slice(0, 297) + '...' : cleanNarration;
       }
       if (dateEl && post.fecha) {
         const parts = post.fecha.split('-');

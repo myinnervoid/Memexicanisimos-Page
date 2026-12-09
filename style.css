@@ -1092,6 +1092,8 @@ html {
   display: flex !important;
   justify-content: space-between !important;
   align-items: center !important;
+  flex-wrap: wrap;
+  gap: 8px;
   font-size: 0.8rem !important;
   color: var(--oro-brillante) !important;
   font-family: var(--font-mono) !important;
@@ -1101,6 +1103,212 @@ html {
   padding-top: 12px !important;
   border-top: 1px solid rgba(255, 117, 24, 0.2) !important;
   margin-top: auto !important;
+}
+
+.news-card-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.news-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.news-card-btn-narracion {
+  background: transparent;
+  border: 1px solid var(--oro-charro);
+  color: var(--oro-charro);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.news-card-btn-narracion:hover,
+.news-card-btn-narracion:focus-visible {
+  background-color: var(--oro-charro);
+  color: var(--bg-dark);
+  outline: 2px solid var(--blanco-hueso);
+  outline-offset: 2px;
+}
+
+.news-card-blog-link {
+  color: var(--blanco-hueso);
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.news-card-blog-link:hover,
+.news-card-blog-link:focus-visible {
+  color: var(--oro-brillante);
+  text-decoration: underline;
+}
+
+/* Modal nativo de Narración Completa del Video (Sanzo Wada) */
+.narration-dialog {
+  margin: auto;
+  inset: 0;
+  width: min(680px, 92vw);
+  max-width: min(680px, 92vw);
+  max-height: 85vh;
+  padding: 26px 28px;
+  border: 1px solid var(--oro-charro);
+  border-radius: 14px;
+  background-color: var(--bg-card);
+  color: var(--blanco-hueso);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.72);
+  overflow: hidden;
+}
+
+.narration-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+dialog:modal.narration-dialog {
+  overscroll-behavior: contain;
+}
+
+.narration-dialog::backdrop {
+  background: rgba(17, 19, 20, 0.82);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.narration-dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.narration-dialog-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--oro-charro);
+}
+
+.narration-dialog-x {
+  background: transparent;
+  border: 1px solid rgba(245, 236, 194, 0.25);
+  color: var(--blanco-hueso);
+  font-size: 1.25rem;
+  line-height: 1;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.narration-dialog-x:hover,
+.narration-dialog-x:focus-visible {
+  border-color: var(--oro-charro);
+  color: var(--oro-charro);
+  outline: 2px solid var(--oro-charro);
+  outline-offset: 2px;
+}
+
+.narration-dialog-date {
+  color: var(--texto-secundario);
+}
+
+.narration-dialog-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.28;
+  color: var(--blanco-hueso);
+  flex-shrink: 0;
+}
+
+.narration-dialog-body {
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  line-height: 1.68;
+  color: var(--blanco-pergamino);
+  overflow-y: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding-right: 6px;
+}
+
+.narration-dialog-body p {
+  margin: 0;
+}
+
+.narration-dialog-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 221, 0, 0.25);
+}
+
+.narration-dialog-blog-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--rojo-patrio);
+  color: var(--blanco-hueso);
+  text-decoration: none;
+  font-family: var(--font-title);
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.narration-dialog-blog-btn:hover,
+.narration-dialog-blog-btn:focus-visible {
+  background-color: var(--rojo-oscuro);
+  outline: 2px solid var(--oro-charro);
+  outline-offset: 2px;
+}
+
+.narration-dialog-close {
+  background: var(--bg-card-inner);
+  border: 1px solid var(--texto-secundario);
+  color: var(--blanco-hueso);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.narration-dialog-close:hover,
+.narration-dialog-close:focus-visible {
+  border-color: var(--oro-charro);
+  color: var(--oro-charro);
+  outline: 2px solid var(--oro-charro);
+  outline-offset: 2px;
 }
 
 .sub-nav-container {
