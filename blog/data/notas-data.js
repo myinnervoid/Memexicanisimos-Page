@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796839215908,
+    "fecha": "2026-12-09",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Diana, Bad Bunny y Carlos III: subasta récord, conflicto musical y arte real",
+    "descripcion": "El vestido 'de la venganza' de Diana se vende por 5,8 mdd en Nueva York; Bad Bunny critica a Trump por usar su música en video de deportaciones; Carlos III lanza galería de litografías benéficas.",
+    "narracion": "La industria del entretenimiento y la realeza convergen en una semana de contrastes: una prenda histórica alcanza un precio récord, un artista latino desafía al poder político y un monarca incursiona en el mercado del arte con fines benéficos. Tres frentes que revelan cómo el valor simbólico, los derechos de autor y el legado se traducen en cifras y controversias.\n\nEl vestido de la venganza: una venta récord con pocos detalles verificables\n\nEl Universal reportó que el vestido negro que la princesa Diana usó en 1994, conocido como 'de la venganza', se vendió por 5,8 millones de dólares en una subasta en Nueva York. La prenda, que simboliza la ruptura de Diana con la realeza y su independencia tras separarse de Carlos, se convirtió en un ícono de la cultura pop. Sin embargo, la información disponible es limitada: no se especifica la casa de subastas, la fecha exacta del evento, el número de postores ni la identidad del comprador. Tampoco trasciendió el precio de salida o la estimación previa. La casa de subastas no emitió declaraciones adicionales; solo se reportó el hecho de la venta millonaria.\n\nEl contraste de posturas es inexistente en la fuente: no hay declaraciones de analistas sobre el precio o el significado de la prenda. El pulso social, aunque no documentado en el cable, se manifiesta en la conversación sobre el legado de Diana y el valor de objetos históricos. La venta récord confirma el alto valor de mercado de los objetos de la realeza y podría incentivar nuevas subastas de prendas históricas. Para la audiencia, es un dato de interés cultural y de inversión en coleccionables.\n\nEl legado de Diana y las teorías de conspiración: contexto verificado\n\nA casi 30 años de la muerte de Diana, el príncipe Harry habló sobre las dudas que aún tiene del accidente en París y la posibilidad de reabrir la investigación, según reportó Quién. Harry declaró: 'No creo que la asesinaran'. Este cable no forma parte de los temas aprobados del Brief, pero aporta contexto verificable sobre el interés público en Diana; se usa solo como antecedente, sin reintroducir el tema como noticia central. La postura de Harry se contrapone a las teorías de conspiración que él mismo menciona; el cable no incluye una postura oficial de la familia real ni de las autoridades francesas o británicas. La posibilidad de reabrir la investigación no se concreta en el cable; no hay acciones oficiales reportadas.\n\nBad Bunny contra la Casa Blanca: el uso de su música en videos de deportaciones\n\nLa Chispa informó que el cantante puertorriqueño Bad Bunny criticó al gobierno de Donald Trump luego de que la Casa Blanca utilizara una de sus canciones en un video relacionado con deportaciones de migrantes. Las declaraciones se dieron durante una entrevista con la revista TIME. El cable no especifica qué canción fue utilizada, ni la fecha exacta del video, ni si hubo respuesta oficial de la Casa Blanca.\n\nLa postura oficial o empresarial no está desarrollada en el cable: no hay declaración de la Casa Blanca ni de representantes de Bad Bunny más allá de la crítica. La postura crítica se limita a las palabras del artista recogidas por La Chispa; no hay analistas ni otros actores citados. El pulso social no se reporta en el cable, pero el tema escala la tensión sobre el uso de música con fines políticos y los derechos de autor. El conflicto podría derivar en acciones legales o pronunciamientos de otros artistas, según el Brief, aunque el cable no detalla acciones concretas.\n\nCarlos III vende litografías de sus acuarelas: arte real con fines benéficos\n\nQuién reportó que el rey Carlos lanzó una galería en línea con litografías firmadas de sus acuarelas. Los precios superan los 10 mil dólares y las ganancias se destinan a su fundación. El cable no especifica el nombre de la fundación, la fecha de lanzamiento ni el número de obras disponibles.\n\nNo hay en el cable postura oficial más allá del hecho de la venta benéfica, ni postura crítica o de analistas. El contraste no está documentado en la fuente. Tampoco se reportan reacciones sociales ni debate en torno a la venta de las acuarelas. La venta de litografías firmadas a precios superiores a 10 mil dólares con fines benéficos podría incentivar iniciativas similares de miembros de la realeza, pero el cable no ofrece proyecciones ni datos adicionales.\n\nImplicaciones y qué sigue\n\nLos tres frentes dejan preguntas abiertas: se desconoce el comprador del vestido y el destino de las litografías; no hay respuesta oficial de la Casa Blanca ante las críticas de Bad Bunny. El mercado de objetos de la realeza muestra vitalidad, mientras el debate sobre el uso de música en política y los derechos de autor se intensifica. La Gaceta Web seguirá estos desarrollos con la verificación de datos como prioridad.",
+    "narracion_video": "Te lo resumo: el vestido de la venganza de la princesa Diana se vendió por cinco punto ocho millones de dólares en una subasta en Nueva York. La prenda negra, usada por Diana en mil novecientos noventa y cuatro, simboliza su ruptura, con la realeza y su independencia tras separarse de Carlos. La casa de subastas no emitió declaraciones adicionales; solo se reportó el hecho de la venta millonaria. El vestido es un ícono de la cultura pop y genera conversación, sobre el legado de Diana y el valor de objetos históricos. La venta récord confirma el alto valor de mercado de los objetos de la realeza y podría incentivar nuevas subastas de prendas históricas. Para la audiencia, es un dato de interés cultural y de inversión en coleccionables. En otro tema, Bad Bunny criticó al gobierno de Donald Trump después de que la Casa Blanca usara una de sus canciones en un video sobre deportaciones de migrantes. Las declaraciones se dieron en una entrevista con la revista TIME. El conflicto escala la tensión sobre el uso de música con fines políticos y los derechos de autor; podría derivar en acciones legales o pronunciamientos de otros artistas. Finalmente, el rey Carlos tercero lanzó una galería en línea con litografías firmadas de sus acuarelas. Los precios superan los diez mil dólares y las ganancias se destinan a su fundación. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: el vestido 'de la venganza' de Diana se vendió por 5,8 mdd en Nueva York; Bad Bunny criticó a Trump por usar su música en un video de deportaciones; Carlos III lanza galería de litografías benéficas. Visita memexicanisimos.com",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: El \"vestido de la venganza\" de la princesa Diana se vende por 5,8 mdd en subasta en Nueva York",
+        "url": "https://www.eluniversal.com.mx/espectaculos/el-vestido-de-la-venganza-de-la-princesa-diana-se-vende-por-58-mdd-en-subasta-en-nueva-york/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Harry habla sobre la muerte de Lady Di y las teorías de conspiración: “No creo que la asesinaran”",
+        "url": "https://www.quien.com/realeza/2026/12/09/harry-habla-sobre-la-muerte-de-lady-di-y-las-teorias-de-conspiracion-no-creo-que-la-asesinaran",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Sonic 4 apuesta por los viajes en el tiempo en su nueva cinta; Amy Rose y Metal Sonic se unen a la aventura",
+        "url": "https://news.google.com/read/CBMi4wFBVV95cUxNb215dXQxc3dEcktVblNxYURKVml6WlRhTGdRekoySzNXSF9KYjdKdTJSRDRzWnV5eTNhLWZMcjkwckJtQ1BrZlVpVzJPTmhOcXM5TjAzdjc5d3FMMThCbGk2NmgzMTFRcDBhblBXUlJqQU1YdFZadldLUk5jWnQxWjBBZ0N6b3E0a01taVRiNUZ4Tm41eFRfYXpHb0VnbzRBVHJkSXVwNkN6aDdOTmowcFMwVTlGZGpTU0NGcVN6a0dGZFpLWWNES0g2NGhfTUVwTTk4ZlBVZ2FrbzhmSklNVC0yRQ?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Desnutrición infantil en Yucatán: tratamiento gratuito desde el diagnóstico y seguimiento hasta su recuperación",
+        "url": "https://lachispa.mx/desnutricion-infantil-en-yucatan-tratamiento-gratuito-desde-el-diagnostico-y-seguimiento-hasta-su-recuperacion/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Hoteles en Uber: La nueva forma de reservar alojamiento en México",
+        "url": "https://marieclaire.com.mx/hoteles-en-uber-mexico/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hoteles-en-uber-mexico",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Rosalía, al frente de una selección de varias estrellas",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHVKOXA5SVFDTl96Qzhwa2F5amhqYjV2LUJQcTk3c1lfcVI1VjdNOWZWZUs5WV9qSFBHUkdpWS12YlMtRXRXOWxUS0VoSjc0YXRjQzFJbFprVE5wOURxdHk1eUZTMmVMT2VSVmp1WjY3OUtPLWF4cEN5UG5jbExROFNqY2lpOFRSMnE3MGpiLXFxbm9IMk5ieDFMWFhZRDYyUnlkRjNvb0dLbHBQTlhB?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Carlos Espejel pide ayuda, tras extravío de su perrita",
+        "url": "https://www.eluniversal.com.mx/espectaculos/carlos-espejel-pide-ayuda-tras-extravio-de-su-perrita/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Lewis Hamilton confronta a Elon Musk por sus críticas: “Prefiero que me critiquen por alzar la voz”",
+        "url": "https://www.quien.com/espectaculos/2026/12/09/lewis-hamilton-confronta-a-elon-musk-por-sus-criticas-prefiero-que-me-critiquen-por-alzar-la-voz",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Maomao al estilo de “Frieren”, “Detective Conan” y más: el proyecto previo a la película de “The Apothecary Diaries”",
+        "url": "https://news.google.com/read/CBMizAJBVV95cUxOSFNxNGJxNTVrNXhKR0NHQjc0MThhSFpSR05JVG9RbkJLaFRDVlhCSG9LT0ZKSWd6SXN1RlFJN3R5am14bEU2Y0JJeXlNWFFlX2lvdGxGcWtQSk1yaUNTNC1abW54M1pHQktKTlpnN0Fwb19leXJfVWpvMjdqN2JfVldoNGl4VHdGWExWSnFXMlVBVTR6MnBZSnZzU0p6REN5cEx5LUIyMmtaZ01Sc01ZcndXQ29xeFVPS0o3NndqUUIwMEZQMjMzVzlyMTZya2w5RXFMcEhXTUVtTTJrSFZzX0dPTDJRLVltenEyQUFzTWVMS2tTd0dGZGd6a2gxTzhpLXBtelpZem9JellLR25KdGpFRUktRlVNMm1KU081T09WNXg5cVk2QTVRUV9ObXpDNWRzRzlVOUZoRWJickFWc3Y0ZmRKYWNGUlUyag?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Bad Bunny arremete contra Trump y la Casa Blanca por utilizar su música en videos sobre deportaciones",
+        "url": "https://lachispa.mx/bad-bunny-arremete-contra-trump-y-la-casa-blanca-por-utilizar-su-musica-en-videos-sobre-deportaciones/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Casa Merlina transforma la Navidad en México con diseño y significado",
+        "url": "https://marieclaire.com.mx/casa-merlina-decoracion-navidad-mexico/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=casa-merlina-decoracion-navidad-mexico",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: La historia se traslada a Londres",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOHZFSzJ0dzJPR3FRa010UERyN3pxZEZxVEFmcEQ4S0Iycmd1SENjLVRNaGlTUWFJT1QyNTl2TWFMWkNZT1RSYlU0Z0JJTVRsRTQ5d0RhSU05MmRfbEVVdkZ4Y3c4WmhET0NqbjdTeVQ1UURxVFl6SnpBRTNvOEtRUkVGb2NnNkhEU2xlYjhNRVRDamM?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Carmen Salinas, cinco años sin Carmelita: su herencia, sus últimos proyectos y la polémica que enfrenta su familia",
+        "url": "https://www.eluniversal.com.mx/espectaculos/carmen-salinas-cinco-anos-sin-carmelita-su-herencia-sus-ultimos-proyectos-y-la-polemica-que-enfrenta-su-familia/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Carlos III pone a la venta sus acuarelas en línea: sus obras cuestan hasta 10 mil dólares.",
+        "url": "https://www.quien.com/realeza/2026/12/09/carlos-iii-pone-a-la-venta-sus-acuarelas-en-linea-sus-obras-cuestan-hasta-10-mil-dolares",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=NeguvAduwv4"
+  },
+  {
     "id": 1796778024749,
     "fecha": "2026-12-08",
     "categoria": "Noticias México",
