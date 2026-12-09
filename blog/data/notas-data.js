@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796842823999,
+    "fecha": "2026-12-09",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "CURP biométrica suma más de 2,000 registros en Tamaulipas y llega a Tampico",
+    "descripcion": "La identificación con huella, iris y firma amplía su cobertura estatal; en paralelo, Brasil acelera un impuesto del 5% a las Big Tech y DiDi consolida su Superapp con 30 millones de usuarios y 50 millones de préstamos en México.",
+    "narracion": "La CURP biométrica, un mecanismo que incorpora fotografía, huellas dactilares, firma y datos del iris para reforzar la identificación de cada persona, avanza en Tamaulipas. El trámite, que antes se concentraba en Ciudad Victoria, ahora cuenta con un módulo en Tampico que amplía la cobertura estatal. Las autoridades estatales reportaron más de 2,000 registros durante mayo, una cifra que, aunque modesta frente al universo total de trámites, marca la pauta de un programa que busca reducir los riesgos de suplantación de identidad.\n\nEl cable de Xataka México, único verificable sobre este tema, no especifica la fecha exacta de inauguración del módulo ni el acumulado total de registros. Tampoco identifica posturas críticas de analistas, organismos de protección de datos o sociedad civil sobre el manejo de datos biométricos. Esa ausencia de contrapeso documentado deja abierta la discusión sobre privacidad y seguridad de la información, un debate que en México apenas comienza a tomar forma en la conversación pública.\n\nEl impacto práctico es directo: más ciudadanos deberán acudir a los módulos para actualizar su identificación, con efectos en trámites escolares, laborales y financieros. Se espera que el programa continúe extendiéndose a otras entidades, aunque el cable no detalla calendario ni entidades adicionales. La expansión a nuevas ciudades y el volumen de registros convierten este hecho en un asunto de interés para la audiencia, más allá de las tendencias de búsqueda del día.\n\nEn el plano internacional, la Cámara de Diputados de Brasil dio vía rápida al proyecto de ley que crea un impuesto a las grandes tecnológicas, conocido como CIDE-Digital, con una tasa del 5% sobre servicios digitales. La Asociación Brasileña de Empresas de Software (ABES) advierte que el gravamen podría afectar a empresas brasileñas de software y actividades complementarias de los operadores de telecomunicaciones. El proyecto se suma a la discusión regional sobre tributación de servicios digitales y, de aprobarse, podría encarecer servicios digitales y afectar la competitividad del sector.\n\nEl debate legislativo brasileño continuará y podría influir en discusiones fiscales similares en otros países de América Latina, incluido México. Sin embargo, el cable de DPL News no especifica fechas de votación ni el monto total de recaudación esperado, y no se identifican declaraciones de analistas fiscales independientes ni de defensores de la medida. La postura empresarial de la ABES es la única crítica documentada.\n\nEn el ámbito local, la Superapp de DiDi suma 30 millones de usuarios en México, según El Economista, y ha otorgado 50 millones de préstamos en el país, de acuerdo con MILENIO. La plataforma integra movilidad, finanzas digitales y delivery, y su consolidación implica mayor presencia en servicios financieros y de consumo. MILENIO enmarca los préstamos en hábitos de consumo y transformación de la economía, pero no se especifica el periodo acumulado ni el desglose por línea de negocio.\n\nLos cables verificados no incluyen declaraciones de analistas, reguladores financieros ni usuarios que cuestionen riesgos de sobreendeudamiento, privacidad o condiciones de los préstamos. Tampoco se detallan tasas de interés, morosidad, regulación aplicable ni planes de expansión. El pulso social del día recoge los titulares de ambos medios, pero no reacciones de usuarios en redes sociales ni quejas específicas. Las tendencias de Google Trends MX no incluyen a DiDi.\n\nLa convergencia de estos tres frentes —identificación biométrica, tributación digital y superapps financieras— dibuja un escenario donde la tecnología y la economía digital avanzan con fuerza, mientras los contrapesos críticos y la letra pequeña de la regulación permanecen, en buena medida, fuera del radar documentado. La Gaceta Web continuará dando seguimiento a cada uno de estos desarrollos.",
+    "narracion_video": "Te lo resumo: la CURP biométrica suma más de dos mil registros, en Tampico y expande la identificación con huella, iris y firma. La CURP biométrica incorpora fotografía, huellas dactilares, firma y datos del iris. Antes, el trámite se concentraba en Ciudad Victoria, Tamaulipas. Ahora, un nuevo módulo en Tampico amplía la cobertura estatal. Las autoridades estatales reportaron más de dos mil registros durante mayo. Promueven el mecanismo para reforzar la identificación de cada persona y reducir riesgos de suplantación. El cable no identifica posturas críticas sobre privacidad o manejo de datos biométricos. El tema conecta con la conversación sobre identidad digital y trámites gubernamentales. Su expansión a nuevas ciudades y el volumen de registros lo vuelven un hecho de impacto práctico. Más ciudadanos deberán acudir a módulos para actualizar su identificación. Esto afecta trámites escolares, laborales y financieros. Se espera que el programa continúe extendiéndose a otras entidades. En Brasil, la Cámara de Diputados dio vía rápida al proyecto que crea un impuesto a las grandes tecnológicas. La Asociación Brasileña de Empresas de Software advierte que el gravamen podría afectar a empresas de software y actividades complementarias de telecomunicaciones. Si se aprueba, podría encarecer servicios digitales y afectar la competitividad. El debate legislativo continuará y podría influir en discusiones fiscales similares en América Latina, incluido México. La Superapp de DiDi suma treinta millones de usuarios en México. Además, DiDi ha otorgado cincuenta millones de préstamos en el país, según reporte de MILENIO. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: la CURP biométrica suma más de 2,000 registros en Tamaulipas y llega a Tampico con huella, iris y firma. En Brasil, la Cámara de Diputados acelera un impuesto del 5% a las Big Tech, mientras la ABES alerta sobre su impacto. DiDi consolida su Superapp con 30 millones de usuarios y 50 millones de préstamos en México. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Cómo automatizar tareas con n8n y agentes de IA en Hostinger",
+        "url": "https://es.wired.com/articulos/como-automatizar-tareas-con-n8n-y-agentes-de-ia-en-hostinger",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Tigo solicita renovar licencia en 2.6 GHz en El Salvador",
+        "url": "https://dplnews.com/tigo-solicita-renovar-licencia-espectro-el-salvador/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Del Mundial a los Therians: esto fue lo que más buscaron los mexicanos en Google en 2026",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUGJ1bkFaZWlCcklEb3FiWW5kV2RKVkJXVE01UnpRWDlaaUxBM3NfN3JUSFhZNk1jcnJhay0zeTU0Ml9rMGVvZkhWMjZMZEFjY1VHM25QdHNBNHpJSXJJWDN4UmRtOFhpbGc2WFdzelBXQnFCc0IyVVdhTUd2VnhzRy1n0gGPAUFVX3lxTFBvVW1SdGh5ZEt4Tm44VXVtSmlSUVhudHAtekU0YXB4YnZKSjZFTUljekZ0NFFkUi10UWhfV0RRejJPeUhuUnhKZ0NWbVFoT0VTTnVydmFKZExGdFVSSnMzU2F1NkxkaUZabVhJT3NVc05jcnNJOW03VG1zYWJXMDNaaWZwS3cxSmVDbVhkZXhR?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: La CURP biométrica avanza en México: ya suma miles de trámites y llegó a Tampico",
+        "url": "https://www.xataka.com.mx/otros-1/curp-biometrica-avanza-mexico-suma-miles-tramites-llego-a-tampico",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Ya puedes reservar hotel desde Uber con Expedia: así quiere competir en el negocio del turismo",
+        "url": "https://expansion.mx/tecnologia/2026/12/08/ya-se-puede-reservar-hotel-uber-expedia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: WhatsApp estrena una alerta contra estafas: qué es, cómo funciona y cómo activarla",
+        "url": "https://es.wired.com/articulos/whatsapp-estrena-una-alerta-contra-estafas-que-es-como-funciona-y-como-activarla",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: CIDE-Digital avança na Câmara sob críticas do setor de tecnologia",
+        "url": "https://dplnews.com/cide-digital-avanca-camara-sob-criticas-do-setor/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Economista: Expansión telecom presiona a empresas mexicanas a invertir en ciberseguridad",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNXhZOXkwaWVoX3FrdmdsQ3B5UmRTR2Vxd0J4UVRtNnNpUDJYNVA1MzNIQnVTdUF2eElMZjlhNk5TMHpiTmpOMFlvS190Unh5bGxUcHl6WDY1SmtVX1FIQ05SSE1MZFA0YkV0c283aDlja1dPaXlkVk9zVTJvRlhwMmpaM3hRQ1JQRnZySzBCMG5XaTkwYS1Da0UzRnM4cjBSc0ZUa2hBejc2YUJLYW5PSGJQbXZUa2FZMzlWMWh1Z0Y5eEgxRGhnejE0VXMtd9IB0wFBVV95cUxNLTJQY21XYmI2OWI4TzVQckQwcUtzcEJEanhsbkk1N3Zqem1CSVhqTjRlZ2VJMXFTTG5ySGlDektYdVVsTzVKOHlLYnptUkpMOGRPOWhOeWRQQzJDT0VZdDZucGRVaDVUSXNKSHluYTAxblBaSkhuQ294cTVFclNNU0dDTjJVWEpfcFlHX3lWcmpLOGVTaUwyMVZIS3R0WF9ZY3U2OVBwVndJa01QQkU0N1pUUVJBSzJ3LWpTd0FXNGhaejkwRTQ1NHJTVGhNQ082UFpV?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Todos los monitores Samsung ViewFinity de 2026: hasta 40 pulgadas, resolución 5K y 144 Hz",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/todos-monitores-samsung-viewfinity-2026-40-pulgadas-resolucion-5k-144-hz",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Manufactureras de exportación acotan el alcance del fallo sobre el “doble IVA” de la SCJN",
+        "url": "https://expansion.mx/economia/2026/12/08/doble-iva-maquiladoras-fallo-suprema-corte-index",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Google presenta Nano Banana 3: ahora puedes editar partes de una imagen con IA sin modificar el resto",
+        "url": "https://es.wired.com/articulos/google-presenta-nano-banana-3-ahora-puedes-editar-partes-de-una-imagen-con-ia-sin-modificar-el-resto",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Diputados de Brasil dan vía rápida al proyecto que crea un impuesto a las Big Tech",
+        "url": "https://dplnews.com/diputados-de-brasil-dan-via-rapida-impuesto-big-tech/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Emprendedor | El medio líder de Emprendimiento y Negocios: Ni el Mundial se salvó de los therians: esto buscó México en Google durante 2026",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0kzREx5SGh3OURDdzlUeDRsMmZEOGNEQ1RJT1pWbFpkQXJZRDFKWVF3SS16OGNzYWNDeV84d01GQXFFdWxRektvUXZqYVd1T2Izc0Rwc1JWV0UwNTRLQllXaFhXNjJzM1U5dXlJSnA3cFFqMW9yLXRRb1Q0NXpOOUJiYXBzVTAzMnEyNjNxQU9GOFNJQUE3MU1aemdIUl9Ra0dIMWI2Z9IBrAFBVV95cUxNdTIyNFZqeDc0dVBOZU1jc3A2blpDVTgyazNvLWxLVXRrTVp6N0hUTGM3dVU0Q24walVpSjFQMWZGMlhLZ3FMaVlyWC03dnQ1UXdfelR3N3MxUzh6bTh3YWRCd1dsbWVYeGZ0ZEQwTmo3bENVRGZlVGxkbUl1N0gyM2pYOXlvUlJRN1NlV3YwR1pCeVlZcWh3cUlUM19obUhmM1p2My02NUhpZk9j?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Lionel Messi ya tiene su propio muñeco Ken: precio de la colaboración con Barbie que ya está a la venta en México",
+        "url": "https://www.xataka.com.mx/seleccion/lionel-messi-tiene-su-propio-muneco-ken-precio-colaboracion-barbie-que-esta-a-venta-mexico",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=7FSi2ZZSL8I"
+  },
+  {
     "id": 1796839215908,
     "fecha": "2026-12-09",
     "categoria": "Farándula",
