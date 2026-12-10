@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796925615358,
+    "fecha": "2026-12-10",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Marvel blinda 'Avengers: Doomsday' con carta abierta de los Russo; Amely y JLo acaparan la conversación",
+    "descripcion": "Marvel Studios despliega una campaña anti-spoiler para 'Avengers: Doomsday' liderada por los hermanos Russo, mientras Amely, hermana de Christian Nodal, desmiente acusaciones y Jennifer Lopez habla sobre el divorcio de Ben Affleck y sus hijos.",
+    "narracion": "Marvel Studios ha puesto en marcha una estrategia de comunicación para proteger los secretos de 'Avengers: Doomsday', la próxima entrega de su universo cinematográfico. La campaña, encabezada por los directores Anthony y Joe Russo, incluye una carta abierta publicada en línea en la que piden a los fans no arruinar la experiencia cinematográfica. En el mensaje, el personaje Doctor Doom aparece pidiendo silencio, un guiño que ha intensificado la expectativa de los seguidores.\n\nEsta no es la primera vez que Marvel recurre a este tipo de tácticas. Durante el lanzamiento de 'Avengers: Infinity War' y 'Avengers: Endgame', el estudio implementó medidas similares para evitar filtraciones y preservar los giros argumentales. La repetición de esta estrategia sugiere que la compañía considera que los spoilers representan una amenaza significativa para el rendimiento de taquilla y la sorpresa del público.\n\nHasta el momento, no se ha registrado una postura crítica por parte de analistas de la industria sobre esta campaña. Sin embargo, en redes sociales el debate está servido: mientras algunos fans aplauden la iniciativa y se comprometen a evitar destripes, otros cuestionan si estas medidas son efectivas o si constituyen una forma de presión excesiva sobre la audiencia. La conversación digital refleja la tensión entre el deseo de Marvel de controlar la narrativa y la libertad de los usuarios para compartir contenido.\n\nLa campaña continuará hasta el estreno de la película, cuya fecha aún no ha sido especificada en los cables consultados. Tampoco se conocen detalles sobre el presupuesto, la taquilla esperada o el inicio de rodaje. Lo que sí es claro es que Marvel busca replicar el modelo de protección de secretos que le funcionó en el pasado, aunque en un ecosistema digital cada vez más fragmentado y veloz.\n\nEn el terreno de la farándula nacional, Amely, hermana del cantante Christian Nodal, se vio obligada a salir al paso de las acusaciones que circulan en redes sociales sobre su estilo de vida. Usuarios cuestionaron que viva a costa de la fama y fortuna de su hermano, a lo que ella respondió con una contundente frase: 'Nunca he sido mantenida'. La declaración, recogida por medios como El Universal y Google News MX, no incluyó detalles adicionales sobre las publicaciones que originaron la polémica ni fechas exactas.\n\nEl episodio evidencia la presión mediática que enfrentan los familiares de celebridades, quienes a menudo son objeto de escrutinio público sin haber elegido la exposición. Hasta ahora, no se registra una respuesta oficial de Christian Nodal ni de otros miembros de la familia, y no consta si Amely emprenderá acciones legales. El tema, sin embargo, ya genera conversación sobre los límites de la privacidad y el papel de las redes en la construcción de narrativas sobre figuras públicas.\n\nPor otro lado, Jennifer Lopez se refirió por primera vez al impacto que el divorcio de Ben Affleck tuvo en sus hijos Max y Emme. En declaraciones difundidas por la revista Quién, la artista contó que intentó protegerlos del dolor y que los tres tuvieron que hablar sobre lo que sentían. No se especifica la fecha exacta ni el medio original de la entrevista, pero el testimonio ofrece una ventana a la dimensión familiar de una separación mediática.\n\nNo hay, en los cables, una postura de Ben Affleck ni de los hijos sobre estas declaraciones. La versión de Lopez es la única disponible y se enmarca en la conversación sobre cómo las celebridades gestionan la privacidad de sus hijos tras un divorcio. El tema podría generar nueva cobertura sobre la dinámica familiar, aunque no se vislumbran próximos hechos o apariciones públicas relacionadas.\n\nEn conjunto, estas tres historias configuran una jornada de farándula marcada por la tensión entre lo público y lo privado: Marvel intenta controlar la información sobre su película, Amely defiende su independencia ante el escrutinio digital y Jennifer Lopez expone su experiencia materna tras una ruptura. La Gaceta Web seguirá de cerca la evolución de cada caso, con datos verificables y sin especulaciones.",
+    "narracion_video": "Te lo resumo: Marvel Studios lanzó una campaña oficial contra spoilers de 'Avengers: Doomsday', encabezada por los directores Anthony y Joe Russo. Los hermanos Russo publicaron una carta abierta, en línea rogando a los fans no arruinar la experiencia cinematográfica. La estrategia retoma la que usaron para proteger los momentos impactantes de 'Infinity War' y 'Endgame'. En el mensaje, el personaje Doctor Doom pide silencio a los fans. Marvel sostiene que busca preservar las sorpresas de la película. No se registra una postura crítica de analistas en los cables, pero, en redes sociales los fans debaten si estas medidas son efectivas o excesivas. La campaña marca la estrategia de marketing de Marvel, para 'Avengers: Doomsday' y continuará hasta el lanzamiento, cuya fecha aún no se especifica. Por otro lado, Amely, hermana de Christian Nodal, respondió a quienes la acusan de vivir a costa de la fama y fortuna de su hermano. La polémica surgió en redes sociales, donde usuarios cuestionaron su estilo de vida. Ella negó ser mantenida con la frase 'Nunca he sido mantenida'. El tema refleja la presión mediática sobre familiares de celebridades. Finalmente, Jennifer Lopez habló por primera vez, sobre cómo vivieron sus hijos Max y Emme el divorcio de Ben Affleck. Contó que intentó protegerlos del dolor y que los tres tuvieron que hablar sobre lo que sentían. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Marvel Studios lanzó una campaña anti-spoiler para 'Avengers: Doomsday' con carta abierta de los hermanos Russo y Doctor Doom pidiendo silencio. En redes, fans debaten si es efectiva o excesiva. Amely, hermana de Christian Nodal, negó ser mantenida tras acusaciones en redes. Jennifer Lopez habló por primera vez del impacto del divorcio de Ben Affleck en sus hijos Max y Emme. Visita memexicanisimos.com",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Novio de Paola Dalay aparece con gorra autografiada por José Eduardo Derbez",
+        "url": "https://www.eluniversal.com.mx/espectaculos/novio-de-paola-dalay-aparece-con-gorra-autografiada-por-jose-eduardo-derbez/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Jennifer Lopez habla por primer vez sobre cómo vivieron sus hijos el divorcio de Ben Affleck",
+        "url": "https://www.quien.com/espectaculos/2026/12/10/jennifer-lopez-habla-por-primer-vez-sobre-como-vivieron-sus-hijos-el-divorcio-de-ben-affleck",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Adquiere museo chileno el 'vestido de la venganza' de Diana",
+        "url": "https://news.google.com/read/CBMimwFBVV95cUxQX3JXV0NBczVjck9vWHU0ekhYYUJTeEYzZ2pOaWFob0s4SEdBVHl6ZTY3dDZKZ1c5d0taZEFoZmpKVjBMQ0tlUDRZZDk4eDZ4WTJaVVBSX2V5TmdiSGhRbFVMbDcxanl4MmROWEV6V3RJRjZJblRXbFFGREctcGlwZ01BLVU0MW1USDkzTTBCc2Vka2lkZzUyQ3BwMA?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Marvel lanza campaña para evitar spoilers de Avengers: Doomsday; Doctor Doom pide silencio a los fans",
+        "url": "https://lachispa.mx/marvel-lanza-campana-para-evitar-spoilers-de-avengers-doomsday-doctor-doom-pide-silencio-a-los-fans/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Caro Darman habla sobre Elizabeth &#8216;La Esotérica&#8217; en &#8216;La Ley de Alicia&#8217;",
+        "url": "https://marieclaire.com.mx/caro-darman-elizabeth-serie-la-ley-de-alicia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=caro-darman-elizabeth-serie-la-ley-de-alicia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Amplía su acervo con varias películas",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWkIxNFNIYXV6ZUM5MnpIVDM0RXRLWlVjRFZ6a3NxS2ttQWdhX0xmRExFd2p4MWxjLV82dm1fc0RoY1JaSDdBd191SHdqUWVXNzYyekRYWlN0b0IxcjVGTTBIM3FYWENfTVM1aHNUQm5ncXh2YktvWHZUS1dNOXp1Zkk0eVBHZjQtX1hSQmljd3ZtRXVNUU40bg?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Robert Pattinson confiesa que no conocía a Las Petunias cuando se hizo viral con su camiseta",
+        "url": "https://www.eluniversal.com.mx/espectaculos/robert-pattinson-confiesa-que-no-conocia-a-las-petunias-cuando-se-hizo-viral-con-su-camiseta/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Enrique Peña Nieto en República Dominicana: así vive el expresidente mexicano entre Madrid y Punta Cana",
+        "url": "https://www.quien.com/politica/2026/12/10/enrique-pena-nieto-en-republica-dominicana-asi-vive-el-expresidente-mexicano-entre-madrid-y-punta-cana",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Amely, hermana de Christian Nodal, se defiende y responde a quienes la acusan de vivir a costa del cantante: \"Nunca he sido mantenida\"",
+        "url": "https://news.google.com/read/CBMihAJBVV95cUxPR0JIZUd0a3NHMWs5aXJBRW1pN3BnRlBEM3Z2SUUzbnBKWEF1TkRQOU85SHo0bzkxX1g4N3lWdjB4UHNuRm82ektORnVsTi1zTEdfVDg3b1RrM1c1eGxYQU1LLVVySklYeEUtZjYyZXFyZHpWdjEzQnRlb2N4Qy1qV2ExQzU0ZDI4eUxfbnR5STNxSHZYUTVuN0xQVmNMVHE2dWFPX2ZnLUU0ZGQySVpuSU9FQW9Ddi16aE83ZHBUZFFsY3A3aHZpN1dCRVlaZWJsbkJ4ZUt5clJaU2JPeUhNeDRDYkVUelhkRFY1eWs1eDF5NUNwTngxak1JdGFEYzVVd0QwdA?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Senado modifica reforma de seguros y elimina garantías clave",
+        "url": "https://lachispa.mx/senado-modifica-reforma-de-seguros-y-elimina-garantias-clave/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Camila Jaber: &#8216;En las profundidades descubro quién soy en el silencio&#8217;",
+        "url": "https://marieclaire.com.mx/camila-jaber-portada-marie-claire-diciembre-2026-enero-2027/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=camila-jaber-portada-marie-claire-diciembre-2026-enero-2027",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Zendaya se despide de “Dune”",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZnhWT2hPbDdWT2t0dHU5bnNMb21rdGFBLVNORHNYanM5ckZkMGRZcC0wRzJaVGp2LWNMUk9aX3FqOVBLUDZtZTF0S1hxR19FT09rRnF5ZkNvRmJEMFhxakZmdzJKdERwejBTdzZBakV6MFpnQThSZXlBRlRvV3NULTI4bUZrcVViZnc?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Yolanda Andrade se somete a nuevo tratamiento contra la esclerosis y confiesa que no tiene miedo de morir: \"Es mi último intento\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/yolanda-andrade-se-somete-a-nuevo-tratamiento-y-confiesa-que-no-tiene-miedo-de-morir-es-mi-ultimo-intento/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Camila Cabello está tan enamorada de nuestro país que quiere un novio mexicano",
+        "url": "https://www.quien.com/espectaculos/2026/12/10/camila-cabello-se-enamora-de-mexico-y-no-descarta-encontrar-el-amor-con-un-mexicano",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=bRlctxj8UNc"
+  },
+  {
     "id": 1796864434039,
     "fecha": "2026-12-09",
     "categoria": "Noticias México",
