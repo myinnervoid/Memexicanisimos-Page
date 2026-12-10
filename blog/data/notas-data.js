@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1796929211385,
+    "fecha": "2026-12-10",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Nvidia advierte a inversionistas por investigaciones gubernamentales y escándalo de Jensen Huang",
+    "descripcion": "La empresa de semiconductores presentó resultados financieros de forma tardía y reveló investigaciones gubernamentales en curso. Además, solo 1.6% de establecimientos de salud privados y paraestatales en México usa IA, y la Comisión de IA del Senado avaló su Programa de Trabajo.",
+    "narracion": "Nvidia, la empresa de semiconductores más valiosa del mundo y pieza central en la cadena de suministro de inteligencia artificial, presentó de forma tardía sus resultados financieros. En esa misma presentación, la compañía reveló nuevos detalles sobre investigaciones gubernamentales en curso y mencionó el papel de la Casa Blanca en la reincorporación de Jensen Huang como director ejecutivo. La empresa advirtió que estas investigaciones podrían afectar la confianza de los inversionistas y su valuación.\n\nEl escándalo involucra al máximo directivo de Nvidia, firma clave para la IA. La advertencia de la empresa no especifica el monto o las cifras financieras de la presentación tardía, ni los nombres de las dependencias gubernamentales que investigan a Nvidia o a Jensen Huang, ni las fechas de inicio o estatus procesal de las investigaciones. Tampoco se detalla el papel exacto de la Casa Blanca en la reincorporación de Huang como CEO, ni se ofrecen citas textuales de directivos o funcionarios.\n\nLa postura oficial de Nvidia se limita a advertir sobre las posibles consecuencias del escándalo y a revelar detalles de las investigaciones en su presentación de resultados. El cable no especifica una postura crítica o de analistas; el enfoque es la advertencia de la propia empresa. El debate social conecta con el poder de las tecnológicas y la intersección entre política y negocios en semiconductores. El tema tiene resonancia por el impacto en mercados y la geopolítica de los chips, aunque no aparece directamente en las tendencias de búsqueda. La conversación pública gira en torno al poder de las tecnológicas y la relación entre política y negocios.\n\nLas advertencias de Nvidia podrían afectar la confianza de los inversionistas y la valuación de la empresa. Se espera seguimiento de las investigaciones gubernamentales y posibles consecuencias regulatorias o legales para la compañía y su CEO.\n\nEn otro orden, un estudio reciente revela que solo 1.6% de los establecimientos de salud privados y paraestatales en México utiliza inteligencia artificial. El dato proviene de saluddigital.com. El cable disponible solo consigna el porcentaje y el tipo de establecimientos; no detalla metodología, muestra, autores ni fecha del estudio. Tampoco presenta una postura oficial de autoridades sanitarias ni una postura crítica de analistas. El contraste implícito es entre la baja penetración local y la creciente inversión global en IA, pero no se documentan declaraciones de actores. No se registra un debate social específico en el pulso social del Brief. El tema se vincula con la conversación sobre digitalización del sector salud y diagnóstico temprano. La escasa penetración de IA en el sector salud mexicano limita oportunidades de eficiencia y diagnóstico temprano. Podría impulsar políticas de digitalización y adopción tecnológica en el sector.\n\nFinalmente, la Comisión de Análisis y Seguimiento de la Inteligencia Artificial en México avaló su Programa de Trabajo. El cable no detalla el contenido del programa, sus integrantes, fechas ni metas específicas. El video añade que el órgano legislativo busca dar seguimiento a retos y oportunidades de la IA y coordinar esfuerzos entre sectores público y privado. El cable no ofrece posturas en contraste. No hay declaraciones de legisladores, críticos ni analistas sobre el contenido o alcance del programa. No se registra un debate social específico en el pulso social del Brief. El tema se enmarca en la conversación sobre gobernanza de IA en México. El aval al Programa de Trabajo podría traducirse en acciones de seguimiento legislativo, pero el cable no especifica calendario, recursos ni mecanismos de coordinación.",
+    "narracion_video": "Te lo resumo: Nvidia advierte a inversionistas sobre posibles consecuencias del escándalo de Jensen Huang. La empresa de semiconductores más valiosa del mundo presentó de forma tardía sus resultados financieros. En esa presentación reveló nuevos detalles sobre investigaciones gubernamentales en curso. También mencionó el papel de la Casa Blanca, en la reincorporación de Jensen Huang como director ejecutivo. La compañía advierte que estas investigaciones podrían afectar la confianza de los inversionistas y su valuación. El escándalo involucra al máximo directivo de Nvidia, firma clave para la inteligencia artificial. El tema conecta con la conversación, sobre el poder de las tecnológicas y la intersección entre política y negocios. Se espera seguimiento de las investigaciones y posibles consecuencias regulatorias o legales. Por otro lado, apenas uno punto seis por ciento de los establecimientos de salud privados y paraestatales en México usa inteligencia artificial. Así lo revela un estudio reciente. Esta baja adopción contrasta con la creciente inversión global en inteligencia artificial. La escasa penetración limita oportunidades de eficiencia y diagnóstico temprano en el sector salud mexicano. El estudio podría impulsar políticas de digitalización y adopción tecnológica. Finalmente, la Comisión de Análisis y Seguimiento de la Inteligencia Artificial, en México avaló su Programa de Trabajo. Este órgano legislativo busca dar seguimiento a los retos y oportunidades de la inteligencia artificial en el país. Con ello se pretende coordinar esfuerzos entre sectores público y privado. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Nvidia advierte a inversionistas por investigaciones gubernamentales y el escándalo de Jensen Huang; solo 1.6% de establecimientos de salud privados y paraestatales en México usa IA; la Comisión de IA del Senado avaló su Programa de Trabajo. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Él destapó una red de estafas global; ahora desarrolla un videojuego para evitar que otros caigan en ella",
+        "url": "https://es.wired.com/articulos/el-destapo-una-red-de-estafas-global-ahora-desarrolla-un-videojuego-para-evitar-que-otros-caigan-en-ella",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil &#124; Verba para internet nas escolas tem prazo ampliado pela Câmara",
+        "url": "https://dplnews.com/brasil-verba-para-internet-nas-escolas-tem-prazo-ampliado-pela-camara/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "saluddigital.com: Apenas 1.6 % de los establecimientos de salud privados y paraestatales en México usa inteligencia artificial, según un estudio",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQb0RUTzNTVTM4Y3VBaHdGQXdOVEtBNmNxZVFsSWtDZGpxb2prbFpWUG1sU2x2aUMyN1AwSFZ0bURtN294eVFwLUREOXo0U000V0dva2FNb21uaHlkdVB6ekdUYVJNMHB0MU1WVjA3REgtYmp6d0ZlbkJaUGlDRUdEd1VUNVJsYTZMaEFtbWdIeTF0TFFxVEpabVhxS0pQLWxSMENPbnlPT09fWUJQS2ZnQkEtV29EZllEOFYyV3l6aGVkMGtCN2dBODh6b0ZETXphdE9YbzhBVXdrb3pXYkxQWmdvUTRtQWY4M3ZqLUR2c3ZTc3dVT1BGc0NJLVZ6SDkwQ1E?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: México busca crear gallinas que sobrevivan al calor extremo: así intentan adaptarlas al clima de La Laguna",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/mexico-busca-crear-gallinas-que-sobrevivan-al-calor-extremo-asi-intentan-adaptarlas-al-clima-laguna",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: La empresa de Azcárraga detrás del América y el Estadio Azteca devolverá 600 mdp y acepta renuncias de altos directivos",
+        "url": "https://expansion.mx/empresas/2026/12/10/azcarraga-ollamani-devolvera-600-mdp-y-cambia-directivos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Nvidia advierte a los inversionistas sobre las posibles consecuencias del escándalo de Jensen Huang",
+        "url": "https://es.wired.com/articulos/nvidia-advierte-a-los-inversionistas-sobre-las-posibles-consecuencias-del-escandalo-de-jensen-huang",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil &#124; Anatel nega pedidos da Telefônica para suspender efeitos de novas regras sobre roaming rodoviário e uso do espectro",
+        "url": "https://dplnews.com/brasil-anatel-nega-pedidos-da-telefonica-para-suspender-efeitos-de-novas-regras-sobre-roaming-rodoviario-e-uso-do-espectro/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "TV Azteca: Lo más buscado en Google 2026 en México: Tendencias, personas, noticias y los eventos que se buscaron en México",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVmZuUUtnUllHdzVfWTFiWDlxVE1kM21QZHRiZ200WUJ1c3AxelB5ZGVMaFF4ZFVwYURtVUJOcjJ3aklOeDhWNUQ5aUFxcmN1aUtpRWl1OUdialJxNXZ1dVhILWc1SjZkSXl5M3VseWRzTlFoTkVidVdwekMxYXhGNTV0S1FoS3o2aTF0d3Viaks2Y25tZE9EdHlKdjhyZmxtdGlGSnNqX2JOcW9MNnZhQkoyQkVWZC1JaTRNM2E5R3c3QllEWEhod3NnVlVVdjU3R0hLQzl5NkpjWlNZaTYyZTY5aw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Giorgio Barone, chef: \"Cristiano Ronaldo empieza el día con su desayuno. Se toma un aguacate con café, huevos y nada de azúcar ni leche\"",
+        "url": "https://www.xataka.com.mx/otros-1/giorgio-barone-chef-cristiano-ronaldo-empieza-dia-su-desayuno-se-toma-aguacate-cafe-huevos-nada-azucar-leche",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: El peso se recupera y Wall Street cae ante la Fed y los temores por la IA",
+        "url": "https://expansion.mx/mercados/2026/12/10/tipo-cambio-hoy-wall-street-cae-ante-fed-temores-ia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Hasta Sam Altman tuvo que cambiar su pasaporte tras una falla de seguridad que expuso a líderes mundiales",
+        "url": "https://es.wired.com/articulos/hasta-sam-altman-tuvo-que-cambiar-su-pasaporte-tras-una-falla-de-seguridad-que-expuso-a-lideres-mundiales",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil &#124; Decreto muda serviço de nuvem no Governo e impede dados armazenados fora do Brasil",
+        "url": "https://dplnews.com/brasil-decreto-muda-servico-de-nuvem-no-governo-e-impede-dados-armazenados-fora-do-brasil/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Senado de la Republica: Comisión de Análisis y Seguimiento de la Inteligencia Artificial en México avala su Programa de Trabajo",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUkxVMHI3NVZjSzFjY3g4NWE4cDBIb2NES01kdzM3bG5aV3k2ejNLZE9uZGtNQlREdDF2c3lPTVhWM3VxZ2lMa0RkSVNKYzFMbDVEcGxUVmF4UVhaX0NjcGtIT0JsdmliNC1SMTd2Qk1JdV9URUJSTmk0ZFEwLWgxWDdxdmFtQjFSdkg1NEdnZDJ6RDFFMnZHNEl3YU91Q1A1bm8zUmFlMHdxTjZCZXJzTVBqZzhYWnhRdlRUU1F1ZTlKNjBGRS1hV2txV3gxTkxhWnNMWDBJVXplWmlwU1VFZldqbXhRNnB5LU5nWmYzVGhTdFpvYzZwZmpyNWtJY3NRZUphRw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: México reconoce el impacto ambiental del Tren Maya, pero los estudios que lo explican no se harán públicos hasta 2028",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/mexico-reconoce-impacto-ambiental-tren-maya-estudios-que-explican-no-se-haran-publicos-2028",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=TrOhIi_p3No"
+  },
+  {
     "id": 1796925615358,
     "fecha": "2026-12-10",
     "categoria": "Farándula",
