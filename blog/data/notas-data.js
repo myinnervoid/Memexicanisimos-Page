@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797030016614,
+    "fecha": "2026-12-11",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Tencent amplía capital en Ubisoft; The Witcher 4 tendrá doblaje latino y Fortnite Infinite se rebalancea",
+    "descripcion": "Tencent inyecta capital millonario en Ubisoft para sostener sus proyectos en medio de una reestructuración financiera. The Witcher 4 confirma doblaje al español latino por primera vez en la saga, y Epic Games lanza el primer gran parche de balance de Fortnite Infinite con nerfeos a armas, Vengadores y NPCs.",
+    "narracion": "La industria de los videojuegos vuelve a mostrar su dinámica de consolidación y ajustes constantes. En las últimas horas, tres frentes distintos acapararon la conversación: la ampliación de capital de Tencent en Ubisoft, el anuncio de doblaje al español latino para The Witcher 4 y el primer gran parche de balance de Fortnite Infinite. A continuación, la Gaceta Web de Memexicanísimos desglosa cada uno con datos duros, antecedentes y el pulso de la comunidad.\n\nTENCENT AMPLÍA SU RESPALDO FINANCIERO A UBISOFT: LO QUE EL CABLE CONFIRMA Y LO QUE DEJA ABIERTO\n\nUbisoft atraviesa un periodo de reestructuración y presión financiera tras varios lanzamientos con desempeño irregular. En ese contexto, Tencent, que ya era accionista de la compañía francesa antes de esta operación, realizó una inversión millonaria orientada a respaldar los proyectos en curso del estudio, según confirmó el cable de Atomix (V10). La cifra exacta de la inyección de capital no fue revelada.\n\nLa operación se presenta por ambas empresas como un respaldo financiero que garantiza la continuidad y el desarrollo de los proyectos actuales. Sin embargo, analistas de industria suelen advertir que una mayor dependencia de capital chino puede condicionar la autonomía editorial de Ubisoft y su estrategia de lanzamientos. El cable no detalla declaraciones críticas específicas, pero el debate está instalado.\n\nEn foros y redes de gaming circula la conversación sobre el futuro de Ubisoft y el peso creciente de Tencent en la industria occidental, cruzado con la discusión sobre consolidación corporativa y despidos en estudios AAA. La operación da oxígeno financiero a Ubisoft para sostener su calendario de lanzamientos, pero abre preguntas sobre gobernanza y control editorial. Se espera seguimiento sobre montos finales, condiciones del acuerdo y posibles ajustes en la hoja de ruta de la compañía.\n\nTHE WITCHER 4 TENDRÁ DOBLAJE AL ESPAÑOL LATINO: PRIMER PASO DE LA SAGA Y CONTEXTO DE SU REVELACIÓN EN TGA 2026\n\nThe Witcher 4 es la secuela directa de The Witcher 3: Wild Hunt, ganador del GOTY 2015. La cuarta entrega numerada se ha dejado ver en dos ediciones de The Game Awards; en su aparición más reciente mostró en acción a Ciri y confirmó el regreso de Geralt de Rivia, además de revelar la inclusión de doblaje al español latino (3DJuegos México, V13). Será el primer juego de la saga con doblaje al español latino, un hito para la franquicia.\n\nCD Projekt RED presenta el doblaje latino como un paso inédito para la franquicia y una ampliación de acceso para la audiencia hispanohablante. Del lado de la comunidad, el pulso social registra expectativa por la identificación regional; no constan en los cables declaraciones críticas de jugadores ni de analistas sobre esta decisión. El Brief señala que el doblaje latino amplía el acceso y la identificación de la audiencia hispanohablante con la franquicia y presiona a otros estudios AAA a invertir en localización regional. No hay en los cables hilos de debate comunitario específicos sobre el tema.\n\nSe espera confirmación de elenco y fecha de lanzamiento. El precedente presiona a otros estudios AAA a invertir en localización regional.\n\nFORTNITE INFINITE: EL PRIMER GRAN PARCHE DE BALANCE AJUSTA ARMAS, VENGADORES Y NPCS\n\nEpic Games no pierde tiempo cuando se trata de ajustar el rumbo de una temporada recién estrenada. Apenas unos días después de limitar la cantidad de equipos Infinite que pueden invadir una misma partida, el estudio lanzó una actualización más ambiciosa: el primer gran parche de balance de Fortnite Infinite, que sacude desde el arsenal habitual hasta los objetos de superhéroes (3DJuegos México, V5).\n\nEl parche nerfea armas del arsenal habitual, ajusta los poderes de los Vengadores y modifica mecánicas de los NPCs. Ya está activo y es el primero de gran escala de la temporada. Días antes, Epic Games ya había limitado la cantidad de equipos Infinite que pueden invadir una misma partida.\n\nEpic Games presenta la actualización como un ajuste de rumbo rápido tras el estreno de temporada. No constan en los cables declaraciones de jugadores o críticos sobre si los nerfeos son suficientes o excesivos; el pulso social del Brief no detalla posturas específicas sobre este parche. El parche busca reequilibrar el meta de la temporada recién estrenada. Se espera seguimiento sobre la recepción del meta ajustado y posibles nuevos cambios de balance.\n\nCONTEXTO EXTRA: EL MOTOR GRÁFICO DE GTA VI, CREADO DESDE CERO Y PERFECCIONADO DURANTE 20 AÑOS\n\nIncluso antes de salir, muchos jugadores estaban convencidos de que GTA VI sería vanguardista en calidad gráfica, realismo y físicas. El motor gráfico de GTA VI fue creado desde cero por Rockstar y ha sido perfeccionado durante 20 años, cambiando la forma de hacer mundos abiertos; sus raíces se remontan a un sencillo juego de tenis de mesa que Rockstar creó para poner a prueba la tecnología que hoy impulsa sus grandes lanzamientos (3DJuegos México, V1).\n\nEl cable V1 presenta la tecnología de Rockstar como vanguardista y perfeccionada durante dos décadas. No constan en los cables posturas críticas de analistas o jugadores sobre el motor de GTA VI. No hay en los cables un hilo comunitario verificable sobre el motor de GTA VI; el Brief no lo incluye en el pulso social. El cable no detalla fechas, cifras de rendimiento ni especificaciones técnicas adicionales. Se espera que Rockstar revele más detalles técnicos conforme se acerque el lanzamiento.\n\nEstos tres frentes —la consolidación financiera de Ubisoft con Tencent, la localización de The Witcher 4 y el rebalanceo de Fortnite Infinite— muestran la diversidad de desafíos que enfrenta la industria: desde la sostenibilidad financiera de los grandes estudios hasta la ampliación de audiencias y el ajuste constante de los juegos como servicio. La Gaceta Web de Memexicanísimos seguirá de cerca cada desarrollo.",
+    "narracion_video": "Te lo resumo: Tencent realiza una inversión millonaria en Ubisoft para respaldar sus proyectos. La compañía francesa atraviesa un periodo de reestructuración y presión financiera tras varios lanzamientos con desempeño irregular. Tencent, que ya era accionista de Ubisoft, amplía su respaldo, con una inyección de capital orientada a sostener el desarrollo de los proyectos en curso del estudio. La cifra exacta no fue revelada en el cable. Ambas empresas presentan la operación como un respaldo financiero que garantiza la continuidad y el desarrollo de los proyectos actuales. Sin embargo, analistas de industria suelen advertir que una mayor dependencia de capital chino puede condicionar la autonomía editorial de Ubisoft y su estrategia de lanzamientos. El cable no detalla declaraciones críticas específicas. En foros y redes de gaming, la conversación sobre el futuro de Ubisoft y el peso creciente de Tencent, en la industria occidental circula con debate sobre consolidación corporativa y despidos en estudios AAA. La operación da oxígeno financiero a Ubisoft, para sostener su calendario de lanzamientos, pero abre preguntas sobre gobernanza y control editorial. Se espera seguimiento sobre montos finales, condiciones del acuerdo y posibles ajustes, en la hoja de ruta de la compañía. En otros temas, The Witcher cuatro tendrá doblaje al español latino, el primero en la historia de la saga. El anuncio se realizó durante The Game Awards dos mil veintiséis, donde se mostró a Ciri y el regreso de Geralt de Rivia. The Witcher tres ganó el GOTY en dos mil quince. El doblaje latino amplía el acceso y la identificación de la audiencia hispanohablante. Finalmente, Epic Games lanza el primer gran parche de balance de Fortnite Infinite, con nerfeos a armas y cambios a los Vengadores. La actualización modifica mecánicas de los NPCs y ajusta poderes. Días antes, Epic ya había limitado la cantidad de equipos Infinite que pueden invadir una misma partida. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Tencent inyecta capital millonario en Ubisoft para sostener sus proyectos en medio de una reestructuración financiera. The Witcher 4 tendrá doblaje al español latino por primera vez en la saga, anunciado en The Game Awards 2026. Epic Games lanza el primer gran parche de balance de Fortnite Infinite con nerfeos a armas, Vengadores y NPCs. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: El motor gráfico de GTA VI fue creado desde cero por Rockstar: ha sido perfeccionado durante 20 años y cambio la forma de hacer mundos abiertos",
+        "url": "https://www.3djuegos.com.mx/industria/motor-grafico-gta-vi-fue-creado-cero-rockstar-ha-sido-perfeccionado-durante-20-anos-cambio-forma-hacer-mundos-abiertos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Nuevo avance de The Witcher 4 revela su año de estreno",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FM05oalVsTlR5d1JLOEl6c2MzcklGaDVUOWZsYjBSS0lfelNDZUVkR1l2aDJvOW9YYUNhMmxYSUNBS3RFdWc4UjZISHc5aFEwdVZkaG1EZGhhWUcwM0tCUmhueE5BQmowUVgtc280b01oT291eDZPb29hc3A?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: 'Witch on the Holy Night' confirma doblaje latino y revela su elenco principal para cines",
+        "url": "https://latam.ign.com/witch-on-the-holy-night/115731/witch-on-the-holy-night-doblaje-latino-elenco-estreno-cines",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "UnoTV: Boicot contra Xbox: ¿Por qué un desarrollador de videojuegos llamó a cancelar Game Pass en The Game Awards 2026?",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ1V3ZndCN0tTblpfa0o1VVdJUnZ2eEJxdWk0NlR2NndpbTZ6Rk41QWJzRkpDYld5WFI4aHFlWnNUMTVUTzc4LWJwTy15aWQ2ZWZwSkhjeVdfWnY1SDczb1A0bl8yeHVLQkVCZUxrYkZvZkhKS2dFTjkyaXhLazgyekR5R2VuQ3NFLUNMXzZfU2FjSlN5ZEtHcExJaGJmQTZkcEdJUVl2djV1M1g0c2Y0MEZLWC03Y3FBYjJIZmw3d1dLV3RQeVhnVmFGSVVJZXRVQlg0MF8wTVVYOGhsRldZclF0aVNQbnZH?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Llega el primer gran parche de Fortnite Infinite: nerfeo a armas, mejoras en las mecánicas de los Vengadores y cambios a los NPCs",
+        "url": "https://www.3djuegos.com.mx/battle-royale/llega-primer-gran-parche-fortnite-infinite-nerfeo-a-armas-mejoras-mecanicas-vengadores-cambios-a-npcs",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Presentan gameplay y fecha de Spyro: A Realm Beyond",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zc1hYeDlYU0V2WWpKZVdqUUdiX3NkdzVLR0Q4U0tTQVdkVzd0aWdKX1Nmd0Q5S3J6RmhyS1diZXprUFlRRXlXQXltNGZwNFMzNFVRUUZicVJRT2twVElDSTRWdk1Ma1lNTHY1VFVJVnY0OGcxNm5B?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: The Witcher 4: CD Projekt Red explica por qué Lady Gaga es perfecta para interpretar a Aurelia Vanderhoff",
+        "url": "https://latam.ign.com/the-witcher-4-1/115732/the-witcher-4-cd-projekt-red-explica-por-que-lady-gaga-es-perfecta-para-interpretar-a-aurelia-vander",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "PlayStation.Blog LATAM: Destacados de The Game Awards 2026:27 juegos que llegarán a PlayStation",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeWQtUEdjTnVSTzZiR09oYlRmTkpGZHVfSGU5TUo5YUhXdDRxdHR6QkRldzN5YlBpZ3lya3VWTWl0ekdZUzhOSGUxdUxmMm5YVmZETzNEOF9ibkc1dFRDT0JVWVNyTG5zZGhxaFVCN2E1bXNaR2dFZE9jc291ck5lVk9pUHFQOFVMbDF1QW8zRXdyaGtyTmZpT0lvYlBzUVU0R3NDUEJ0TkdTVVpReUJiWXBXdGZOSGdl?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Echoes of Spencer recupera a un personaje olvidado de Resident Evil: quién es Canine, el \"clon\" de Leon que protagonizará el nuevo DLC de Requiem",
+        "url": "https://www.3djuegos.com.mx/survival-horror/echoes-of-spencer-recupera-a-personaje-olvidado-resident-evil-quien-canine-clon-leon-que-protagonizara-nuevo-dlc-requiem",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Tencent hace inversión millonaria en Ubisoft para respaldar sus proyectos",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbUtmOFpCbllVQl9ULWg1LTNhWFNlQU9IQ1BfTVlMVUFMajl4ZXpOalhIbHN6TUo3aDY3cTNQU1VmdUtjbDdYaURFUUJTLXhfUTZZNzVNMVoxd3N1cHVfTjNSYVZOeTFVbzdldVRYZlNyU2J2UzhTR19Fc2JEQnNqZ2plVHlxLWxuX1R5TlJHTkM0NUEtZFE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Jake Strasser, desarrollador de Big Walk, recibe el premio Games for Impact en The Game Awards 2026",
+        "url": "https://latam.ign.com/big-walk/115730/jake-strasser-desarrollador-de-big-walk-recibe-el-premio-games-for-impact-en-the-game-awards-2026",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Gobierno de Jalisco: VINCULAN A PROCESO A UN HOMBRE POR EL ROBO DE CONSOLAS EN UNA TIENDA DE VIDEOJUEGOS DE UNA PLAZA COMERCIAL EN ZAPOPAN | Fiscalía del estado",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMkJsMUNNYVFCcFNIbktYaU10RVFfLWIxMlRNS1NpWFpFWmlHaTFTQUJIMXRlalBUdUFoQ0lDME9wZzhPMFFBb3dTbi1uQXY1OXdmcnBZQU01c0ZRRDhzc180Ykpya2dtMERVX3I1S1R3aHNGRDFob0tqSEQySVNzU09xMWdDRTZGNHkzNFR5X1hhNWJTWUM4MGNWWm8?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: México ya ganó con The Witcher IV: tendrá doblaje latino y se convierte en el primer juego de la saga con voces en nuestro idioma",
+        "url": "https://www.3djuegos.com.mx/rpg/mexico-gano-the-witcher-iv-tendra-doblaje-latino-se-convierte-primer-juego-saga-que-contara-voces-nuestro-idioma",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: La franquicia de Ace Attorney recibirá nueva entrega",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNmZ2bFByTnFTa1Q1cWt4LTlUS1BxWGNtZUN5VHk4X0tPX0pFRnZuRElIVFVXSGdOVXBKY0JyRWIydEFHb1BoR01uMERyNHlHVnI1NGtsUjVtcmlScHIyaHpiZnlMVWxiSXhVZzdmNHRzTlhNOWdRc0RR?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=aOt3tj6qzw8"
+  },
+  {
     "id": 1797015614919,
     "fecha": "2026-12-11",
     "categoria": "Tecnología",
