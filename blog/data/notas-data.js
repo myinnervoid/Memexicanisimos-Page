@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797188414992,
+    "fecha": "2026-12-13",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "México sin estrategia nacional ni regulación de IA pese a 73% de adopción: UNESCO",
+    "descripcion": "La UNESCO advierte que México carece de una estrategia nacional y de regulación específica para la inteligencia artificial, a pesar de que el 73% de adopción en el país es señalado por El Horizonte. La OCDE reconoce el alto uso, pero apunta que el reto es convertirla en productividad. Expertos alertan sobre empleos reemplazados en 2027 y fraudes digitales.",
+    "narracion": "La Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO) ha documentado que México no cuenta con una estrategia nacional de inteligencia artificial ni con una regulación específica para esta tecnología, según reportes de El Sol de México. El señalamiento contrasta con la elevada adopción que el país registra: de acuerdo con El Horizonte, el 73% de adopción de IA en México. La Organización para la Cooperación y el Desarrollo Económicos (OCDE) reconoce que México destaca en el uso de inteligencia artificial, pero advierte que el reto es convertir ese uso en productividad, según Factor energético.\n\nEl diagnóstico de la UNESCO se produce en un contexto donde no se reporta una postura oficial del gobierno mexicano que refute o matice la ausencia de estrategia y regulación. La falta de un marco institucional claro deja el despliegue de la IA sujeto a iniciativas aisladas y a la autorregulación de las empresas, según el análisis de los cables disponibles.\n\nEl alto uso de IA en México, sin embargo, no se traduce automáticamente en beneficios económicos. La OCDE ha señalado que el país destaca en adopción, pero el desafío es materializar esa adopción en ganancias de productividad. Expertos advierten, además, que para 2027 podrían ser reemplazados empleos por la inteligencia artificial, de acuerdo con Grupo Animal. La advertencia se suma a la preocupación social por fraudes digitales y suplantación de identidad, temas presentes en la conversación del día según Sociedad Noticias y El Universal.\n\nLa ausencia de regulación específica se presenta como un factor que explica por qué estos riesgos no tienen una respuesta institucional clara. Sin una estrategia nacional, el despliegue de IA en México queda sujeto a iniciativas aisladas, como las tecnologías para la detección de enfermedades que prepara el país, según El Imparcial. La nota no detalla montos, instituciones específicas ni fechas de despliegue en el cable disponible.\n\nEn el ámbito internacional, la renuncia de Jeff Klingner, ingeniero de software con 14 años en Google, refuerza el debate sobre la gobernanza interna de la inteligencia artificial en las grandes tecnológicas. Klingner anunció públicamente su renuncia mediante una carta en la que denuncia un 'desarrollo temerario' de la IA y el incumplimiento de compromisos para evitar aplicaciones militares, según DPL News. No se reporta una declaración oficial de Google sobre la renuncia o las acusaciones. La salida de un ingeniero veterano alimenta la discusión sobre la tensión entre compromisos éticos declarados y contratos militares, y podría presionar a la empresa a explicar sus políticas de uso militar de IA.\n\nEl caso de Klingner se vincula con la preocupación social por el ritmo de desarrollo de la IA y su uso militar, aunque no se registran reacciones específicas en el pulso social del día. Conecta, sin embargo, con el debate sobre gobernanza y ética que también resuena en México, donde la falta de regulación deja preguntas abiertas sobre el rumbo de la tecnología.\n\nEl debate público previsible en México se centrará en si el país debe legislar antes de que la adopción se consolide y en cómo evitar que el alto uso de IA no se traduzca en productividad. La UNESCO documenta la ausencia de estrategia nacional y regulación específica; no se reporta una postura oficial del gobierno mexicano que refute o matice el señalamiento. Mientras tanto, las iniciativas aisladas, como la preparación de tecnologías para detección de enfermedades, siguen su curso sin un marco que las coordine.\n\nLa conversación social del día incluye preocupación por fraudes digitales y suplantación de identidad, así como por el impacto laboral de la IA. La ausencia de regulación se presenta como un marco que explica por qué estos riesgos no tienen una respuesta institucional clara. El escenario plantea interrogantes sobre la capacidad del país para aprovechar la IA de manera productiva y segura, y sobre el papel que jugarán las empresas en la autorregulación.\n\nEn suma, México enfrenta un doble desafío: por un lado, la UNESCO señala la falta de estrategia y regulación; por otro, la OCDE apunta que el alto uso de IA no se traduce automáticamente en productividad. La renuncia de Klingner en Google y las advertencias sobre empleos y fraudes digitales completan un panorama donde la gobernanza de la IA se vuelve urgente. El debate sobre si legislar antes de que la adopción se consolide está abierto, y la sociedad observa mientras las iniciativas aisladas intentan llenar el vacío.",
+    "narracion_video": "Te lo resumo: México no tiene estrategia nacional ni regulación específica, para la inteligencia artificial, según la UNESCO. La adopción de inteligencia artificial en México alcanza el setenta y tres por ciento, de acuerdo con El Horizonte. La Organización para la Cooperación y el Desarrollo Económicos señala que México destaca, en uso, pero el reto es convertirla en productividad. La UNESCO documenta la ausencia de estrategia nacional y regulación específica; no se reporta una postura oficial del gobierno mexicano que refute o matice el señalamiento. Expertos advierten sobre empleos que podrían ser reemplazados por la inteligencia artificial, en dos mil veintisiete, según Grupo Animal. Sin estrategia ni regulación, el despliegue queda sujeto a iniciativas aisladas y a la autorregulación de empresas. El debate público previsible se centrará, en si México debe legislar antes de que la adopción se consolide. En otro frente, Jeff Klingner, ingeniero de software, con catorce años en Google, renunció públicamente mediante una carta. Denuncia un desarrollo temerario de la inteligencia artificial y el incumplimiento de compromisos para evitar aplicaciones militares. Su salida refuerza el debate sobre la gobernanza interna en las grandes tecnológicas. Además, México prepara tecnologías con inteligencia artificial para apoyar la detección de enfermedades, según El Imparcial. La nota no detalla montos, instituciones específicas ni fechas de despliegue en el cable disponible. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: México no tiene estrategia nacional ni regulación específica para la IA, según la UNESCO. La adopción alcanza el 73%, pero la OCDE señala que el reto es convertirla en productividad. Expertos advierten sobre empleos reemplazados en 2027 y fraudes digitales. En otro frente, Jeff Klingner renunció a Google denunciando un desarrollo temerario de la IA. México prepara tecnologías para detección de enfermedades, aunque sin detalles. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: “América Latina pone recursos naturales a disposición de sociedades que consumen muy por encima de lo que les hace falta”: Gabriel Blanco, investigador",
+        "url": "https://es.wired.com/articulos/america-latina-pone-recursos-naturales-a-disposicion-de-sociedades-que-consumen-muy-por-encima-de-lo-que-les-hace-falta-gabriel-blanco-investigador",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Ingeniero de Google renuncia por el “ritmo temerario” del desarrollo de IA",
+        "url": "https://dplnews.com/ingeniero-de-google-renuncia-por-el-ritmo-temerario-del-desarrollo-de-ia/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Horizonte: Adopción de inteligencia artificial en México alcanza 73%",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNVNRNUM3cVcydS0tbmVWdEg0bF9LZ1NjLWhtQlJERFhycDQ4YVdPYzdpMU01T3pheXhONHdZcVNVdnZsam9iZEx4UVdMZ2RiYWUzc0wwbFE1NG8zWUZpak1kR2cxN2tWeDlZeW9NclR4TGJBS3hMTGxidUtyTjlQLWppZVlMV0VZY1VwSnlwaTZmQWNqTnZlcGxTSFBKOXVBaVplYm1n?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Mientras Avengers: Doomsday dura unas horas; pagar el boleto en México exige trabajar más de cuatro",
+        "url": "https://www.xataka.com.mx/cine-y-tv/avengers-doomsday-dura-unas-horas-pagar-boleto-mexico-exige-trabajar-cuatro",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Chivas vs. Cruz Azul: no va en TV abierta, dónde ver la Final, a qué hora y cuánto cuesta",
+        "url": "https://expansion.mx/tendencias/2026/12/13/donde-ver-chivas-cruz-azul-final-domingo-13-diciembre-2026",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Reseña Commodore Callback 8020: un teléfono retro que te permite usar WhatsApp, pero te mantiene lejos de Instagram",
+        "url": "https://es.wired.com/review/resena-commodore-callback-8020-un-telefono-retro-que-te-permite-usar-whatsapp-pero-te-mantiene-lejos-de-instagram",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Hughes combina redes móveis e satélites LEO em solução para frotas no Brasil",
+        "url": "https://dplnews.com/hughes-combina-redes-moveis-e-satelites-leo-em-solucao-para-frotas-no-brasil/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Sol de México: México, sin estrategia nacional y regulación específica para la Inteligencia Artificial: UNESCO",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTXlTSWJnWnIyaEkyd01zRkVoVUx3Y1RrM2kzNXE5dkRrb2FTR0VJQ0g4bGtjRGNpU2J4Yl8yVWJRY1hBSDdaQlpueG0zOTFCR0k0UWwtTmN6M1hnQnRrckQ4WGpVNTRaT2hkT3hCSkR4eW1sWXhZbFM5dHd6NV9BeFctNUF1ekZRbnFWMGlUYmtjSVU3OVBZQ2RjOGlrMlRVZXB5bFVFQzQxRGZWdDZrWEpmclFlaVlCSmk4SjNzbTBFQ0pLdlpFSVR2SWpjTHBKLVFkczJQVGRuM2pMVmRfWHdR?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Para ver en streaming: el violento anime de ciencia ficción infravalorado, pero que es de las mejores series del género",
+        "url": "https://www.xataka.com.mx/anime/para-ver-streaming-violento-anime-ciencia-ficcion-infravalorado-que-mejores-series-genero-1",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: El G20 de Trump centra su atención en la llamada de zoom con Putín y la cena con Xi Jinping",
+        "url": "https://expansion.mx/mundo/2026/12/13/trump-tendra-participacion-de-putin-y-cena-con-xi-jinping",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: ¿Cómo evitar que la IA se vuelva peligrosa? Científicos buscan respuestas en el budismo",
+        "url": "https://es.wired.com/articulos/como-evitar-que-la-ia-se-vuelva-peligrosa-cientificos-buscan-respuestas-en-el-budismo",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Hughes combina redes móviles y satélites LEO en solución para flotas en Brasil",
+        "url": "https://dplnews.com/hughes-combina-redes-moviles-y-satelites-leo-en-solucion-para-flotas-en-brasil/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Imparcial: México prepara tecnologías con inteligencia artificial para apoyar la detección de enfermedades",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZjFoNnNId1JrVjByejEwQmc5dlNtaU1fbGJ2NU8wNlNweW84OWdwUW9rTm8zUUVaTlhRMk9kTzZQM2JsWWsyaVVBRnIzRFhEQlZkOEhvbEh2VnFCMXBaNVhYZ3Zhb01hdFpRMUhSNWtIenlvUWlaeFlrc2s0ZmRJd2c0blUxZmlUUThpN2w2dXdCZDdXbjVOSURCU2VlbEZYdXFLcGVkNjdRY0s0NkFTWjJ1Wm1nTkpuUzlYOWpWaU83ZTI4SHJvckdwTzBxSGMtaXYzYk5lRUhtay0wQWVF0gH6AUFVX3lxTE1qSV9KQ2hRLW5VUHFvRzhSa0dfcHhPM0FKLTI2YjdMX2lYX05RdW1DZzBCTW1WZmI4Ujh4Tm9vU1BvRFFrNHRzZGtxQTVVVkJBbzZJTk9JOWluRF92d2tIZGY2eWNWTExBS2NfcF9LUkdieTlYX2h2MjJZbFMzVDhxTEo0NE85TF9OU0Fpdkc3Rm16dTJQWFJoeGhKRm1qWlByc1l0aldwdVRKNG5wVzl4UE1LWjQ4elRPRjczcHJBY1hpTTBaeC1LNGduNXBhM3U2czBDemVqdDlxSjZOOS1iejgyNU9QektaaUxTSnFkTF93Q1FHaW81OFE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Una nota viral dice que Bonafont, Ciel y Epura son las mejores aguas embotelladas, según Profeco. El problema es que no hay ningún estudio al respecto",
+        "url": "https://www.xataka.com.mx/home/nota-viral-dice-que-bonafont-ciel-epura-mejores-aguas-embotelladas-profeco-problema-que-no-hay-ningun-estudio-al-respecto",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=yAP0uyaD1Qo"
+  },
+  {
     "id": 1797184814784,
     "fecha": "2026-12-13",
     "categoria": "Farándula",
