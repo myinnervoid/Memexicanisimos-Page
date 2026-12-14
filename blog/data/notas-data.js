@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797271213346,
+    "fecha": "2026-12-14",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Muere Deen Castronovo a los 62 años; salida de Ari Borovoy y costos de conciertos",
+    "descripcion": "El baterista de Journey falleció tras colapsar en un concierto en Arizona, días después de anunciar su retiro. En paralelo, Ari Borovoy deja Bobo Producciones y un estudio de GDA revela los factores para contratar a Shakira o Chayanne.",
+    "narracion": "La industria del entretenimiento registró este fin de semana tres movimientos de distinta naturaleza: la muerte del baterista de Journey, Deen Castronovo, a los 62 años; la salida de Ari Borovoy de Bobo Producciones; y la difusión de un estudio de Grupo de Diarios América sobre los costos de llevar a Shakira o Chayanne a distintos países. Los tres hechos, reportados por separado, dibujan un panorama donde la salud, la gestión de talento y la economía de los conciertos se cruzan.\n\n## Deen Castronovo: lo que se sabe y lo que falta por confirmar\n\nDeen Castronovo, baterista de Journey, falleció a los 62 años tras colapsar durante un concierto en Arizona, según el reporte de Quién. Días antes de su muerte, el músico había anunciado su salida definitiva de la agrupación para enfocarse en su salud y en su familia. El cable no precisa la causa médica del colapso ni la fecha exacta ni la ciudad específica del concierto. Tampoco incluye un comunicado oficial de Journey, de sus representantes o de la familia del músico.\n\nLa trayectoria de Castronovo en Journey se remonta a su incorporación como baterista, y su salida previa, anunciada por motivos de salud y familia, no está detallada en términos de fecha, condiciones o alcance en los cables disponibles. La única versión pública es el reporte de Quién, que confirma la edad, el colapso en Arizona, la salida previa de la banda y la ausencia de declaración oficial. No hay controversia pública ni postura crítica en torno al fallecimiento.\n\nEl pulso social, aunque sin datos de volumen de menciones ni tendencias verificables en México, refleja conversación entre fans de Journey y del rock clásico en México y Latinoamérica, donde la banda mantiene una base de seguidores amplia. Se esperan reacciones de la industria musical, posibles homenajes y la confirmación de la causa del colapso, así como un impacto en la agenda de Journey y en la memoria de sus giras. Nada de esto está confirmado en los cables.\n\n## Ari Borovoy sale de Bobo Producciones; Mariana Ochoa reacciona con una indirecta\n\nAri Borovoy salió de Bobo Producciones, empresa vinculada a la gestión de artistas y proyectos de entretenimiento, según Google News MX. Mariana Ochoa, exintegrante de OV7, reaccionó con una indirecta tras la salida. El cable no detalla los términos de la separación, la fecha ni el motivo, ni el contenido textual de la indirecta ni a quién va dirigida. No hay versión oficial de Bobo Producciones ni de Borovoy.\n\nLa salida de un ejecutivo clave puede afectar contratos, representación de artistas y proyectos en curso. Se espera que se aclaren los términos de la separación y el futuro de la productora. El tema no aparece en el bloque de pulso social ni en tendencias MX, por lo que no hay datos verificables de reacción de usuarios.\n\n## Cuánto cuesta llevar a Shakira o Chayanne a un país: el estudio de GDA\n\nUn estudio de Grupo de Diarios América revela los aspectos que los productores toman en cuenta para llevar a su región a Shakira o Chayanne, y también cómo deciden sobre el costo de las entradas, según El Universal. El cable no desglosa los factores concretos, las cifras ni los países comparados. Tampoco hay postura oficial de productores, de las artistas ni voces críticas o de analistas. El tema no aparece en el bloque de pulso social ni en tendencias MX.\n\nEl estudio sugiere que el costo de la música y de las entradas varía según el país y los factores que evalúan los productores, pero no se detallan consecuencias prácticas ni próximos pasos. La ausencia de cifras específicas impide comparar precios por región o establecer el impacto real en la industria.\n\n## Lo que falta por confirmar\n\nLos cables consultados dejan abiertas varias interrogantes: la causa médica del colapso y de la muerte de Castronovo; la fecha exacta y la ciudad del concierto en Arizona; un comunicado oficial de Journey, de sus representantes o de la familia; reacciones verificadas de la industria musical o de otros músicos; los detalles de la salida previa de Castronovo de Journey; el contenido textual de la indirecta de Mariana Ochoa y a quién va dirigida; los términos, fecha y motivo de la salida de Ari Borovoy de Bobo Producciones; una declaración oficial de Bobo Producciones o de Borovoy; los artistas o contratos específicos afectados; los factores concretos, cifras o países comparados en el estudio de GDA; los precios de entradas o costos específicos por región; datos de volumen de conversación o tendencias MX vinculadas a los tres temas; y cualquier cifra de taquilla, giras o agenda futura de Journey.\n\nLa Gaceta Web de Memexicanísimos seguirá dando seguimiento a estos hechos y actualizará la información cuando se confirmen los datos faltantes.",
+    "narracion_video": "Te lo resumo: muere Deen Castronovo, baterista de Journey, a los sesenta y dos años tras colapsar en un concierto en Arizona. Días antes había anunciado su salida definitiva de la agrupación, para enfocarse en su salud y su familia. No hay declaración oficial de la banda ni de representantes, en el cable, solo se reporta su salida previa por motivos de salud y familia. El hecho es una muerte reportada sin controversia pública. La muerte de una figura reconocida del rock genera conversación entre fans de Journey y del rock clásico, en México y Latinoamérica, donde la banda tiene amplia base de seguidores. Se esperan reacciones de la industria musical, posibles homenajes y confirmación de la causa del colapso, con impacto, en la agenda de Journey y en la memoria de sus giras. Por otro lado, Ari Borovoy salió de Bobo Producciones, empresa vinculada a la gestión de artistas y proyectos de entretenimiento. Mariana Ochoa, exintegrante de OV7, reaccionó con una indirecta tras la salida. La salida de un ejecutivo clave puede afectar contratos, representación de artistas y proyectos, en curso; se espera que se aclaren los términos de la separación y el futuro de la productora. Finalmente, un estudio de Grupo de Diarios América devela aspectos que productores toman en cuenta, para llevar a su región a Shakira o Chayanne, y también deciden sobre el costo de entradas. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: muere Deen Castronovo, baterista de Journey, a los 62 años tras colapsar en un concierto en Arizona; días antes había anunciado su salida de la banda por salud y familia. No hay declaración oficial. Ari Borovoy salió de Bobo Producciones y Mariana Ochoa reaccionó con una indirecta. Un estudio de Grupo de Diarios América revela los factores para llevar a Shakira o Chayanne a un país y fijar el costo de entradas. Visita memexicanisimos.com",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Paola Dalay, molesta por declaraciones de Mariana Bo sobre José Eduardo Derbez: \"mientes tan descaradamente\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/paola-dalay-molesta-por-declaraciones-de-mariana-bo-sobre-jose-eduardo-derbez-mientes-tan-descaradamente/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Taylor Swift festeja sus 37 años con Sabrina Carpenter y Gigi Hadid y su look despierta rumores de embarazo",
+        "url": "https://www.quien.com/espectaculos/2026/12/14/taylor-swift-festeja-sus-37-anos-con-sabrina-carpenter-y-gigi-hadid-y-su-look-despierta-rumores-de-embarazo",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: ¿Nieta recién nacida de Alicia Villarreal se parece a ella? Su ex Arturo Carmona lo revela",
+        "url": "https://news.google.com/read/CBMixwFBVV95cUxNUWF4bGN5aTZsQjdyNWZpYXBuNHNiTzB0S2ZLN0RBdThHSWFjbl8wYVVkcThOdGNZYzEwb3ljR2NfSmpEN1ppV0k5Yy04Sl9YaWkwUlYtazRmQUJqQ293QXZVMWkzakgtdS1NQ0RBekpjZThacmRFTzRWOXJEQ0tYN19maTNHUF9NZlFnalRqcUhjVFFxTGdfRy1tYThuV1lHZ0dodjZKbkRlRkx6cnN5bmxBZ0JMbk80Mjc5VWNQWjA3RDktUTRZ?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Capturan a cinco tras b3laceras en Chetumal; dos siguen hospitalizados",
+        "url": "https://lachispa.mx/capturan-a-cinco-tras-b3laceras-en-chetumal-dos-siguen-hospitalizados/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Fer Millán: &#8216;Cuando veo que la tendencia va en una dirección, muchas veces todo el camino contrario&#8217;",
+        "url": "https://marieclaire.com.mx/fer-millan-portada-marie-claire-diciembre-2026-enero-2027/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=fer-millan-portada-marie-claire-diciembre-2026-enero-2027",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Roma da galardón a su altruismo",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUDRzd2J4RXg1OERldGQ4cERQN1BOaU92VHMzR3o0bkhyQWFUejViZ2gwYVhwMVlDRGpWeVRlbl9wTVhOSldwZ3ZsNzNjNXl3QkE1MFhmRUx0UVpjdjF3Y0Z6VWYzc0RLcUUxRnRCRkpid1hBWUVKNGFzSmtUM3lwSTd0WE1faVJMQ1pHclowNnE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Harry Potter hace magia en su nueva serie",
+        "url": "https://www.eluniversal.com.mx/espectaculos/harry-potter-hace-magia-en-su-nueva-serie/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Muere Deen Castronovo, baterista de Journey, a los 62 años tras colapsar en un concierto",
+        "url": "https://www.quien.com/espectaculos/2026/12/14/muere-deen-castronovo-baterista-de-journey-a-los-62-anos-tras-colapsar-en-un-concierto",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Mariana Ochoa afila la lengua tras la salida de Ari Borovoy de Bobo Producciones y le tira indirecta",
+        "url": "https://news.google.com/read/CBMi5AFBVV95cUxPVnBqOFhPbm1EMDhrTHdzM3EzWlpwem00OEdGUTVsWlVQLXI4ZlZrUUIyQml5STBkWE5vbWptaDVIN01HY1dWbmIxeUd1TTN1UFBEelRzbV9JRVlyMUF2dFBHNzluMkRkWHJuUTl0TGRBbjVMeTVncjZXOFpfRndITzJ5LWFZdWtzWEJrdmYwbnV3eUpRMnF2UDFRZHRpWGFrSjBjU3R3MzBmanBsOU9TV0FDOGJaT1ltYWM4VVRWT0Zwb1JYUU9SVDA1eHFTV0pYQlNna0RZT1VWc29EZGlIX1NSRm8?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Terremoto de magnitud 5.8 sacude el noroeste de China; deja al menos 61 muertos y más de 120 heridos",
+        "url": "https://lachispa.mx/terremoto-de-magnitud-5-8-sacude-el-noroeste-de-china-deja-al-menos-61-muertos-y-mas-de-120-heridos/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: &#8216;Golightly&#8217;: Todo sobre la película en la que Lily Collins se convertirá en Audrey Hepburn",
+        "url": "https://marieclaire.com.mx/golightly-pelicula-lily-collins-audrey-hepburn/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=golightly-pelicula-lily-collins-audrey-hepburn",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Villa Navideña en La Plancha de Mérida: horario, fechas y días de cierre",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzlBZm0yajBuS0FaRjZwSzR2Q0tDV1gtOEM2dzh5SS1NOXZUcjZkOWY2TmFWdWJ5ZWRWOU4wQWMzancyNXExM3RZUUp4dUhjNUVPYm12V2dHbm9KTXYzM3BqTmNKcjBNdGpjVm0zV2NEeGlldVAxR25jR2h5bkQ5TzhJREx2WGJTbGdpS2pmeEtubXJGSlhqV3p0eFBqRmpMOEtGNm83ckNWU0xKSldfWVBuWnhwV295WTRGMw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: La música cuesta según el país donde se escuche",
+        "url": "https://www.eluniversal.com.mx/espectaculos/la-musica-cuesta-segun-el-pais-donde-se-escuche/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Britney Spears reacciona a la docuserie de Justin Timberlake y revive uno de los episodios más polémicos de su relación",
+        "url": "https://www.quien.com/espectaculos/2026/12/13/britney-spears-reacciona-a-la-docuserie-de-justin-timberlake-y-revive-uno-de-los-episodios-mas-polemicos-de-su-relacion",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=Xnf2uBIhLXU"
+  },
+  {
     "id": 1797210023386,
     "fecha": "2026-12-13",
     "categoria": "Noticias México",
