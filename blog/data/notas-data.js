@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797274812149,
+    "fecha": "2026-12-14",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Caída global de Meta evidencia dependencia digital; Senado impulsa ley de IA",
+    "descripcion": "WhatsApp, Facebook e Instagram sufrieron una interrupción mundial que afectó a usuarios en México; mientras tanto, el Senado propone una Ley General de Inteligencia Artificial y directivos educativos llaman a formar creadores, no solo usuarios.",
+    "narracion": "La jornada tecnológica de este lunes estuvo marcada por una interrupción masiva en las plataformas de Meta que afectó a usuarios en México y diversas regiones del mundo. WhatsApp, Facebook e Instagram presentaron fallas simultáneas que, de acuerdo con los reportes periodísticos de La Jornada, N+ y Revista Q, comenzaron a normalizarse tras varias horas de incidencias globales. Los cables consultados no especifican la causa técnica del incidente, tampoco el número oficial de usuarios afectados ni la duración exacta de la interrupción. Hasta el cierre de esta edición, Meta no había emitido una declaración oficial sobre el alcance o el origen de la falla.\n\nLa caída, documentada por medios nacionales como SDPnoticias.com, evidenció una vez más la centralidad de las plataformas de Meta en la vida cotidiana y en la operación de negocios en México. Usuarios reportaron la imposibilidad de enviar mensajes, actualizar estados o acceder a contenidos, lo que interrumpió comunicaciones personales, laborales y comerciales. La recuperación fue gradual y, según Revista Q, los servicios comenzaron a retomar su normalidad tras el incidente mundial. El pulso social reflejó alta resonancia: la dependencia de WhatsApp para la comunicación personal y de negocios quedó expuesta, y el debate público se orientó hacia la necesidad de contar con alternativas y protocolos de contingencia. Queda pendiente conocer la causa técnica y si Meta emitirá un informe oficial.\n\nEn paralelo, el Senado mexicano propuso una Ley General de Inteligencia Artificial tras dos años de trabajo legislativo, según el antecedente del 12 de diciembre de 2026. El cable de DPL News da continuidad a la discusión y abre el debate sobre las reglas que México necesita para regular la IA. La iniciativa representa un giro institucional verificable respecto a la ausencia de estrategia nacional y regulación específica señalada previamente por UNESCO el 13 de diciembre de 2026. Los cables no registran posturas de analistas, críticos ni de la oposición, ni declaraciones de senadores o expertos. Tampoco se conoce el contenido específico de la propuesta ni su probabilidad de aprobación en el proceso legislativo. El pulso social, a través de DPL News, muestra interés en la necesidad de reglas claras para la IA, aunque no se documentan reacciones ciudadanas masivas.\n\nEn el ámbito educativo, directivos del Instituto Politécnico Nacional (IPN), el Tecnológico Nacional de México (TecNM) y la Universidad Autónoma Metropolitana (UAM) coincidieron en la necesidad de formar ingenieros, científicos y profesionales capaces de trabajar con datos, entrenar modelos, crear algoritmos y aplicar la inteligencia artificial a problemas concretos. El planteamiento se dio durante el Huawei Talent Summit 2026, donde los participantes señalaron que México no puede limitarse a formar usuarios de herramientas de IA. Los cables no registran posturas críticas ni de analistas, ni cifras concretas sobre la brecha de talento en el país. Tampoco se conocen programas o políticas públicas derivados de este planteamiento. La discusión pública, difundida por DPL News, se centra en la necesidad de conectar educación, empresas e innovación para desarrollar talento especializado.\n\nLas tres piezas informativas de la jornada dibujan un panorama en el que la dependencia de plataformas globales, la urgencia regulatoria y la formación de capital humano se entrelazan. Mientras la caída de Meta expone la vulnerabilidad de la infraestructura digital cotidiana, la propuesta legislativa y el llamado educativo buscan responder a los desafíos de la inteligencia artificial. Queda pendiente conocer la causa técnica de la falla, el contenido de la ley y si los planteamientos educativos se traducirán en políticas públicas concretas.",
+    "narracion_video": "Te lo resumo: WhatsApp, Facebook e Instagram sufren una caída global y comienzan a recuperar normalidad. Usuarios en México y distintas regiones reportaron fallas masivas en las tres plataformas de Meta. La Jornada documentó la caída global, mientras N+ dio seguimiento a la persistencia de las incidencias. Revista Q informó que los servicios empezaban a normalizarse tras el incidente mundial. Los cables no especifican la causa técnica ni el número de usuarios afectados. Tampoco incluyen declaración oficial de Meta sobre el alcance de la falla. El pulso social es alto: WhatsApp sostiene comunicación personal, laboral y de negocios en México. Queda pendiente conocer la causa técnica y si Meta emitirá un informe oficial. En paralelo, el Senado mexicano propone una Ley General de Inteligencia Artificial. La iniciativa se presenta tras dos años de trabajo legislativo, según el antecedente del doce de diciembre de dos mil veintiséis. El cable de hoy da continuidad al tema y abre la discusión, sobre reglas para la IA en México. Queda pendiente conocer el contenido específico y si prospera en el proceso legislativo. Finalmente, directivos del IPN, el TecNM y la UAM coincidieron, en el Huawei Talent Summit dos mil veintiséis. Señalaron que México no puede limitarse a formar usuarios de herramientas de inteligencia artificial. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: WhatsApp, Facebook e Instagram sufrieron una caída global y comenzaron a recuperar normalidad; usuarios en México reportaron fallas masivas. Los cables no especifican causa técnica ni número de afectados. En paralelo, el Senado propone una Ley General de Inteligencia Artificial tras dos años de trabajo, y directivos del IPN, TecNM y UAM llaman a formar creadores, no solo usuarios, en el Huawei Talent Summit 2026. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: El primer eclipse solar de 2027 formará un “anillo de fuego” sobre Sudamérica: dónde, cuándo y cómo verlo",
+        "url": "https://es.wired.com/articulos/el-primer-eclipse-solar-de-2027-formara-un-anillo-de-fuego-sobre-sudamerica-donde-cuando-y-como-verlo",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: G20: Lula associa desregulamentação da IA ao risco de nova crise financeira",
+        "url": "https://dplnews.com/g20-lula-associa-desregulamentacao-da-ia-ao-risco-de-nova-crise-financeira/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Prensa Ibero: Inteligencia artificial contra la crisis del agua: desarrollan plataforma para monitorear fallas en 10 municipios del Edomex",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWdveExZa3B6c2VTV1VFLV80dU1KRjlFZGQxb0RGOXlkNEtRR3VnVnZlT1hHdE5nWlFZU3h0NWIxVU9PMkJST0tpR09PbDNXUFN4TnY1RkhhbTBtUEcwYTA0TWFRQVhqRWx6VFcwNnV4czg3bmNGT2djY0prelMxakJXVWxFZXNEYmpLMlJmVXk5SXRuMnc3NWJseGxPQ042ZncxMHZJMldyYk1xb3ZGQkVUbnNSSlc5c1NsUTBYdDhYYXZLbkpTZzhVMlRzdnl6ZnBfX1FFSG1qSDg1eVdYNTYySmpoNHM?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Una escuela de Oaxaca tiene un aula de medios, pero con computadoras de cartón para denunciar que no tienen",
+        "url": "https://www.xataka.com.mx/educacion/escuela-oaxaca-tiene-aula-medios-computadoras-carton-para-denunciar-que-no-tienen",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Inflación no perdona las fiestas decembrinas y provoca que organizar posadas aumente 16.5% este año",
+        "url": "https://expansion.mx/finanzas-personales/2026/12/14/inflacion-no-perdona-las-fiestas-decembrinas-y-provoca-que-organizar-posadas-aumente-16-5-este-ano",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: La odisea de crear un videojuego independiente en México: la historia de Eldritch Climb: A Cursed Ascent",
+        "url": "https://es.wired.com/articulos/la-odisea-de-crear-un-videojuego-independiente-en-mexico-la-historia-de-eldritch-climb-a-cursed-ascent",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: G20: Lula vincula la desregulación de la IA al riesgo de una nueva crisis financiera",
+        "url": "https://dplnews.com/g20-lula-vincula-la-desregulacion-de-la-ia-al-riesgo-de-una-nueva-crisis-financiera/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Forbes México: Rebelión contra el algoritmo • Inteligencia Artificial",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MOFd6R0RBWnJDYXVhUTJGRDlXRzhQMFhLNUxXZlJoa0pkOWJSTllNcTRZVTVQeElqcUpGVlMtYjVnVFJhU1l5RUhLOGhnTTV6aE9uX2QtWHZwVXk4TDFMag?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Un camionero llevaba 24,000 litros de lambrusco y descubrió que se contaminó con aceite por una avería: los tribunales obligaron indemnizar con el valor del vino",
+        "url": "https://www.xataka.com.mx/otros-1/camionero-llevaba-24-000-litros-lambrusco-descubrio-que-se-contamino-aceite-averia-tribunales-obligaron-indemnizar-valor-vino",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Creemos en la política, pero desconfiamos de los políticos",
+        "url": "https://expansion.mx/opinion/2026/12/14/creemos-en-la-politica-pero-desconfiamos-de-los-politicos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Decirle “te quiero” a un agente de IA mejora su trabajo, según quienes los usan a diario",
+        "url": "https://es.wired.com/articulos/decirle-te-quiero-a-un-agente-de-ia-mejora-su-trabajo-segun-quienes-los-usan-a-diario",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: La IA obliga a formar talento que conecte educación, empresas e innovación",
+        "url": "https://dplnews.com/la-ia-obliga-a-formar-talento-que-conecte-educacion-empresas-e-innovacion/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "MexicoIndustry: AMAS impulsa el uso de inteligencia artificial en empresas industriales de México",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUlDQVRCUVBYQWxSZFBtaDJISVQxOXN3cHRGeWVtS2VNQ2FaSVZ4STdRNHlqcTU2N2ZONDRzcF84N2hVWXZ3VHMxaFJtNEpZT3dicXBfWS03cmpTbUJ4bkk0cHVQb003MzJ4QWxHcmJ2NXFFbXdpcms5Ym9WZk5TSExaU0FkNV9DZi1odUlMUFZsOThvYW84N1EwSGFRenJ1YWRudHRSZVBmRTFTczItSDRDa1o5Zmc?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Sheinbaum confirmó lo que muchos pensaban de Olinia: no serán autos eléctricos para competir contra Tesla",
+        "url": "https://www.xataka.com.mx/automovil/sheinbaum-confirmo-que-muchos-pensaban-olinia-no-seran-autos-electricos-para-competir-tesla",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=GeGp41vHmzE"
+  },
+  {
     "id": 1797271213346,
     "fecha": "2026-12-14",
     "categoria": "Farándula",
