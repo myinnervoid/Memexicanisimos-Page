@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797361215124,
+    "fecha": "2026-12-15",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "CDMX: ley de rentas ata aumentos a la inflación y pasa al pleno el 15 de diciembre",
+    "descripcion": "Comisiones del Congreso capitalino aprueban con 13 votos a favor y 7 en contra la Ley de Relaciones Inquilinarias y Rentas Justas, Razonables y Asequibles. Clara Brugada defiende la medida y anuncia otra ley de vivienda asequible. En paralelo, Brasil adjudica cobertura móvil rural y BIVA supera el billón de pesos en financiamiento.",
+    "narracion": "La Ley de Relaciones Inquilinarias y Rentas Justas, Razonables y Asequibles de la Ciudad de México superó su primer filtro legislativo. Las comisiones del Congreso capitalino aprobaron el dictamen con 13 votos a favor y siete en contra, y la iniciativa quedó lista para ser discutida y votada en el pleno este martes 15 de diciembre. El paquete legislativo propone que los aumentos de renta no superen la inflación, un mecanismo que, de aprobarse, acotaría los incrementos anuales en los contratos de arrendamiento de vivienda en la capital.\n\nLa jefa de Gobierno, Clara Brugada, defendió la propuesta en conferencia de prensa el 14 de diciembre. Aseguró que la iniciativa no congela las rentas, sino que busca hacerlas cuantificables y asequibles. En el mismo acto anunció que su administración impulsará una ley adicional para incentivar la vivienda asequible, aunque el cable de Xataka México no detalla el contenido de esa segunda propuesta.\n\nEl respaldo legislativo no fue unánime. Los siete votos en contra en comisiones reflejan una oposición que, hasta ahora, no ha hecho públicos sus argumentos en la información disponible. El cable tampoco documenta las razones de los legisladores que votaron a favor ni el contenido operativo de la ley: no se especifica la fórmula exacta de actualización, la vigencia de las reglas, las sanciones previstas, los mecanismos de verificación ni las autoridades responsables de aplicarlas. Tampoco hay cifras sobre el mercado de rentas en la capital, como número de inquilinos, propietarios, montos promedio o porcentaje de vivienda en renta, ni declaraciones de inquilinos, propietarios, especialistas o cámaras inmobiliarias.\n\nEl debate legislativo se inserta en una conversación más amplia sobre costos de vivienda y poder adquisitivo en la Ciudad de México. La discusión pública gira en torno a si la medida protege a los inquilinos frente a incrementos acelerados o si afecta a los propietarios al limitar sus ingresos. En las tendencias de búsqueda de México del día, el tema de las rentas no aparece entre las principales, pero el pulso social lo vincula con la preocupación por la vivienda y el gasto familiar. Si el pleno aprueba la ley, los aumentos de renta quedarían acotados a la inflación; la votación del 15 de diciembre y la propuesta de vivienda asequible marcarán el siguiente paso.\n\nMientras el Congreso capitalino define el futuro de la ley de rentas, en Brasil el Grupo de Implementación del Proceso de Redistribución y Digitalización de Canales de TV y RTV (Gired) homologó la quinta subasta inversa para ampliar la cobertura móvil en zonas rurales y remotas. Brisanet fue la mayor ganadora al adjudicarse 103 de las 151 localidades del proceso. En la subasta participaron Brisanet, Claro, TIM, Vivo, Algar e iez!, según el cable de DPL News. El proceso busca llevar conectividad a áreas que aún no cuentan con cobertura móvil adecuada, pero la información disponible no especifica montos de inversión, plazos de despliegue ni obligaciones de cobertura. Tampoco hay declaraciones de las operadoras ni de Gired sobre los resultados. El siguiente punto a seguir será el despliegue de infraestructura y el cumplimiento de los compromisos adquiridos por las empresas adjudicatarias.\n\nEn el terreno financiero, la Bolsa Institucional de Valores (BIVA) de México superó el billón de pesos en financiamiento a ocho años de su lanzamiento. Al cierre de 2026, 114 emisoras han listado sus valores por un monto total de 1.03 billones de pesos, de los cuales 196,000 millones se colocaron en el transcurso del año. La bolsa alcanzó además el 22% de participación. El cable de DPL News documenta el hito, pero no registra declaraciones de directivos de BIVA, analistas o reguladores, ni ofrece comparaciones con otros mercados o bolsas. Las cifras permiten dimensionar el crecimiento del financiamiento bursátil en el país, aunque no proyectan consecuencias no reportadas.\n\nLos tres frentes —la regulación de rentas en CDMX, la subasta de cobertura móvil en Brasil y el hito de BIVA— coinciden en la agenda tecnológica y económica del día. La ley capitalina concentra la atención legislativa; la subasta brasileña muestra la expansión de infraestructura de telecomunicaciones en zonas remotas; y el financiamiento bursátil mexicano alcanza una cifra récord. En cada caso, la información disponible permite documentar los hechos centrales, pero deja abiertas preguntas sobre su implementación y sus efectos concretos.",
+    "narracion_video": "Te lo resumo: comisiones del Congreso de CDMX aprueban limitar aumentos de renta a la inflación con trece votos a favor y siete en contra. La Ley de Relaciones Inquilinarias y Rentas Justas, Razonables y Asequibles dio su primer paso legislativo. La iniciativa será discutida y votada en el pleno el martes quince de diciembre. La jefa de Gobierno, Clara Brugada, defendió la propuesta y aseguró que no congela las rentas, sino que busca hacerlas cuantificables y asequibles. Además, anunció otra ley para incentivar vivienda asequible. Los siete votos en contra reflejan oposición legislativa, aunque el cable no detalla los argumentos de los críticos. El tema conecta con la conversación sobre costos de vivienda y poder adquisitivo, en la capital, generando debate sobre si la medida protege a inquilinos o afecta a propietarios. Si el pleno aprueba la ley, los aumentos de renta, en CDMX quedarían acotados a la inflación. La votación del quince de diciembre y la propuesta de vivienda asequible marcarán el siguiente paso. En Brasil, Brisanet ganó ciento tres de ciento cincuenta y una localidades, en la quinta subasta inversa de cobertura móvil. Participaron Brisanet, Claro, TIM, Vivo, Algar e iez, en un proceso homologado por Gired, para ampliar cobertura en zonas rurales y remotas. El despliegue de infraestructura y los plazos de cumplimiento serán los siguientes puntos a seguir. BIVA superó un billón treinta mil millones de pesos, en financiamiento a ocho años de su lanzamiento. Ciento catorce emisoras han listado valores y la bolsa alcanzó el veintidós por ciento de participación. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: comisiones del Congreso de CDMX aprueban con 13 votos a favor y 7 en contra limitar los aumentos de renta a la inflación; el pleno votará el 15 de diciembre. Clara Brugada defiende la medida y anuncia otra ley de vivienda asequible. En Brasil, Brisanet gana 103 de 151 localidades en la quinta subasta inversa de cobertura móvil. BIVA supera 1.03 billones de pesos en financiamiento a ocho años de su lanzamiento. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Cómo los ganaderos mexicanos están convirtiendo una apuesta en Kalshi en su seguro contra el gusano barrenador",
+        "url": "https://es.wired.com/articulos/como-los-ganaderos-mexicanos-estan-convirtiendo-una-apuesta-en-kalshi-en-su-seguro-contra-el-gusano-barrenador",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil &#124; Brisanet, Claro, TIM, Vivo, Algar e iez! ganan la quinta subasta inversa de cobertura móvil",
+        "url": "https://dplnews.com/brasil-brisanet-claro-tim-vivo-algar-e-iez-ganan-la-quinta-subasta-inversa-de-cobertura-movil/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Economista: ¿Cómo quiere vigilar México la IA que usan las empresas?",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVVtUmphNDFPdktNOGxfd25nNTZEcm4xT1FLdW1oWkNmeTBLR3RwRVRNaXNhb1BiX2k4NVNHVXhTR3RyOEF5eGEtNjdleVFqUVlMbjZtcTRGQTJaeER3b3ZMY1hwZFVSRVBPeGNPb3d4RGFnOEFJOGJwTUtiSDdZNUptSFNfV3E0Mm51QWlESjFOWXRmOUVjLWJYREZXUdIBowFBVV95cUxQSGhScklneThPWUg5VnFaM0dfSjBPa3k2S245QnF2Rk9NcmVXRGpuYm4tMmxOTTYtMEstenlQLTF0MzFyMzZTY1ppMC0xdnhFMHoyTnpFRGRiZmdLdWxBcEYtWGVNWWFHd24zYkZSbzhGT3J5aU53RU81OUNDRTZYYXlZRU5MSVBucTYtWVRIdk9BT3JGdlNSX2hkRXJkMUY3NHV3?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: CDMX quiere poner nuevas reglas a las rentas: los aumentos no podrán superar la inflación",
+        "url": "https://www.xataka.com.mx/otros-1/cdmx-quiere-poner-nuevas-reglas-a-rentas-aumentos-no-podran-superar-inflacion",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: México está llamado a ser protagonista en la reconfiguración de América del Norte, dice Banamex",
+        "url": "https://expansion.mx/economia/2026/12/14/mexico-esta-llamado-a-ser-protagonista-en-la-reconfiguracion-de-america-del-norte-dice-banamex",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: “Tecnología en favor de la vida”: el programador tapatío que usa su talento para hacer conciencia sobre la violencia en México",
+        "url": "https://es.wired.com/articulos/tecnologia-en-favor-de-la-vida-el-programador-tapatio-que-usa-su-talento-para-hacer-conciencia-sobre-la-violencia-en-mexico",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Argentina &#124; Con inversión de USD 1,8 millones, Internet Services SA despliega red de fibra óptica que cubrirá el 98% de los hogares de Diamante y Strobel",
+        "url": "https://dplnews.com/argentina-con-inversion-de-usd-18-millones-internet-services-sa-despliega-red-de-fibra-optica-que-cubrira-el-98-de-los-hogares-de-diamante-y-strobel/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Notimérica: Prudencia.ai llega a México con su plataforma de inteligencia artificial jurídica para abogados y despachos",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOLTNHeUpYeXkwbFgtU1VpSFFyTnhnLUlpdkxpdk80ejV2SHF0TTVXY2w1emJxTlExeFpmaWM2bFBIREZGemxaU0l5TkZTT3JWbks3bG9PZUpud0t5RlkyMlRUMU1pX0lZeW1mTmlaLWNPVkRIUmpKRUtuQTFFLUlSU0djRmJEUVRGdUFpNkxiX0VUZjhLZFl0bVp2V0kxbktubnJFV2dKYU44R3E0bjVzUE9nTDZSQlFmSnpkSGFYeW5wdW5tVWZuNVdtUlZrN2p1SjU2aktNZndKVG5jVFl2LThmb056b2pCaC1oSXBGVFBIVG1XZGFjTQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Natalia da Silva, investigadora en nutrición: \"el salmón que compramos hoy en día está lleno de colorantes\"",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/natalia-da-silva-investigadora-nutricion-salmon-que-compramos-hoy-dia-esta-lleno-colorantes",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: ¿Cuál es el límite de efectivo para comprar relojes y joyas en México?",
+        "url": "https://expansion.mx/finanzas-personales/2026/12/14/limite-efectivo-comprar-relojes-joyas-mexico",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Cuánta energía se necesita para hacer realidad el sueño de Musk de crear un centro de datos en el espacio",
+        "url": "https://es.wired.com/articulos/cuanta-energia-se-necesita-para-hacer-realidad-el-sueno-de-musk-de-crear-un-centro-de-datos-en-el-espacio",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: BIVA supera el billón de pesos de financiamiento a ocho años de su lanzamiento en México",
+        "url": "https://dplnews.com/biva-supera-billon-financiamiento-a-8-anos/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Líder Empresarial: Transformación digital en México: ¿cómo pueden las empresas competir con inteligencia artificial?",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdW9QTlNrS1NsUHhHN1M1UnVKRF95Zno0OVRyRUJQZ1ktN2wzT3hqRjZ4Qnl6aWc1NnY5WlRENkdzTGlKVTZRV25nZlhBUFItMGI5Ty1jSmZyXzZjT3hBdkw5WFZXSnNITEt5S3RxSTNNeHkwdmhfNFN0aTRrazI2VEZ1bFozdi1EejlVWXBJWmxfV1k5T0U5a3laNUZwcUtqSTRZa3RDTFBRNzZXNmd6RWFxMng4ZEc4al81SXYxbURUOGdMVEdv?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Me llevé la HP OmniBook 5 a Nueva York: una laptop ligera para viajar y trabajar sin preocuparme por el cargador",
+        "url": "https://www.xataka.com.mx/analisis/me-lleve-hp-omnibook-5-a-nueva-york-laptop-ligera-para-trabajar-viajar-preocuparme-cargador",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=zPX9bgKd-Dk"
+  },
+  {
     "id": 1797357610158,
     "fecha": "2026-12-15",
     "categoria": "Farándula",
