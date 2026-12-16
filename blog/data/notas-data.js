@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797447613345,
+    "fecha": "2026-12-16",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Senado impulsa Ley General de IA; G20 adopta regulación mínima y Samsung reordena Tijuana",
+    "descripcion": "El Senado presentó una iniciativa de Ley General de Inteligencia Artificial dos días después de anunciar su intención, mientras la UNESCO advierte que México carece de estrategia nacional y regulación específica. En paralelo, el G20 adoptó la Declaración de Doral con un enfoque de regulación mínima impulsado por Estados Unidos, y Samsung dejará de fabricar hornos en Tijuana para enfocarse en televisores.",
+    "narracion": "El Senado de la República presentó el 16 de diciembre de 2026 una iniciativa de Ley General de Inteligencia Artificial para México, dos días después de haber anunciado su intención de proponerla, el 14 de diciembre. La propuesta llega en un contexto de presión internacional y de un vacío regulatorio que la UNESCO advirtió el 13 de diciembre: México no cuenta con estrategia nacional ni regulación específica para la inteligencia artificial. El 15 de diciembre, la presidenta Claudia Sheinbaum respaldó un acuerdo global para regular la IA en la cumbre del G20, celebrada en Miami. La iniciativa deberá discutirse y aprobarse en el Senado y la Cámara de Diputados; analistas señalan que podría requerir reformas constitucionales y consenso amplio. Su aprobación definiría obligaciones para empresas y desarrolladores, estándares de seguridad, transparencia y responsabilidad. El siguiente paso es el dictamen en comisiones y el debate legislativo.\n\nEn la cumbre del G20 en Miami, los líderes adoptaron la Declaración de Doral, respaldada por 19 miembros, sin Brasil y con Sudáfrica ausente; participaron 17 países invitados. El documento refleja un enfoque de 'vuelta a lo básico' impulsado por la presidencia estadounidense, centrado en crecimiento económico y regulación mínima para tecnología. Estados Unidos promovió el término 'Superinteligencia' en el documento de consenso. Para México, implica alinearse con un marco internacional que prioriza la innovación sobre la regulación estricta, mientras el Senado impulsa su propia ley. La declaración marca una orientación global hacia regulación mínima y crecimiento económico en tecnología, lo que contrasta con iniciativas como la ley general de IA en México y la acelerada regulación tecnológica en Brasil. El siguiente paso es la implementación de compromisos y el seguimiento en la próxima cumbre.\n\nSamsung dejará de fabricar hornos en Tijuana y reubicará al personal que se dedicaba al armado de hornos en la línea de electrodomésticos. La compañía surcoreana se enfocará en la producción de televisores en esa planta. No se especifican cifras de empleados afectados ni plazos. La decisión implica una reasignación de la fuerza laboral en la planta de Tijuana hacia la línea de televisores. El siguiente paso es la implementación del cambio en la producción.\n\nEl tema conecta con la conversación social sobre regulación de IA: en Facebook circula que Sheinbaum respalda un acuerdo global para regular la IA en el G20. Aunque no hay búsquedas directas en Google Trends, la discusión sobre IA y democracia (WIRED) y la brecha de adopción en México (The Logistics World) alimentan el debate público. La iniciativa del Senado es el hecho institucional que aterriza esa conversación en México. En redes sociales circula el respaldo de Sheinbaum a un acuerdo global para regular la IA en el G20, lo que genera debate sobre si México debe alinearse con marcos de regulación mínima o impulsar una regulación más estricta. La discusión sobre IA y democracia (WIRED) también alimenta la conversación. No se registra debate social específico en el pulso social proporcionado sobre Samsung. El tema no aparece en tendencias de Google ni en las conversaciones destacadas.\n\nEl Senado de la República impulsa una Ley General de Inteligencia Artificial para dotar a México de un marco regulatorio específico; la presidenta Sheinbaum respalda acuerdos globales de regulación de IA en el G20. Por otro lado, la UNESCO ha señalado que México carece de estrategia nacional y regulación específica en IA, lo que evidencia un vacío que la iniciativa busca cerrar; analistas y críticos advierten que una ley general requiere reformas constitucionales y consenso amplio, y que el retraso regulatorio ha limitado la adopción ordenada de IA en el país. La presidencia estadounidense y los miembros que respaldaron la Declaración de Doral priorizan el crecimiento económico y la regulación mínima para tecnología, promoviendo el término 'Superinteligencia'. En contraste, Brasil (ausente) y Sudáfrica (ausente) no respaldaron el documento, y la iniciativa mexicana de una ley general de IA con estándares de seguridad y transparencia representa una postura más regulatoria. Analistas y críticos advierten que la regulación mínima puede dejar vacíos en materia de seguridad y responsabilidad. No constan posturas críticas ni declaraciones de analistas en los cables sobre Samsung. La información disponible se limita al anuncio empresarial de reubicación de personal y cambio de producción.\n\nLa iniciativa deberá discutirse y aprobarse en el Senado y la Cámara de Diputados; analistas señalan que podría requerir reformas constitucionales. Su aprobación definiría obligaciones para empresas y desarrolladores de IA en México, estándares de seguridad, transparencia y responsabilidad, y la posición del país frente a marcos como el G20. Siguiente paso: dictamen en comisiones y debate legislativo. La declaración marca una orientación global hacia regulación mínima y crecimiento económico en tecnología, lo que contrasta con iniciativas como la ley general de IA en México y la acelerada regulación tecnológica en Brasil. Para México, implica alinearse con un marco internacional que prioriza la innovación sobre la regulación estricta, mientras el Senado impulsa su propia ley. Siguiente paso: implementación de compromisos y seguimiento en la próxima cumbre. La decisión de Samsung implica una reasignación de la fuerza laboral en la planta de Tijuana hacia la línea de televisores. No se especifican cifras de empleados afectados ni plazos. Siguiente paso: implementación del cambio en la producción.",
+    "narracion_video": "Te lo resumo: el Senado de la República presentó una iniciativa de Ley General de Inteligencia Artificial para México. La propuesta legislativa ocurre dos días después de que el Senado anunciara su intención de proponer dicha ley. En paralelo, la UNESCO advirtió que México no cuenta, con estrategia nacional ni regulación específica para la inteligencia artificial. La presidenta Claudia Sheinbaum respaldó un acuerdo global, para regular la inteligencia artificial en la cumbre del G20. El Senado impulsa un marco regulatorio específico, mientras analistas y críticos advierten que una ley general requiere reformas constitucionales y consenso amplio. El retraso regulatorio ha limitado la adopción ordenada de inteligencia artificial en el país. La iniciativa deberá discutirse y aprobarse en el Senado y la Cámara de Diputados. Su aprobación definiría obligaciones para empresas y desarrolladores, estándares de seguridad, transparencia y responsabilidad. El siguiente paso es el dictamen en comisiones y el debate legislativo. En la cumbre del G20 en Miami, los líderes adoptaron la Declaración de Doral, respaldada por diecinueve miembros, sin Brasil y con Sudáfrica ausente. Participaron diecisiete países invitados. El documento refleja un enfoque de vuelta a lo básico impulsado por la presidencia estadounidense, centrado en crecimiento económico y regulación mínima para tecnología. Estados Unidos promovió el término Superinteligencia en el documento de consenso. Para México, implica alinearse con un marco internacional que prioriza la innovación sobre la regulación estricta. Samsung dejará de fabricar hornos en Tijuana y reubicará al personal que se dedicaba al armado de hornos en la línea de electrodomésticos. La compañía surcoreana se enfocará en la producción de televisores en esa planta. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: el Senado presentó una iniciativa de Ley General de IA dos días después de anunciar su intención, mientras la UNESCO advierte que México carece de estrategia nacional y regulación específica. Sheinbaum respaldó un acuerdo global en el G20, donde se adoptó la Declaración de Doral con regulación mínima impulsada por Estados Unidos. Samsung dejará de fabricar hornos en Tijuana y se enfocará en televisores. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: La IA está cambiando nuestra manera de informarnos sobre política: lo que esto implica para la democracia",
+        "url": "https://es.wired.com/articulos/la-ia-esta-cambiando-nuestra-manera-de-informarnos-sobre-politica-lo-que-esto-implica-para-la-democracia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Estados Unidos logra promover el término Superinteligencia y regulación mínima para tecnología en el G20",
+        "url": "https://dplnews.com/estados-unidos-logra-promover-el-termino-superinteligencia-y-regulacion-minima-para-tecnologia-en-el-g20/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "ViveUSA.mx: OpenAI, Google y Meta enfrentan demanda en EU por falta de seguridad en sus modelos de IA",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHF3eHVBdEhJQ204WFMxV1h6TlpjNXFEU18xVlBiSHpLeFpFb3VIWUxSY2pjVnlGN3o2NWktMzJTQ3prXzdjWTZUaDk5eVRWT2FuZDJ4cGpnLXlURkxyMlVSeFhSOG5tRWtZYU9TN1U2VFNpQk9KeDY0dU9Kd0FPbzgtTXFDRXc3SHlPX01xX01LS0w5d2kzYnA4MWNybjdTNEFYZGhpdzZBZzZSMklMVDVKeTU0TU5vYUlNY1R30gHSAUFVX3lxTFBMajZYeGJSWjFYc1dpNnhUZGhXaUJnUEM0MlBZTjJVSmNKU0ZfclBzLWs4Y2pURUVIYnpVMnU0VkwwWklxZDNuN296V0Y2cE1HanpoTmtQTVBXNFNmd19MVlRKLTlSbk1qNkNKQzZuTEt0b3N3T1pqNUYxQ0JoYjFrRW8wMF8wLTJmTjFyaUFlUGhoLXlxaENlSzRKNjRiSmgxWnVGQlhNR3N0TDhveDZubDNCUk04bTh2SmVxZWJ0clVjY2RsLTlYWlMzOC1yZy1fQQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Qué empresas deberán implementar checador en México para registrar sus horarios en 2027 y cómo aplicará",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/que-empresas-deberan-implementar-checador-mexico-para-registrar-sus-horarios-2027-como-aplicara",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Cursos gratuitos de finanzas personales: qué ofrecen Banamex, SURA y el MIDE",
+        "url": "https://expansion.mx/finanzas-personales/2026/12/15/cursos-gratis-banamex-sura-mide-finanzas-personales",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: La ambiciosa apuesta de Meta por los centros de datos no está saliendo según lo previsto",
+        "url": "https://es.wired.com/articulos/la-ambiciosa-apuesta-de-meta-por-los-centros-de-datos-no-esta-saliendo-segun-lo-previsto",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Pomelo alcanza 100 mdd en ingresos anualizados",
+        "url": "https://dplnews.com/pomelo-alcanza-100-mdd-arr/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "THE LOGISTICS WORLD: Inteligencia artificial en México: la brecha entre estar preparados y llevarla a la operación",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZHVUMURhMmNhbXVYSU9SbXM5bTRIUFUydjc5V1Q4OXROcWxWakJUYXJ4Q1ctcVJyNEpiQTlleTNJV0FXZGNNWlRGOHF3NFQwZktzbVlCZFQwMVBhMWQ5dmJFc1NpVzZRRVFxbXdFaW53OTFFZkFrOVljcTNnZ3Z1SGtyY1hSQnN5NUhzVnhXeUJIbWNUWVVtYkYzalJHVTFZWURKQzI5MjZTQ1lraUE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Avengers: Doomsday consiguió algo que pocos esperaban: ser de las peores películas calificadas de Marvel en la historia",
+        "url": "https://www.xataka.com.mx/cine-y-tv/avengers-doomsday-consiguio-algo-que-pocos-esperaban-ser-peores-peliculas-calificadas-marvel-historia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Samsung abandona producción de hornos en Tijuana; se enfocará en televisores",
+        "url": "https://expansion.mx/tecnologia/2026/12/15/samsung-dejara-fabricar-hornos-tijuana-produccion-televisores",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Así funciona el primer programa de salud que prescribe cocaína para dejar el crack",
+        "url": "https://es.wired.com/articulos/asi-funciona-el-primer-programa-de-salud-que-prescribe-cocaina-para-dejar-el-crack",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil apresura regulación tecnológica: preocupación presupuestaria o interés por la innovación",
+        "url": "https://dplnews.com/brasil-apresura-regulacion-tecnologica-preocupacion-presupuestaria-o-interes-por-la-innovacion/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Yahoo: México debe reformar su Constitución para aprobar la ley general de inteligencia artificial",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb1ozX2ZoNTQxWHRVUG1hY2M0SUJNNTVNNFRJQ2ZHS2xHRWY4dG1xRkNvbnMyQ1BmaWY2ekJkNGtQMFl5UWplZklGUFF4SUhuZDV6SHdmcTdEX3k3Mmw0X0pSR19sMF9wZEp0djJ6Q0xKYkpHSTBxMC01LXhMQ2RFVGo3NkppZlF4OWJqY0xYamstaW5mYzB1ejdrQ2JaekU?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Un agricultor derribó un molino eólico de 37 toneladas con tres tractores: llevaba tres años abandonado en su terreno",
+        "url": "https://www.xataka.com.mx/energia/agricultor-derribo-molino-eolico-37-toneladas-tres-tractores-llevaba-tres-anos-abandonado-su-terreno",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=JTcPTANDYIg"
+  },
+  {
     "id": 1797444013812,
     "fecha": "2026-12-16",
     "categoria": "Farándula",
