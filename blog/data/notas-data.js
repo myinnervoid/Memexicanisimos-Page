@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797530412594,
+    "fecha": "2026-12-17",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Nodal: caducidad del juicio contra Universal Music; pleito familiar sigue abierto",
+    "descripcion": "Un juzgado declaró caducado el litigio entre Christian Nodal y Universal Music por inactividad de la disquera durante un año. El conflicto con su padre continúa en tribunales. En paralelo, Beyoncé y Jay-Z suenan para el Super Bowl y Rosalía estrena su LUX Tour en Prime Video.",
+    "narracion": "La industria musical mexicana registró un nuevo capítulo en la disputa legal entre Christian Nodal y Universal Music. Un juzgado declaró la caducidad del juicio, un mecanismo procesal que extingue el procedimiento cuando la parte actora no realiza movimientos legales durante un año. En este caso, la disquera no impulsó el litigio en el plazo indicado, por lo que el fallo favorece al cantante. La resolución, sin embargo, no emite pronunciamiento sobre el fondo del conflicto contractual: se limita a cerrar temporalmente la vía judicial por inactividad procesal.\n\nEl dato duro es que Universal Music no ha emitido declaración pública sobre la caducidad. El silencio de la empresa contrasta con el resultado judicial favorable a Nodal, quien tampoco ha fijado postura pública en los cables consultados. La ausencia de pronunciamientos oficiales deja abierta la posibilidad de que alguna de las partes anuncie recursos o apelaciones, aunque hasta ahora no consta que se hayan presentado.\n\nEl pleito con su padre sigue activo. Se trata de un frente legal distinto, que continúa en tribunales y que no guarda relación directa con la caducidad del juicio contra la disquera. Los cables no precisan el nombre del juzgado, la ciudad o el país donde se declaró la caducidad, ni la fecha exacta de la resolución. Tampoco detallan el monto económico, las cláusulas contractuales o los términos del contrato entre Nodal y Universal Music. La identidad del padre y los pormenores de ese conflicto familiar tampoco aparecen en la información disponible.\n\nEl caso se inscribe en una conversación más amplia sobre derechos contractuales y disputas legales en la industria musical mexicana. La caducidad del juicio contra Universal Music cierra temporalmente ese litigio, pero el conflicto familiar mantiene abierto el expediente judicial. Se espera que ambas partes se pronuncien o presenten nuevos recursos en los próximos días.\n\nEn el terreno de los espectáculos internacionales, Beyoncé podría regresar al show de medio tiempo del Super Bowl, esta vez compartiendo escenario con Jay-Z, según información de El Universal. La posibilidad no está confirmada oficialmente por la NFL, por los artistas ni por los organizadores. Beyoncé ya ha sido protagonista de este tipo de espectáculo, y de confirmarse el regreso junto a Jay-Z, sería uno de los eventos musicales más comentados del año, con impacto directo en derechos de transmisión y acuerdos comerciales. Los cables no especifican la edición, fecha o sede del Super Bowl al que se refiere la posibilidad, ni cifras de derechos de transmisión o acuerdos comerciales relacionados.\n\nMientras tanto, Rosalía amplía su era LUX con el estreno de la película de concierto 'ROSALÍA – The LUX Tour – Live from Miami' en Prime Video, justo a tiempo para Navidad. El anuncio, reportado por Marie Claire México, permite revivir desde casa uno de los espectáculos más destacados de su última gira. No constan la fecha exacta de estreno, el monto del acuerdo entre la cantante y Prime Video, cifras de audiencia ni declaraciones de Rosalía, de la plataforma o de críticos. El estreno llega en temporada navideña y amplía la presencia de la era LUX en streaming.\n\nEl pulso social sobre estos temas no registra reacciones de usuarios ni tendencias específicas en los cables consultados. La conversación pública se concentra en el caso Nodal por su relevancia legal y familiar, mientras que las posibilidades en torno a Beyoncé y Jay-Z, así como el estreno de Rosalía, permanecen en el terreno de lo anunciado y lo posible. La Gaceta Web seguirá dando cuenta de las confirmaciones oficiales y de los movimientos judiciales que se produzcan.",
+    "narracion_video": "Te lo resumo: Christian Nodal gana batalla legal contra Universal Music. Un juzgado declaró la caducidad del juicio, porque la disquera no realizó movimientos legales durante un año. El pleito con su padre sigue activo. Universal Music no ha emitido declaración en el cable, aunque el fallo judicial favorece a Nodal. El caso conecta con la conversación, sobre derechos contractuales y disputas legales en la industria musical mexicana. La caducidad cierra temporalmente el litigio con la disquera, pero el conflicto familiar continúa en tribunales. Se espera que ambas partes se pronuncien o presenten nuevos recursos. En paralelo, Beyoncé podría regresar al Super Bowl y compartir escenario con Jay-Z, según El Universal. De confirmarse, sería uno de los espectáculos musicales más comentados del año, con impacto en derechos de transmisión y acuerdos comerciales. Falta confirmación oficial. Además, Rosalía estrena la película de su gira LUX Tour, en Prime Video, justo a tiempo para Navidad. El título es ROSALÍA, The LUX Tour, Live from Miami. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Christian Nodal gana batalla legal contra Universal Music. Un juzgado declaró la caducidad del juicio porque la disquera no realizó movimientos legales durante un año. El pleito con su padre sigue activo. Universal Music no ha emitido declaración. En paralelo, Beyoncé podría regresar al Super Bowl con Jay-Z, según El Universal, y Rosalía estrena su LUX Tour en Prime Video para Navidad. Visita memexicanisimos.com",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Beyoncé podría regresar al Super Bowl; esta vez compartiría escenario con Jay-Z",
+        "url": "https://www.eluniversal.com.mx/espectaculos/beyonce-podria-regresar-al-super-bowl-esta-vez-compartiria-escenario-con-jay-z/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Novio de Andrea Legarreta tiene límites claros con las hijas de la conductora: 'No soy nadie para darles consejos’",
+        "url": "https://www.quien.com/espectaculos/2026/12/17/novio-de-andrea-legarreta-tiene-limites-claros-con-las-hijas-de-la-conductora-no-soy-nadie-para-darles-consejos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: ¿Qué consejos recibió el nuevo Harry Potter? Dominic McLaughlin revela la carta que le envió Daniel Radcliffe",
+        "url": "https://news.google.com/read/CBMi8gFBVV95cUxPYkJNRDROZTVmS2g0dHVlVVZEZkpUTGFud0hZcUZZRTJwdm05Rk0tODM4R1hvUThkTGs5T29ZVllRUnA2Q3Z2enJpMVNUYVF2OXVUdzNOcXZrNWR2Ti1wSWlvVExsc25mbzl0alJ1Ri1lbS0tS202ajNLd2tVZ1lOZUgzWTZLZGZiOW1mcU1wRVN4WUtNNTVZTFNPVUc5ZVowcFRMbDdQTmZmTTFnMHlMZGtPdVhVOS15QWQ0T1FvWU01Wmtmejg1VjMwQzd5dmpvcUVYU3djNFp5N1FWOXA0U0FuUHYzLVo1bEk4NEFpc2ptQdIBjAJBVV95cUxPaGE5T2wzZVgyWE1iSUxLVFQxQWJFZV9ub2hvNlg0YjBYbWVPTmY4NnNyTUk2QTU1YUNBYmp5Q21XWm9fLWYzSEItWm15a1lsSGNyMm16VXJPbFhLbnNPdWhma21JbzJUVk5WcThNbHpFUmltUDZjRThxVTBXOWMxNE5Od2pYZUNkcVpkZjd5cE1lcGs2aHN0dkg3SFZRdHBsTnEzSUt3Z2gyTXN4Qm9YMVRTY1VZVkE4LVpXYlUtNWFKNDZmY3JNbmQ1ZEt6Yzl2MFZoRndCUElKbzIySUVvUVZzeVZhR1VmV0N2S3NHZUdmaFJWLTEwMjNqZnZ6VUZ1RW9wb2pUTkRaRGN1?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Arte contemporáneo gratis en Mérida y Maní: 76 artistas llegan a Yucatán",
+        "url": "https://lachispa.mx/arte-contemporaneo-gratis-en-merida-y-mani-76-artistas-llegan-a-yucatan/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Viajar por México: Airbnb revela los destinos locales que quieren descubrir los mexicanos",
+        "url": "https://marieclaire.com.mx/airbnb-tendencias-viajes-mexicanos-2027/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=airbnb-tendencias-viajes-mexicanos-2027",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Sigue imparable “La bola negra”",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWm5tWkJ0X2hNVGpwVWN3aWoxX1VrbUsyOE04MEhjb1dIckNpYkFHanBWN3ZXdTg1MndJN3F4TnVxZk5RRDVDam96c1hsdzZSbGZxejBRS3Fkc3BSU0ZuZXpzMi0ybGZodTRMOU52bDFMcEM2ZGZKWjBicUNPRW4yY24tUGtneEY3M1ZqQzFn?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: \"El Costeño\" sufre caída de tres metros de altura; trataba de decorar su casa para Navidad",
+        "url": "https://www.eluniversal.com.mx/espectaculos/el-costeno-sufre-caida-de-tres-metros-de-altura-trataba-de-decorar-su-casa-para-navidad/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Christian Nodal gana una batalla legal contra Universal Music, pero sigue el pleito con su papá",
+        "url": "https://www.quien.com/espectaculos/2026/12/17/christian-nodal-gana-una-batalla-legal-contra-universal-music-pero-sigue-el-pleito-con-su-papa",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Arranca con la ‘marca tenebrosa’: Así fue la premier de Harry Potter, con lluvia y protestas en Londres",
+        "url": "https://news.google.com/read/CBMirAFBVV95cUxNYlNtVm5WdFBRa3RBU19mRmdHLXdwd3lpUGJYYUVuUTdYTVZkazhYZVdSVURzdkw4X3VkUS03WHZwTmZjOVJCT2drb29BUzlHX0lHckdGYnNHOC1RUnk1dUkySFFCME5OZzJhUXpwaGR4RnVObUsxbDBkMWs0c3o5a1hwVEdwdlo3TVhfTktRcmdtcXM5Y0QyMzlyYmMxbDRrM1dmUWwxT003SWZK?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Condenados a vivir a oscuras",
+        "url": "https://lachispa.mx/condenados-a-vivir-a-oscuras/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Rosalía estrena la película del &#8216;LUX Tour&#8217; en Prime Video",
+        "url": "https://marieclaire.com.mx/rosalia-lux-tour-prime-video-pelicula/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rosalia-lux-tour-prime-video-pelicula",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Downey Jr. se “estrella” en el Paseo de la Fama",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNVlJSFlTb3M4Q2xfWkVSYkZ3UUo1ZWRfWWhkMW1IdnJ4amlBR1lRLVlVWDRDUTUyUzNqWklydGVNNDdUbFREdHV0Qmt5WS10RG94YnhzSmh6dGJjN2ZzV1dtbFNRRkVQZm1jR1BpQzdCc01sQ2VjQ0dLcFg0UTh0UlJWRFBVWk5hMDFoT3JOWll0aWZKYWpqUU01aHd1bUVpNEE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Proyección de \"Arco\" encuentra espectadores inesperados en el Zócalo",
+        "url": "https://www.eluniversal.com.mx/espectaculos/proyeccion-de-arco-encuentra-espectadores-inesperados-en-el-zocalo/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Milan y Sasha, hijos de Shakira y Piqué, brillan con luz propia: Asisten a su primera alfombra roja sin sus papás",
+        "url": "https://www.quien.com/espectaculos/2026/12/17/milan-y-sasha-hijos-de-shakira-y-pique-brillan-con-luz-propia-asisten-a-su-primera-alfombra-roja-sin-sus-papas",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=gNK1vvyGrwg"
+  },
+  {
     "id": 1797469226476,
     "fecha": "2026-12-16",
     "categoria": "Noticias México",
