@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797469226476,
+    "fecha": "2026-12-16",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "ASF sostiene investigación contra Samuel García; PRI y PAN definen candidaturas; Rentas Justas y checador electrónico en agenda",
+    "descripcion": "La Auditoría Superior de la Federación mantiene su investigación contra el gobernador de Nuevo León y un tribunal rechaza caducar el juicio. En paralelo, PRI y PAN definen candidaturas en Sinaloa y otro estado, mientras la CDMX aplica límites a aumentos de renta y se perfila el checador electrónico obligatorio para 2027. Llegan 22,800 connacionales y se aproxima el frente frío 13.",
+    "narracion": "La jornada nacional de este 16 de diciembre estuvo marcada por el pulso institucional en torno al gobernador de Nuevo León, Samuel García, luego de que la Auditoría Superior de la Federación (ASF) sostuviera que la investigación en su contra tiene sustento y continuará hasta su conclusión. El organismo explicó que desde 2022 ha presentado denuncias y peticiones de juicio político contra el mandatario estatal. Este lunes, un tribunal rechazó caducar el juicio contra Samuel García, según reportes de Google News México, con lo que el expediente judicial sigue en curso. Como antecedente inmediato, el 14 de diciembre la Unidad de Inteligencia Financiera (UIF) congeló cuentas de Samuel García, del gobernador de Sinaloa, Rubén Rocha, y de la consejera presidenta del INE, Guadalupe Taddei. Hasta el momento no se registra en los cables una postura pública de la defensa del gobernador ni de la oposición sobre la resolución del tribunal. El caso mantiene la presión institucional sobre el gobierno de Nuevo León y es uno de los temas de mayor conversación en redes y medios nacionales. Se espera el desahogo de las etapas procesales y posibles resoluciones judiciales.\n\nEn el segundo frente, el PRI confirmó a Mario Zamora, diputado federal, como su candidato a la gubernatura de Sinaloa. El dirigente nacional del partido, Alito Moreno, anunció su respaldo a Zamora con el objetivo de recuperar la gubernatura para el tricolor. Por separado, Rubén Guajardo, del PAN, afirmó que los panistas apoyarán a su candidata a gobernadora y señaló que tienen mediciones que ubican al PAN y al PRI juntos como la segunda fuerza política en el estado. No se registran en los cables posturas críticas de otros partidos sobre estas candidaturas. La contienda se perfila con definiciones partidistas y alianzas rumbo a los comicios. Las candidaturas y alianzas generan conversación entre militantes y votantes, especialmente en Sinaloa y en el estado donde el PAN y el PRI buscan consolidarse como segunda fuerza. Se esperan más anuncios de coaliciones y campañas.\n\nEl tercer tema de la agenda nacional es la Ley de Rentas Justas en la Ciudad de México, que establece límites a los incrementos anuales de la renta de vivienda. El Financiero publica una guía sobre hasta cuánto pueden aumentarte el alquiler por año, en un contexto de presión sobre el costo de la vivienda en la capital. La norma busca contener los incrementos en las rentas de vivienda. No se registran en los cables posturas de arrendadores o analistas sobre los efectos de la ley; el debate público se centra en su aplicación. El costo de la vivienda y los aumentos de renta son tema de conversación cotidiana entre inquilinos y arrendadores en la Ciudad de México. La aplicación de la ley impacta el mercado de rentas y la economía de los hogares. Se espera seguimiento a su implementación y a posibles controversias.\n\nEn el cuarto frente, la reforma de jornada laboral de 40 horas y el registro electrónico de jornada son parte de la agenda laboral en México. Se prevé que el checador electrónico sea obligatorio para ciertas empresas a partir de 2027, según Google News México. El registro electrónico de jornada laboral contará con seis elementos indispensables, de acuerdo con la misma fuente. La medida se enmarca en la jornada de 40 horas. No se registran en los cables posturas de cámaras empresariales o sindicatos sobre la implementación del checador; el debate se centra en los requisitos operativos. La jornada laboral y el control de horarios son temas de interés para trabajadores y empleadores en México. La implementación del checador electrónico implica cambios administrativos para las empresas y mayor control de la jornada. Se esperan lineamientos y adaptación tecnológica.\n\nEn el quinto tema, en el marco de la temporada navideña se registra el arribo de 22,800 connacionales desde Estados Unidos a México, según Google News México. Simultáneamente, el frente frío 13 se aproxima al país con más lluvias y tiempo invernal, de acuerdo con la misma fuente. No se registran en los cables posturas críticas sobre estos fenómenos; se trata de información de servicio. La llegada de connacionales por Navidad y los cambios de clima son temas de conversación familiar y de servicio en todo el país. El flujo migratorio navideño y el frente frío 13 implican operativos de atención y recomendaciones preventivas. Se espera seguimiento meteorológico y migratorio.",
+    "narracion_video": "Te lo resumo: Hoy en los cinco temas más relevantes de México. La Auditoría Superior de la Federación aseguró que la investigación contra Samuel García tiene sustento y continuará hasta su conclusión. El organismo explicó que desde dos mil veintidós ha presentado denuncias y peticiones de juicio político contra el gobernador de Nuevo León. Este dieciséis de diciembre, un tribunal rechazó caducar el juicio contra Samuel García, según Google News México. El catorce de diciembre, la Unidad de Inteligencia Financiera congeló cuentas de Samuel García, Rubén Rocha y Guadalupe Taddei. No se registra en los cables una postura pública de la defensa de Samuel García ni de la oposición sobre esta resolución. El expediente sigue en curso y mantiene la presión institucional sobre el gobernador. El caso es uno de los temas de mayor conversación, en redes y medios nacionales por su impacto en Nuevo León. Se espera el desahogo de las etapas procesales y posibles resoluciones judiciales. En el segundo tema, el PRI confirmó a Mario Zamora, diputado federal, como su candidato a la gubernatura de Sinaloa. Alito Moreno anunció su respaldo a Mario Zamora para buscar recuperar la gubernatura. Por separado, Rubén Guajardo, del PAN, afirmó que los panistas apoyarán a su candidata a gobernadora. Guajardo señaló que tienen mediciones que los ubican junto, con el PRI como la segunda fuerza política en el estado. No se registran en los cables posturas críticas de otros partidos sobre estas candidaturas. La contienda se perfila con definiciones partidistas y alianzas rumbo a los comicios. Las candidaturas generan conversación entre militantes y votantes, especialmente en Sinaloa y en el estado, donde el PAN y el PRI buscan consolidarse. Se esperan más anuncios de coaliciones y campañas. En el tercer tema, la Ley de Rentas Justas, en la Ciudad de México regula el porcentaje máximo de aumento anual al alquiler. El Financiero publica una guía sobre hasta cuánto pueden aumentarte el alquiler por año. La norma busca contener incrementos en las rentas de vivienda en la capital. No se registran en los cables posturas de arrendadores o analistas, sobre los efectos de la ley. El debate público se centra en su aplicación. El costo de la vivienda y los aumentos de renta son tema de conversación cotidiana entre inquilinos y arrendadores. La aplicación de la ley impacta el mercado de rentas y la economía de los hogares. Se espera seguimiento a su implementación y a posibles controversias. En el cuarto tema, empresas deberán implementar un checador electrónico desde dos mil veintisiete, según Google News México. El registro electrónico de jornada laboral contará con seis elementos indispensables. La medida se enmarca en la jornada de cuarenta horas. No se registran en los cables posturas de cámaras empresariales o sindicatos sobre la implementación del checador. El debate se centra en los requisitos operativos. La jornada laboral y el control de horarios son temas de interés, para trabajadores y empleadores en México. La implementación del checador electrónico implica cambios administrativos, para las empresas y mayor control de la jornada. Se esperan lineamientos y adaptación tecnológica. En el quinto tema, llegan veintidós mil ochocientos connacionales de Estados Unidos, para pasar Navidad en casa, según Google News México. Se avecinan más lluvias y tiempo invernal a México por la llegada del frente frío trece. No se registran en los cables posturas críticas, sobre estos fenómenos; se trata de información de servicio. La llegada de connacionales por Navidad y los cambios de clima son temas de conversación familiar y de servicio en todo el país. El flujo migratorio navideño y el frente frío trece implican operativos de atención y recomendaciones preventivas. Se espera seguimiento meteorológico y migratorio. Recuerda que Memexicanísimos tiene su barra de noticias, en farándula, tecnología, gaming y los cinco temas más relevantes del día en México. Con su anfitrión El Mashukita.",
+    "narracion_corta": "Te lo resumo: La ASF sostiene su investigación contra Samuel García y un tribunal rechaza caducar el juicio; la UIF congeló cuentas el 14 de diciembre. El PRI confirma a Mario Zamora en Sinaloa y el PAN respalda a su candidata. La Ley de Rentas Justas limita aumentos de alquiler en CDMX. El checador electrónico será obligatorio desde 2027. Llegan 22,800 connacionales y se aproxima el frente frío 13. Visita memexicanisimos.com",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "Google News México: Llegan 22 mil 800 connacionales de EU para pasar Navidad en casa",
+        "url": "https://news.google.com/read/CBMirgFBVV95cUxPb0FPQWdna2MxTHFMRDZYRGYtTGZaMlRCdEQzVmZuUXFHekpfWU5GelA5c2FPR0gzQ0dGNmRrOXM1M0E5d2liU184QXJJeHQ4VlZTZ3BDT1gxX0x4MTZ1NWV1WjVBdHAwWW9nNVVQMGZEM2RVODAwcC1ybjhHV0NRaExRSFVpZl85b284UXllc1JVVnFoOXc1YWUtdjBoSi14NnhpWVoxNHZSbG9jR1E?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Silem García, vocero de La Luz del Mundo, fue detenido por violencia doméstica; tiene ficha de Interpol: FGR",
+        "url": "https://www.eluniversal.com.mx/nacion/silem-garcia-vocero-de-la-luz-del-mundo-fue-detenido-por-violencia-domestica-tiene-ficha-de-interpol-fgr/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo: Los panistas apoyaremos a nuestra candidata a gobernadora: Rubén Guajardo",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/16/los-panistas-apoyaremos-a-nuestra-candidata-a-gobernadora-ruben-guajardo-2933488.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Editorial: México en el G-20: una voz progresista",
+        "url": "https://www.jornada.com.mx/2026/12/16/opinion/002a1edi?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Financiero: Ley de Rentas Justas en CDMX: ¿Hasta cuánto pueden aumentarte el alquiler por año?",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWpGenRZVHRya1EtTXoxNnphM19tZy0wdWRPWGswWnBtTEJGcHhNb0lRek91emRJWGp2WWswOGpJUnljZXYwSmpGYUdTRHBIeGNaRWhOUmV2a3lTaExwek5MMDVaSU5LWkppajlMYU1BNTRvQVI0Tzc2Z2Y0TWRXOFBoUndqTEM5bV9wMmRWVHBaTkhLS3RaS2lGdl9ZQVhseHA3NDlON0VoaDR6SUNxMklIMGRKLTd4VVUxRU5wRGhhZUo3N0w4?oc=5",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Google News México: Jornada de 40 horas: Estas empresas deberán implementar un checador electrónico desde 2027",
+        "url": "https://news.google.com/read/CBMi2gFBVV95cUxQc3Q1ZjJ3NkNiYXE3UkdPWWphVC1mejlvNVVfVFBVZEJvN0p2M0ZTZkdTRUNmMFE5Rk5VdXZXTVRZUHlNVy1UNnc4Q1FSQVZ2U2pjd1g2WlA4RWJUUnJxVmgzWldhY3JGVnhxdy1rSXhyMXlhWEhyM0xGMVA0N1puUWpXOG84UG5Ja0tzdDZQTVBIelRNMi1ZQ1VjdGNYYjRLY0ZzSTNkM2ctaTloZVIzRV9VSERFWDRxU2ZaWURQT2hrWWhlRjNfbi1ZR3FJMnBNTjFfaHoybG5sdw?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: PRI confirma a Mario Zamora como su candidato a la gubernatura de Sinaloa; Alito Moreno anuncia respaldo",
+        "url": "https://www.eluniversal.com.mx/nacion/pri-confirma-a-mario-zamora-como-su-candidato-a-la-gubernatura-de-sinaloa-alito-moreno-anuncia-respaldo/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo: Tribunal de Justicia Administrativa de la Ciudad de México crea portal para juicio en línea",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/16/tjacdmx-crea-portal-para-juicio-en-linea-2933485.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Tras 8 años de suspensión, Lupita González vuelve a las competencias",
+        "url": "https://www.jornada.com.mx/2026/12/16/deportes/a12n3dep?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Financiero: Mensaje para Trump",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbGZYTEE2Um0wWXFDWVRpdUg1YUUxNVJnby1zU01BZ29Gb0FMTTF1SDBKYm5fYndCNE5MZk1JV18xWFlZbEdmeEM4NlFPckJpRWJ0dWNaUU4xazFxdmNhamVKb2hYS3JTM1JkemdpcU9tZU5CN2JnazhFSEE3QTgyQzhncnlBeXpmRzM1eG9OS3ZCRlI0STd3?oc=5",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Google News México: 6 elementos indispensables que debe tener el registro electrónico de jornada laboral",
+        "url": "https://news.google.com/read/CBMi0gFBVV95cUxPTUhjNWlKMU1PdVJzTUd3YUI0cFdodkRLY1hBUU00MHVQVEdFbzE2WXZJa2IxLTBUTHNVOFE4T1JrelZrWXk1WjhqSzNnMGhDTVVwWkFYZFRjUnU2YXdBVVF2WUEtd1lTQnR5QWVER2hqVUo0YmhwSWZIYi1zNFZqbk1YSGVIc0VPZF82a3RUNlJkdHQzTWJPWmIwS2NhVlFmR1o1VVMxenR1bTR0T3hqZmxFQ1BXZ0dlSEV1YTVnWHZyUzQwLWcwT1R3YThLWVc5WGfSAdcBQVVfeXFMTS1RT3RFUWRxWmJLd1dvblo0ai00NUFqdUhWdGpSN184U3dnTkdWQ08yWXRVTWZfekdwd2JwNndaUnhJNml1U2lqOFpCUTRJSDEzbHBJa2FfWFo0UU1nVEdSakZOMDVDOVJjSkpHTE1nLWNCN1F5c0JVTFNDc1ZwSXlvN04xSEVmSXJuLWhYa2VxdlFVMG9OSFNwZjN1LTdqZlZXWlJSUXk3aWwzY0tJdlBvV0gyWVdqZzMzRWpvQklKOFFyRjJRdm9udHE2OG1LRDJPWXF2Ylk?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Universal: Auditoría Superior asegura que investigación contra Samuel García tiene sustento; \"continuará hasta su conclusión\", advierte",
+        "url": "https://www.eluniversal.com.mx/nacion/auditoria-superior-asegura-que-investigacion-contra-samuel-garcia-tiene-sustento-continuara-hasta-su-conclusion-advierte/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "El Heraldo: Precios excesivos en Oaxaca generan críticas entre turistas y consumidores",
+        "url": "https://heraldodemexico.com.mx/nacional/2026/12/16/precios-excesivos-en-oaxaca-generan-criticas-entre-turistas-y-consumidores-2933490.html",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Condena Lula bloqueo de EU",
+        "url": "https://www.jornada.com.mx/2026/12/16/politica/005n2pol?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=RW8OwFpF538"
+  },
+  {
     "id": 1797462020334,
     "fecha": "2026-12-16",
     "categoria": "Gaming",
