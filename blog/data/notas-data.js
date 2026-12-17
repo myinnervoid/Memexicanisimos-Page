@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797534013281,
+    "fecha": "2026-12-17",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Multa de 2,000 MDD a TikTok en Europa; Italia prohíbe redes a menores de 13",
+    "descripcion": "La Unión Europea sanciona a TikTok por su modelo adictivo y lo compara con una máquina tragamonedas. Italia prohíbe redes sociales a menores de 13 años y Meta anuncia alertas para adolescentes. Starlink solicita espectro D2D en El Salvador tras autorización experimental en México, mientras el Clúster de TI de Aguascalientes advierte sobre ciberataques con IA a empresas de todos tamaños.",
+    "narracion": "La Unión Europea describió a TikTok como una \"máquina tragamonedas\" y, horas después, se reportó una multa de 2,000 millones de dólares contra la plataforma por su modelo adictivo y perjudicial en Europa, según reportes de Quinta Fuerza y Expansión. El señalamiento apunta al diseño de la aplicación, que las autoridades europeas consideran comparable a un mecanismo de juego que incentiva el uso compulsivo. Los cables no detallan el expediente, la autoridad europea exacta que impuso la sanción ni la fecha de la resolución; tampoco consta una postura oficial de TikTok ni el desglose o fundamento jurídico de los 2,000 millones de dólares.\n\nEn paralelo, Italia se sumó a la prohibición de redes sociales para menores de 13 años, de acuerdo con Grupo Animal. La medida se enmarca en un impulso regulatorio europeo por proteger a los menores frente a los riesgos de las plataformas digitales. Los cables no especifican cómo aplicará Italia la prohibición, su fecha de entrada en vigor, el mecanismo de verificación de edad ni las sanciones previstas para quienes incumplan.\n\nMeta, por su parte, anunció nuevas alertas para limitar el uso de Facebook e Instagram en adolescentes, según TresPm. La empresa presenta estas herramientas como una medida de control parental y de límite de uso. No consta en los cables el funcionamiento detallado de las alertas, la fecha de despliegue ni los países donde estarán disponibles.\n\nEl contraste de posturas es claro: mientras Meta posiciona sus alertas como una solución de autorregulación y control parental, la Unión Europea sostiene que el diseño de TikTok es adictivo y perjudicial, y reguladores europeos junto con el gobierno italiano impulsan restricciones etarias por protección a menores. No consta en los cables una postura de TikTok ni de autoridades mexicanas sobre esta ola regulatoria.\n\nEl debate social conecta con la adicción a redes, la salud mental de menores y el creciente escrutinio regulatorio en Europa que suele replicarse en México y América Latina. Es el tema de mayor conversación de la mesa, según el Brief. La multa y las restricciones etarias en Europa marcan precedentes que podrían influir en el debate regulatorio mexicano sobre plataformas digitales y protección de menores. Se espera la respuesta de TikTok y posibles apelaciones, así como el detalle de cómo aplicarán Italia y Meta sus medidas. No consta en los cables el calendario de implementación ni el monto desglosado de la multa.\n\nEn el ámbito satelital, Starlink solicita una licencia de espectro para conexión directa a dispositivo (D2D) en El Salvador, según DPL News. Recientemente, la empresa obtuvo autorización del regulador mexicano para utilizar espectro de manera experimental en México. El cable no especifica las bandas de frecuencia, los plazos ni las condiciones de la prueba mexicana. Tampoco consta una postura de operadores locales, del regulador salvadoreño ni del regulador mexicano más allá de la autorización experimental. El Brief solo señala implicaciones para operadores locales y política de espectro, sin citas. El despliegue de D2D de Starlink en México y Centroamérica podría ampliar la cobertura móvil en zonas sin infraestructura terrestre, con implicaciones para operadores locales y política de espectro. Sigue la evaluación regulatoria en El Salvador y los resultados de la prueba experimental en México. No consta en los cables el estado procesal de la solicitud ni fechas de resolución.\n\nEn materia de ciberseguridad, el presidente del Clúster de TI de Aguascalientes advirtió que los ciberataques con inteligencia artificial afectan a empresas de todo tamaño en México, no solo a grandes corporativos, según El Sol de México. El cable no incluye cifras de incidentes, sectores afectados ni nombres de empresas. Solo consta la postura del presidente del Clúster de TI de Aguascalientes; no hay en los cables respuesta de autoridades de ciberseguridad, de empresas afectadas ni de otros analistas. El Brief no reporta reacciones sociales específicas sobre esta advertencia; el pulso social de la mesa está dominado por el tema regulatorio europeo. La advertencia apunta a que el riesgo alcanza a empresas de todos los tamaños, no solo a grandes corporativos. No consta en los cables qué sigue en materia de política pública, capacitación o denuncias.",
+    "narracion_video": "Te lo resumo: la Unión Europea multa a TikTok, con dos mil millones de dólares por su modelo adictivo. La Unión Europea describió a TikTok como una máquina tragamonedas y, horas después, se reportó la multa de dos mil millones de dólares contra la plataforma. El señalamiento apunta a un diseño perjudicial y adictivo para los usuarios en Europa. En paralelo, Italia se sumó a la prohibición de redes sociales para menores de trece años. Meta anunció nuevas alertas para limitar el uso de Facebook e Instagram en adolescentes. La empresa presenta estas alertas como una medida de control parental y límite de uso. La Unión Europea sostiene que el diseño de TikTok es adictivo y perjudicial, comparable a una máquina tragamonedas. Reguladores europeos y gobiernos como el italiano impulsan restricciones etarias por protección a menores. El debate social conecta con la adicción a redes y la salud mental de menores. Esta ola regulatoria europea marca precedentes que podrían influir en el debate mexicano sobre plataformas digitales. Se espera la respuesta de TikTok y posibles apelaciones. Starlink solicita licencia de espectro para conexión directa a celular en El Salvador. Recientemente obtuvo autorización del regulador mexicano para usar espectro de manera experimental en México. El despliegue podría ampliar cobertura móvil en zonas sin infraestructura terrestre. Sigue la evaluación regulatoria en El Salvador y los resultados de la prueba experimental en México. El presidente del Clúster de TI de Aguascalientes advierte que ciberataques, con inteligencia artificial afectan a empresas de todo tamaño en México. El riesgo alcanza a empresas de todos los tamaños, no solo a grandes corporativos. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: la Unión Europea multa a TikTok con 2,000 millones de dólares por su modelo adictivo y lo compara con una máquina tragamonedas. Italia prohíbe redes sociales a menores de 13 años y Meta anuncia alertas para adolescentes. Starlink solicita espectro D2D en El Salvador tras autorización experimental en México. El Clúster de TI de Aguascalientes advierte que ciberataques con IA afectan a empresas de todos tamaños. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Cuatro peruanos demandan a una empresa alemana por contribuir al cambio climático y los riesgos que conlleva",
+        "url": "https://es.wired.com/articulos/cuatro-peruanos-demandan-a-una-empresa-alemana-por-contribuir-al-cambio-climatico-y-los-riesgos-que-conlleva",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Expedição inédita atravessa o Brasil com carro elétrico para demonstrar potencial do motor e da tecnologia embarcada nos EVs",
+        "url": "https://dplnews.com/expedicao-inedita-atravessa-o-brasil-com-carro-eletrico-para-demonstrar-potencial-do-motor-e-da-tecnologia-embarcada-nos-evs/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Economista: Explicador: ¿Cómo se regula la inteligencia artificial en el mundo y qué propone México?",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWl4empyNlpZZ2VzVHBiai1DcjVGZHlDWEhwLVc3NEFoMXkwSUIyM2NyWG85d1hNSkpmTnY4c1R4alJ0eTZPckNjUDJMZk5kVXlqWWQ0Qi1IYllKUGc4SEIzVGo0SHBHTG5jNVpEcnJOSjVmLWhfaXZZNS1CeFlDTEs5cTJLZ1hQaDhLU2VuYWFjLThUMFNXVk1RcG9FZDd5YW9HcFdpcWplMTZScTF4Q0dOYi0wMDVjZ244b3UzVdIBxAFBVV95cUxON0FWSVRxTHFaMXIyUE5PeGZ5UnJodXJtS29BNW1NV2VVaHRBbWZpaXBCVkwyTDlMX1k3WFZuOFVxYzNycjZ3SnQ1a0plYmliOGZCRnEtd2Q4emxrTFliT0k1SG5KVDNkcVpVTmEtd29nbzF5ZENnaG5VNUY1SWRWQVoyMExocmFmbHRrSVRzTzZodlUyd0hLdl9ibHpUX1o1cDlGSm11Qm1wZmNWX09HUkZrMG5IdTFKZG9oWGMwNG95S0RP?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Cada vez más mexicanos consultan su salud en internet, pero hay un riesgo: confundir información con diagnósticos",
+        "url": "https://www.xataka.com.mx/medicina-y-salud/cada-vez-mexicanos-consultan-su-salud-internet-hay-riesgo-confundir-informacion-diagnosticos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Registro electrónico de jornada laboral, ¿quiénes están exentos y desde cuándo deben checar los demás?",
+        "url": "https://expansion.mx/carrera/2026/12/16/registro-electronico-fechas-excepciones",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Dune: Parte Tres no se parece al libro original, y quizá esa es su mayor fortaleza",
+        "url": "https://es.wired.com/articulos/dune-parte-tres-no-se-parece-al-libro-original-y-quiza-esa-es-su-mayor-fortaleza",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Starlink solicita licencia de espectro para D2D también en El Salvador",
+        "url": "https://dplnews.com/starlink-solicita-licencia-d2d-el-salvador/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "CNN en Español: Lo más buscado en Google en México, Argentina, Colombia y España en 2026",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbWRSQlV1am9LVlNkTUIteG1Sd0FxTW1zVXdiLXdmWndiQzU1RjQwdEN4QWFEaDhLUnhsNkF2My1EVGt2WTlPMGRoX1VpbkRsOUxaSFdRdkNYVG9YVUU1ODRDRG44S2RkTzhaQkxxazg4ZHJybFhwNnhrUHJsZnBrdXlGZkoyTExzUG9hN1F2cTJLR3d3QWNxWUVJYjF5S0U?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: A partir de enero de 2027, Google eliminará las funciones que permiten enviar y recibir correos de cuentas externas como Outlook, Hotmail o Yahoo desde Gmail",
+        "url": "https://www.xataka.com.mx/aplicaciones/a-partir-enero-2027-google-eliminara-funciones-que-permiten-enviar-recibir-correos-cuentas-externas-como-outlook-hotmail-yahoo-gmail",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: CNA investiga mercado de seguros de gastos médicos y hospitales privados ante indicios de falta de competencia",
+        "url": "https://expansion.mx/economia/2026/12/16/cna-investiga-mercado-de-seguros-de-gastos-medicos-y-hospitales-privados-ante-indicios-de-falta-de-competencia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Esta “galaxia primitiva\" está poniendo a prueba nuestras ideas sobre cómo se forman las estrellas",
+        "url": "https://es.wired.com/articulos/esta-galaxia-primitiva-esta-poniendo-a-prueba-nuestras-ideas-sobre-como-se-forman-las-estrellas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Claro abre 65 vagas de estágio com foco em dados e inteligência artificial",
+        "url": "https://dplnews.com/claro-abre-65-vagas-de-estagio-com-foco-em-dados-e-inteligencia-artificial/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Sol de México: Ciberataques con inteligencia artificial afectan a empresas de todo tamaño, advierte presidente del Clúster de TI de Aguascalientes",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOXUwdEx1U1lYOVpjQ3hOX2xZWlVaQ0xmMEVmTHNvbVB2UUFiY21NZmtncVJjbWtkTnI0UEowT3FMWmVOcGlpSHNXYV9GZG9CNy1TcUNyY1cxeXdwSG0tX3puWncxMlY5RW5DU0FiVVdwNy1KTUtuWERWXy1qSXhNRFFkY2hDUFVRR3dZV1JXWFdnWGRSZVN5ZTJmSUhSaDE0ZDA5R0ZKS3VBVU9COTQ4UEVLTTk1TTIzT3hrZExjN19HOEFTYmtXTzdYSGxoS1c2QlpITWNJaW1rend3SG82dGNCZEd3ZF9qLTR6dFEzU0Q3dmJtWnI0Zy1TOWtmVE5yOXQzbHBhMHI?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Hace diez años Disney hizo la mejor película moderna de esta saga, pero su director piensa que hay mejores",
+        "url": "https://www.xataka.com.mx/cine-y-tv/hace-diez-anos-disney-hizo-mejor-pelicula-moderna-esta-saga-su-director-piensa-que-hay-mejores",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=RPsIvyKGBdk"
+  },
+  {
     "id": 1797530412594,
     "fecha": "2026-12-17",
     "categoria": "Farándula",
