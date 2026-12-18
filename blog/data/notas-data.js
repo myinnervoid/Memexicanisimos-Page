@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797634813701,
+    "fecha": "2026-12-18",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Nintendo revierte la censura de Dispatch en Switch; Sony patenta ray tracing con IA y GTA 6 domina los GOTY de PlayStation",
+    "descripcion": "Nintendo autoriza revertir la censura de Dispatch en Switch tras las quejas de la comunidad. Una patente de Sony sugiere que PS6 apostará por ray tracing con reconstrucción por IA. GTA 6 arrasa en los GOTY de PlayStation con 9 galardones, incluido Juego del Año.",
+    "narracion": "La industria de los videojuegos vivió una jornada marcada por tres frentes distintos pero igualmente relevantes: la reversión de una decisión editorial en Nintendo, una nueva pista técnica sobre la próxima consola de Sony y el reconocimiento masivo a uno de los títulos más esperados del año. Aquí desglosamos cada caso con los datos disponibles y el contexto que rodea a cada anuncio.\n\n## Dispatch en Switch: Nintendo cede ante la presión de la comunidad y autoriza revertir la censura\n\nLa versión para Nintendo Switch de Dispatch, el indie desarrollado por AdHoc Studio, llegó este mismo año con varias escenas explícitas modificadas para cumplir con las exigencias de la marca. Esa decisión editorial no pasó desapercibida: el desagrado de los fans se hizo escuchar en redes sociales, según documenta el cable de 3DJuegos México. La presión comunitaria fue lo suficientemente significativa como para que Nintendo autorizara revertir esos cambios.\n\nEl anuncio de la reversión se realizó en el canal oficial de Discord de AdHoc Studio, donde el estudio confirmó que Nintendo permitirá eliminar por completo la censura mediante una próxima actualización. El cable no especifica nombres, descripciones ni el número exacto de las escenas explícitas modificadas, tampoco la fecha exacta de lanzamiento de Dispatch en Switch ni la fecha de la actualización que restaurará el contenido. Tampoco se reportan citas textuales de AdHoc Studio o de Nintendo sobre la reversión; el cable solo parafrasea el anuncio en Discord.\n\nLo que sí queda claro es el contraste de posturas: por un lado, la postura oficial de Nintendo y AdHoc Studio, que autorizaron revertir los cambios y anunciaron que una próxima actualización eliminará por completo la censura en la versión de Switch; por otro, la postura crítica de la comunidad, que se manifestó en redes sociales por la censura original. El cable no reporta una postura crítica adicional de analistas, ni métricas de redes sociales o volumen de quejas. Tampoco se detallan aspectos técnicos del parche, como su tamaño, plataformas afectadas o si requiere descarga adicional.\n\nEl caso conecta con la conversación más amplia sobre censura en plataformas y con el reclamo de fans que se hizo escuchar en redes sociales, lo que convierte la reversión en un caso de respuesta de Nintendo a la presión comunitaria. Los jugadores de Dispatch en Switch esperan la actualización que restaure las escenas explícitas. El caso deja precedente sobre cómo Nintendo gestiona modificaciones de contenido en indies y cómo la presión de la comunidad puede derivar en una reversión oficial. Queda pendiente observar si este precedente se traduce en un cambio de criterio para futuros lanzamientos indie en la plataforma.\n\n## Patente de Sony sugiere que PS6 apostará por ray tracing con reconstrucción por IA\n\nAunque Sony todavía no anuncia de forma oficial la PlayStation 6, el desarrollo de la consola continúa dejando pistas en registros públicos. La más reciente es la patente US 2026/0406372 A1, publicada ayer bajo el título 'eliminadores de ruido basados en aprendizaje automático para imágenes'. El documento describe un sistema de eliminación de ruido basado en aprendizaje automático que podría acercar el path tracing a consolas.\n\nLa patente alimenta la expectativa de que la próxima consola de Sony priorice ray tracing y reconstrucción por IA. Sin embargo, el cable de IGN Latinoamérica no reporta una postura crítica de analistas o comunidad frente a la patente; únicamente se documenta la expectativa a partir del registro público. No se detallan aspectos técnicos adicionales de la patente, como arquitectura, requisitos de hardware o fechas de implementación. Tampoco hay confirmación oficial de Sony sobre PS6 o sobre el uso de la tecnología patentada.\n\nQueda pendiente la confirmación oficial de Sony y observar cómo se traduce el registro en hardware y motores gráficos. La patente, por sí sola, no confirma que la tecnología vaya a implementarse en la próxima consola, pero sí ofrece una ventana a las prioridades técnicas que la compañía está explorando en el ámbito de la reconstrucción de imágenes por inteligencia artificial.\n\n## GTA 6 arrasa en los GOTY de PlayStation con 9 galardones, incluido Juego del Año\n\nLos premios GOTY de PlayStation reconocieron a GTA 6 con 9 galardones, entre ellos el de Juego del Año, según el cable de LevelUp. El dato duro es la cifra de galardones y el máximo reconocimiento, pero el cable no reporta una postura crítica o de analistas frente a estos premios, ni un debate comunitario específico sobre los mismos. Tampoco se detalla la lista completa de categorías y premios que ganó GTA 6, ni la fecha, organizador o criterios de los premios GOTY de PlayStation. No se reportan reacciones de la comunidad o de otros estudios a los premios, ni datos sobre ventas, jugadores simultáneos o impacto comercial de GTA 6 en relación con estos premios.\n\nEl reconocimiento consolida a GTA 6 en la conversación de premios de la industria; no se reportan siguientes pasos verificables en los cables. Con 9 galardones y el Juego del Año, el título se posiciona como uno de los grandes protagonistas de la temporada de premios, a la espera de nuevos datos oficiales sobre su desempeño comercial y su recepción ampliada.\n\n## Pulso social y contexto de la industria\n\nLos tres temas de la jornada reflejan tensiones y expectativas distintas. La reversión de la censura en Dispatch evidencia que la presión de la comunidad puede influir en decisiones editoriales de plataformas como Nintendo, aunque los cables no permiten cuantificar el volumen de quejas ni acceder a citas textuales de las partes. La patente de Sony muestra que la próxima generación de consolas podría enfocarse en técnicas de reconstrucción de imágenes por IA para acercar el path tracing al hardware doméstico, pero sin confirmación oficial ni fechas. Y el dominio de GTA 6 en los GOTY de PlayStation confirma su peso en la conversación de premios, aunque sin detalles sobre categorías ni reacciones de la industria.\n\nEn conjunto, la jornada deja más preguntas que respuestas cerradas: ¿se convertirá la reversión de Dispatch en un precedente estable para futuros indies en Switch? ¿Se traducirá la patente de Sony en hardware concreto para PS6? ¿Qué otras categorías y reconocimientos acompañaron a GTA 6 en los GOTY de PlayStation? Los cables no ofrecen esos datos, y la Gaceta seguirá atenta a las confirmaciones oficiales.",
+    "narracion_video": "Te lo resumo: Nintendo autorizó revertir la censura de Dispatch en Switch con una actualización. La versión para Nintendo Switch de Dispatch, el indie de AdHoc Studio, llegó este mismo año, con varias escenas explícitas modificadas para cumplir con las exigencias de la marca. El desagrado de los fans se hizo escuchar, en redes sociales y, según el cable, Nintendo ha autorizado revertir esos cambios. AdHoc Studio anunció en su canal oficial de Discord que Nintendo permitirá eliminar por completo la censura mediante una próxima actualización. El anuncio se hizo en el canal oficial de Discord de AdHoc Studio. Nintendo autorizó revertir los cambios y pronto llegará una actualización que eliminará por completo la censura en Switch. El cable documenta el desagrado de los fans en redes sociales por la censura original; no se reporta una postura crítica adicional de analistas. Los jugadores de Dispatch en Switch esperan la actualización que restaure las escenas explícitas. El caso deja precedente sobre cómo Nintendo gestiona modificaciones de contenido, en indies y cómo la presión de la comunidad puede derivar en una reversión oficial. En otro tema, una nueva patente de Sony sugiere que la PlayStation seis apostará por ray tracing con reconstrucción por inteligencia artificial. La patente número US dos mil veintiséis barra cero cuatro cero seis tres siete dos A uno, publicada ayer, se titula eliminadores de ruido basados en aprendizaje automático para imágenes. El documento describe un sistema de eliminación de ruido basado, en aprendizaje automático que podría acercar el path tracing a consolas. Sony no ha anunciado de forma oficial la PlayStation seis. La patente alimenta la expectativa de que la próxima consola de Sony priorice ray tracing y reconstrucción por inteligencia artificial; queda pendiente confirmación oficial de Sony y ver cómo se traduce el registro en hardware y motores gráficos. Para cerrar, GTA seis arrasa en los premios GOTY de PlayStation, con nueve galardones, incluido Juego del Año. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Nintendo autorizó revertir la censura de Dispatch en Switch tras las quejas de fans en redes, según anunció AdHoc Studio en Discord. Una patente de Sony sugiere que PS6 apostará por ray tracing con reconstrucción por IA, sin confirmación oficial. GTA 6 arrasó en los GOTY de PlayStation con 9 galardones, incluido Juego del Año. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Nintendo le pone fin a la censura de Dispatch en Switch: pronto llegará una actualización que la eliminará por completo",
+        "url": "https://www.3djuegos.com.mx/accion/nintendo-le-pone-fin-a-censura-dispatch-switch-pronto-llegara-actualizacion-que-eliminara-completo",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: 2026: doce meses que hicieron historia",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44cUt1c01RVVRRcGI4ZjlHdTVIcFFlSEZkb0RCdFRWaV9RZXhoSGlQcmNBa20wcmo3S3JoQjdaTFA3Z2pCQzNoQWljNVZKMjB2VUYxUFVVQzhnc1ItUG5BUjlrTGlXUQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Avengers: Doomsday rompe récord histórico en taquilla con $75 millones de dólares en funciones de preestreno",
+        "url": "https://latam.ign.com/avengers-doomsday/115833/avengers-doomsday-rompe-record-historico-en-taquilla-con-75-millones-de-dolares-en-funciones-de-pree",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Financiero: ¡Prepara la Espada Maestra! Nintendo dará detalles del live-action de ‘The Legend of Zelda’: ¿Cuándo y dónde?",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWU1VYWMwQVd2ZXBFaUl2bGVONUQzYWJfcWIwODdJRlhjQ3UzQzBYVGp1alFhaS1tazZQSHoxV0o5dDF2QWxCZnBnemlWVlhFMl9NVW1JWnRvd1dMWGJnSm00UFcxR21Id1lxMzNuYWJjd3FadmhmRDBaY3ZGaHpYSHY4Y0F4Wkp4bWZwU21KZ1Jpa0lObml2UGcycVBLR2Z4Qlo4OFVfakt2M1EyZHNBVGNXeFJWMVRPSFo5R1htazY4M2NDODNGbWE2dDR1V3k4dVkzV1pvbDFPZVlPXzZsUWxQQmtCR2J1dWNR?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Steam tira la casa por la ventana con sus ofertas de Invierno: 27 descuentos salvajes para llenar tu biblioteca de juegos",
+        "url": "https://www.3djuegos.com.mx/pc/steam-tira-casa-ventana-sus-ofertas-invierno-27-descuentos-salvajes-para-llenar-tu-biblioteca-juegos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Mitos de tecnología en los que aún creen los usuarios",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mMC14aW5kblFZckpORGZ4ZmJnVmVDR0V4MWZ6WVJ5UGlJNkcxME5weXZBVGlhd045Z28zd2FCcWJuU2p5YlhzRUl4Y1ZDbElYLTh3VHpocGVKSC1CMlVEQmN1eTRGVVljSVBJeEh3SC1tbHduVE9hRnhjcw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Nueva patente de Sony sugiere que PS6 apostará fuerte por el ray tracing con reconstrucción por IA",
+        "url": "https://latam.ign.com/playstation-6/115830/nueva-patente-de-sony-sugiere-que-ps6-apostara-fuerte-por-el-ray-tracing-con-reconstruccion-por-ia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Nintenderos: Nintendo patenta una nueva tecnología de IA que podría reducir el uso de las game key card en Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcnpjWmM3Q0VuN2MzZk1ZaktMS3luaDJKZnFMUW9qbjZNYmtGYTVjMTZMNWdDUVFnd3VWdWFrX1pWVE9NN1RSTVdRaGFiSG5mUHRfeHk5T1ZCMnBOT09XWGF5dzJBYk8tNkY4VTNCNS1GX29XWS1uYnJ5UnRYSzB2NFN5anZjZFI0bTJaa2NrSTlVamVtajQ0eFZmbmFUTnBjdlhKQVlLZlJvX3ZIeFBqLUpUWUMxQlkyUlBnVXJlMXVrTDlaenFscVVxSHhjc1ZOekRVbG9kOE9KVEQ5RTVzY1EwNA?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Ned Luke, actor de Michael: “La historia de GTA VI es mucho mejor que la de GTA V”",
+        "url": "https://www.3djuegos.com.mx/sandbox/ned-luke-actor-michael-historia-gta-vi-mucho-mejor-que-gta-v",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Darkwing Duck – Gran clásico del NES",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qS3BtR0RVZ1NEQ0xKU0pFdmNobjVOWXBnYUtMNFVmNVIxT0ZsaWpPS2VKMmoxbHBnOExfM2Y2bG45elRKTVFxMThtcHJfZG1GbC1TNjMyRTc1SmYtVG5NaFF3?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Sony AI Denoiser Patente –Imágenes",
+        "url": "https://latam.ign.com/playstation-5-2/115832/sony-ai-denoiser-patente-imagenes",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "www.levelup.com: GTA 6 arrasa en los premios GOTY de PlayStation y se lleva 9 premios a casa, entre ellos Juego del Año",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVlVfbE4zLVdTUXB2Q2gwODJtSFozX0NrQ0U2aGNBbURCMU4wOTl2OXlVWFl2S0hENFhLaG5qMjRIR1dhZ054ZDhlR2lTZ1RURnNfVjc0RXp5LWFISkFGMmtUNFFITXUzOXZWR1JFVTZ5WHZ4ZkJ4WVRqSnItejI3U0lfV2ZFVC1zTVkzb1oyT3Z0dWNQYWcxSThxV1Q5Wld3MmJ3T2diT0FaR0pPUnZZRjIwcXVyWERkUDV4YUhhVl8tR0lHaVcwUDlQNnNUS0hp?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: The Witcher IV no piensa dejar ningún final fuera: CD Projekt RED tiene un plan para unificar todas las decisiones del juego anterior",
+        "url": "https://www.3djuegos.com.mx/rpg/the-witcher-iv-no-piensa-dejar-ningun-final-fuera-cd-projekt-red-tiene-plan-para-unificar-todas-decisiones-juego-anterior",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: México juega en el celular y la consola quedó en minoría. Qué significa eso para quien compra en digital",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmdUQ29nSGZzbEtRZ0VyX0U5ak5ZOWNNV0tOR3gxWFR2ekRDalFoQ2E0VFhwaDhmN1pNdUMwdzhkcU52OXFEN0lDQjlUR0J6SV9qbC1wN0Q3MEQyNXlYNDNzZnVOb0lzWXI5YlJxOXNNSWJKMXE4akc4TFJQbGpLOXJoNXdpOEo4WHlYZkw1X0Vtc2JKMzB2UXpMWk5TRW9KYTNyZU92eG1sZGt1a3ZfVWlEOW15UDhUVkUwb21n?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=N-VETNkvgmM"
+  },
+  {
     "id": 1797620412942,
     "fecha": "2026-12-18",
     "categoria": "Tecnología",
