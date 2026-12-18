@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797620412942,
+    "fecha": "2026-12-18",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Operadoras retiran 2,462 km de cable aéreo en CDMX; retos y otros temas tech",
+    "descripcion": "Telmex, Megacable, Izzi y Totalplay completan 13,613 intervenciones para retirar 2,462 km de cable en desuso en la capital. El siguiente desafío es coordinar con las autoridades la migración de las redes aéreas. En paralelo, Claude financia con hasta 100 mdd la validación de conjeturas biológicas y el escándalo de Nvidia presiona al negociador del T-MEC.",
+    "narracion": "La Ciudad de México ha sido escenario de un operativo sin precedentes en materia de infraestructura de telecomunicaciones. Las cuatro principales operadoras de internet fijo en el país —Telmex, Megacable, Izzi y Totalplay— realizaron 13,613 intervenciones para retirar 2,462 kilómetros de cable aéreo en desuso, de acuerdo con información publicada por Expansión el 17 de diciembre de 2026. La cifra, que equivale a más de dos mil cuatrocientos kilómetros de tendido, representa un avance significativo en la limpieza del cableado que durante años ha saturado postes y fachadas de la capital.\n\nLas empresas involucradas reportan avances en la limpieza del cableado aéreo. Sin embargo, analistas y la propia fuente coinciden en que el reto pendiente no es menor: coordinar con las autoridades la migración de las redes aéreas. Es decir, el retiro de infraestructura en desuso es solo una primera etapa; la siguiente implica reordenar y, en su caso, trasladar a canalizaciones subterráneas los cables que aún prestan servicio. Este proceso requiere una coordinación institucional compleja entre las operadoras y el gobierno de la Ciudad de México, cuyos detalles —nombres de funcionarios, fechas de inicio y fin del operativo, desglose por empresa, costos o porcentaje de avance respecto a una meta total— no han sido revelados en la información disponible.\n\nEl cableado aéreo en la vía pública es un tema de conversación ciudadana recurrente. Su impacto en la seguridad, la estética urbana y la calidad del paisaje citadino ha sido motivo de quejas y demandas vecinales durante años. La magnitud del retiro —más de 2,400 kilómetros— genera interés sobre si la ciudad realmente está ordenando su infraestructura de telecomunicaciones o si se trata de un esfuerzo parcial. La migración a redes subterráneas, señalan especialistas, podría afectar la calidad del servicio, los costos de infraestructura y la planeación urbana en la capital, aunque no existen datos públicos que cuantifiquen estos efectos.\n\nEn paralelo, el debate sobre el papel de la inteligencia artificial en la investigación científica cobra fuerza. Un nuevo programa ofrece hasta 100 millones de dólares a científicos para que investiguen hipótesis biológicas generadas por Claude, el modelo de inteligencia artificial. La iniciativa, reportada por WIRED en Español, busca validar conjeturas propuestas por el sistema de IA, que ha planteado cientos de hipótesis en el campo de la biología. El programa se presenta como una vía para acelerar el descubrimiento científico, pero no todo el mundo ve con buenos ojos que los sistemas de IA establezcan las prioridades de la investigación. El debate público se centra en si la inteligencia artificial debe definir la agenda científica y cómo se financiará y dirigirá la ciencia biológica en los próximos años. Los nombres de los científicos o instituciones participantes, los mecanismos de selección, plazos y condiciones del fondo no han sido detallados en la información disponible.\n\nEn el frente comercial, el escándalo de Nvidia pone bajo presión a un negociador clave del T-MEC. El secretario de Comercio de Estados Unidos, Howard Lutnick, enfrenta cuestionamientos de republicanos y demócratas en medio de las negociaciones comerciales que mantiene con México en torno al T-MEC, según Expansión. El caso está vinculado al escándalo de Nvidia, aunque los detalles específicos sobre qué implicó, las fechas, los actores involucrados y la relación exacta con Lutnick no constan en los cables verificados. Las negociaciones con México continúan en curso, y la presión bipartidista sobre el negociador clave podría afectar su desarrollo, si bien no se han detallado consecuencias concretas. El debate verificable se limita al cuestionamiento bipartidista en el Senado de Estados Unidos; no hay un pulso social específico reportado sobre este tema.\n\nLa jornada informativa deja así tres frentes abiertos: la limpieza del cielo capitalino, que avanza pero enfrenta el desafío de la migración coordinada; la irrupción de la IA en la agenda científica, con un fondo millonario que genera tanto expectativas como reservas; y la incertidumbre en torno a las negociaciones del T-MEC, donde la presión política sobre un funcionario clave añade un elemento de riesgo. En todos los casos, la información disponible permite trazar el mapa de los hechos, pero deja lagunas que solo el tiempo y la transparencia de las partes involucradas podrán llenar.",
+    "narracion_video": "Te lo resumo: Telmex, Megacable, Izzi y Totalplay retiraron dos mil cuatrocientos sesenta y dos kilómetros de cable aéreo en la Ciudad de México. Las cuatro operadoras de internet fijo realizaron trece mil seiscientos trece intervenciones, para retirar infraestructura en desuso. Las empresas reportan avances en la limpieza del cableado aéreo de la capital. Sin embargo, analistas señalan que el reto pendiente es coordinar, con las autoridades la migración de las redes aéreas. El cableado en la vía pública es un tema de conversación ciudadana por su impacto en seguridad y estética urbana. La magnitud del retiro genera interés sobre si la ciudad ordena su infraestructura de telecomunicaciones. La migración a redes subterráneas requiere coordinación institucional entre operadoras y gobierno capitalino. El proceso podría afectar la calidad del servicio, los costos de infraestructura y la planeación urbana. En paralelo, Claude propone cientos de conjeturas sobre biología y ofrece hasta cien millones de dólares a científicos para investigar cuáles son ciertas. El programa busca validar hipótesis generadas por inteligencia artificial. Esto plantea un debate sobre si los sistemas de inteligencia artificial deben establecer las prioridades de la investigación científica. Finalmente, el escándalo de Nvidia pone bajo presión a un negociador clave del T-MEC. El secretario de Comercio de Estados Unidos enfrenta cuestionamientos de republicanos y demócratas. Las negociaciones comerciales con México en torno al T-MEC están en curso. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Telmex, Megacable, Izzi y Totalplay retiraron 2,462 km de cable aéreo en la CDMX con 13,613 intervenciones. El reto pendiente es coordinar con las autoridades la migración de las redes aéreas. En paralelo, Claude ofrece hasta 100 millones de dólares para validar conjeturas biológicas generadas por IA, y el escándalo de Nvidia presiona al secretario de Comercio de EU, Howard Lutnick, negociador clave del T-MEC con México. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Claude propone cientos de conjeturas sobre biología y ofrece 100 millones de dólares para saber cuáles son ciertas",
+        "url": "https://es.wired.com/articulos/claude-propone-cientos-de-conjeturas-sobre-biologia-y-ofrece-100-millones-de-dolares-para-saber-cuales-son-ciertas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil &#124; Gired aprova resultado do 5º leilão reverso e avanços para TV 3.0",
+        "url": "https://dplnews.com/brasil-gired-aprova-resultado-do-5o-leilao-reverso-e-avancos-para-tv-3-0/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Grupo en Concreto: Inteligencia artificial transforma el fútbol y llega a México",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc3ZieW5uMWl6azZ6YXBnZUZwdlNaZ3dYZ0kydGFvNHFZLUJBTUxZbGxTdDRaSW5kOVFPVlpMMXlJalRYcXlLek9WOTkzSDQ2a09fT2p1ZzNIaFdoVFA1Tm04b3pOVGNOMDcwOWNwTmQwU1dvd2pUdHhpczFRY1FyQ1VkYXR4ZW1BaVZNVHBxUkNDLVVBMkZNcERCQ0Y2bGE1?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: IMSS revela calendario oficial de pago de pensiones para jubilados durante 2027",
+        "url": "https://www.xataka.com.mx/legislacion-y-derechos/imss-revela-calendario-oficial-pago-pensiones-para-jubilados-durante-2027",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Telmex, Megacable, Izzi y Totalplay retiran 2,462 km de cable aéreo en la CDMX",
+        "url": "https://expansion.mx/empresas/2026/12/17/telmex-megacable-izzi-totalplay-retiran-cable-aereo-cdmx",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: La expansión de la IA lleva a Barcelona a frenar la instalación de nuevos centros de datos",
+        "url": "https://es.wired.com/articulos/la-expansion-de-la-ia-lleva-a-barcelona-a-frenar-la-instalacion-de-nuevos-centros-de-datos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Cable submarino Humboldt llega a Chile; iniciará operaciones en un año",
+        "url": "https://dplnews.com/cable-submarino-humboldt-llega-a-chile/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Yahoo: Precio de acciones, noticias, cotización e historial de Apple Inc. (AAPL.MX)",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2Vm9BenJ5WXVHZVpMLWE1RkV2UlNDS3V3dzFxdDY4T1VjVy1aZFhRYVdoQ2RXelJ6anRUbVd5NzJXalYya1JHZENPMThnR0hnSU1WcjZn?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Markel, un pescador de 20 años: \"los jóvenes compran bandejas de salmón en el super porque no saben comprar pescado\"",
+        "url": "https://www.xataka.com.mx/otros-1/markel-pescador-20-anos-jovenes-compran-bandejas-salmon-super-porque-no-saben-comprar-pescado",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: El escándalo de Nvidia pone bajo presión a un negociador clave del T-MEC",
+        "url": "https://expansion.mx/mundo/2026/12/17/howard-lutnick-senado-escandalo-nvidia-negociacion-tmec",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: El hombre acusado de robar código fuente de Motorola escapó de EE UU en una avioneta. WIRED dio con él",
+        "url": "https://es.wired.com/articulos/el-hombre-acusado-de-robar-codigo-fuente-de-motorola-escapo-de-ee-uu-en-una-avioneta-wired-dio-con-el",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil &#124; Câmara aprova projeto que cria a Política Nacional de Tecnologia Social",
+        "url": "https://dplnews.com/brasil-camara-aprova-projeto-que-cria-a-politica-nacional-de-tecnologia-social/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Financiero: El reto de capturar valor del auge de la inteligencia artificial",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQzQ0cVJJTlNDTzg5MnhlV2NTRzdKYWhsUkxrY1R1dWQ4aExJanhIaEtacUJNRG5yZE1GS2hsN0hPalFfel9XcDhZeXJSMmZoWl9KcExiLUNZQVNBMkJDa3llQk5KRnFQUUZzN1VBOXptY1lNN1FHUUNnQWlxVGg5SHFMU2J3bm41TjNjcmdQVHFXUk9pWDlHajd6c3ExZmJwM3RZMWdpbXN6QnlDNFlYYjkyTjdkZFBYYXkxWXo3TVFkNEE2VzNlVGdwU0kwQ1Z6eF8w?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Se aproximan masa de aire frío y río atmosférico a México. Provocarán caída de aguanieve, lluvias y heladas de hasta -10 grados centígrados",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/se-aproximan-masa-aire-frio-rio-atmosferico-a-mexico-provocaran-caida-aguanieve-lluvias-heladas-10-grados-centigrados",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=s7WphAUqkSg"
+  },
+  {
     "id": 1797616826342,
     "fecha": "2026-12-18",
     "categoria": "Farándula",
