@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797706814573,
+    "fecha": "2026-12-19",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "CRT publica mapa de 118 zonas estratégicas para subasta de redes inteligentes",
+    "descripcion": "La Comisión Reguladora de Telecomunicaciones dio a conocer el mapa de 118 zonas estratégicas para la primera subasta de redes inteligentes en México. El anuncio, difundido por Gob MX, no incluye fechas, montos ni bases. En paralelo, Movistar continuará operando cuatro años tras la salida de Telefónica y OXXO firmó un acuerdo para apoyar la búsqueda de personas desaparecidas en CDMX.",
+    "narracion": "La Comisión Reguladora de Telecomunicaciones (CRT) publicó un mapa con 118 zonas estratégicas para la primera subasta de redes inteligentes en México, según confirmó el portal Gob MX hace tres horas. El anuncio representa un paso regulatorio concreto para el despliegue de infraestructura de telecomunicaciones en el país, aunque el cable oficial no detalla fechas para la subasta, montos estimados de inversión ni las bases, calendario y condiciones que regirán el proceso. La CRT, como regulador, presenta el mapa como la base para la primera subasta de redes inteligentes, sin que el documento incluya declaraciones adicionales de funcionarios ni posturas críticas de analistas o de la industria.\n\nEl mapa de 118 zonas estratégicas constituye el elemento central de la nota. Se trata de la delimitación geográfica que servirá de referencia para el despliegue de redes inteligentes, un concepto que en el sector de telecomunicaciones se asocia con infraestructura capaz de gestionar tráfico, servicios y aplicaciones de forma más eficiente. Sin embargo, el cable de Gob MX no especifica la ubicación de esas 118 zonas ni el número de municipios o entidades que abarcan. Tampoco se informa si todas las zonas serán subastadas en un solo proceso o si habrá etapas posteriores. Lo que sí queda claro es que la publicación del mapa abre la ruta para la primera subasta y que se espera que la CRT dé a conocer próximamente las bases, el calendario y las condiciones del concurso.\n\nPara la audiencia, la subasta de redes inteligentes implica posibles cambios en la cobertura y en la calidad de los servicios de telecomunicaciones, especialmente en aquellas zonas donde la infraestructura actual es limitada. Para la industria, representa una nueva oportunidad de inversión en infraestructura, aunque los montos y los plazos aún no se conocen. El tema conecta directamente con la conversación sobre soberanía digital y despliegue de telecomunicaciones en México, ejes editoriales prioritarios. No obstante, el cable no recoge posturas de críticos ni de analistas que permitan contrastar la visión oficial con posibles objeciones sobre el diseño de la subasta, el riesgo de concentración o la viabilidad de las inversiones.\n\nEn un segundo frente, el sector de telecomunicaciones sigue de cerca la evolución de Movistar tras la salida de Telefónica de México. De acuerdo con Expansión, el nuevo dueño de la operación continuará operando con la marca Movistar durante cuatro años, mientras conserva el acuerdo mayorista con AT&T y suma otras redes para ampliar su cobertura. El cable no identifica al nuevo propietario ni detalla su plan de red o de atención a clientes. Para los usuarios de líneas Movistar, el cambio de propietario con continuidad de marca plantea interrogantes sobre la evolución de la cobertura y la calidad del servicio, que dependerán de cómo se implementen los acuerdos mayoristas y de la inversión en infraestructura. No hay declaraciones de la empresa ni de críticos en el cable, por lo que las posturas en contraste no están documentadas.\n\nEn el ámbito de la seguridad y la colaboración público-privada, Xataka México informó que la Fiscalía General de Justicia de la Ciudad de México (FGJCDMX), la Comisión de Búsqueda de Personas capitalina y OXXO firmaron un acuerdo. Algunos OXXO exhibirán fichas de búsqueda y facilitarán grabaciones de sus cámaras de seguridad cuando las autoridades lo soliciten. El cable no precisa el número de tiendas participantes, los protocolos específicos para la entrega de grabaciones ni los plazos o la vigencia del acuerdo. Tampoco recoge declaraciones de las autoridades ni de la empresa más allá del anuncio. La implicación práctica es que las tiendas participantes se convertirán en puntos de difusión de fichas de búsqueda y en posibles fuentes de evidencia audiovisual para las investigaciones, aunque la ausencia de detalles operativos deja abiertas preguntas sobre la privacidad y el alcance de la colaboración.\n\nEl pulso social de la jornada, según los titulares de medios recogidos en el Brief, refleja un debate sobre privacidad, regulación de internet y confianza en servicios digitales. La Silla Rota publica 'Fin del anonimato digital: inteligencia artificial y regulaciones transforman la privacidad en internet'; Tiempo La Noticia Digital titula 'Oficial: Sale reforma, podrán cortarte internet por estas razones'; Imagen Radio difunde '¿Cambiarías de banco por una mejor app? El 88% de los mexicanos lo consideraría'; y sdpnoticias reporta '¿Se cayó Banco Azteca? Reportan fallas en su aplicación móvil'. Estos temas deben tomarse como parte del clima de opinión y no como hechos confirmados: el Brief descarta explícitamente la reforma para cortar internet por falta de datos verificables suficientes, las fallas en la app de Banco Azteca por no contar con confirmación oficial, y la encuesta del 88% por carecer de fuente primaria y metodología verificable. Por tanto, no se presentan como posturas en contraste ni como cifras duras.\n\nLo que sigue en la agenda regulatoria es la publicación de las bases, el calendario y las condiciones de la subasta de redes inteligentes por parte de la CRT. También queda pendiente que el nuevo dueño de Movistar detalle su plan de red y atención a clientes, y que las autoridades y OXXO den a conocer los protocolos y el alcance del acuerdo de búsqueda. La Gaceta Web seguirá estos desarrollos con el rigor de siempre, contrastando posturas y evitando afirmaciones sin respaldo documental.",
+    "narracion_video": "Te lo resumo: la CRT publicó un mapa de ciento dieciocho zonas estratégicas, para la primera subasta de redes inteligentes en México. El cable de Gob MX confirma este paso regulatorio concreto, para el despliegue de infraestructura de telecomunicaciones. La Comisión Reguladora de Telecomunicaciones presenta el mapa como base, para la subasta, sin declaraciones adicionales en el cable. No se detallan fechas ni montos, pero el impacto regulatorio y económico lo posiciona como el hecho de mayor peso periodístico del día. La publicación abre la ruta para la primera subasta de redes inteligentes; se espera que la CRT dé a conocer bases, calendario y condiciones. Para la audiencia, implica posibles cambios en cobertura y servicios;, para la industria, una nueva oportunidad de inversión en infraestructura. El tema conecta con la conversación sobre soberanía digital y despliegue de telecomunicaciones en México. En el segundo tema, tras la salida de Telefónica de México, el nuevo dueño continuará operando con la marca Movistar durante cuatro años. La operación conserva el acuerdo mayorista con AT&T y suma otras redes para ampliar su cobertura. Los usuarios enfrentan un cambio de propietario, con continuidad de marca; la evolución de la cobertura definirá la calidad del servicio. En el tercer tema, la Fiscalía General de Justicia de la Ciudad de México, la Comisión de Búsqueda de Personas capitalina y OXXO firmaron un acuerdo. Algunos OXXO exhibirán fichas de búsqueda y facilitarán grabaciones de sus cámaras de seguridad cuando las autoridades lo soliciten. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: la CRT publicó un mapa de 118 zonas estratégicas para la primera subasta de redes inteligentes en México, sin fechas ni montos. Tras la salida de Telefónica, el nuevo dueño de Movistar mantendrá la marca cuatro años y el acuerdo mayorista con AT&T. OXXO firmó un acuerdo con la FGJCDMX y la Comisión de Búsqueda para exhibir fichas y facilitar grabaciones de cámaras. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Un elefante de hace 2.6 millones de años revela un momento clave en la historia de la tecnología humana",
+        "url": "https://es.wired.com/articulos/un-elefante-de-hace-26-millones-de-anos-revela-un-momento-clave-en-la-historia-de-la-tecnologia-humana",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: La IA le devuelve al nutriólogo el tiempo para atender mejor a sus pacientes: HeyNutre",
+        "url": "https://dplnews.com/la-ia-le-devuelve-al-nutriologo-el-tiempo-para-atender-mejor-a-sus-pacientes-heynutre/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Gob MX: Publica CRT mapa de 118 zonas estratégicas para la primera subasta de redes inteligentes en México",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRGlzT2pjeXYyOHRsQ004eFJtRldxMjd5c21OOWoxNDI3YU5WLXl0TjhONkl3aTcxdnBVX05sU2ZoT2dGaVZUd1gzM0x5Q29RM21NVDBsY3VCWUo2UWc1XzNkYUNfM2F0bV9XV1hWeFVaM29pZElTSndDZHY4dVJMcmNldkxnUm40bnBzWFBmSW14VUJ5T2VDSUUwX1VWY05Vb2d2c2xxdDZRQUdXWXdXSHY2cEcwYWdlN0h4czR4cmw5SWp3QnJrQl9STUc4T0NDdEpZ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Crea un respaldo de tu pantalla de inicio para restaurar tu diseño en tu Galaxy cuando quieras",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/crea-respaldo-tu-pantalla-inicio-para-restaurar-tu-diseno-tu-galaxy-cuando-quieras",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: ¿Qué va a pasar con mi línea Movistar tras la salida de Telefónica de México?",
+        "url": "https://expansion.mx/empresas/2026/12/18/que-va-pasar-linea-movistar-salida-telefonica-mexico",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: ¿A qué huele el Parkinson? Distinguir olores como método para detectar enfermedades",
+        "url": "https://es.wired.com/articulos/a-que-huele-el-parkinson-distinguir-olores-como-metodo-para-detectar-enfermedades",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Las empresas con personas y agentes trabajando juntos deben aprender a gobernar la IA",
+        "url": "https://dplnews.com/las-empresas-con-personas-y-agentes-trabajando-juntos-deben-aprender-a-gobernar-la-ia/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "AS México: El gol de Maradona a Inglaterra en 1986, recreado con inteligencia artificial: ¡parece real!",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWl5VzBQWGdwMl83U3NnbnRQSmtnbmpWR0k0VEc3RFpFdzE2cVFTUXJNZ2tWQjE5UDQzd1UxeDZvOFl3clB6eF9kSEpOaFFEQlFGVVhicWhicXhpNWVqc0ltN2FVN2pVRjF2bGtNdlBzTEpmWDRZa1QyckxZWmlGd3p4NkZUZmxWOHRoTU81MGxOOEFMVW05Z0stOTZZNUdGX3hHeUJTR0xXckpNVWpacUlFRnItdjlOOGtJRU1MSDlVSU9KSVUyTdIB2wFBVV95cUxPWENRTFktSUc5Q1VCRVpONW90Y20taVVyQTdKemF2TjRicmlRc0xJSW5Vcl9yMElxV1JSVGFGZjYyZk1hZE1xUUs1a0tBZ01ZWmxqNEkweHVFN1NZRTFwSnFuN2p5MUlSbXhCckoxRmFoMnVXOF80RlBTTGpUTnZuUEVELS1fYno2MTVMTWNhMk1CbmFVZTNBb21EcXItdWloc3RUQUpqTUVVbUlsT1JXU0FpbVI1dm9waXpVNHRjdlRub1dtTlE1cjByNDZQY2FxNXdMUkdMM19GTDQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: OXXO usará sus tiendas y cámaras de seguridad para apoyar la búsqueda de personas desaparecidas en CDMX",
+        "url": "https://www.xataka.com.mx/otros-1/oxxo-usara-sus-tiendas-camaras-seguridad-para-apoyar-busqueda-personas-desaparecidas-cdmx",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: La cofundadora de Anthropic se convierte en la empresaria más rica de EU por fortuna propia: ella es Daniela Amodei",
+        "url": "https://expansion.mx/tecnologia/2026/12/18/daniela-amodei-anthropic-mujer-mas-rica-estados-unidos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: La IA nos obliga a replantearnos qué significa realmente \"ser libre\"",
+        "url": "https://es.wired.com/articulos/la-ia-nos-obliga-a-replantearnos-que-significa-realmente-ser-libre",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: DPL Tech Review &#124; Sonos Ace Ultra: los audífonos que llevan el sonido de casa a todas partes",
+        "url": "https://dplnews.com/sonos-ace-ultra-llevan-sonido-de-casa-a-todas-partes/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: México ya está entre los siete mayores exportadores del mundo. Su nuevo motor económico es la inteligencia artificial",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU0pBcEtwelR3QTE0Q3c3U0x1dk1KaVZSUGVqSmtFLWE5Mkk1Tk5seXBBSEhSOEUxcFZBRjBUOXBzdGJLNWtyd25xdktEMEdtbURmLTdMdEwtV1Y3V2tRaUtrenlJSHpXOEhJNWxmR2xOTG9vXzhXZVAzdUQwYTRHeFAydmNrMXJXTi1TMGRRLU95SThQRVVIUXZjYlR6LU01Wmh2ZUJhM2VqVldsMmljT3BIUW9uUHdGTkRhN3I5WlhMWm03Mk5Fa3F5bHdLQdIB0wFBVV95cUxORnRJSExXLUhycHg1SXp5TWcxZkhDR2hTclZOZFp0elo2a3NHLXk3eE5EcWktSjNGc3FwdlFJNkpfcDgtUHcxY01QZHF5czFzQXlCQnhBYTdxYmdwOE1YUG1iY1RTbnFBTmJYQXZfMHE2WVdVdXNBT1YtNENSRTY3bXZjektJZGJ5cWZGNE9VdE5GY0RVNk04bGJubGZRYVh5cmZERUFPa2Q5WE40ZDc1RnRSMDNMdkR6TEJJckJ3SVJMOHdGdHdFcmRybmRqLUZZalI4?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Bodega Aurrera tiene un cupón de 750 pesos para estrenar en Navidad un celular Samsung Galaxy A57 o Galaxy S26 Ultra",
+        "url": "https://www.xataka.com.mx/seleccion/bodega-aurrera-tiene-cupon-750-pesos-para-estrenar-navidad-celular-samsung-galaxy-a57-galaxy-s26-ultra",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=5VwG6FO26G8"
+  },
+  {
     "id": 1797703212695,
     "fecha": "2026-12-19",
     "categoria": "Farándula",
