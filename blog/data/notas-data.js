@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797807621769,
+    "fecha": "2026-12-20",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Capcom reporta ventas de Street Fighter 6 y Onimusha: Way of the Sword sin cifras",
+    "descripcion": "Capcom difunde dos reportes comerciales el mismo día para Street Fighter 6 y Onimusha: Way of the Sword, pero los cables de Atomix no incluyen unidades vendidas ni declaraciones. En paralelo, se anuncia una serie animada de Cyberpunk: 2077 sin plataforma ni estudio, y Nintendo evalúa reducir el tamaño de los juegos en Switch 2.",
+    "narracion": "Capcom publicó dos reportes comerciales el mismo día, con horas de diferencia, sobre dos de sus franquicias activas: Street Fighter 6 y Onimusha: Way of the Sword. La información fue difundida por Atomix en dos cables separados. El primero, publicado hace aproximadamente ocho horas, reporta las ventas de Onimusha: Way of the Sword, el regreso de una saga de acción. El segundo, difundido hace cuatro horas, sorprende con un nuevo reporte de ventas de Street Fighter 6, franquicia consolidada de fighting games. Ambos textos provienen de la misma empresa y se presentan como indicadores de desempeño comercial, pero los extractos disponibles no incluyen unidades vendidas, montos ni comparaciones con entregas previas. Tampoco incorporan declaraciones textuales de Capcom ni análisis de terceros.\n\nLa ausencia de cifras concretas en los cables deja varias lagunas que no pueden suplirse con especulación. No se dispone de unidades vendidas, ingresos ni comparaciones con entregas anteriores de Street Fighter u Onimusha. Tampoco hay posturas críticas o análisis de terceros sobre estos reportes. La postura oficial de Capcom, según lo que reflejan los cables, es la de presentar los reportes como indicadores de desempeño comercial de sus franquicias; sin embargo, no se incluyen declaraciones textuales que permitan ampliar esa posición. En cuanto al pulso social, las cifras de ventas de franquicias de Capcom suelen generar conversación entre la comunidad de fighting games y los fans de acción, pero en las fuentes del día no hay un hilo directo verificado sobre estos reportes. El pulso social es, por tanto, potencial y no verificado.\n\nLas implicaciones de estos reportes son claras en términos de expectativa: los datos permiten medir la salud comercial de Street Fighter 6 y el interés por el regreso de Onimusha. La audiencia esperará cifras concretas y su comparación con entregas previas. No obstante, los extractos disponibles no permiten confirmar montos ni unidades, por lo que cualquier conclusión sobre el desempeño real de ambos títulos queda pendiente de información oficial más detallada.\n\nEn paralelo, Atomix anunció una nueva serie animada basada en Cyberpunk: 2077. El cable, publicado hace aproximadamente una hora, no especifica plataforma, estudio responsable ni fecha de estreno. La franquicia amplía así su presencia transmedia tras el videojuego, conectando con el interés sostenido por adaptaciones animadas de videojuegos. No se registran posturas en contraste ni declaraciones de empresa o reacciones de terceros en el extracto disponible. Tampoco hay un hilo directo verificado en las fuentes del día sobre esta serie animada. La audiencia esperará confirmación de plataforma, estudio y ventana de estreno, tres datos que permanecen ausentes.\n\nPor otro lado, 3DJuegos reportó que Nintendo evalúa una idea para que los juegos ocupen menos espacio, medida que el cable vincula con beneficios para el formato físico de Switch 2. El extracto no detalla la tecnología propuesta, el alcance de la medida ni plazos de implementación. Tampoco se registran declaraciones de Nintendo ni reacciones de terceros. No hay un hilo directo verificado en las fuentes del día sobre esta medida. De concretarse, la iniciativa podría favorecer la viabilidad del formato físico en Switch 2, pero la audiencia esperará detalles técnicos y confirmación oficial. Por ahora, no constan en los cables la tecnología propuesta ni plazos.\n\nEl contexto verificable del día incluye otros cables que aportan información de industria. El remake de BioShock fue anunciado en los primeros minutos de The Game Awards 2026, junto con un nuevo BioShock, según 3DJuegos México. Laura Davila, directora de arte del juego original, explicó que las limitaciones técnicas de la época obligaron a recortar elementos y 'reducir sus ambiciones', barrera que ahora permite 'hacer realidad aquella visión'. Este contraste entre la visión original recortada y la posibilidad actual de realizarla es la única postura en contraste registrada en los cables complementarios. No se dispone de fecha exacta de lanzamiento del remake ni del nuevo BioShock.\n\nDemon Slayer para celulares resucita tras seis años de silencio: Aniplex confirma nombre, estudio desarrollador y ventana de lanzamiento mundial para la primavera de 2027, según 3DJuegos México. El juego estrena nombre: Demon Slayer: Mobile Kengeki. El cable menciona que se confirmó el estudio desarrollador, pero no lo nombra en el extracto disponible. No se registran posturas en contraste ni hilos verificados en las fuentes del día sobre este tema.\n\nAtomix publica 'Descubren cuándo podría llegar Resident Evil Veronica', sin cifras ni fechas en el extracto disponible. No se registran posturas en contraste ni confirmación oficial de fecha o ventana de lanzamiento. El tema queda como posibilidad sin fecha confirmada en los cables.\n\nFinalmente, una nota de contexto histórico de 3DJuegos México recuerda que Devil May Cry nació como un intento de Resident Evil que terminó llegando a otro puerto y dio forma al hack and slash con su sistema de estilo. No se registran posturas en contraste ni hilos verificados en las fuentes del día sobre este tema.\n\nEn conjunto, la jornada deja dos reportes comerciales de Capcom sin cifras concretas, un anuncio de serie animada de Cyberpunk: 2077 sin plataforma ni estudio, una idea de Nintendo para reducir el tamaño de los juegos en Switch 2 sin detalles técnicos, y un contexto de industria con el remake de BioShock, Demon Slayer: Mobile Kengeki, Resident Evil Veronica y la nota histórica sobre Devil May Cry. La Gaceta Web seguirá pendiente de la confirmación oficial de cada uno de estos puntos, sin inventar datos que no constan en las fuentes del día.",
+    "narracion_video": "Te lo resumo: Capcom reporta ventas de Street Fighter 6 y Onimusha: Way of the Sword. La empresa publicó dos reportes comerciales el mismo día, con horas de diferencia. Atomix difundió ambos cables sin cifras específicas en el extracto disponible. El primer reporte sorprende con nuevos datos de Street Fighter 6, franquicia activa de fighting games. El segundo reporta las ventas de Onimusha: Way of the Sword, el regreso de una saga de acción. Capcom presenta estos reportes como indicadores de desempeño comercial. Los cables no incluyen declaraciones textuales de la empresa. Tampoco se registran posturas críticas ni análisis de terceros. La comunidad de fighting games y fans de acción suelen conversar sobre estas cifras. Sin embargo, no hay un hilo directo verificado en las fuentes del día. La audiencia esperará cifras concretas y comparaciones con entregas previas. No se dispone de montos ni unidades en los extractos. En paralelo, Atomix anuncia una nueva serie animada de Cyberpunk: 2077. El cable no especifica plataforma, estudio responsable ni fecha de estreno. La franquicia amplía su presencia transmedia tras el videojuego. La audiencia esperará confirmación de plataforma, estudio y ventana de estreno. El anuncio conecta con el interés sostenido por adaptaciones animadas de videojuegos. Finalmente, 3DJuegos reporta que Nintendo evalúa una idea, para reducir el tamaño de los juegos en Switch 2. El cable vincula la medida con beneficios para el formato físico de la consola. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Capcom reporta ventas de Street Fighter 6 y Onimusha: Way of the Sword en dos cables de Atomix sin cifras concretas ni declaraciones textuales. En paralelo, se anuncia una serie animada de Cyberpunk: 2077 sin plataforma ni estudio, y Nintendo evalúa reducir el tamaño de los juegos en Switch 2. El contexto incluye el remake de BioShock, Demon Slayer: Mobile Kengeki y Resident Evil Veronica. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Devil May Cry era un juego de acción pero encontró la forma de hacerte sentir como una estrella de rock: la brillante idea de Capcom para convertir los combates en un espectáculo",
+        "url": "https://www.3djuegos.com.mx/accion/devil-may-cry-era-juego-accion-encontro-forma-hacerte-sentir-como-estrella-rock-brillante-idea-capcom-para-convertir-combates-espectaculo",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Anuncian nueva serie animada de Cyberpunk: 2077",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DM0ViaGVYNFh1bDF6RWFJQVhuTTBPNENFbnM1MUVUd2ZXeGRfYTlWZ01TbU9rc0I2eHhSRl9RMDJnVTNIS05lb0I2QmtvUks5UDY3eWE3azE4WVplZGRPaExDQmx0UXJsVVdrMkFHaXI0dw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos: Nintendo tiene una idea para que los juegos ocupen menos, y podría ser una gran noticia para los fans del formato físico de Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUDZtVmQ2UllSZHB5U3hXNGhtWmdGSFFWQ1Jfbnh4OGk5bUkyR2hjeFo4Q2FPOGkwb2FxOHBDVnJ2MHdJSTc5enZPYVNSOEwwV2ZnR1FHNHBsaGcwWHVCTGdTN2NhaDFCdEZnZlZqMUdEQUxqNTZxUDVaX19TRHh6RWRDaWFvU3gyZDM4WUZSdHFEb003V0RpSDJoaGFUN2NxcUJnTE1hcVdmMU1zTmNiSkF6VHBod05NSk1uTXBEOGNvZ3J3X1lNWUdtOTNRRHRwaFVLQjN1cmdjbGPSAeABQVVfeXFMUGk4MllQWFBBMTdudHFCX3NJMTkxSXlDeXlrdEVPcE9NaGZGbWV3djU2Ml81U3FGa2h1aFhRT2Vsc0t5a3lMblM3WHFNdjZmelZXZEZyOEhoaUZKdWQ5cWZXTWVRNUl0Z2hHUGtHRXRKS2s5TTVwQVZoRE82UmpyMUpoejA0VzZrdHRPdVpaZTZjbU80R1h5VXNxUkFSMm9pTHR5eWlEbHdwckZMVEQzdFFMb2dWaWUyV3hib3NLMENkR0tRYzlSQ1NWRVRMOXpvenhzMkw3Y1lwMWdBdndpYkw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: El remake de BioShock será mejor de lo que pensábamos: \"ahora podemos hacer realidad aquella visión\"",
+        "url": "https://www.3djuegos.com.mx/shooters/remake-bioshock-sera-mejor-que-pensabamos-ahora-podemos-hacer-realidad-aquella-vision",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Descubren cuándo podría llegar Resident Evil Veronica",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03NjFTdENVNXp6Si1OLVFSbFo0b3NrNEl0VmxXcldfRFpqUFJCTDlQMnFyUmdFRFBpM2dyaEdkSlYzY25pSFdDU1R0WnFYNUZHMEw4eWsyLUZ1eHM4c2FrVlBWVGtLdG5nOFlUcktOcktyNXhCN3VjNG5HZw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Hobbyconsolas: 8 juegos que llegarán a Nintendo Switch 2 en exclusiva en 2027",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWS1wcldKNGZPcGFPbTdtMGNSUDF6OXRXbDRvU2ttZ1lHUHZnSmJrV2VQMVYyNmJBRGhHVnRxU3c1ZjZ6TUk4LTVnLXdXZEFxS1FkN3RJbXNoYWVFNEdubC10QU9zdDRmeUlTdFhXSk5uRVVLN3R6SWV6akN2eldQb1RRM2xzV3JsaHRnNFMtN0V1S0dxQjhZNzRoZVhJcXhjbGI0WWRLZzM2VWdKR2YzaQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Por qué es mejor usar un teclado mecánico para jugar, y cuáles son las ventajas frente a uno clásico de membrana",
+        "url": "https://www.3djuegos.com.mx/pc/que-mejor-usar-teclado-mecanico-para-jugar-cuales-ventajas-frente-a-uno-clasico-membrana",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Capcom sorprende con nuevo reporte de ventas de Street Fighter 6",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzNZSDljWHVMYldlSnU0ckw0OXFXcGpHdWM2a0FwekxQbnM4UVQ0T08wM01ESXRwWEZ2RmtYMTBMRl93R0FYYWRGeGZDSFZlNzFVdWVGUkZOR2hMUm15Q1RwNlFISXhrVWdMX05XZVVScU1MLV90cm1raFFZekt4Z0tpc2otMTlOc3c?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka: Resulta que hay una forma muy humana de ralentizar los ataques basados en agentes de IA: entretenerlos con videojuegos",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHNGQm5lMFJKbTVTT2JqaElXQlhJQmo4U1h5czRfTG1ERlNwWkNaRVpNWFN2cEwzemd2eUcyQVkxNDFvN2VtS3pXbXFBUVBRTzluWl9OaU9yUldZdGRiMEFwa2ZmUkI5cFFza1Bjbk4xcGZYaW9QVHVwMElTODVvellDRE9hQURUaDJfQ1VvOVZ4TnV1cmNnZF9GeklhSkNUbGoteTU1SUJ1dW5kR3RyRkVtZUVEVzI4WU9qbkFCQy1ILWpZT3dkYUdCVFpCejFFT1ZXa9IB2gFBVV95cUxOU1JOdXg1ZnBJLVRCWEp5QnhxcXBMYm5DSk1YcWVQN3pvU1V0RWdUMi10TTZod1VWdFc4WlZmUVVaX2lIVHN1cEU5RlAzTFN3dE1CdFpVSFJ0enc2UDVwUXBhbVpzMmJYVGlQNE1LMDlqeEhHNXUxdzBkcmI1SEMtUEhYam5RMzNBTDNRSEtRQkstM2VMWHh3SE9pdTI2azhQVHpkNXd6SF9vYi1paGdIcTJ1ZzJONWExLWZ6LW5Nd0szVlFwMTVOVFNtd1VJa0tSOTlVYk54a1ppUQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Después de 6 años en silencio, Demon Slayer para celulares resucita y confirma su lanzamiento global para 2027",
+        "url": "https://www.3djuegos.com.mx/celulares/despues-6-anos-silencio-demon-slayer-para-celulares-resucita-confirma-su-lanzamiento-global-para-2027",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Capcom reporta las ventas de Onimusha: Way of the Sword",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CLXVmQWJZaWcxaS1HTHRGd0VlWG1fVWlyUE9ydXc5ektkQmdmbXIta19MckhyeGY5a3QtRVlLakppRVZTQW44NG1qQmt2eWJKWFdKeVpWaExJdTAweDJHUEcydEhoSXpwejNNdkhIbnZwZ2dBM0Zoc1NCUVo?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DiarioBitcoin: Unitcom venderá PC gaming nuevos con una sola RAM reacondicionada desde USD $1.112",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWS04Qkl6bF9LRzdsN19ISURJTG5PODRYQWhfYjhfSXlSSk1WOVZfWGc2dnJacjJuSHlZcFRUOXFkeWJZZGRDdEtDUFJtUHUzN0RGM0U2WUVxd01EVGRuaDNnc194TmJQY2JOYTczTkV6bWNJQlBMQ3gwV01LLUFISmhFTHUwTUhaQ2tTVjhnTUxqMFotZnlBXzJqemY3WEhVM3hnVWpnRDFnZHUzbE9Rb3ZOeUp6TGJDY0NDLVZXcWE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Tal vez mucho no lo sepan, pero antes era común combinar dos GPU para tener más rendimiento: el famoso SLI o CrossFire",
+        "url": "https://www.3djuegos.com.mx/pc/tal-vez-mucho-no-sepan-antes-era-comun-combinar-dos-gpu-para-tener-rendimiento-famoso-sli-crossfire",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Nike anuncia extraordinaria colaboración con Tekken",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nOE1fazQ5LTcxdFRpRmk4QmFpZF9JSkNPSHJEc3REdy14dER2cDJxVVVKYU5ZQ3VCN01fWVlGU1F1QzNjby16d1FlRXpvRjFIenQ0TXBMeG51U0s5bEhtZVV0RUwxTzRrTFBBTUJEUGE2a3lJdmxvOQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=Ly033Q3VAfg"
+  },
+  {
     "id": 1797793223772,
     "fecha": "2026-12-20",
     "categoria": "Tecnología",
