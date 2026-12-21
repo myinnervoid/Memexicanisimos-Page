@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797876013893,
+    "fecha": "2026-12-21",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Fiscalía sostiene que Ivanna Ortiz usó ChatGPT para planear el tiroteo contra la casa de Rihanna",
+    "descripcion": "Documentos judiciales citados por la Fiscalía vinculan a Ivanna Ortiz, de 36 años, con el uso de ChatGPT para planificar el ataque del 8 de marzo de 2026. El caso abre el debate sobre la responsabilidad en el uso de inteligencia artificial para cometer delitos. En otros temas, Luis Miguel se suma como socio a la firma de moda MR: AB y Ángela Aguilar y Christian Nodal adelantan detalles de su próximo video juntos.",
+    "narracion": "La Fiscalía sostiene, con base en documentos judiciales, que Ivanna Ortiz, de 36 años, pidió ayuda a ChatGPT para planear el tiroteo ocurrido el 8 de marzo de 2026 en la casa de Rihanna. La acusación, que trasciende este lunes, coloca por primera vez en el centro de la conversación pública un caso en el que una herramienta de inteligencia artificial habría sido utilizada para la planeación de un delito violento contra una figura de talla internacional.\n\nHasta el momento, el expediente hecho público se limita a señalar la fecha del ataque, la identidad de la imputada y la presunta utilización de la herramienta de OpenAI. No se han revelado el número de disparos, el tipo de arma empleada ni los daños materiales ocasionados en la propiedad de la cantante. Tampoco se conocen los cargos formales que enfrentaría Ortiz, las fechas de audiencia, el tribunal que llevará el caso ni su estatus procesal actual. La Fiscalía no ha difundido citas textuales de los documentos judiciales que sustentan la acusación.\n\nEl caso ha generado un intenso debate sobre los límites de la inteligencia artificial y la responsabilidad legal de quienes la utilizan para fines ilícitos. Aunque no se reporta una postura pública de Rihanna, de OpenAI ni de analistas especializados, la conversación en redes y medios gira en torno a si las empresas desarrolladoras de estas herramientas deberían implementar salvaguardas más robustas para impedir que sus productos sean empleados en la comisión de delitos. En las tendencias del día no aparece un hashtag específico sobre este caso, pero sí una discusión más amplia sobre IA, seguridad y responsabilidad tecnológica.\n\nEl proceso judicial contra Ortiz podría sentar un precedente sobre cómo los tribunales abordan el uso de herramientas de inteligencia artificial en la planeación de delitos. Se espera que en las próximas semanas se conozcan más detalles del expediente y posibles pronunciamientos de las autoridades y de la industria tecnológica.\n\nEn otro frente, Luis Miguel amplía sus actividades fuera de los escenarios al sumarse como socio a la firma española de moda masculina de lujo MR: AB. La marca ya había vestido al cantante durante un concierto en Querétaro en 2023, según confirmó el cable de Quién. La firma apuesta por el lujo silencioso, una tendencia que privilegia la calidad y el diseño por encima de los logotipos visibles.\n\nNo se han revelado los términos de la sociedad, el porcentaje de participación del cantante ni el monto de la inversión. Tampoco se conoce el rol específico que desempeñará Luis Miguel en la empresa ni la fecha de firma del acuerdo. Analistas de moda y de mercado no han emitido una postura pública sobre el impacto de esta sociedad, por lo que el debate queda abierto sobre el alcance comercial de la operación. El movimiento consolida la incursión del cantante en el sector de la moda de lujo y podría derivar en colaboraciones comerciales o colecciones. Se espera conocer los términos de la sociedad y el impacto en la marca.\n\nFinalmente, Ángela Aguilar y Christian Nodal revelaron de qué tratará su próximo video juntos. La pareja adelantó detalles del proyecto audiovisual que realizarán en conjunto, según el cable de Google News MX. No se reportan fecha de estreno, plataforma, título ni formato del video. La expectativa entre sus seguidores es alta, aunque en las tendencias del día también aparecen temas relacionados con Nodal y Ángela Aguilar, como el mensaje de Amely, hermana de Nodal, que el Brief descartó por ser especulación en redes sociales sin confirmación. Se espera conocer más detalles del proyecto audiovisual en las próximas semanas.",
+    "narracion_video": "Te lo resumo: Ivanna Ortiz usó ChatGPT para planear el tiroteo contra la casa de Rihanna. La Fiscalía sostiene, con documentos judiciales, que la mujer de treinta y seis años consultó la herramienta de inteligencia artificial para organizar el ataque del ocho de marzo. El caso conecta con la conversación sobre IA y seguridad, y por tratarse de una celebridad de talla internacional genera alto interés público. No se reporta postura pública de Rihanna, de OpenAI ni de analistas; el proceso podría sentar precedentes, sobre responsabilidad en el uso de estas herramientas para planear delitos. Se espera el desarrollo judicial y posibles pronunciamientos de autoridades y de la industria tecnológica. En otro frente, Luis Miguel se convierte, en socio de MR: AB, firma española de moda masculina de lujo. La marca ya lo había vestido durante un concierto en Querétaro en dos mil veintitrés. El movimiento consolida su incursión en el sector y podría derivar, en colaboraciones comerciales o colecciones; se esperan los términos de la sociedad. Finalmente, Ángela Aguilar y Christian Nodal revelaron de qué tratará su próximo video juntos. La pareja adelantó detalles del proyecto audiovisual que realizarán en conjunto. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: La Fiscalía sostiene, con documentos judiciales, que Ivanna Ortiz, de 36 años, usó ChatGPT para planear el tiroteo del 8 de marzo en la casa de Rihanna. El caso abre el debate sobre IA y seguridad. Luis Miguel se suma como socio a la firma de moda MR: AB y Ángela Aguilar y Christian Nodal adelantan detalles de su próximo video juntos. Visita memexicanisimos.com",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: \"Más allá de La sociedad de la nieve\"; Netflix reúne a sobrevivientes y familiares de las víctimas",
+        "url": "https://www.eluniversal.com.mx/espectaculos/mas-alla-de-la-sociedad-de-la-nieve-netflix-reune-a-sobrevivientes-y-familiares-de-las-victimas/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Will Smith reconoce que su matrimonio con Jada Pinkett no ha sido fácil: \"No la hemos tenido fácil\"",
+        "url": "https://www.quien.com/espectaculos/2026/12/21/will-smith-reconoce-que-su-matrimonio-con-jada-pinkett-no-ha-sido-facil-no-la-hemos-tenido-facil",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Ángela Aguilar y Christian Nodal revelan de qué tratará su próximo video juntos; así lo adelantaron",
+        "url": "https://news.google.com/read/CBMipwFBVV95cUxQRjZNdExvSXEwSmE0dnVKX0VhQm4zcVBacUxERzl1N0NhOEpIQTZaanIzVC1YbHBGb09Ha1h1RnpncXgzTHdfMnhQQm96WHBHU3JBNWFweFBHNDNEb0tLNWhhUDdUUlR2YTJXQktpeVg5SGVWTGxLUTBlUno5NVN2TF9fTEJ0LVozZTdSOUxlTVFTdnJvNWlGcHVCNXBXR29hYjNHRlZXTdIBpwFBVV95cUxNRVlrcnpnSjFvdmlXSzlKLXI0SjJNdjdBUDNTUERUUjV6TV92LUtyOW80d0RhazFXX1Bqb2NKMnRIbnVOZDFmZEJ5d2lkNnhOOFRDZlk1c1VJVWJoVDhPY0ttOFBOWFRCampHU182aWQyMks2bWdwQVVJeWhmbWVESlIyS3psZDJ3LUw5WC1ZUGNycXptSGRqT1VSTTM4MUxXQ3BzMW5COA?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Celebra la Liga de Acción Social la Navidad con un concierto del Coro Angelus",
+        "url": "https://lachispa.mx/celebra-la-liga-de-accion-social-la-navidad-con-un-concierto-del-coro-angelus/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Just Perfect o Daisy Wild Eau So Extra: ¿Qué fragancia de Marc Jacobs debes regalar esta Navidad?",
+        "url": "https://marieclaire.com.mx/marc-jacobs-just-perfect-daisy-wild-eau-so-extra-regalos-2026/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=marc-jacobs-just-perfect-daisy-wild-eau-so-extra-regalos-2026",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Brillan en los Forqué",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUxESkt5dlUwSTIxaTNucmRZdHZUMHl5MFIyMm0ycF9vSEZIUE9rSl9ITEZ5M0VhTGtNTHU3TW01cWxMLVpNMHBnbG51NjZ3elJ2ZmJhNWRvbVJpa2NtVk1lbWZZS0pHSnJSRTJscGdxYVFBRW4xOXpoVTFDMElWdFJMWQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: La animación domina la taquilla de la Cineteca Nacional en 2026; seis películas entran al top ten",
+        "url": "https://www.eluniversal.com.mx/espectaculos/la-animacion-domina-la-taquilla-de-la-cineteca-nacional-en-2026-seis-peliculas-entran-al-top-ten/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Mujer que tiroteó la casa de Rihanna usó ChatGPT para planificarlo, aseguran documentos judiciales",
+        "url": "https://www.quien.com/espectaculos/2026/12/21/mujer-que-tiroteo-la-casa-de-rihanna-uso-chatgpt-para-planificarlo-aseguran-documentos-judiciales",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: ¿Quién es Manelick de la Parra Vargas? Escritor y exdirector de Editorial Vid",
+        "url": "https://news.google.com/read/CBMisAFBVV95cUxQai12MnN0dVFoOGVlanhuTzczV1dSdGtrbzJQQXJoT1MtX2pLRXBYQ0tzanhkRUxHSGJ4Zlp3MVlEZ00zVHI0UjBNclExSXpaeF9FYURCbnEyM01KOV9wbU11c0JfSWhHbWhnblhNYW50TldxVTZLNzdEUFhtNVpPTkVXMm52Mi1fY1ZQUEpZY2RKNGZjVlREQnFQT1ZqUmRWVW5NOERlOUpONDFCcndKSQ?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Joven de Ciudad Mujeres gana tercer lugar en el Concurso Estatal Juvenil de Debate Político 2026",
+        "url": "https://lachispa.mx/joven-de-ciudad-mujeres-gana-tercer-lugar-en-el-concurso-estatal-juvenil-de-debate-politico-2026/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Bvlgari Monete: Cinco joyas que conquistaron la subasta de Sotheby’s",
+        "url": "https://marieclaire.com.mx/bvlgari-monete-joyas-subasta-sothebys/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bvlgari-monete-joyas-subasta-sothebys",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Rosalía cosecha un 2026 de éxitos",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUjlpbXM2Ri1Uc25KMlpkZERyVm5TemctTnMwUXNyaXZfS3Q3YmVJR0tfeTZaYU82WjVDQXEtWkNmRWladElQdTZ4cy03LTlLY25NeE9nelFBOFh0bFQ2bGlWRW4tdFdKYl82SHd1V3phWWF0SzRoM0tzdEl4NUZsdkxacjZ1UFlFYVQ3LW0xcFVrUE0?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Sofía Castro dedica emotivo mensaje a su madre, Angélica Rivera, tras el fin de las grabaciones de su bioserie; \"Gracias Gaviota\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/sofia-castro-dedica-emotivo-mensaje-a-su-madre-angelica-rivera-tras-el-fin-de-las-grabaciones-de-su-bioserie/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Luis Miguel se convierte en socio de MR: AB, la firma española de moda masculina de lujo",
+        "url": "https://www.quien.com/espectaculos/2026/12/20/luis-miguel-se-convierte-en-socio-de-mr-ab-la-firma-espanola-de-moda-masculina-de-lujo",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=KiM38EHQ_p8"
+  },
+  {
     "id": 1797814827274,
     "fecha": "2026-12-20",
     "categoria": "Noticias México",
