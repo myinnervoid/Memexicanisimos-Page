@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797894013098,
+    "fecha": "2026-12-21",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Steam Replay 2026: 46% del tiempo de juego se concentra en títulos de 8 años o más",
+    "descripcion": "El informe anual de Valve revela que solo 1 de cada 10 juegos comprados en 2026 son nuevos y que el 90% del tiempo de juego corresponde a títulos de años anteriores. Mientras tanto, PlayStation gana una demanda de reembolsos de 508 millones de dólares y Xbox anuncia con Skydance una película de Halo y una serie de Warcraft.",
+    "narracion": "Steam Replay 2026, el resumen anual que Valve genera con la actividad de los usuarios, ha puesto sobre la mesa una tendencia que los medios de la industria venían anticipando: el catálogo histórico domina el tiempo de juego en la plataforma. Según los datos agregados difundidos por cinco medios especializados, el 46% del tiempo de juego en Steam durante 2026 corresponde a títulos de 8 años o más. La cifra, publicada originalmente por MuyComputer, coincide con el cierre de año y el periodo de compras navideñas, lo que amplifica su lectura sobre los hábitos de consumo.\n\nEl dato central se desprende de la propia guía de Steam Replay 2026, publicada el 20 de diciembre de 2026, que permite a los usuarios consultar sus juegos más jugados y el resumen de su actividad anual. A partir de esa información, los medios han construido un panorama convergente: solo 1 de cada 10 juegos comprados en Steam en 2026 son nuevos, según 3DJuegos México; aproximadamente el 90% del tiempo de juego corresponde a títulos de años anteriores, de acuerdo con iXBT.games; y solo una de cada diez horas se dedica a novedades de 2026, según Vandal. El Chapuzas Informático añade que solo el 10% de los jugadores de Steam jugó a nuevos juegos en 2026.\n\nValve no emitió una declaración interpretativa en los cables consultados. El dato proviene del propio resumen generado con la actividad de los usuarios, y no se registra una postura oficial de la compañía que rebata la lectura de los medios. Esa ausencia de pronunciamiento corporativo deja el análisis en manos de la prensa especializada y de la comunidad, que ha convertido el tema en el centro de la conversación social con cinco notas distintas que convergen en la misma conclusión: los jugadores de PC prefieren juegos antiguos.\n\nEl pulso comunitario conecta este fenómeno con debates ya instalados en la industria: el precio de los estrenos, el backlog acumulado y la saturación de lanzamientos. La coincidencia de las cifras refuerza la idea de que el catálogo histórico sigue siendo el núcleo de la inversión de tiempo en PC, mientras los lanzamientos premium enfrentan una presión creciente. Para la industria, el informe plantea preguntas sobre la estrategia de precios y el valor de los juegos con soporte a largo plazo. Queda por ver si Valve publica el desglose completo por género, año de lanzamiento o título específico, y si los estudios ajustan sus estrategias de estreno en 2027.\n\nEn un frente completamente distinto, PlayStation obtuvo una victoria judicial en Estados Unidos frente a una demanda colectiva de jugadores de PS5 que reclamaban 508 millones de dólares en reembolsos. El caso se originó en los últimos dos años, cuando el precio del hardware subió en la región debido a impuestos de importación y ajustes constantes en tiendas, rompiendo la costumbre de que las consolas bajaran de precio con el tiempo. Cuando la justicia anuló esos cobros y abrió la puerta a devoluciones millonarias para las compañías, varios compradores reclamaron su parte, lo que derivó en la demanda colectiva. El litigio escaló hasta los juzgados y PlayStation se llevó la victoria.\n\nEl cable de 3DJuegos México no registra una declaración textual de PlayStation ni de los demandantes; la postura de la empresa se limita al resultado del litigio y la de los jugadores a la reclamación de 508 millones de dólares. Tampoco se registra un debate comunitario específico en el pulso social del Brief sobre este caso. La resolución cierra una vía de reembolso masivo para compradores de PS5 en Estados Unidos y sienta precedente sobre cómo se reclaman cobros anulados por la justicia. Para la audiencia mexicana y latinoamericana, el caso ilustra el impacto de los impuestos de importación y los ajustes de precio en tiendas sobre el bolsillo del jugador.\n\nFinalmente, Xbox anunció una colaboración con Skydance para llevar dos universos a nuevas pantallas: Halo y Warcraft. La noticia, difundida por 3DJuegos México, confirma que Halo tendrá una nueva película y Warcraft una serie de televisión. La compañía no se conforma con sus adaptaciones previas: la serie de Halo para Paramount+, la película de Minecraft, los proyectos en marcha de Sea of Thieves y Call of Duty, y el éxito de Fallout en Amazon Prime Video. El anuncio amplía el catálogo de adaptaciones de Microsoft y confirma la continuidad de su estrategia transmedia con Skydance.\n\nEl cable no registra una postura crítica o de analistas frente al anuncio, ni un debate comunitario específico en el pulso social del Brief. Tampoco constan fechas de estreno, reparto, plataformas ni detalles de producción de la película de Halo y la serie de Warcraft. La noticia se limita al anuncio corporativo y a los antecedentes de adaptaciones de Microsoft, dejando abiertas las preguntas sobre el calendario y el alcance de ambos proyectos.",
+    "narracion_video": "Te lo resumo: Steam Replay dos mil veintiséis revela que el cuarenta y seis por ciento del tiempo de juego se dedica a títulos de ocho años o más. Solo uno de cada diez juegos comprados en Steam durante dos mil veintiséis son nuevos, según los datos agregados del informe anual de Valve. Aproximadamente el noventa por ciento del tiempo de juego corresponde a títulos de años anteriores, y solo una de cada diez horas se invierte en novedades de este año. El Chapuzas Informático añade que solo el diez por ciento de los jugadores de Steam jugó a nuevos juegos en dos mil veintiséis. Valve no emitió una declaración interpretativa en los cables; el dato proviene del propio resumen generado con la actividad de los usuarios. Los medios coinciden en señalar un desinterés creciente por los estrenos y una preferencia por el catálogo antiguo. El tema domina la conversación social con cinco notas distintas que convergen, en la misma cifra: los jugadores de PC prefieren juegos antiguos. Esto conecta con el debate sobre el precio de los estrenos, el backlog y la saturación de lanzamientos. Para la industria, plantea presión sobre los lanzamientos premium y refuerza el valor de los juegos con soporte a largo plazo. Queda por ver si Valve publica el desglose completo y si los estudios ajustan precios o estrategias de estreno en dos mil veintisiete. En otro frente, jugadores de PlayStation cinco pidieron quinientos ocho millones de dólares en reembolsos en Estados Unidos. La demanda escaló a los juzgados y PlayStation se llevó la victoria en el litigio. El caso ilustra el impacto de los impuestos de importación y los ajustes de precio en tiendas sobre el bolsillo del jugador. Finalmente, Microsoft anunció con Skydance una nueva película de Halo y una serie de televisión de Warcraft. La colaboración busca llevar dos universos a nuevas pantallas, tras el éxito de Fallout en Amazon Prime Video. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Steam Replay 2026 revela que el 46% del tiempo de juego se dedica a títulos de 8 años o más y que solo 1 de cada 10 juegos comprados son nuevos. Los medios convergen en que el catálogo antiguo domina Steam. Además, PlayStation gana una demanda de reembolsos de 508 millones de dólares en Estados Unidos, y Xbox anuncia con Skydance una película de Halo y una serie de Warcraft. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Path of Exile 2 no tiene nada que temer a los pesos pesados del género, y su versión 1.0 es todo lo que necesitaba los RPG de acción",
+        "url": "https://www.3djuegos.com.mx/review/path-of-exile-2-no-tiene-nada-que-temer-a-pesos-pesados-genero-su-version-1-0-todo-que-necesitaba-rpg-accion",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Sesiones largas de juego: qué comer y cada cuánto levantarse",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMkNiYTdJQVJaRnItQXplekdBOTUybmowR2VYS0UtckNDeC1zbGgxaEROUWpRSlczMVJ2b1M2ck1ZajlSTU8wbk1WbmpSOTNBMm8xcktmVDNaUFFJMHg5WkJCdDEzNzd6bFBhemw0QnlvRHQ1bjBVT1BodG9xRU90ak9DOA?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Dave Filoni explica por qué es cauteloso al incluir a Anakin Skywalker en la T2 de 'Ahsoka'",
+        "url": "https://latam.ign.com/star-wars-ahsoka-1/115848/ahsoka-anakin-skywalker",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Nintenderos: Un exdiseñador de Nintendo teme que los mundos abiertos hagan que la compañía pierda la esencia de sus clásicos más lineales",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQXzA0X1JJLUU5ZXEzVHNqcFFwMHQ5VUpxem9JOHZTSnFHUjFDbHZoRl9HN3FqakJLcmhXRmFOZ29QcHFjRDhYdk0tZFJ3OFpwclMwb1dEYVllRUVaLTZKcGxSUXlkcHZHVzc4Z19QbjYtMGh2Z1l1YW5qZ1R3V28tWXJ2cVg4bzltcHhnSXdiM1dmeVd6WTRpekI5cGFyS3VoMlpNcW9UTF9VRHBBZjI1azN6OUNZa1lxMzFXQ3AzZE9WRjd2R1pyRVQ2akNVbm9KWWtHbERUcTk4cU41TE8wei1zRElyTDdkU2lkX2o0ZjZZbTA?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Dos exclusivos históricos de PS1 aparecen por sorpresa en Steam: nadie sabe cómo llegaron ni por qué desaparecieron sus créditos originales",
+        "url": "https://www.3djuegos.com.mx/rpg/dos-exclusivos-historicos-ps1-aparecen-sorpresa-steam-nadie-sabe-como-llegaron-que-desaparecieron-sus-creditos-originales",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: The Grinch 2: Saving Christmas – ¡Feliz Navidad!",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zZWR1dF80TjBJRkdyMExBcTFIWWV4RUNWZDJsLUc0Nk5EV002V203blNTR1hSRlpFQktjN0UyQU02LU53QW1hMnpiQU5qaXJpR29pc1lrRWs0WVlueENSYWpxMzNwNEk1cmtJdWdB?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Marvel Studios actualiza las redes de sus héroes y confirma sus destinos tras Avengers: Doomsday",
+        "url": "https://latam.ign.com/avengers-doomsday/115849/marvel-studios-actualiza-las-redes-de-sus-heroes-y-confirma-sus-destinos-tras-avengers-doomsday",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "VidaExtra: PlayStation podría estar equivocada con su razonamiento sobre el adiós a los discos físicos, según un estudio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFpjNnZKM0lTLUtCamJUbWlMa0xZQUdyd2FxZ0x3dFhUbXNPb0RhNzFIdHJfZjkwZDA1Qm5MeXNhVVRKRmd3VlQxVzZ5TkdGUG96djMwRjRUVzFyWTFtLVFZN3phTktYTi0ySldVNFFwb1NncHBpODhrU2FqdmxsV0VFX1pJcHRIQko1NWt1LW5JZlZtS2JEdkg3b0pCMThnSVBnOG5Bd0FnX1VjQTc4ckZTZ0ZQcTIyTnc?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: XBOX hará nuevas adaptaciones de sus grandes franquicias: Halo tendrá un nueva película y Warcraft una serie de televisión",
+        "url": "https://www.3djuegos.com.mx/xbox/xbox-hara-nuevas-adaptaciones-sus-grandes-franquicias-halo-tendra-nueva-pelicula-warcraft-serie-television",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Hoy es el día más corto del año en México",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuX015aHYzMDFLZmh3dzJENE1uc0dQRUJybWRjalpjLVp4YW1qdGdNTzhBbFdlaldWTGhkc1ZTZGh5WGRsd09fUVRNclA2bE5LY2cxYms0M2dJd1Axby0ybDJyR0dSZDlIdjdv?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Una popular teoría de Avengers: Doomsday explica cómo un personaje caído podría volver en Secret Wars",
+        "url": "https://latam.ign.com/avengers-doomsday/115847/una-popular-teoria-de-avengers-doomsday-explica-como-un-personaje-caido-podria-volver-en-secret-wars",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "LEVELUP: Steam rechaza propuestas para eventos de terceros tras cancelación del primer Next Fest del próximo año",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVnlBUHgzMkpKWUtWVVpUbE4wSS1FZ2hwUDc5UTZxb0lNYzdQQkNwbEFSYnRkbE5xR2JPbHc1MFJ3SGpGb0V1WDZ5MWFGb1BDZGZ5MDdYNlp5QlVEazhfelZKSkpUbWNuaWE2bGttUkJJWUJNTjBwbzFyQUdCN1dxenZVdXRrdFhVeWVmZ281azlQMnc1RXc1TExMV29UWHFxTFdSNUMwa0hDWFd4VDdsMElHNzdxRmo3NHBUalBTUEJfZk9JV19udjlSV09IRW1Pc2RR?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Jugadores de PS5 pidieron 508 millones de dólares en reembolsos: escaló hasta los juzgados, pero PlayStation se llevó la victoria",
+        "url": "https://www.3djuegos.com.mx/industria/jugadores-ps5-pidieron-508-millones-dolares-reembolsos-escalo-juzgados-playstation-se-llevo-victoria",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Primer tráiler del siguiente juego de Naruto",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vTVJFYkIzSzR4M0w3WDFUTmdPZXVKbnk3b3pNTmhpd0tKVGRRVnVDQ1JZNUgxOGlBR0NETzFFN19ZXzY2d1pxdFUyUmlSWW5kcVh6LVNkQVVGemRiZnloWXZXU010SDVvUHZJTmZjQQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=97w_DTnKfVc"
+  },
+  {
     "id": 1797879613562,
     "fecha": "2026-12-21",
     "categoria": "Tecnología",
