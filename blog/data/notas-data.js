@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1797966012302,
+    "fecha": "2026-12-22",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "ATDT y CFE: meta de 19,053 sitios públicos con Internet satelital para 2027",
+    "descripcion": "La Agencia de Transformación Digital y Telecomunicaciones planea combinar infraestructura de la CFE y conectividad satelital para llevar Internet gratuito a 19,053 sitios públicos en 2027, beneficiando a 1.62 millones de habitantes. El cable no detalla inversión, calendario ni tecnología. En paralelo, EU endurece controles de exportación de chips y MexicoIndustry vincula IA y data centers con la industria mexicana, sin cifras ni ubicaciones.",
+    "narracion": "La Agencia de Transformación Digital y Telecomunicaciones (ATDT) dio a conocer una estrategia que combina infraestructura de la Comisión Federal de Electricidad (CFE) y conectividad satelital para llevar Internet gratuito a sitios públicos en México. La meta anual verificable es conectar 19,053 sitios públicos en 2027, con un beneficio estimado para 1.62 millones de habitantes, según el cable de DPL News. El documento periodístico no especifica el monto de inversión, el calendario de licitaciones ni el tipo de tecnología satelital que se utilizará.\n\nLa apuesta institucional se sustenta en dos pilares: por un lado, la infraestructura de la CFE, que cuenta con presencia territorial en amplias zonas del país; por otro, la conectividad satelital, que permitiría llegar a lugares donde la fibra óptica o la red terrestre no resultan viables. La ATDT sostiene que esta combinación permitirá ampliar el acceso a Internet gratuito en sitios públicos y cumplir la meta fijada para 2027. Sin embargo, el cable no recoge posturas críticas ni advertencias de analistas sobre costos, operación o sostenibilidad del plan.\n\nEl anuncio se produce en un contexto donde la brecha digital sigue siendo un tema central del debate público. En el pulso social del día aparecen reportes de fallas de Telmex Infinitum en algunas zonas de México, difundidos por sdpnoticias, lo que ilustra la conversación ciudadana sobre conectividad deficiente, aunque sin confirmación oficial ni cifras verificables. La discusión sobre el acceso gratuito a Internet y la calidad del servicio conecta directamente con la propuesta de la ATDT.\n\nSi se cumple la meta, 1.62 millones de habitantes tendrían acceso a Internet en sitios públicos durante 2027. No obstante, quedan por verificarse el presupuesto, el calendario de despliegue, la tecnología satelital específica y la operación de los sitios. El cable no detalla qué tipo de sitios públicos se conectarán —escuelas, clínicas, oficinas de gobierno— ni el modelo de operación y mantenimiento. Tampoco consta si habrá licitación pública, qué empresas satelitales participarán ni cómo se financiará la operación.\n\nEn paralelo, Estados Unidos endurece su legislación sobre control de exportaciones de chips, según reporta Forbes México. El cable no especifica el nombre de la ley, las fechas de entrada en vigor ni los países o empresas afectados. El tema se vincula con la conversación sobre soberanía tecnológica y cadenas de suministro. Mayores restricciones a la exportación de semiconductores desde EU pueden afectar cadenas de suministro y planes de inversión en México y la región, pero falta verificar el alcance exacto de la legislación y su calendario de aplicación. No consta en los cables qué empresas mexicanas o regionales podrían verse afectadas.\n\nFinalmente, MexicoIndustry vincula inversiones en inteligencia artificial y data centers con la transformación de la industria mexicana. El cable no proporciona cifras de inversión, empresas ni ubicaciones específicas. El tema se relaciona con la conversación sobre infraestructura digital y soberanía tecnológica, pero no permite afirmar montos, empresas beneficiadas ni ubicaciones de los data centers. Queda por verificarse si estas inversiones están confirmadas o son anuncios, así como su impacto en empleo, energía o agua.\n\nLa estrategia de la ATDT, el endurecimiento de controles de chips en EU y la conversación sobre IA y data centers configuran un mapa de la política tecnológica en México y la región. La Gaceta Web seguirá dando seguimiento a la verificación de presupuestos, calendarios y actores involucrados.",
+    "narracion_video": "Te lo resumo: la ATDT apuesta por CFE y satélites, para ampliar el Internet gratuito en México. La Agencia de Transformación Digital y Telecomunicaciones plantea una estrategia que combina infraestructura de la Comisión Federal de Electricidad y conectividad satelital para llevar Internet gratuito a sitios públicos. El cable no detalla el monto de inversión ni el calendario de licitaciones, pero fija una meta anual verificable, para dos mil veintisiete: conectar diecinueve mil cincuenta y tres sitios públicos. El beneficio estimado alcanza a un millón seiscientos veinte mil habitantes. La ATDT sostiene que esta combinación permitirá ampliar el acceso y cumplir la meta. El cable no recoge posturas críticas ni advertencias de analistas, sobre costos, operación o sostenibilidad del plan. El tema conecta con el debate social, sobre la brecha digital y con la conversación sobre fallas de conectividad. Si se cumple la meta, un millón seiscientos veinte mil habitantes tendrían acceso a Internet en sitios públicos durante dos mil veintisiete. Queda por verificarse el presupuesto, el calendario de despliegue, la tecnología satelital específica y la operación de los sitios. En paralelo, Estados Unidos endurece su legislación, sobre control de exportaciones de chips, según reporta Forbes México. El cable no especifica montos, fechas ni empresas afectadas. Mayores restricciones a la exportación de semiconductores pueden afectar cadenas de suministro y planes de inversión en México y la región. Falta verificar el alcance exacto de la legislación y su calendario de aplicación. Finalmente, MexicoIndustry vincula inversiones en inteligencia artificial y data centers, con la transformación de la industria mexicana. El cable no proporciona cifras de inversión, empresas ni ubicaciones específicas. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: la ATDT planea combinar infraestructura de la CFE y conectividad satelital para conectar 19,053 sitios públicos en 2027, beneficiando a 1.62 millones de habitantes, sin detalles de inversión ni calendario. En paralelo, EU endurece controles de exportación de chips y MexicoIndustry vincula IA y data centers con la industria mexicana, sin cifras ni ubicaciones. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Cómo programar mensajes de texto en Android y iPhone para felicitar a tus contactos en Navidad",
+        "url": "https://es.wired.com/articulos/como-programar-mensajes-de-texto-en-android-y-iphone-para-felicitar-a-tus-contactos-en-navidad",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Lula escolhe Jader Filho para comandar Ministério das Comunicações",
+        "url": "https://dplnews.com/lula-escolhe-jader-filho-para-ministerio-comunicacoes/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Yahoo: ¿Quién gana cuando México innova en inteligencia artificial?",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRWFmSmFZX25kTTNzaTlJTEdLTldib3AyRFRHVnJ0amlXWU5mcEpZbGhqY0dmN191ZFJYRTJHNHdKbW9VMFRmLS1nUE9ieGZZQmhaeGlIaVBsOGZPSGhqR1dIb2xBdzlmcWYtcmxsRlFGMUFuQlhvTG9NeW12ak5tbEJES0FRNGFfMWxiVFVqSk5xRmNabkk4bWZPMA?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Según la psicología, las personas que ven muchas series de televisión son más propensas a sufrir el \"Síndrome del Protagonista\"",
+        "url": "https://www.xataka.com.mx/cine-y-tv/psicologia-personas-que-ven-muchas-series-television-propensas-a-sufrir-sindrome-protagonista",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Avengers Doomsday convierte la escena poscréditos en un lujo reservado para Infinity Vision",
+        "url": "https://expansion.mx/mercadotecnia/2026/12/21/diferencia-avengers-doomsday-infinity-vision",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Probamos los CMF by Nothing Speaker S y M: los altavoces Bluetooth que puedes personalizar con una impresora 3D",
+        "url": "https://es.wired.com/review/probamos-los-cmf-by-nothing-speaker-s-y-m-los-altavoces-bluetooth-que-puedes-personalizar-con-una-impresora-3d",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: ATDT apuesta por CFE y satélites para ampliar el acceso a Internet gratuito en México",
+        "url": "https://dplnews.com/atdt-cfe-satelites-para-internet-gratuito-mexico/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Forbes México: EU endurece legislación sobre control de exportaciones de chips • Economía",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMlZUdlFKT2hIdnRtdzJPWXJuVU9xSWtOWFdyM25CZ0VfVWNTX0RuTXRDZzlKenphNnVaUlRJMHplY0NaLUQ1elRlaDJmLU41UWhCckdDT2tZSkhaaHloaWhtMnN4aU1YQVBSLV94MmxFdDM0NHRPcF93SnNjTWFxZzNDWkFwR1lLS3daTTgwdw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: \"10 veces mejor que la primera\": la secuela de una de las mejores películas de ciencia ficción de la historia defendida por su director",
+        "url": "https://www.xataka.com.mx/cine-y-tv/10-veces-mejor-que-primera-secuela-mejores-peliculas-ciencia-ficcion-historia-defendida-su-director",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: InDrive impulsa la movilidad con transparencia, seguridad y libertad de elegir",
+        "url": "https://expansion.mx/bespoke-ad/2026/12/21/indrive-impulsa-la-movilidad-con-transparencia-seguridad-y-libertad-de-elegir",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Nano Banana 3 me permitió quitarme casi toda la ropa en una selfie",
+        "url": "https://es.wired.com/articulos/nano-banana-3-me-permitio-me-permitio-quitarme-casi-toda-la-ropa-en-una-selfie",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Lula elige a Jader Filho para dirigir el Ministerio de Comunicaciones de Brasil",
+        "url": "https://dplnews.com/lula-elige-a-jader-filho-ministerio-de-comunicaciones/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "MexicoIndustry: Inteligencia artificial y data centers: las inversiones que están transformando la industria mexicana",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdnJxRmlYZnVmSTMzMHl2UG9YTHdGVUNzMTVkcWN0SUxtUF9fbWd1R09qSW9uUTdpZlUyM3F3QzhBOV9xZ1k4ejNQRkNxNllDUE5BX1RHY2lRaklOdE1JcElXNFVUdEgtazNRTF81OE9iZUEtSjNwU1dVSEtaajU0b0FFZzd1aWJoTk1UNTZkdWJ5cmJ5S1dqNFZIS2hzdWR3MTl2ZjlfbGRhdzhzbFk2QVo3SmJTTnpMLVl6VlNnZlFwTHFoRlcxM1BVcERkXzlJ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Baja California tendrá una de las mayores desaladoras de América Latina: producirá agua para tres municipios",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/baja-california-tendra-mayores-desaladoras-america-latina-producira-agua-para-tres-municipios",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=UwC1GR14S5o"
+  },
+  {
     "id": 1797962413982,
     "fecha": "2026-12-22",
     "categoria": "Farándula",
