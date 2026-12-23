@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798066814450,
+    "fecha": "2026-12-23",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Cierre de año en tiendas y servidores; SEKIRO y Resident Evil en el horizonte",
+    "descripcion": "El 31 de diciembre de 2026 se retiran juegos digitales y se apagan servidores en PS4, PS5, Steam y Xbox, según reportes. Mientras tanto, SEKIRO: NO DEFEAT estrena el 6 de enero de 2027 y Capcom prepara el DLC Echoes de Resident Evil Requiem.",
+    "narracion": "La industria de los videojuegos se prepara para un cierre de año marcado por la desaparición de contenidos digitales y la desconexión de servicios en línea. De acuerdo con el recuento periodístico de 3DJuegos México, el próximo 31 de diciembre de 2026 varios videojuegos dejarán de venderse en formato digital en PlayStation 4 y PlayStation 5, mientras que otros tantos perderán sus funciones en línea en la plataforma de Sony. El pulso social recogido por iXBT.games amplía el alcance de esta ola de retiros y desconexiones a las tiendas de Steam y Xbox, configurando un escenario que afecta a múltiples plataformas de manera simultánea.\n\nEl fenómeno no responde a una decisión aislada de una sola compañía, sino a una práctica recurrente de fin de ciclo. 3DJuegos México califica estas bajas como comunes cada fin de año, aunque en esta ocasión el golpe se percibe más pesado debido al rumbo general de la industria. La acumulación de retiros y cierres de servidores en una misma fecha genera un impacto directo en dos sectores específicos de la comunidad: los coleccionistas, que ven desaparecer la posibilidad de adquirir títulos de forma legal en digital, y los jugadores en línea, que pierden acceso a modos multijugador o funciones conectadas.\n\nHasta el momento, no se registran declaraciones oficiales de Sony, Valve o Microsoft en los cables consultados. La información disponible proviene exclusivamente del recuento de 3DJuegos México y del reporte de iXBT.games, lo que deja un manto de incertidumbre sobre los plazos de aviso previo y las listas específicas de títulos afectados. Los cables advierten que la fecha del 31 de diciembre de 2026 se convierte en un punto crítico para revisar qué juegos dejarán de estar disponibles en digital y cuáles perderán funciones en línea antes de ese día.\n\nEl contexto mexicano añade una capa adicional de preocupación. La tendencia de la 'cuesta de enero' anticipa un cierre de año complicado para el gasto de los hogares, lo que coincide con la conversación social sobre un 'mal día' para los jugadores de Steam, PlayStation y Xbox. Para la industria, esta fecha refuerza el debate sobre la preservación de videojuegos y la dependencia de servidores, un tema que cobra relevancia a medida que las bibliotecas digitales se vuelven más volátiles.\n\nMientras el calendario de retiros avanza, la industria también mira hacia los primeros estrenos de 2027. La adaptación al anime de Sekiro: Shadows Die Twice, titulada SEKIRO: NO DEFEAT, confirmó su estreno para el 6 de enero de 2027 de forma exclusiva en streaming. La producción fue presentada por Crunchyroll y Kadokawa con un nuevo tráiler principal, y consta de ocho episodios elaborados completamente a mano, según la información de IGN Latinoamérica y la presentación oficial de ambas compañías.\n\nLa fecha coloca al anime como uno de los primeros estrenos de 2027 en streaming y amplía la franquicia de Sekiro fuera del videojuego. No se registra un debate comunitario específico en el pulso social sobre este estreno; la conversación se limita al anuncio de la fecha y a las características de la producción. Habrá que ver si Crunchyroll confirma mercados y doblajes para Latinoamérica, un detalle que los cables no especifican.\n\nEn el terreno de los videojuegos, Capcom prepara un DLC para Resident Evil Requiem llamado Echoes. La compañía pide a los jugadores probar Resident Evil 5 y Resident Evil Village antes de la nueva expansión, que esconde una conexión con el pasado de la saga, según 3DJuegos México. Capcom también trabaja en el remake de Resident Evil Veronica, lo que amplía la presencia de la franquicia en el calendario futuro.\n\nNo hay posturas en contraste en los cables sobre este DLC; la información proviene de 3DJuegos México y de las indicaciones de Capcom a los jugadores. Tampoco se registra un debate comunitario específico en el pulso social sobre Echoes; la conversación se limita a la recomendación de jugar RE5 y Village antes de la expansión. Los jugadores que quieran entender la conexión narrativa deberán jugar o repasar ambos títulos, aunque la naturaleza exacta de esa conexión no está detallada en los cables.\n\nEl cierre de 2026 se perfila así como un periodo de transición para la industria: por un lado, la desaparición de contenidos digitales y el apagado de servidores en PS4, PS5, Steam y Xbox; por otro, el inicio de 2027 con el estreno de SEKIRO: NO DEFEAT y la expectativa por el DLC Echoes de Resident Evil Requiem. Los jugadores deben revisar qué títulos dejarán de estar disponibles en digital y cuáles perderán funciones en línea antes del 31 de diciembre, mientras la industria enfrenta el debate sobre la preservación y la dependencia de servidores.",
+    "narracion_video": "Te lo resumo: el treinta y uno de diciembre cierran tiendas y servidores de videojuegos en PS4, PS5, Steam y Xbox. Cada fin de año varias compañías retiran juegos digitales y apagan servidores en línea. Para el cierre de dos mil veintiséis, el recuento de 3DJuegos México advierte bajas, en PS4 y PS5, y el pulso social de iXBT.games amplía el alcance a Steam y Xbox. No es un evento único de una empresa, sino una ola coordinada de retiros y desconexiones de fin de ciclo. Sony, Valve y Microsoft no emitieron declaración oficial en los cables. Los analistas señalan que la acumulación de retiros y cierres, en la misma fecha afecta a coleccionistas y jugadores en línea. El fenómeno pesa más por el contexto de la industria y coincide, con la tendencia mexicana de cuesta de enero. Los jugadores deben revisar qué títulos dejarán de estar disponibles, en digital y cuáles perderán funciones en línea antes del treinta y uno de diciembre. Para la industria, la fecha refuerza el debate, sobre la preservación de videojuegos y la dependencia de servidores. En otro tema, SEKIRO: NO DEFEAT confirma estreno, para el seis de enero de dos mil veintisiete en streaming. La producción fue presentada por Crunchyroll y Kadokawa, consta de ocho episodios y fue elaborada completamente a mano. La fecha coloca al anime como uno de los primeros estrenos de dos mil veintisiete y amplía la franquicia fuera del videojuego. Habrá que ver si Crunchyroll confirma mercados y doblajes para Latinoamérica. Finalmente, Capcom prepara un DLC para Resident Evil Requiem llamado Echoes. Capcom pide a los jugadores probar Resident Evil 5 y Resident Evil Village antes de la nueva expansión. El DLC esconde una conexión con el pasado de la saga, según 3DJuegos México. Capcom también trabaja en el remake de Resident Evil Veronica. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: el 31 de diciembre de 2026 cierran tiendas y servidores de videojuegos en PS4, PS5, Steam y Xbox, según reportes de 3DJuegos México e iXBT.games. Sony, Valve y Microsoft no emitieron declaración oficial. Además, SEKIRO: NO DEFEAT estrena el 6 de enero de 2027 en streaming, y Capcom prepara el DLC Echoes de Resident Evil Requiem con conexión a RE5 y Village. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Pocos juegos recogen el testigo de Castlevania como este metroidvania: un deslumbrante plataformero con un precio de ganga en Nintendo Switch",
+        "url": "https://www.3djuegos.com.mx/aventura-plataformas/pocos-juegos-recogen-testigo-castlevania-como-este-metroidvania-deslumbrante-plataformero-precio-ganga-nintendo-switch",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Tags > Dobble",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwbHVrQzFmYzh0YmZsZFNfaFdWbE9DRUs1TllQdWJHb21nX3lyOHRNTUJnejhNUFVLa1pFUGtJaVJkQTAwTHk4RThn?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: \"Conectan con ese niño de 10 años\": Joe Russo defiende Avengers: Doomsday ante su polarización",
+        "url": "https://latam.ign.com/avengers-doomsday/115885/avengers-doomsday-pelicula-para-infantes",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos: PlayStation celebra la Navidad con ofertas. Varios juegos físicos de PS5 reciben un descuento, pero por tiempo limitado",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUFFKNUZGSXB1RlJCRHBJTHpVMThNc3NsWUJTYU9mb0p1bG5FR0NMSGRzTjR2OUtNMnVncGpXSEJRTlhDUjd1V2hKT3o1bTNDMG5zaTBic1Nfak5MemRjQmJOWXFTTFJfN1FLOWxZdzVMeERNNXlpRXJlbjFCN0VnN2J2eGJNbXlIT3VndUtEZnpWXzdBa2NuZ0ZBMW1NY1Q1SF9tTWZwMjdQYWVvY002OUFxZF9ZbUF6RmhZS2otZXBrZ1FUcDJFc0tNLXd4d9IB0wFBVV95cUxNeHJHTXlWNG5JQ3dhQnI1TDBnTS1KOVZOZnRrU0lhNnYxZW52d054TzFOaXJCU2NsWTNWTEh0bXZ0N1hMbElUOG5Wa3M4RmlSenRhQ2xDY3VwQ3owVFllTHl5SUk4bnhKWFY3VDRMT3BNNnRTQXFrN0JfTkh2YlpUMllpc3JOU3R5RDVzMkF4NDdyTFctaVRBU2kyN1lLTUtfTnhtYjM0ZEdwUnVrRUdjWDhuRmk3eXZ2c01iZS1hYWxGOWdDRTlZNW9ubC1HTVN2QUlF?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Eiji Aonuma, productor Zelda, sobre la creación de Majora’s Mask: “Las limitaciones no solo fomentan la creatividad, sino que dan una energía especial”",
+        "url": "https://www.3djuegos.com.mx/aventura-plataformas/eiji-aonuma-productor-zelda-creacion-majora-s-mask-limitaciones-no-solo-fomentan-creatividad-sino-que-dan-energia-especial",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Tags > Sam Neil",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HQlFibjJLUlBJeXlpd21vVFBleXB6WUVJb3hVMFZJV0hQb3hkczlTU2MzRHprb1hmb0hFakVYUUlaaHVDcTk2SkRxODM?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: SEKIRO: NO DEFEAT confirma su estreno para el 6 de enero de 2027",
+        "url": "https://latam.ign.com/sekiro-no-defeat/115882/sekiro-no-defeat-anime-fecha-estreno",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Sol de México: De Resident Evil hasta Fable: los 10 videojuegos más esperados del 2027",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLXE3cG43dzg1UEpEd0hfUVBYcGluU0w0OG1VdXI3YmFpU1FSUlFBVGNLX002MWtfZTdPZHRWRlV0dzVEU1pfOUI2VzBOVmxoelIwRndXNndKdlkyOVVjeGtLSGx2WVk5ZmVVSUZwVGgwSmREVEludFFUbUZORTI1Q29KT3lJMUwyYmVGR1VZdDR4WVk3YmI2TWR3azhQSEpIQlViVzZzSDdMU1RCWTZFWEUwSDNyN00tTkk4?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: El nuevo DLC de Resident Evil Requiem esconde una conexión con el pasado de la saga: Capcom quiere que pruebes estos dos juegos antes de su nueva expansión",
+        "url": "https://www.3djuegos.com.mx/survival-horror/nuevo-dlc-resident-evil-requiem-esconde-conexion-pasado-saga-capcom-quiere-que-pruebes-estos-dos-juegos-antes-su-nueva-expansion",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Tags > Naruto: Shadow Rising",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JdjVYOXRRU0hMNEZCRl9PWGJvSUdmTVdnM0NNd3VXeFVXNFRvSU14bkVGSnpTbFBiX2pEcU9GdU5wdjR2WnNQUFlwa0lZNGFSRWJHN3JlVHhYRnlh?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Sekiro: No Defeat - Gallery",
+        "url": "https://latam.ign.com/sekiro-no-defeat/115884/sekiro-no-defeat-gallery",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Nintendo: ¡Termina el año a pura velocidad en el Torneo abierto Mario Kart World de diciembre de 2026!",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUldnSFp1RDV4LWVPTHZMbWd0NHhDeDlEVzNJZTdVckwyeTdqLVBieUN5d25qN0xhTDI3UmROVHF0M0lpdlhsSlpsWXdZdS1qRVR0YVM2N0VXMUVkQVY2dExJRG9yX0xmUG44NU82QnlOUW1PdThRaWxwNXd3dEE2eEwzemVheG5oejU0VXFrTkhJNUZRd2xDdWlPTzJCeWZ0MUNydktpajNjbnBPSnI3aE05dnZmZVdw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: El 31 de diciembre será un día triste para los jugadores de PS4 y PS5: diversos juegos serán retirados de la tienda, y otros cerrarán sus servidores",
+        "url": "https://www.3djuegos.com.mx/playstation/31-diciembre-sera-dia-triste-para-jugadores-ps4-ps5-diversos-juegos-seran-retirados-tienda-otros-cerraran-sus-servidores",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Tags > Peores juegos 2026",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LTEtqNmsyNzFmT2c5SmtTNFdydmx0QnZ3YzJ5ZWFLVUtJdDNxNDlEaDU4RXNrd3RzamJKVVd4a3RXa3Z6R0h5YkpUYURoOWpNOVFjcm5hM296dw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=BM8wToqbClk"
+  },
+  {
     "id": 1798052415917,
     "fecha": "2026-12-23",
     "categoria": "Tecnología",
