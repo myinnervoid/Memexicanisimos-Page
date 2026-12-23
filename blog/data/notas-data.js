@@ -1,5 +1,49 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798015200001,
+    "fecha": "2026-12-23",
+    "categoria": "Gaming · Dossier",
+    "edicion": "Especial Zona Gamer · Team Cherry",
+    "es_especial": true,
+    "titulo": "Steelslayer: Team Cherry revela el segundo DLC gratuito de Hollow Knight Silksong para 2027",
+    "descripcion": "Apenas doce días después del estreno de Sea of Sorrow, Team Cherry libera el teaser de Steelslayer, segunda expansión gratuita para Hollow Knight: Silksong programada para 2027 que introduce a Steel Assassin Sharpe y su trío de cazadores en Pharloom.",
+    "narracion": "El cierre de 2026 ha redefinido el ritmo de producción de Team Cherry. Apenas doce días después de poner en manos de los jugadores Sea of Sorrow —la primera gran expansión gratuita de Hollow Knight: Silksong, estrenada el 11 de diciembre de 2026—, el estudio australiano sorprendió a la comunidad internacional el 23 de diciembre con una publicación navideña en su blog oficial acompañada por un avance de 47 segundos en YouTube. El video confirma el desarrollo de Steelslayer, la segunda expansión mayor de contenido para Silksong, programada para llegar de manera completamente gratuita en 2027 para todos los propietarios del título en PC, PlayStation, Xbox, Nintendo Switch y Nintendo Switch 2.\n\nPara dimensionar el alcance del anuncio conviene observar el punto de partida comercial y editorial del proyecto. Hollow Knight: Silksong debutó el 4 de septiembre de 2025 tras más de seis años de desarrollo hermético, colapsando pasarelas digitales en sus primeras horas y superando los siete millones de copias vendidas a nivel mundial hacia diciembre de 2025, cifra complementada por su base de usuarios en suscripciones. En la misma actualización de fin de año en la que presentó Steelslayer, Team Cherry informó además que la banda sonora íntegra de 15 pistas de Sea of Sorrow —compuesta por Christopher Larkin— ya se encuentra disponible en YouTube, junto con el despliegue del segundo parche de ajustes técnicos para la versión de PC.\n\nA nivel narrativo y jugable, Steelslayer marca un giro estructural respecto a su predecesora. Mientras Sea of Sorrow trasladó a Hornet fuera de los límites habituales para explorar un océano olvidado, islas solitarias y cavernas abisales, el nuevo paquete invierte el vector del conflicto: bajo el lema oficial «The sleeping blades have woken» («Las hojas dormidas han despertado»), la cacería desciende directamente sobre el reino de Pharloom. El eje del relato es un escuadrón de tres asesinos letales que persiguen a Hornet, liderados por Steel Assassin Sharpe.\n\nLa aparición oficial de Sharpe resuelve una de las deudas históricas más comentadas por los seguidores del universo Hollow Knight. El personaje fue concebido originalmente por Jaspal Boodram, patrocinador de la campaña original de Kickstarter, y había quedado fuera del lanzamiento base de 2025 para recibir un desarrollo dedicado que estuviera a la altura de su diseño. De acuerdo con el comunicado oficial de Team Cherry, la expansión no se limitará a los enfrentamientos contra este trío de estética metálica e industrial vinculada a la mitología de la Ciudad de Acero (Steel City): también integrará nuevos combates contra jefes de alta intensidad, herramientas adicionales para ampliar el arsenal táctico de Hornet, nuevas aventuras en Pharloom y una nueva partitura original firmada nuevamente por Christopher Larkin.\n\nEl análisis cuadro por cuadro del teaser de 47 segundos detonó de inmediato tres líneas principales de conversación y debate en foros especializados y redes sociales. En primer término, destaca el misterio del cuarto glifo: en la secuencia inicial, un localizador fija la máscara de Hornet como objetivo y despliega cuatro símbolos; sin embargo, el primero sufre una interferencia y se transforma en una «X», dejando activas únicamente las tres cápsulas de estasis de donde emergen los asesinos. Diversos analistas de lore plantean que ese fallo apunta a un cuarto miembro ausente, desactivado o derrotado previamente, abriendo hipótesis sobre un posible encuentro con una unidad corrupta o la obtención de un blasón metálico (Steel Crest).\n\nEn segundo lugar, jugadores y cronistas especializados contrastan la escala de ambas expansiones. Por un lado, un sector de la comunidad compara la premisa de Steelslayer —una fuerza externa que irrumpe en el mapa conocido para cazar a la protagonista— con expansiones centradas en incursiones y jefes como The Grimm Troupe en la entrega de 2017, anticipando duelos de precisión técnica muy exigente. Por otro lado, observadores de la industria destacan con cautela que, pese a la celeridad con la que Team Cherry anunció dos expansiones gratuitas en un mismo mes, el estudio se limitó a señalar que el contenido «se está cocinando en Cherry HQ» con una ventana genérica de 2027, sin comprometer un trimestre ni una fecha específica de estreno.\n\nCon este movimiento, Team Cherry consolida una estrategia post-lanzamiento atípica en el mercado actual de videojuegos: mantener expansiones de alto valor de producción sin microtransacciones ni pases de temporada de pago, extendiendo la conversación pública en torno a Silksong hacia su segundo año completo de vigencia comercial.",
+    "narracion_video": "Te lo resumo: Team Cherry sorprendió hoy veintitrés de diciembre de dos mil veintiséis al liberar el primer avance de Steelslayer, la segunda expansión gratuita para Hollow Knight Silksong, programada para llegar en dos mil veintisiete. El anuncio ocurre apenas doce días después del estreno de Sea of Sorrow, su primer contenido descargable sin costo, y confirma que el estudio australiano mantiene un ritmo histórico tras superar los siete millones de copias vendidas desde septiembre de dos mil veinticinco. Bajo la frase las hojas dormidas han despertado, el adelanto muestra la llegada a Pharloom de un trío de asesinos letales liderados por Steel Assassin Sharpe, personaje creado originalmente por un patrocinador de Kickstarter. El contenido sumará nuevos jefes, herramientas inéditas para el arsenal de Hornet y música original de Christopher Larkin. En foros, el detalle más debatido es un cuarto glifo que falla y se vuelve equis en pantalla, alimentando teorías sobre un cazador ausente. Visita memexicanisimos.com.",
+    "narracion_corta": "Te lo resumo: Team Cherry reveló hoy 23 de diciembre de 2026 el primer teaser de Steelslayer, la segunda expansión gratuita para Hollow Knight: Silksong prevista para 2027. Anunciada doce días después de Sea of Sorrow, la entrega introduce a Steel Assassin Sharpe y a su trío de asesinos en Pharloom junto a nuevos jefes, herramientas y música de Christopher Larkin. Visita memexicanisimos.com.",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte Especial de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=msTtB-a6p2E",
+    "fuentes": [
+      {
+        "nombre": "Team Cherry (YouTube Oficial): Hollow Knight: Silksong - Steelslayer Teaser (Estreno previsto en 2027)",
+        "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
+        "tipo": "Tráiler Oficial YouTube"
+      },
+      {
+        "nombre": "Team Cherry Blog Oficial: Holiday Sign Off 2026 — Anuncio de Steelslayer, banda sonora de Sea of Sorrow y parche 2 en PC",
+        "url": "https://www.teamcherry.com.au/blog/",
+        "tipo": "Comunicado Oficial del Estudio"
+      },
+      {
+        "nombre": "Gematsu: Hollow Knight: Silksong free expansion 'Steelslayer' announced for 2027 featuring Steel Assassin Sharpe",
+        "url": "https://www.gematsu.com/",
+        "tipo": "Cobertura de Industria"
+      },
+      {
+        "nombre": "Nintendo Life / Shacknews: Team Cherry reveals second free Silksong DLC Steelslayer days after Sea of Sorrow",
+        "url": "https://www.nintendolife.com/",
+        "tipo": "Prensa Especializada"
+      },
+      {
+        "nombre": "Comunidad r/Silksong: Análisis del teaser de Steelslayer, el cuarto glifo con 'X' y teorías sobre Steel Assassin Sharpe",
+        "url": "https://www.reddit.com/r/Silksong/",
+        "tipo": "Pulso de la Comunidad"
+      }
+    ],
+    "estado": "publicado"
+  },
+  {
     "id": 1797987630327,
     "fecha": "2026-12-22",
     "categoria": "Noticias México",
