@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798135214220,
+    "fecha": "2026-12-24",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Fiscalía CDMX investiga a Manelick de la Parra por presunto abuso sexual",
+    "descripcion": "La Fiscalía de la CDMX abrió de oficio una carpeta de investigación contra Manelick de la Parra Vargas por señalamientos de abuso sexual durante la infancia y adolescencia de las denunciantes. El caso, reportado por Quién y confirmado por La Jornada, coincide con el respaldo de la Academia Mexicana de Cine a tres cineastas y con el pronunciamiento de Mane de la Parra.",
+    "narracion": "La Fiscalía de la Ciudad de México abrió una carpeta de investigación de oficio contra Manelick de la Parra Vargas por señalamientos de presunto abuso sexual ocurridos, según los reportes, durante la infancia y la adolescencia de las denunciantes. La noticia fue publicada por Quién el 24 de diciembre de 2026 y confirmada por La Jornada, que precisa que se trata de denuncias por abuso sexual infantil. Hasta el cierre de esta edición, los cables consultados no reportan una determinación judicial ni una postura pública de Manelick de la Parra o de su defensa legal.\n\nEl expediente se abrió de manera oficiosa, es decir, sin que se requiriera una denuncia formal previa para que la Fiscalía iniciara la indagatoria. Este detalle procesal es relevante porque traslada la conversación pública —hasta ahora sostenida en testimonios y señalamientos en redes y medios— a una etapa formal de investigación. Los reportes no especifican el número de carpeta, la fiscalía específica que la integra ni las diligencias ordenadas hasta el momento. Tampoco se han dado a conocer el número de denunciantes, las fechas exactas de las denuncias ni las edades de las presuntas víctimas.\n\nEl caso se inscribe en un contexto más amplio de señalamientos sobre abuso sexual en la industria artística mexicana. En días recientes, la Academia Mexicana de Cine respaldó públicamente a las cineastas Abril Schmucler, Katina Medina Mora y Lucía Contreras tras testimonios de abuso. Los cables no detallan el contenido exacto de ese respaldo ni si la Academia emitió un pronunciamiento adicional sobre el caso de Manelick de la Parra. En paralelo, Mane de la Parra rompió el silencio sobre las acusaciones contra su padre; los reportes no reproducen el contenido exacto de su mensaje.\n\nColectivos y denunciantes han señalado la existencia de pactos de silencio y encubrimiento en la industria artística. Esa acusación, que no ha sido confirmada por autoridades ni por las instituciones mencionadas, forma parte del pulso social que rodea el caso. La apertura de una carpeta de investigación oficial eleva el tema de la denuncia mediática a procedimiento legal, lo que ha generado seguimiento social y mediático. En redes y foros, la conversación se centra en la responsabilidad de la industria del entretenimiento, en los protocolos de denuncia y protección, y en la expectativa de que la Fiscalía informe sobre diligencias, posibles citaciones y la situación jurídica de Manelick de la Parra.\n\nPara la industria, el caso mantiene la presión sobre los mecanismos de denuncia y protección en el medio artístico. La Academia Mexicana de Cine ya había respaldado a las cineastas que hablaron; ahora, la pregunta que queda en el aire es si ese respaldo se traducirá en protocolos institucionales o en pronunciamientos formales sobre el caso que involucra a Manelick de la Parra. Los cables consultados no reportan acciones legislativas ni pronunciamientos institucionales en curso.\n\nEn otro tema, el actor Horacio Beamonte murió a los 49 años tras 70 días hospitalizado. Según los reportes, solicitó una “muerte digna” por ortotanasia. Su madre, Lucero Campos, lo despidió con un mensaje en redes sociales: “Gracias por ser mi hijo”. Radio Fórmula reporta que el actor luchó contra el cáncer y que dejó un último mensaje nostálgico en redes. Los cables no especifican la causa exacta de muerte ni un parte médico oficial, y no se reporta una postura oficial de Televisa ni de la institución hospitalaria sobre el caso.\n\nEl fallecimiento de Beamonte abre el debate público sobre la ortotanasia y los derechos de los pacientes terminales en México. La conversación se centra en el derecho a una muerte digna y en los cuidados paliativos, sin que los cables registren declaraciones de autoridades sanitarias. Se espera que el caso mantenga la conversación sobre protocolos hospitalarios y decisiones anticipadas. No se reportan en los cables acciones legislativas ni pronunciamientos institucionales en curso.\n\nPara cerrar, YouTube lanzará para Navidad un concierto histórico de Jenni Rivera en Los Ángeles, como parte de la programación navideña de la plataforma, según Quinta Fuerza. Los cables no reportan posturas oficiales de YouTube ni de la familia de Jenni Rivera, tampoco declaraciones de críticos o analistas. No se registra un debate social específico sobre este estreno; la mención proviene de Quinta Fuerza como anuncio de programación. Se espera el estreno navideño en YouTube, sin que se hayan dado a conocer detalles sobre fecha exacta, horario, duración, contenido adicional, si es inédito o grabado, ni reacciones de la familia.",
+    "narracion_video": "Te lo resumo: la Fiscalía de la CDMX abrió carpeta de investigación contra Manelick de la Parra Vargas por presunto abuso sexual. La indagatoria surge de señalamientos ocurridos durante la infancia y adolescencia de las denunciantes. La carpeta fue reportada por Quién el veinticuatro de diciembre de dos mil veintiséis. En días recientes, la Academia Mexicana de Cine respaldó a las cineastas Abril Schmucler, Katina Medina Mora y Lucía Contreras tras testimonios de abuso. Mane de la Parra rompió el silencio sobre las acusaciones contra su padre. La Fiscalía actúa de oficio y aún no se reporta una determinación judicial ni una postura pública de Manelick de la Parra. Colectivos y denunciantes han señalado pactos de silencio y encubrimiento en la industria artística. El caso eleva la denuncia mediática a procedimiento legal y mantiene la presión, sobre protocolos de protección en el medio. Se esperan diligencias, posibles citaciones y definiciones sobre su situación jurídica. En otro tema, el actor Horacio Beamonte murió a los cuarenta y nueve años tras setenta días hospitalizado. Solicitó una muerte digna por ortotanasia, según los cables. Su madre, Lucero Campos, publicó: Gracias por ser mi hijo. El fallecimiento abre el debate sobre cuidados paliativos y decisiones anticipadas en México. Para cerrar, YouTube lanzará para Navidad un concierto histórico de Jenni Rivera en Los Ángeles. El estreno forma parte de la programación navideña de la plataforma. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: la Fiscalía de la CDMX abrió de oficio una carpeta de investigación contra Manelick de la Parra Vargas por presunto abuso sexual durante la infancia y adolescencia de las denunciantes. La noticia fue reportada por Quién el 24 de diciembre de 2026 y confirmada por La Jornada. La Academia Mexicana de Cine respaldó a las cineastas Abril Schmucler, Katina Medina Mora y Lucía Contreras, y Mane de la Parra rompió el silencio sobre las acusaciones contra su padre. No se reporta aún determinación judicial ni postura pública de Manelick de la Parra. Visita memexicanisimos.com",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Irina Baeva y sus vacaciones decembrinas; pasará la Navidad en ¡la Antártida!",
+        "url": "https://www.eluniversal.com.mx/espectaculos/irina-baeva-y-sus-vacaciones-decembrinas-pasara-la-navidad-en-la-antartida/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Fiscalía de la CDMX carpeta de investigación contra Manelick de la Parra por presunto abuso sexual",
+        "url": "https://www.quien.com/espectaculos/2026/12/24/fiscalia-de-la-cdmx-carpeta-de-investigacion-contra-manelick-de-la-parra-por-presunto-abuso-sexual",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Erik Rubín confronta a valet parking en la colonia Roma: “lo vi ECHANDO CARRERITAS en mi coche”",
+        "url": "https://news.google.com/read/CBMixgFBVV95cUxOSkVoaE5GRjBlWDZKSHBxckFseWxONm9FZWdtdm1lNERLc1dnS0tYNldoQlc2MFVkQkR2RkFOTmRUUXFoZEZfejFFa1NDQ0xJaXRxeEs3NWQ0LXZYbjktQ1UwbDh0VTRDcUZCQzZZZTdlSG9oc21OU050azJFQ0JFYXlDWjJERng3ZHoteDJLUHBlRFZYU28ySFZsQ3dmNm9wWGZxdzJ1SW1nWXJwMTZJZGZOVnRaLWZvbUREOEh5MGJVYjFVb2fSAdMBQVVfeXFMT2JOSm9RdFZRYm9fSVpBTjd5eFhKaEVjSXJ3Nmxzc2FTMUs5ZFE0WV9pMFRzRWNnZEJDbm44Z28yd3phZktWZ3ZCMkpQVE9YbmRrSkxaNnFuZGQyX1hSYzg0ZEN0Q05Qb1V3SUs0SXB0SkJWY082TTNFTlhabjhxZXVRV0Uxb0dFU2ozNHZiVVl0WVJmb0o4NjN1UmxrMGQ5UnZwM3gzaVM2MXUtXzFrOUtLVzZYSnVGQThQNGJNX0ZLMzFmTzh1dzVVSHlMeVkwVi1iNA?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: PT impulsa a Circe Camacho para buscar la reelección en Xochimilco; se medirá con perfil de Morena",
+        "url": "https://lachispa.mx/pt-impulsa-a-circe-camacho-para-buscar-la-reeleccion-en-xochimilco-se-medira-con-perfil-de-morena/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Entre extrañar lo que fue y empezar sin manual",
+        "url": "https://marieclaire.com.mx/extranar-pasado-empezar-sin-manual/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=extranar-pasado-empezar-sin-manual",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Rumi Carter se vuelve narradora de su padre Jay-Z",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOTlpSWM5VWgwS3l1U2lIN1FlTUNfVmJKeG1uVGxuV3B1SXczLW5mUDRRN01tQmh1akhGLWNXbGJEblYySzRycXp0QmN5WlkwQXU5WGdHZFZzOXBJRDBNV0MtaGY3Q1l4QzBXLTFhdUFCeHJ1dkpQbmhySEt1a0dwbHpxdS1VU09VT3Nfem40NGRjUXlXYWNqQlhKMnFPbVNjNjVSR1p4U1U?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: María León, una Navidad de dulces sorpresas",
+        "url": "https://www.eluniversal.com.mx/espectaculos/maria-leon-una-navidad-de-dulces-sorpresas/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: ¿Quién fue la reina del Method Dressing 2026? Ellas llevaron los mejores looks a las alfombras rojas",
+        "url": "https://www.quien.com/moda/2026/12/24/quien-fue-la-reina-del-method-dressing-2026-ellas-llevaron-los-mejores-looks-a-las-alfombras-rojas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: ¿Quién era el actor Horacio Beamonte que falleció tras solicitar una “muerte digna” por ortotanasia?",
+        "url": "https://news.google.com/read/CBMiogFBVV95cUxQMWV6VVI4NXJ0bVRWc2J6Vng0T2V4dDhEZEdoemw4WXNGbjBRWGJFU2RKSWY0T0NTLXp2UDJGWHhRRlcweXotUUIzbzROR2NYaUZibWpnZnVzUDhKbWlWOWxqMXZnRVM4bUM5dVdSSXJCSVdkdGtxMVZWN3dGSFowdktOSkdZVFJua24tSG9VWll0WXc4djJIenctRG4xdkxlMnc?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Catherine Pollard será la primera mujer al frente de la ONU; asumirá como secretaria general interina en enero",
+        "url": "https://lachispa.mx/catherine-pollard-sera-la-primera-mujer-al-frente-de-la-onu-asumira-como-secretaria-general-interina-en-enero/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Rauw Alejandro confirma que es padre junto a Valeria Alejandra: Todos los detalles",
+        "url": "https://marieclaire.com.mx/rauw-alejandro-presenta-primer-hijo-pareja/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rauw-alejandro-presenta-primer-hijo-pareja",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Sasha Sokol reacciona a la \"confesión\" de Luis de Llano de no tener dinero para pagarle",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb21SVHhfQm8xOWFpeFRBUWxndnVmNWJzaTlkSld0aTUyb2tXTmd5dzctOExOcFBKOGM5Ym16Z2VHQTZ3dmdjaDA0STZVdWs5dXNYTDZVWEJoZzJ4LW1LUElwOHdGR0NZZUxEWXpkZjkyVF9Kbl9SU0ZjNS1MRERTZzdRQkZyWTdJbWw5QlZoWHQ3TmtvQnp1RE95SVAyNHB0TFZvOHkyUVJPZ2xMNEJUX2JYTWxpTVJQSzE5Zm1ORVV4VXZ1Y2FJeHJMVzVrNGRNSmxvR2tFQXQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Nicolás Haza revive la ilusión de la niñez",
+        "url": "https://www.eluniversal.com.mx/espectaculos/nicolas-haza-revive-la-ilusion-de-la-ninez/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Minnie West publica doloroso mensaje sobre la ausencia de su mamá en Navidad",
+        "url": "https://www.quien.com/espectaculos/2026/12/24/minnie-west-publica-doloroso-mensaje-sobre-la-ausencia-de-su-mama-en-navidad",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=oaOqAHeGQ9o"
+  },
+  {
     "id": 1798074027906,
     "fecha": "2026-12-23",
     "categoria": "Noticias México",
