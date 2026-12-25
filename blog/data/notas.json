@@ -1,5 +1,93 @@
 [
   {
+    "id": 1798225211533,
+    "fecha": "2026-12-25",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "México abre consulta para licitar espectro 5G en 2027; IA y chips en la agenda",
+    "descripcion": "El regulador mexicano de telecomunicaciones inició la consulta pública para licitar cinco bandas de espectro 5G en 2027. En paralelo, Mariana Benítez plantea una ley de IA para ese mismo año y se advierten represalias chinas en tierras raras por la ley de chips de Estados Unidos.",
+    "narracion": "El regulador mexicano de telecomunicaciones abrió una consulta pública como paso previo a la licitación de espectro para 5G que se realizará en 2027. Las bandas consideradas son 600 MHz, 800 MHz, PCS, 2.5 GHz y 3.5 GHz, que abarcan espectro de baja, media y alta frecuencia. La consulta pública define las condiciones para la futura licitación, y el siguiente paso verificable es el desarrollo de la consulta y la publicación de las bases de licitación.\n\nLa noticia se publica en un contexto de discusión sobre conectividad y despliegue de redes en México, y coincide con la conversación social sobre internet gratuito y servicios digitales. Para la audiencia, implica expectativas sobre cobertura, velocidad y servicios móviles; para la industria, obliga a preparar propuestas y revisar las condiciones de las bandas. No se registran en los cables posturas críticas o de analistas sobre esta licitación; la postura oficial es que el regulador impulsa la consulta pública para ordenar el proceso y definir condiciones de las bandas.\n\nEn paralelo, Mariana Benítez plantea una ley de inteligencia artificial para 2027. La propuesta se enmarca en el debate sobre regulación de IA que también aparece en declaraciones de Sam Altman, CEO de OpenAI, sobre un punto de inflexión y la necesidad de más regulación. En el pulso social se registran temas como '2026: el año de los agentes de IA' y 'De comprar con inteligencia artificial a pagar con monedas digitales'. No se registran en los cables posturas críticas o de analistas sobre la propuesta de Mariana Benítez; el contraste disponible es el debate social sobre la necesidad de más regulación de IA, expresado por Sam Altman, frente a la propuesta legislativa en México. La propuesta legislativa podría definir reglas para el desarrollo y uso de IA en México. El siguiente paso verificable es conocer el contenido formal de la iniciativa y su trámite legislativo; por ahora el cable solo reporta el planteamiento para 2027.\n\nAdemás, se advierten represalias chinas en tierras raras por la ley de chips de Estados Unidos. La nota vincula la posible represalia con el sector de tierras raras y la legislación estadounidense sobre chips. No se registran en los cables posturas oficiales, críticas o de analistas sobre esta advertencia, ni debate social específico sobre este tema en el pulso social del día. Tampoco constan en los cables implicaciones detalladas ni siguientes pasos verificables.\n\nEl pulso social registra temas como la Ley de Pagos Digitales en México, los retos de la industria financiera ante compras con IA y monedas digitales, el año de los agentes de IA, la advertencia de Sam Altman sobre regulación de IA, una función de WhatsApp para avisar de estafas y la ampliación de internet gratuito de la CFE. Estos temas conectan con la conversación sobre conectividad y servicios digitales que enmarca la licitación 5G y la propuesta de ley de IA. No se registran posturas críticas o de analistas en los cables sobre estos temas de pulso social; solo se documentan los titulares y su presencia en la conversación.",
+    "narracion_video": "Te lo resumo: México abre consulta pública para licitar espectro cinco G en dos mil veintisiete. El regulador mexicano de telecomunicaciones prepara el proceso con cinco bandas: seiscientos megahercios, ochocientos megahercios, PCS, dos punto cinco gigahercios y tres punto cinco gigahercios. La consulta define condiciones para la futura licitación. Para la audiencia implica expectativas sobre cobertura, velocidad y servicios móviles. Para la industria obliga a preparar propuestas y revisar las condiciones de las bandas. El siguiente paso verificable es el desarrollo de la consulta y la publicación de las bases. No se registran posturas críticas en los cables. El tema conecta con la conversación social sobre conectividad y servicios digitales en México. En paralelo, Mariana Benítez plantea una ley de inteligencia artificial para dos mil veintisiete. La propuesta se enmarca en el debate sobre regulación de inteligencia artificial, que también aparece, en declaraciones de Sam Altman, director ejecutivo de OpenAI, sobre un punto de inflexión y la necesidad de más regulación. El siguiente paso es conocer el contenido formal de la iniciativa y su trámite legislativo. Además, se advierten represalias chinas en tierras raras por la ley de chips de Estados Unidos. La nota vincula la posible represalia, con el sector de tierras raras y la legislación estadounidense sobre chips. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: México abre consulta pública para licitar espectro 5G en 2027 con cinco bandas: 600 MHz, 800 MHz, PCS, 2.5 GHz y 3.5 GHz. La consulta define condiciones para la futura licitación. En paralelo, Mariana Benítez plantea una ley de IA para 2027, en un debate donde Sam Altman pide más regulación. Además, se advierten represalias chinas en tierras raras por la ley de chips de EU. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Los GLP-1 como Ozempic podrían reducir el impacto ambiental de la industria alimentaria, pero no todo es “comer menos”",
+        "url": "https://es.wired.com/articulos/los-glp-1-como-ozempic-podrian-reducir-el-impacto-ambiental-de-la-industria-alimentaria-pero-no-todo-es-comer-menos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: México realizará licitación 5G en 2027",
+        "url": "https://dplnews.com/mexico-realizara-licitacion-5g-en-2027/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "MILENIO: Inteligencia artificial: Mariana Benítez plantea ley para 2027",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSy0xcXU5cGpWZnhEVnVibi1fWFA3TTNOQU5PWjR1NHVOOUMzRVhqQTA2WXVfdjBzbTFMUXR3WmRhUmF0cGRnWjg0aXRhZGtkckliWDkzc1hHS0lwWU1VQ1VPX2ZvZ0NFcnFEc0lreWdHUnVDaU5tVUJ1NmQzQWZWdktMbHRPNWNabThxSnNBeDNldUVhT2M0Sl9qU3pmcy14cEFPNHRxM0xGZXg5OG1JUGlCb9IBswFBVV95cUxNaWVkcTdiaXItV0dtR09Ja2FXekJ1cEZYQmJNNEJqb21Cc25GTF9GdmRyV0JLWUdKb0FpR2ZBRU4tUlRoenQ0VmZNRGo1QVZXLUk5ZUFNM2Z4TlNwU09LUGVvTVNmMmh5NjlaUFRDMy16aVNDZnpiQWJ2dEpRVndmdDdNV0lybk9DMklnWmFPVDZGN1hSRGFuTUZya2FOeTBMYTByUjhiMFlVMGNOOTV3T0ZfYw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Alguien analizó la ciencia detrás de los Paketaxo y descubrió algo: los sabritones siempre estarán hasta arriba",
+        "url": "https://www.xataka.com.mx/otros-1/alguien-analizo-ciencia-detras-paketaxo-descubrio-algo-sabritones-siempre-estaran-arriba",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: ¿Abren los bancos el 31 de diciembre y 1 de enero? Así operarán durante la semana de Año Nuevo en México",
+        "url": "https://expansion.mx/finanzas-personales/2026/12/24/abren-bancos-31-de-diciembre-1-enero-semana-ano-nuevo-mexico",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Las palomas tienen un sistema de alerta silencioso que la ciencia acaba de descifrar",
+        "url": "https://es.wired.com/articulos/las-palomas-tienen-un-sistema-de-alerta-silencioso-que-la-ciencia-acaba-de-descifrar",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil &#124; Em nova decisão, presidente da Anatel mantém restrição a ligações em massa",
+        "url": "https://dplnews.com/brasil-em-nova-decisao-presidente-da-anatel-mantem-restricao-a-ligacoes-em-massa/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Forbes México: Advierten represalias chinas en tierras raras por ley de chips de EU • Internacional",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVA3bWdFYmNiVkRyWm5ENnRubmwtRFR2TjdXcUNFOVBfWGhqWkFoVERVczZMY29zYnZxRU5uZEd6N1lKX08tLUVoaEpEY0t6UlhBcGtKNkRlRVJVa01EOHk4NThxc3dBUmhLMjdMc1NWZkdJejJTckx2R1ZyVFRkcFBjOTBSdm1IVHVpVjMtSDVJRzUtZmc?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Los satélites no dejan lugar a dudas: Rusia reforzó un puente, y un dron de Ucrania hizo realidad la ciencia ficción",
+        "url": "https://www.xataka.com.mx/seguridad/satelites-no-dejan-lugar-a-dudas-rusia-reforzo-puente-dron-ucrania-hizo-realidad-ciencia-ficcion",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Slim salió de compras en 2026, fue por empresas en Brasil y Perú y lanzó una apuesta millonaria por el petróleo mexicano",
+        "url": "https://expansion.mx/empresas/2026/12/24/carlos-slim-compras-empresas-mexico-2026",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Un pequeño búho viajó escondido en un árbol de Navidad hasta Nueva York y su historia inspiró a Disney",
+        "url": "https://es.wired.com/articulos/un-pequeno-buho-viajo-escondido-en-un-arbol-de-navidad-hasta-nueva-york-y-su-historia-inspiro-a-disney",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Brasil registra recorde de quase R$ 36 bilhões em receitas internacionais com serviços de telecomunicações e tecnologia",
+        "url": "https://dplnews.com/brasil-registra-recorde-de-quase-r-36-bilhoes-em-receitas-internacionais-com-servicos-de-telecomunicacoes-e-tecnologia/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "UnoTV: Santa Tracker 2026: Papá Noel completa su recorrido, ¿a qué hora llegó a México?",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWVdhVl9rRFo2SG84OTlPVlVvV0FFMkk2Y2luOWlwc3p0eGQ1b0VPV1pOWFo5TU56RDdud25Fc01mc3lGaV9XZUR3V19TY3puMEV3YV9MVFppMFlFVWpjX1poVGFZTFRYUjA1cE8teHc2REMtNUxJOTV1NVpuZzBwM0I0MUEwdU5UQkRBbExVcmlCUXB0QnpKdXllVm1BT0ZfRkxHNl8xU0paRkMycXRQM19MN0NxRnhTV2lIVDd5YkZnN0FMVGs0WVhTN2R0RFBRNUpNTWhR?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Una empresa contrató a un detective para seguir a un empleado que atendía su propio negocio mientras hacía home office. Ahora está despedido",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/empresa-contrato-a-detective-para-seguir-a-empleado-que-atendia-su-propio-negocio-home-office-ahora-esta-despedido",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=9OtRLQ5xqLM"
+  },
+  {
     "id": 1798221610691,
     "fecha": "2026-12-25",
     "categoria": "Farándula",
