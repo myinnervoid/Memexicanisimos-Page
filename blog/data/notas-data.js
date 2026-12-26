@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798308011461,
+    "fecha": "2026-12-26",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Harry Potter en México: espera de nueve días para el capítulo 3 y reacciones divididas",
+    "descripcion": "La nueva serie de Harry Potter ya estrenó sus primeros capítulos con reparto y calendario confirmados, pero en México el tercer episodio tardará nueve días en llegar. Las reacciones en redes van de lo magnífico a lo decepcionante, mientras una novela de Foenkinos y un documental de Radcliffe alimentan el interés por la franquicia. En otros temas, Luisito Comunica se compromete y Enrique 'el Perro' Bermúdez es hospitalizado.",
+    "narracion": "La nueva serie de Harry Potter ya estrenó sus primeros capítulos y tiene reparto y calendario de estreno confirmados, según Google News MX. Sin embargo, para la audiencia mexicana el calendario no es uniforme: el capítulo 3 tardará 9 días en llegar, de acuerdo con TV Azteca Jalisco, que indica que la fecha y hora exactas están por confirmar. La plataforma y los responsables de la producción optaron por un estreno escalonado por episodios, una decisión que administra la conversación social pero que también impone una espera concreta a los espectadores del país.\n\nEn redes sociales, las reacciones a la serie van de lo magnífico a lo decepcionante, según Excélsior. El cable no detalla comentarios específicos ni citas textuales de críticos o usuarios, pero sí registra una polarización que acompaña el estreno. No se especifica una postura oficial de la empresa sobre las críticas; la información disponible se limita a confirmar el calendario y a constatar la división de opiniones.\n\nEl fenómeno no se agota en la pantalla. David Foenkinos imagina en una novela la vida del niño que llegó a la última ronda del casting de Harry Potter y perdió el papel ante Daniel Radcliffe, según Quién. La obra explora una herida de casting que, décadas después, sigue alimentando el interés por la franquicia. No constan en los cables el título, la editorial ni la fecha de publicación de la novela.\n\nEn paralelo, Daniel Radcliffe produjo un documental sobre David Holmes, su doble durante una década, tras un accidente durante el rodaje de Harry Potter, según Quién. El cable no especifica la naturaleza del accidente ni el nombre del documental, pero el proyecto añade una capa de memoria industrial y personal a la conversación sobre la saga. Ambos temas satélite —la novela y el documental— amplían el interés por la franquicia más allá del estreno escalonado.\n\nEl pulso social se concentra en la espera y en la división de opiniones. Usuarios expresan reacciones que oscilan entre lo magnífico y lo decepcionante, sin que los cables detallen comentarios específicos. Para la audiencia mexicana, el calendario implica esperar 9 días para el tercer capítulo; para la industria, el caso muestra cómo las plataformas administran la conversación social con estrenos escalonados. Sigue el desempeño de la serie y las reacciones de los usuarios.\n\nEn otro tema, el creador de contenido Luisito Comunica se comprometió con Arianny Tenorio, según Radio Fórmula. La noticia generó críticas en redes por el anillo de compromiso, que según Radio Fórmula aseguran es de un joyero mexicano. No se especifica una postura oficial de los involucrados sobre las críticas; la postura crítica proviene de usuarios en redes que cuestionan el origen del anillo. El caso muestra cómo las figuras de internet enfrentan escrutinio público por sus decisiones personales y de consumo. Sigue la respuesta de los involucrados y la conversación en redes sobre el anillo y el compromiso.\n\nFinalmente, Enrique 'el Perro' Bermúdez terminó hospitalizado de emergencia en plena Navidad, según TVNotas. Su estado de salud no se detalla en el cable. No hay posturas en contraste ni pulso social específico registrado en los cables sobre este tema. Sigue la evolución de su estado de salud y cualquier comunicación oficial.",
+    "narracion_video": "Te lo resumo: la serie de Harry Potter llega a México, con capítulos escalonados y divide reacciones en redes. La nueva serie ya estrenó sus primeros capítulos, con reparto y calendario confirmados, según Google News México. En México, el capítulo tres tardará nueve días, en llegar, de acuerdo con TV Azteca Jalisco, que indica fecha y hora por confirmar. En redes sociales, las reacciones van de lo magnífico a lo decepcionante, según Excélsior. La plataforma y los responsables optaron por un estreno escalonado por episodios, mientras no se especifica una postura oficial sobre las críticas. El tema del casting y el doble de Daniel Radcliffe alimentan el interés por la franquicia. David Foenkinos imagina en una novela la vida del niño que perdió el papel, ante Radcliffe, y Radcliffe produjo un documental sobre David Holmes, su doble durante una década, tras un accidente en el rodaje. Sigue el desempeño de la serie y las reacciones de los usuarios. En otro tema, Luisito Comunica se comprometió con Arianny Tenorio, según Radio Fórmula. Usuarios criticaron el anillo de compromiso y aseguran que es de un joyero mexicano. El caso muestra cómo las figuras de internet enfrentan escrutinio público por sus decisiones personales y de consumo. Sigue la respuesta de los involucrados y la conversación en redes. Finalmente, Enrique el Perro Bermúdez terminó hospitalizado de emergencia en plena Navidad, según TVNotas. Su estado de salud no se detalla en el cable. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: la serie de Harry Potter ya estrenó sus primeros capítulos con reparto y calendario confirmados, pero en México el capítulo 3 tardará 9 días en llegar, según TV Azteca Jalisco. Las reacciones en redes van de lo magnífico a lo decepcionante, según Excélsior. Una novela de Foenkinos y un documental de Radcliffe sobre su doble alimentan el interés. Luisito Comunica se comprometió con Arianny Tenorio y critican el anillo por su origen. Enrique 'el Perro' Bermúdez fue hospitalizado en Navidad. Visita memexicanisimos.com",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Mónica Noguera llora la muerte de su padre; la conductora lo despide con emotivo video: \"El único amor de mi vida, mi papi\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/monica-noguera-llora-la-muerte-de-su-padre-la-conductora-lo-despide-con-emotivo-video-el-unico-amor-de-mi-vida-mi-papi/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: El niño que casi fue Harry Potter: la novela que imagina la vida del rival de Daniel Radcliffe",
+        "url": "https://www.quien.com/cultura/2026/12/26/numero-dos-david-foenkinos-novela-harry-potter",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: María Victoria reaparece en Navidad; así luce a sus 103 años de edad",
+        "url": "https://news.google.com/read/CBMiwAFBVV95cUxNRWlrcUIxQ3JKM25Ndk9QNFFLd0ZjRTE4bFJtZ3VqenlGSWNvLTZIeFdIUHlxdUhiZ1VMSE5Ic2d6emU2bGZUV1hFOEF5M3Vjenk4dWlsQm5Ra0xMQ2FBa01PV2lwUHQzMjNMNGROLU9kMzB2cWtnLTlkZU9DU21tX2dYNG1jNXFUVFFmczFnNDN3YmlpZUFjV2tfc2E2TEdCclJkYTdrQU93dGVrWVViRHVuNWF4b2Q5LVF6Z2ZfNVM?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Operativo Navideño en Yucatán deja cinco accidentes y dos lesionados",
+        "url": "https://lachispa.mx/operativo-navideno-en-yucatan-deja-cinco-accidentes-y-dos-lesionados/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: José Madero abre su propio museo",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa2t2NWcyZUFFRU9aQURQb3MySFRTdGhpdjY4YVpPak1udTFpQXNQVWh4VXlSWnZwcXVLX1dVUlh6VTIyXzBuTEpKOW9TU25KMU90YzdTUXF2UDJ6cjRLNEtMZFFKcmt2QkJESDJJdWVyM3IyYUsyaERlUW5YSUZpR3NfX1o5Z1BDOGZJSFI0TmpCUQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: A 10 años de la muerte de George Michael, \"Last Christmas\" alcanza un récord histórico en las listas musicales",
+        "url": "https://www.eluniversal.com.mx/espectaculos/a-10-anos-de-la-muerte-de-george-michael-last-christmas-alcanza-un-record-historico-en-las-listas-musicales/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Los trajes de baño que las celebs hicieron virales en 2026 y que puedes llevar en tus vacaciones",
+        "url": "https://www.quien.com/moda/2026/12/26/los-trajes-de-bano-que-las-celebs-hicieron-virales-en-2026-y-que-puedes-llevar-en-tus-vacaciones",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: ¿Quién es quién en la nueva serie de Harry Potter?; conoce el reparto y el calendario de estreno de los episodios",
+        "url": "https://news.google.com/read/CBMi0gFBVV95cUxQaEVDa0pwWDUxNFFMYU00RnBFY0gwcnpPOFUzM3dnRDctMnVDX3ptcmVHWlZDcUgzbzgyb3QxcDZHRlRSaVRuTGFJLWV0WUR6QWhxZVNxM0FsNXhrbXdVQVF3MU1UdUJCcC1tN25taDByeG13RHY3T0RHQUU5eWJFTDR5VjA4V215bTFlM1J4TWI2WDJLc19aV3VVbVplQzVjWHY4d1V3cy1YQUlRd0NONWJSdGVxd0dmLVhYZ1FUN2NhRkhhbHc0RTNjay1HTEpWYlE?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Trágica Navidad en Dzilam González: joven de 26 años hallada sin vida",
+        "url": "https://lachispa.mx/tragica-navidad-en-dzilam-gonzalez-joven-de-26-anos-hallada-sin-vida/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Rosalía apoya causa benéfica",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0FJeGFxYjBib3JtR3pTaHduU3V6NndrRkl3bjZISFdSUnBsOVpzTjlBQW5XOFN3Njlaa19BX1ZCaS1HMmUwTktpVmV4ZEJvaU1WZkJWalROTmZzYlFIcWZIR3JOR2tyaDJOeGRIdjhGN1ZMVnJ2blM0V09FcTZnWU45TFRLQk00Mm81Qg?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Metaleros de ON, por la paternidad consciente",
+        "url": "https://www.eluniversal.com.mx/espectaculos/metaleros-de-on-por-la-paternidad-consciente/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: El accidente del doble de Harry Potter que cambió su vida: Daniel Radcliffe produjo un documental sobre su historia",
+        "url": "https://www.quien.com/espectaculos/2026/12/26/david-holmes-accidente-doble-harry-potter-documental",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: ¿Michelle Salas reúne a la dinastía Pinal? Tres generaciones de mujeres de su familia posan juntas en su felicitación navideña | FOTOS",
+        "url": "https://news.google.com/read/CBMipAJBVV95cUxPTzNULVhRMnNQTlpaZUNpX3pDQkxtWWxmdDAxTFJoRXVzbnpuemRBb2wyejA2Z0dINVhtWHlRSkdVTy1WR0ZPM180dlo4RGozQ200SF9nSURXdjhCMGJRVmZvSVc4SHNleGdYa0lFOWtLNkhpNTlMZGZEdEpKSTlHLWR4Y2pQRUlvcVJyU2RpUnA0ci1XNFE0RlVUaWJReS1RQmlpSFQwczNFR2FxMjVmN1l0T1pWOTc4RUZiU3dmQkdnNXE2YVpMdXZuaDQ4Zm5yUnd2elRZR0ZHVjV6WUo3SmhxUTFONkFNaDhRRzRueEh1dzZ1TXhWWXl6OXg0TWhFd2VGODFWaEZJcUlSUHhDYUVOM3NPMDctSERWSkY0SllmUWt6?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Incendio consume parte del techo de guano de una vivienda en Maxcanú",
+        "url": "https://lachispa.mx/incendio-consume-parte-del-techo-de-guano-de-una-vivienda-en-maxcanu/",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=SNWyp-vIMaM"
+  },
+  {
     "id": 1798246838660,
     "fecha": "2026-12-25",
     "categoria": "Noticias México",
