@@ -1,5 +1,93 @@
 [
   {
+    "id": 1798311615606,
+    "fecha": "2026-12-26",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Bachillerato Nacional suma 156 mil lugares y apuesta por IA y Robótica",
+    "descripcion": "La ampliación de la oferta educativa en el Bachillerato Nacional incluye 156 mil nuevos lugares y carreras de Inteligencia Artificial y Robótica, sin dependencia responsable, calendario ni entidades confirmadas. Zoho advierte sobre mayores costos de IA para empresas en México, mientras robots con IA se prueban en fábricas alemanas. El pulso social tecnológico abarca pagos digitales, protección de menores, electromovilidad y conectividad.",
+    "narracion": "El Bachillerato Nacional ampliará su oferta con 156 mil lugares adicionales y orientará parte de su currícula hacia carreras de Inteligencia Artificial y Robótica, según informó Publimetro México. La medida se presenta como una modernización de la educación media superior, pero el cable no especifica la dependencia responsable, el calendario de implementación ni las entidades federativas donde se abrirán los nuevos lugares. Tampoco se cita a un vocero oficial ni se recogen críticas de analistas o afectados. La educación media superior es un tema de alta resonancia social en México, y la conversación sobre modernización de gobiernos y tecnologías para 2027, reportada por Sociedad Noticias, conecta con la demanda de formación técnica en inteligencia artificial y robótica. Queda por verificar la distribución territorial de los lugares y el impacto en la infraestructura educativa.\n\nEn el ámbito empresarial, Zoho advirtió que la adopción de inteligencia artificial representará mayores costos para las empresas en México, según el cable de 24-horas. La firma de software no detalló montos, plazos ni causas específicas del encarecimiento. La advertencia impacta los presupuestos de tecnología y la velocidad de adopción de IA en el país. El tema se vincula con la conversación sobre tecnologías que transformarán los hogares en 2027, reportada por El Economista, y con la modernización gubernamental basada en IA. No se recogen réplicas, cuestionamientos ni posturas de usuarios o expertos en el cable. Queda por verificar el detalle de costos, los sectores más afectados y las recomendaciones de Zoho.\n\nEn el plano internacional, robots con inteligencia artificial pondrán a prueba su resistencia en fábricas alemanas, según eltiempomx.com. El cable no especifica empresas participantes, fechas ni métricas de la prueba. El tema se relaciona con la conversación sobre automatización y robótica, pero sin datos de reacciones sociales. Queda por verificar empresas, fechas, métricas y resultados.\n\nEl pulso social tecnológico del día incluye varios temas. La Ley de Pagos Digitales en México aparece en una pieza explicativa de Gob MX, sin un hecho noticioso nuevo en el cable. Las reformas para proteger a menores en entornos digitales fueron reportadas como aprobadas por Talla Politica, sin detalle de su contenido. Vemo integró sus cuatro negocios bajo una nueva identidad para impulsar la electromovilidad en México, según Sociedad Noticias. Telcel ofrece un paquete de internet por 100 pesos, reportó El Informador. La CFE robustece su política comercial en beneficio de 50 millones de usuarios, según Almomento.mx. Australia avanza en restricciones digitales, con avances y desafíos, reportó El Diario de Coahuila. No se recogen posturas críticas ni oficiales textuales en estos cables. Queda por verificar detalles, alcance y calendario de cada iniciativa.\n\nEn el contexto tecnológico complementario, WIRED en Español recomienda gestores de contraseñas para PC, Mac, Android, iPhone y navegadores. Expansión lista nueve gadgets para 2027, desde portarretratos digital hasta gafas inteligentes. Gentlr es una startup ficticia que promociona una película de terror sobre rupturas con IA, según WIRED. El papa León XIV alertó nuevamente sobre riesgos de la IA, sin datos duros nuevos, reportó Telemundo. Google habilitó su Santa Tracker para monitorear el recorrido de Santa Claus, según Expansión. Oxxo abrió en la sala de espera de la Terminal 2 del AICM, previo al Mundial 2026, reportó Xataka México. No hay contraste documentado en estos cables. Queda por verificar detalles de cada producto o declaración.",
+    "narracion_video": "Te lo resumo: el Bachillerato Nacional suma ciento cincuenta y seis mil lugares y apuesta por carreras de Inteligencia Artificial y Robótica. La nota, publicada por Publimetro México, informa que esta ampliación busca modernizar la educación media superior. Sin embargo, el cable no especifica la dependencia responsable, el calendario de implementación ni las entidades donde se abrirán los lugares. Tampoco se cita un vocero oficial ni se recogen críticas de analistas. El pulso social conecta con la conversación sobre modernización de gobiernos y tecnologías, para dos mil veintisiete, así como con la demanda de formación técnica en inteligencia artificial y robótica. La educación media superior es un tema de alta resonancia en México. Queda por verificar la distribución territorial de los lugares y el impacto en la infraestructura educativa. En un segundo tema, Zoho advierte que la inteligencia artificial será más costosa, para las empresas en México. La firma de software no detalla montos ni plazos, pero la advertencia impacta los presupuestos de tecnología y la velocidad de adopción. Finalmente, robots con inteligencia artificial pondrán a prueba su resistencia, en fábricas alemanas, sin que el cable especifique empresas, fechas ni métricas de la prueba. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: el Bachillerato Nacional suma 156 mil lugares y apuesta por IA y Robótica, sin dependencia, calendario ni entidades confirmadas. Zoho advierte que la IA será más costosa para empresas en México, sin montos ni plazos. Robots con IA se prueban en fábricas alemanas, sin empresas ni métricas. El pulso social incluye pagos digitales, protección de menores, electromovilidad y conectividad. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Los secretos que devela la ciencia sobre una gran migración antigua que transformó África para siempre",
+        "url": "https://es.wired.com/articulos/los-secretos-que-devela-la-ciencia-sobre-una-gran-migracion-antigua-que-transformo-africa-para-siempre",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Sociedad Noticias: Inteligencia artificial e integración tecnológica marcarán la modernización de los gobiernos en este 2027",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMTNHanl1aW9MV0doMnBEZUFHSnpwYVpBai1XaUgzZDFPdDhwTTNxbUlTWEFUaXhEdTRIamxYUU0xRDR1WUFRRkV4UG11VDdqNlNqRVRjZVZScE5DQVJ0UzZXOGtlTE9NazlOS1ZpZzJkVW4tTURKa1lBaVdfOEUyM2x2YmgxRFZsOEJjdXFKSzVHUk9DQW5kaGx6ZzFuYUx4ZE5NTFYxMFg5UUlLVHFyaWtkN1VfNFhSLUhGUWVPLTRNSjVrX082WEk4VEVmNmNKbUxjSmxCcTM5dGpXNXlJZg?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Tu papá no estaba viendo la televisión con los ojos cerrados: esto pasa en su cerebro cuando se queda dormido",
+        "url": "https://www.xataka.com.mx/medicina-y-salud/tu-papa-no-estaba-viendo-television-ojos-cerrados-esto-pasa-su-cerebro-cuando-se-queda-dormido",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Horario de Sam’s Club y Costco el 25 de diciembre, ¿hasta qué hora abren las sucursales en México?",
+        "url": "https://expansion.mx/empresas/2026/12/25/abre-costco-sams-hoy-25-de-diciembre",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Los mejores gestores de contraseñas para proteger tu vida digital",
+        "url": "https://es.wired.com/articulos/los-mejores-administradores-de-contrasenas-para-proteger-tu-vida-digital-gestores-claves",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Publimetro México: Bachillerato Nacional suma 156 mil lugares y apuesta por carreras de Inteligencia Artificial y Robótica",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYWEycFpNVXNBN3VuUEQ4QWRIUUpseEQ2Nmh6d2NWRFcxanFpNG44aWpxWmVJNEhKZWczLVVraWVaZ0pkb1JtOGJ3SG5hZ3ZMWC1HOVhKLUVya1B3eHRGTzhCSlJmbEVTT0RZUW1YVFpZZ1ZoaTl2LXlCSi0yRkdURmNBRjRsNkpsRjlBT3pCTnJfd0tFVC1wNlhCRkhUOFVFOFNveTJYM0Yzd05iazlFNzVyNWEtUDJnd3lsQ1NmVXc0a0piY0dqZE91VEdJVEpYNHVxUWxfbHFYMFVFUHcyaUZaRFFvbC1UX0E?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: El día que Oxxo logró colocar una de sus tiendas en una de las zonas más transitada de México: la terminal 2 del AICM",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/dia-que-oxxo-logro-colocar-sus-tiendas-zonas-transitada-mexico-terminal-2-aicm",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Nueve gadgets que no necesitas, pero que agradecerás tener en 2027",
+        "url": "https://expansion.mx/tecnologia/2026/12/25/gadgets-para-autorregalarte-2027",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Una falsa startup nos quiere dar una lección: no puedes delegar tu vida amorosa a la IA",
+        "url": "https://es.wired.com/articulos/una-falsa-startup-nos-quiere-dar-una-leccion-no-puedes-delegar-tu-vida-amorosa-a-la-ia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "24-horas: La inteligencia artificial será más costosa para las empresas en México: Zoho",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcUg0WTRHeGc4ckJEUVFESEpVRk4wQ1hVZ3BQalppZjZBM1hCWjYwZnVySWFxVENLUXh0cU1OWWl3YjNPRnM1TTNFdW1xWDVzcHZOcGwxTE1Jak1tRHBwOE56MjJyVlhFYzdHQnJvYmY5TnBjcTVmWEtMM29BY2UtOEhfZzNtaVN2LTBSYVlWZERLWk85RkItOHhfam1hdkdoR3NIRHBLSUYzdw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: CDMX castiga a padres y madres por ser deudores alimentarios con cárcel y multas de hasta 46 mil pesos",
+        "url": "https://www.xataka.com.mx/legislacion-y-derechos/cdmx-castiga-a-padres-madres-ser-deudores-alimentarios-carcel-multas-46-mil-pesos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Tarjetas de crédito y préstamos para autos presionan la morosidad de los bancos",
+        "url": "https://expansion.mx/economia/2026/12/25/tarjetas-de-credito-y-prestamos-para-autos-presionan-la-morosidad-de-los-bancos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: TikTok puso de moda el \"Chinamaxxing\", pero no todos están celebrándolo",
+        "url": "https://es.wired.com/articulos/tiktok-puso-de-moda-el-chinamaxxing-pero-no-todos-estan-celebrandolo",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Telemundo: El papa León XIV alerta nuevamente sobre los riesgos de la inteligencia artificial",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSklILW1nazM1bV9yMEQ4SE9OSnludldyc2xSSnJ1RV9DY0NaeFN4UUlEeFp5RG5lUHVUSnoxQjR4RFNiaDFxM1Z4MFM1M3p1Q3VSUzFzaFJ0Q0NZMWNVUVJhaHFEdURINHFtdmk0ajJxSlJfTU9VUWgyUjdhMWZnN2VlUjJFNGlZeHhLNW03cnpwR19wSUE1SmMzRHZaT0dfMnYtemRyZ1ZVZ21WbU45Q1RYSTRDMlJlcFZrZmJEaXFOZWxGQzNHR3I5OTFpMWhnV2JJM1dSUzYwc05xb09JRkRJUW5ET1Z0UkV4SS1ZcWhwUFpVcTJCTm1ENV9FVFVhN1lSa3VQQ3E?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=IcynzAuaObo"
+  },
+  {
     "id": 1798308011461,
     "fecha": "2026-12-26",
     "categoria": "Farándula",
