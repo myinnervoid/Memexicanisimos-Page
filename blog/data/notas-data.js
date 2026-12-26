@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798326012967,
+    "fecha": "2026-12-26",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Steam Deck: ventas caen 76% en 2026 y el precio emerge como factor",
+    "descripcion": "Informes citados por Notebookcheck.org reportan una caída del 76% en ventas de Steam Deck en 2026, con aproximadamente 270,000 unidades, atribuida a un fuerte aumento de precio. En paralelo, EA y Epic buscan derribar barreras en Linux y la Liga MX enfrenta confusión de licencias en eFootball.",
+    "narracion": "La industria de las PC portátiles para gaming atraviesa un momento de escrutinio. Un informe difundido por Notebookcheck.org señala que las ventas de Steam Deck cayeron un 76% en 2026, con aproximadamente 270,000 unidades vendidas en el periodo. El cable atribuye el desplome a un fuerte aumento de precio, aunque no especifica la fecha exacta del ajuste ni identifica la fuente primaria del informe. Tampoco incluye declaraciones de Valve sobre las cifras o sobre la estrategia de precios. El dato, que ya circula en la conversación pública, plantea un escenario de presión para la compañía y para los fabricantes de PC portátiles que compiten en el segmento.\n\nEl contexto es relevante: Steam Deck se posicionó como una de las plataformas más visibles para jugar títulos de PC en formato portátil, con una propuesta que combina hardware propio y el ecosistema de Steam. Sin embargo, el informe citado por Notebookcheck.org no ofrece comparativas con años anteriores ni desglose por regiones, lo que deja abierta la pregunta sobre si la caída responde únicamente al precio o a otros factores como la competencia o la saturación del mercado. La ausencia de una postura oficial de Valve impide confirmar si la empresa reconoce las cifras o si planea ajustar su estrategia comercial.\n\nEn el terreno comunitario, el debate sobre precios de hardware y consolas portátiles es recurrente. La caída de ventas de Steam Deck alimenta discusiones sobre si el costo está frenando la adopción de estas plataformas, especialmente frente a alternativas de otras marcas. Analistas y jugadores suelen contrastar la inversión inicial con la flexibilidad de una PC portátil, pero el cable no recoge declaraciones de analistas ni reacciones de la comunidad. Lo que sí queda claro es que el tema se conecta con la conversación más amplia sobre Linux y PC gaming.\n\nEn ese frente, 3DJuegos reporta que Linux es cada vez mejor para jugar videojuegos y que EA y Epic Games buscan derribar una de las mayores barreras del gaming en PC. El cable no detalla tecnologías específicas ni plazos, y no incluye declaraciones de Valve, Microsoft ni de la comunidad en el extracto disponible. La postura de EA y Epic apunta a ampliar la compatibilidad con Linux, lo que podría beneficiar a plataformas como Steam Deck si se traduce en un acceso más amplio a juegos fuera de Windows. Queda por ver qué barrera concreta abordan y si habrá anuncios oficiales.\n\nEl vínculo entre ambos temas es directo: si las ventas de Steam Deck se frenan por el precio, la mejora del ecosistema Linux podría ser un factor para sostener la propuesta de valor de las PC portátiles. Pero el cable no establece una relación causal ni ofrece datos sobre adopción de Linux en gaming. La conversación comunitaria, eso sí, mantiene ambos asuntos en la agenda.\n\nEn el ámbito del futbol mexicano, 3DJuegos México señala que la Liga MX, pese a ser una de las que más dinero generan en América, vive un mundo de confusiones y problemas de licencias en los videojuegos. Históricamente se le ha asociado con la franquicia FIFA, pero de ciertos años para acá ha terminado dentro del repertorio de eFootball. La salida de algunos clubes ocurrió hace meses, según el cable, que no especifica cifras de licencias ni nombres de clubes en el extracto disponible. Tampoco incluye declaraciones de Konami, de la Liga MX ni de los clubes.\n\nEl caso ilustra la complejidad de las licencias deportivas, donde los acuerdos entre ligas, clubes y publishers determinan qué equipos aparecen en cada título. La confusión que describe el cable deja abierta la pregunta sobre qué clubes permanecen y cuáles salieron, y si habrá anuncios oficiales. En la conversación pública, el tema conecta con la representación del futbol mexicano en videojuegos, pero el cable no recoge reacciones de la comunidad en el extracto disponible.\n\nEn conjunto, la jornada deja tres frentes: la caída de ventas de Steam Deck y el precio como factor señalado, la búsqueda de EA y Epic por derribar barreras en Linux, y la confusión de licencias de la Liga MX en eFootball. En los tres casos, las lagunas de información son explícitas: no hay confirmación de Valve, no hay detalles técnicos del plan Linux y no hay nombres de clubes ni cifras de licencias. La Gaceta Web seguirá estos desarrollos y contrastará las posturas de las empresas con las de jugadores y analistas.",
+    "narracion_video": "Te lo resumo: las ventas de Steam Deck cayeron setenta y seis por ciento, en dos mil veintiséis, según informes citados por Notebookcheck punto org. El cable reporta aproximadamente doscientas setenta mil unidades vendidas y atribuye la caída a un fuerte aumento de precio. No se especifica la fecha exacta del ajuste ni la fuente primaria del informe. Tampoco incluye declaraciones de Valve sobre las cifras o el aumento. El dato conecta con el debate sobre precios de hardware y consolas portátiles. Si las cifras se confirman, implicaría un freno en la adopción de Steam Deck y presión, para Valve y fabricantes de PC portátiles sobre su estrategia de precios. Queda por ver si Valve confirma las cifras y si el aumento se mantiene o se revierte. En paralelo, 3DJuegos señala que Linux es cada vez mejor para jugar videojuegos. EA y Epic Games buscan derribar una de las mayores barreras del gaming en PC. El cable no detalla tecnologías específicas ni plazos. Si avanzan en compatibilidad con Linux, podría ampliar el acceso a juegos fuera de Windows y beneficiar a plataformas como Steam Deck. Finalmente, 3DJuegos México reporta que la Liga MX pasó de estar asociada históricamente, con FIFA a formar parte del repertorio de eFootball. La salida de algunos clubes ocurrió hace meses, sin cifras de licencias ni nombres de clubes en el extracto disponible. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Notebookcheck.org reporta una caída del 76% en ventas de Steam Deck en 2026, con aproximadamente 270,000 unidades, atribuida a un fuerte aumento de precio. No hay declaraciones de Valve ni fuente primaria identificada. En paralelo, 3DJuegos señala que EA y Epic buscan derribar barreras en Linux, y 3DJuegos México reporta confusión de licencias de la Liga MX en eFootball, con clubes que salieron hace meses. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: eFootball: ¿Qué está pasando con las licencias de la Liga mexicana? Quiénes están en el juego y por qué se fueron algunos clubes",
+        "url": "https://www.3djuegos.com.mx/deportes/efootball-que-esta-pasando-licencias-liga-mexicana-quienes-estan-juego-que-se-fueron-algunos-clubes",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Actriz de Claire Redfield ataca el remake de Resident Evil: Veronica",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbUhtZXFZbGR0cmRPNkR3ZEQ4V0R1dkd1anQwa0VBOEk3QlZldENZdXMzWG1GOGNVWXlETVRXNmJzekhuTzlwa2RvdUw5WmpEVERVcG5WSTRlakVHLWVxdExBUUpaRXZESnRuNVFoT3Z1YlJMakNiVGczME8taFJmMGdocXAxUk1oUmlWZDBB?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos: Linux cada vez es mejor para jugar a videojuegos. EA y Epic Games quieren derribar una de las mayores barreras del gaming en PC",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSWIwVTJWb0ctVkF1V3RjU3JTeHVTejNvMmlyeUxxNk9pR01DaDVhQVQ3eDN6em9yLWMxWkZBYXJBZEhJS2NWMDdybXdoUUtBMWk5LVE3elZubDUzTlMtbWlldExYS2dUclFPOVNKOFdYZE5Kd0twR2FMc013bWphZGsyVkI3Z0JNRHItNGNva1JvaUlQLTZUNDRUY0pkZXlXTWZZeVdSV3NnRDVtTmp0bzFMUmRPUEJGblE4aGYzWlotaXRUZTV6dmVaa2x1aTdLM2tmVWxEY3JUUEp1ZTJlSmpYSFFaRURO0gHuAUFVX3lxTFBDOHhOd0JqQ2Nhd3BVbnN5Tm1FMFhlRFFlTGtkUXRXbGkxcFJaTU04OFNySFdyLTc4dzRrdmp3bnpWTjQ3SDhVTmt1UG03Z2pNdWJFZVd5LTFJNzRTa2tFUi1DXzExX0RFQVlzY0s2R05EYjhwY2ZNRzgxS2ZneEtzbzVHRE0xWDR4ZmdyUlZZS1htaEhZVUk4c1lhSExmS2R1YmNBYjVBb05PQlV1ZVk4X1dZbGR5ek1sdy0xSmJYS3NCREtQQzRROHFGa2JKUnpJa0NCTmZ0VllRbFdnYlZ2Z1hVT01XUkc0dF9wZ2c?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Con Lucia nadie se mete: el actor que interpreta a Boobie en GTA 6 denuncia amenazas por cómo su personaje trata a la protagonista",
+        "url": "https://www.3djuegos.com.mx/accion/lucia-nadie-se-mete-actor-que-interpreta-a-boobie-gta-6-denuncia-amenazas-como-su-personaje-trata-a-protagonista",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Spyro: A Realm Beyond será una Game Key Card en Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LOXVRaFBFMms0UERzLTljWDhWVmZIbVdKMEZ2aVR1eGRUeTZrbkptaU1JNGNDZzJrUUlMbDViSjhNc1F3WWlfTXJaWDNsYU5DZnBteVRvT0dabGRKRjU4bElyZkhaVFpSTFhyV3N0MmdwY285YW93QWVLSXVZQQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "LEVELUP: La PlayStation Store sorprende a los jugadores y regala 2 títulos para PS5 y PS4 que se pueden conseguir gratis sin PS Plus",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSHBMUDZYRUxDMXMxeWhFaV8xRUUza0VFQTZBNGJ5WDUwQnVoa1A3R0lKRXQ1Z2h3Z0Q3WjhvRGllcU5FSjVZUEVXeHJiT2VPUERTSUFCWlhXRWFYbFB4RDBjYXdpTHBfRVlMRmh1clJ6Y0trX05KbEhjNXhVaE5GYmJSUHFBOVJKck5fU1lOY3VJRVdsdGUtZEVpVW1XSEdGYzFISGIwYVhkbEt3bWx4WGtSS1JVX3lEVTlYU0ZCVkZEOGZZalZfYU92QmtDWTZoc3U4RVZqOTNXRW8yLXNHS3c1cHgwb0J3WjBTbnNn?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Uno de los sitios más grandes de ROM piratas ya es inutilizable, pero esta vez no es por culpa de Nintendo",
+        "url": "https://www.3djuegos.com.mx/industria/uno-sitios-grandes-rom-piratas-inutilizable-esta-vez-no-culpa-nintendo",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Forbes México: Lo que debemos saber antes de regalar monedas virtuales para videojuegos a niños",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSXByaW93THZaM0p0SGstQk05U3BnWkdRd0RwcE8yYVBHRWkwZmdnNmNYem16SGZ0MUpqQjNUUVE0WUNFc0gtOThoNE1JTkZvNnNEeF9TQWY4SjNJTldRaTA1Y1JuaTloQ3NNbFBRaFJFQ1I1ZnNtVVo5VnlaczJ1amx5NEsyYWREaXlzQzZ1OFJ3cHd0bDA5NmlZbXBKcDBJUnJqRnVB?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Sonic inventó uno de los mejores sistemas de salud de los videojuegos: Cómo los anillos dorados convirtieron cada golpe en una carrera desesperada por sobrevivir",
+        "url": "https://www.3djuegos.com.mx/aventura-plataformas/sonic-invento-uno-mejores-sistemas-salud-videojuegos-como-anillos-dorados-convirtieron-cada-golpe-carrera-desesperada-sobrevivir",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Notebookcheck.org: Las ventas de Steam Deck se desploman un 76% en 2026, según informes, con unas 270.000 unidades vendidas tras una fuerte subida de precio",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcHVUTlQ5Y1lCY0phcm1vaWRMMUI4czlkYktMZ2JYTlV5TlNGQktwR1ZWYzU0MlhsNUsxNWtuS29pTXhGVkNGcVV4RUx1bWlOc0REODhVYlhDWnNQRVNhbXVybFRrdHNacEVQc2M4SWdNNWc5WGZQOXZVVS16dlJyRVFSanN6STROVFVYZkhxcHRfajVGZFFrampvbGJVV0E0cmZ4ZDFpaHl3NGh6OVJ3ZXdDZFEyWGpLV1FiMUhiSUxlOFlNMmQzLUpXQWN5X19oYTRwWDdqYVpRUDBTb1dIRlc5VXFCZFNzZzRzQW1jTDRYN0hLMEtMeEFyb0ZBZlFja3NqNV9JSDlnYTQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Xbox inventó una de las recompensas más adictivas de los videojuegos: cómo un simple sonido convirtió los logros en una obsesión",
+        "url": "https://www.3djuegos.com.mx/xbox-series-x-s/xbox-invento-recompensas-adictivas-videojuegos-como-simple-sonido-convirtio-logros-obsesion",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Nintenderos: El formato físico aguanta en música y cine, y los videojuegos tampoco deberían quedar a merced del cierre de servidores",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSW84QWlCRy1NSkQ0enlRREhUMVIxWm56dXhNenRCMGtfc2VXbnBKMk5mZlBqSTBQMUNFTmVBOXJSckg4R0ZpdWFzc3RwMUlEc2lSVk9kWUlnX3hIamQweFc4ejVKOUc3aTl4Q1hGY3VZaURDNlg3T0x2UDNIQkdab3JheV9iWmdPUkRZWnBreXE4SElBQU5IVjhwREZncGE5RzVRdG04Nk9OVnhFRmJKNEgyd2gyS3REVU1vU1Q1NFJSNHZkMGpjaVFSam5yNTd5SGdtbXVUNU1YMG5XczhweUNQYzZaSFFxZmtn?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Generacion Xbox: Resident Evil Requiem se actualiza en Xbox y PS5: Estas son todas las novedades",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTFQwLUR6eGg3V1ZRd3Q3UlUwMVM0M1ZsMnRob2dxRjZTc0NZWW04aEUxWUp3MTN4b1RqTWpzVjdHZDdWdzRQZkNEb2h1VHRhUm9kTkwyZUVfUHVOQmxwajRoLXlTYm1wQ0Q4a0FXeWhHQTJVOHRTUzZyS2ltd1p0d1Z2ZDRCY28yYllGUXhPNTZlT1FfQzhDalR4Q2xLMGljN0VfamhRVDQyZw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Universo Nintendo: Pearl Abyss explica por qué Crimson Desert llegará a Nintendo Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR25mbkViSXFjdDdXQTQwRmhjWmhLcWVEOW42VnJ4b3FwRUZUcVpnbVJma0JFOVV0Nkc4UXl3SWpldzlwWW82dW9Tam00MzBkT21kRnQyV3RKMnJDM0ZHUXMxMW5iTzV4Mk1RTlBVX3IwWWhtcDhLRGdWYmIyWGlkSXVGR3BIUy1ZbFh3Wm44cTU4VGFkeFl6MDdqNVpETER3eUI1Slk4eWQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=mvMVuCQKTpo"
+  },
+  {
     "id": 1798311615606,
     "fecha": "2026-12-26",
     "categoria": "Tecnología",
