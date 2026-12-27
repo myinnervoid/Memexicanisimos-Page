@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798333217206,
+    "fecha": "2026-12-26",
+    "categoria": "Noticias México",
+    "edicion": "Noticiero Central · 5 Puntos Clave",
+    "titulo": "Grado de inversión, presión a la FGR, extorsión en Tlalpan, río Santiago y jitomate",
+    "descripcion": "Hacienda ratifica el grado de inversión con deuda en 56.4% del PIB y perspectiva negativa de S&P; Morena pide judicializar casos Taddei, García y Rocha; denuncian extorsión en Tlalpan; Conagua firma 21 convenios por el río Santiago; SHCP y Sader explican el encarecimiento del jitomate.",
+    "narracion": "La jornada nacional de este día quedó marcada por cinco frentes que van de la estabilidad macrofinanciera a la seguridad cotidiana, pasando por la presión política sobre la justicia, la gestión ambiental y el bolsillo de las familias. La Secretaría de Hacienda y Crédito Público (SHCP) informó que México conserva el grado de inversión ante las ocho agencias calificadoras que evalúan su deuda soberana. Al cierre de octubre de 2026, la deuda bruta del sector público federal representó 56.4% del PIB, mientras que el déficit presupuestario acumulado de enero a octubre fue menor al programado, equivalente a 0.9% del PIB. Siete agencias mantienen perspectiva estable; Standard & Poor's ratificó la calificación BBB el 9 de diciembre, pero con perspectiva negativa condicionada a la evolución fiscal y comercial. La dependencia sostiene que las finanzas públicas son sostenibles y congruentes con la capacidad de pago del país, y que el menor déficit reduce las necesidades de financiamiento. La ratificación incide en el costo del financiamiento soberano y en la confianza de inversionistas; se espera que Hacienda detalle la trayectoria fiscal para 2027 y que las calificadoras revisen la perspectiva negativa en los próximos meses.\n\nEn el frente político-judicial, Morena en la Cámara de Diputados solicitó a la Fiscalía General de la República (FGR) que acelere las investigaciones y avance en la judicialización de los casos de presunta corrupción que involucran a la ex presidenta del Instituto Nacional Electoral (INE), Guadalupe Taddei, y a los gobernadores de Nuevo León, Samuel García, y de Sinaloa, Rubén Rocha Moya. Los señalamientos involucran a una ex presidenta del INE y a dos gobernadores en funciones. En paralelo, Lorenzo Córdova Vianello, expresidente del INE entre 2014 y 2023, expresó preocupación por posibles investigaciones penales sobre contrataciones durante su gestión, durante una charla con estudiantes del ITAM. Contralínea publicó que tres empresas del gobernador Samuel García y su familia habrían financiado con 14 millones de pesos a Movimiento Ciudadano; las empresas identificadas son SAGA Tierras y Bienes Inmuebles, Firma Jurídica y Fiscal Abogados, y Firma Contable y Fiscal Contadores y Financieros. Morena exige a la FGR que avance sin dilación y judicialice los casos; los señalados no han sido judicializados y se presume su inocencia, mientras sectores críticos advierten que las denuncias pueden tener motivación política. La presión sobre la Fiscalía podría traducirse en avances procesales o en tensiones institucionales; se espera que la FGR informe sobre el estado de las investigaciones y que los implicados respondan a los señalamientos.\n\nEn materia de seguridad ciudadana, una denuncia difundida en redes sociales alertó sobre un presunto caso de extorsión contra un automovilista en la alcaldía Tlalpan, al sur de la Ciudad de México. Según el medio A Fondo Noticias, los hechos habrían ocurrido el 23 de diciembre. El conductor habría sido intimidado por personas que le atribuyeron el supuesto atropellamiento de dos perros; uno de los involucrados exigió dinero, incluso mediante pago con tarjeta, y el vehículo sufrió daños en sus neumáticos. No se ha dado a conocer el monto entregado ni si el conductor presentó denuncia formal. Hasta el cierre de la nota, ni la Secretaría de Seguridad Ciudadana ni la Fiscalía capitalina habían emitido pronunciamiento que corroborara el caso. La denuncia ciudadana y su difusión en redes evidencian la percepción de inseguridad y una modalidad de extorsión; si se confirma, el caso podría visibilizar esta práctica en la CDMX y presionar a las autoridades a pronunciarse. Se recomienda a la población resguardar su integridad, evitar confrontaciones y solicitar auxilio cuando sea seguro; se espera que la Fiscalía capitalina investigue de oficio o que el conductor presente denuncia formal.\n\nEn el ámbito ambiental, la Comisión Nacional del Agua (Conagua), a través de su Organismo de Cuenca Lerma-Santiago Pacífico, formalizó 21 convenios de colaboración con 27 empresas que operan en Jalisco. El objetivo es fortalecer prácticas de gestión hídrica y avanzar en la restauración y saneamiento del río Santiago, uno de los cauces más contaminados del país. La estrategia involucra al sector industrial en la recuperación de la cuenca. Conagua y las empresas participantes sostienen que los convenios fortalecen la gestión hídrica mediante la corresponsabilidad del sector industrial; ambientalistas y especialistas suelen señalar que los convenios voluntarios son insuficientes sin sanciones, inversión pública y monitoreo independiente, y advierten que la contaminación del río Santiago persiste y afecta la salud de comunidades ribereñas. Los convenios podrían derivar en inversiones industriales en tratamiento de aguas y en un mecanismo de seguimiento; se espera que Conagua informe sobre metas y plazos y que organizaciones civiles evalúen su impacto.\n\nFinalmente, en el frente económico-cotidiano, las secretarías de Hacienda y Crédito Público (SHCP) y de Agricultura y Desarrollo Rural (Sader) explicaron que el aumento del precio del jitomate en semanas recientes se debe a que los productores mexicanos sembraron menos debido a las dificultades para venderlo en Estados Unidos, además del cambio entre temporadas de cosecha que redujo la cantidad disponible en el país. El contexto es una inflación quincenal récord en 28 años, impulsada por frutas y verduras. Las dependencias sostienen que el encarecimiento responde a factores de oferta; analistas y consumidores señalan que el impacto en la inflación y en el bolsillo de las familias es significativo, y algunos cuestionan si las autoridades debieron anticipar el desabasto y si hay medidas para estabilizar precios. El encarecimiento del jitomate contribuye a la inflación y afecta el poder adquisitivo; se espera que las secretarías informen sobre medidas para mejorar la oferta y que el precio se modere con la nueva temporada de cosecha.",
+    "narracion_video": "Te lo resumo: Hoy en los cinco temas más relevantes de México. La Secretaría de Hacienda y Crédito Público informó que México conserva el grado de inversión, ante las ocho agencias calificadoras que evalúan su deuda soberana. Al cierre de octubre de dos mil veintiséis, la deuda bruta del sector público federal representó cincuenta y seis punto cuatro por ciento del PIB. El déficit presupuestario acumulado de enero a octubre fue menor al programado, equivalente a cero punto nueve por ciento del PIB. Siete agencias mantienen perspectiva estable; Standard and Poor's ratificó la calificación BBB el nueve de diciembre con perspectiva negativa. La dependencia sostiene que la deuda es sostenible y congruente, con la capacidad de pago del país. Standard and Poor's condicionó su perspectiva negativa a la evolución fiscal y comercial, lo que implica que la calificación podría ajustarse si esas condiciones se deterioran. La ratificación incide en el costo del financiamiento soberano y en la confianza de inversionistas. Se espera que Hacienda detalle la trayectoria fiscal, para dos mil veintisiete y que las calificadoras revisen la perspectiva negativa en los próximos meses. Morena en la Cámara de Diputados solicitó a la Fiscalía General de la República que acelere las investigaciones y avance, en la judicialización de los casos de presunta corrupción que involucran a Guadalupe Taddei, Samuel García y Rubén Rocha Moya. Los señalamientos involucran a una ex presidenta del Instituto Nacional Electoral y a dos gobernadores en funciones. Lorenzo Córdova Vianello, expresidente del INE entre dos mil catorce y dos mil veintitrés, expresó preocupación por posibles investigaciones penales sobre contrataciones durante su gestión. Contralínea publicó que tres empresas del gobernador Samuel García y su familia habrían financiado, con catorce millones de pesos a Movimiento Ciudadano. Morena exige a la Fiscalía que avance sin dilación en las investigaciones y judicialice los casos. Los señalados no han sido judicializados y se presume su inocencia; sectores críticos advierten que las denuncias pueden tener motivación política. La presión política sobre la Fiscalía podría traducirse en avances procesales o en tensiones institucionales. Se espera que la Fiscalía informe sobre el estado de las investigaciones y que los implicados respondan a los señalamientos. Una denuncia difundida en redes sociales alertó sobre un presunto caso de extorsión contra un automovilista, en la alcaldía Tlalpan, al sur de la Ciudad de México. Según el medio A Fondo Noticias, los hechos habrían ocurrido el veintitrés de diciembre. El conductor habría sido intimidado por personas que le atribuyeron el supuesto atropellamiento de dos perros. Uno de los involucrados exigió dinero, incluso mediante pago, con tarjeta, y el vehículo sufrió daños en sus neumáticos. No se ha dado a conocer el monto entregado ni si el conductor presentó denuncia formal. Las autoridades capitalinas no han emitido pronunciamiento ni confirmado el caso; se recomienda a la población resguardar su integridad y solicitar auxilio cuando sea seguro. La denuncia ciudadana y su difusión, en redes evidencian la percepción de inseguridad y una modalidad de extorsión. Si se confirma, el caso podría visibilizar esta práctica, en la Ciudad de México y presionar a las autoridades a pronunciarse. Se espera que la Fiscalía capitalina investigue de oficio o que el conductor presente denuncia formal. La Comisión Nacional del Agua, a través de su Organismo de Cuenca Lerma-Santiago Pacífico, formalizó veintiún convenios de colaboración con veintisiete empresas que operan en Jalisco. El objetivo es fortalecer prácticas de gestión hídrica y avanzar, en la restauración y saneamiento del río Santiago, uno de los cauces más contaminados del país. La estrategia involucra al sector industrial en la recuperación de la cuenca. Conagua y las empresas participantes sostienen que los convenios fortalecen la gestión hídrica mediante la corresponsabilidad del sector industrial. Ambientalistas y especialistas suelen señalar que los convenios voluntarios son insuficientes sin sanciones, inversión pública y monitoreo independiente. Advierten que la contaminación del río Santiago persiste y afecta la salud de comunidades ribereñas. Los convenios podrían derivar en inversiones industriales, en tratamiento de aguas y en un mecanismo de seguimiento. Se espera que Conagua informe sobre metas y plazos, y que organizaciones civiles evalúen su impacto. Las secretarías de Hacienda y Crédito Público y de Agricultura y Desarrollo Rural explicaron que el aumento del precio del jitomate en semanas recientes se debe a que los productores mexicanos sembraron menos. La menor siembra responde a las dificultades para venderlo en Estados Unidos, además del cambio entre temporadas de cosecha que redujo la cantidad disponible en el país. El contexto es una inflación quincenal récord en veintiocho años, impulsada por frutas y verduras. Las dependencias sostienen que el encarecimiento responde a factores de oferta. Analistas y consumidores señalan que el impacto, en la inflación y en el bolsillo de las familias es significativo. Algunos cuestionan si las autoridades debieron anticipar el desabasto y si hay medidas para estabilizar precios. El encarecimiento del jitomate contribuye a la inflación y afecta el poder adquisitivo. Se espera que las secretarías informen sobre medidas, para mejorar la oferta y que el precio se modere con la nueva temporada de cosecha. Recuerda que Memexicanísimos tiene su barra de noticias, en farándula, tecnología, gaming y los cinco temas más relevantes del día en México. Con su anfitrión El Mashukita.",
+    "narracion_corta": "Te lo resumo: Hacienda ratifica grado de inversión con deuda en 56.4% del PIB y perspectiva negativa de S&P; Morena pide a la FGR judicializar casos Taddei, García y Rocha; denuncian extorsión en Tlalpan con pago con tarjeta; Conagua firma 21 convenios con 27 empresas por el río Santiago; SHCP y Sader explican el encarecimiento del jitomate por menor siembra y cambio de temporada. Visita memexicanisimos.com",
+    "personaje": "El Mashukita",
+    "personaje_rol": "Mesa Central de Noticias",
+    "imagen_plantilla": "assets/personajes/plantilla_noticias_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "La Jornada: Fernando Jiménez Mier y Terán*: El peso de la esclavitud",
+        "url": "https://www.jornada.com.mx/2026/12/26/politica/012a2pol?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Once Noticias Digital: Hacienda: México conserva grado de inversión",
+        "url": "https://oncenoticias.digital/economia/hacienda-mexico-conserva-grado-de-inversion/600663/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Julio Astillero: «Acepto tarjeta»: denuncian extorsión a conductor con el pretexto de haber atropellado perros en CDMX (Redacción Astillero Informa)",
+        "url": "https://julioastillero.com/denuncian-extorsion-conductor-perros-atropellados-tlalpan-cdmx/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Chile solicita ayuda a la ONU para encarar crisis causada por minera",
+        "url": "https://www.jornada.com.mx/2026/12/26/economia/015n1eco?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Revista Fortuna: Axtel afirma que en puja por sus acciones no existió conflicto de interés con Tomás Milmo Santos",
+        "url": "https://revistafortuna.com.mx/2026/12/24/axtel-afirma-que-en-puja-por-sus-acciones-no-existio-conflicto-de-interes-con-tomas-milmo-santos/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "IMER Noticias: Padres y madres de los 43 normalistas de Ayotzinapa realizan peregrinación a la Basílica de Guadalupe",
+        "url": "https://noticias.imer.mx/blog/familiares-de-los-43-normalistas-de-ayotzinapa-realizaron-una-peregrinacion-a-la-basilica-de-guadalupe-para-renovar-sus-esperanzas/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Contralínea: Empresas de Samuel García y su familia financiaron con 14 millones a MC",
+        "url": "https://contralinea.com.mx/interno/semana/empresas-de-samuel-garcia-y-su-familia-financiaron-con-14-millones-a-mc/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: Conagua firma acuerdos con 27 empresas para fortalecer gestión hídrica",
+        "url": "https://www.jornada.com.mx/2026/12/26/estados/021n3est?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Sin Línea MX: Morena respalda a Cuba y condena cualquier amenaza militar de EU contra la isla",
+        "url": "https://sinlineamx.com/morena-respalda-cuba-condena-amenazas-militares-eu/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Polemón: Córdova teme ir a prisión por investigaciones sobre contratos del INE",
+        "url": "https://polemon.mx/cordova-teme-ir-a-prision-por-investigaciones-sobre-contratos-del-ine/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Regeneración: Julio a septiembre de 2026: De la detención de Ángel Aguirre a los 12 años sin justicia en Ayotzinapa",
+        "url": "https://regeneracion.mx/julio-a-septiembre-de-2026-de-la-detencion-de-angel-aguirre-a-los-12-anos-sin-justicia-en-ayotzinapa/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "La Jornada: La nueva presidenta del Congreso de España, una abierta enemiga de la 4T",
+        "url": "https://www.jornada.com.mx/2026/12/26/politica/005n1pol?partner=rss",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Once Noticias Digital: Río Paraguay rompe récord por inundaciones",
+        "url": "https://oncenoticias.digital/internacional/rio-paraguay-rompe-record-por-inundaciones/600656/",
+        "tipo": "Insumo Central del Noticiero"
+      },
+      {
+        "nombre": "Julio Astillero: Se sienten mayoría, pero no lo son: Roy Campos explica por qué quienes desaprueban a Sheinbaum tienen esa percepción (Redacción Astillero Informa)",
+        "url": "https://julioastillero.com/roy-campos-quienes-desaprueban-sheinbaum-se-sienten-mayoria-encuestas-video/",
+        "tipo": "Insumo Central del Noticiero"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=hhEJq2cXF0M"
+  },
+  {
     "id": 1798326012967,
     "fecha": "2026-12-26",
     "categoria": "Gaming",
