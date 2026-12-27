@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798394414605,
+    "fecha": "2026-12-27",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Rubén Albarrán niega ser criminal tras Alerta Amber; México se consolida en música en vivo",
+    "descripcion": "El vocalista de Café Tacvba rompe el silencio tras la difusión de una Alerta Amber sobre su hija. Mientras tanto, la industria de conciertos celebra el impulso de Bad Bunny, BTS y Chayanne, y Federica Quijano revela que estuvo a punto de perder la custodia de sus hijos.",
+    "narracion": "La escena musical mexicana vivió una jornada de contrastes. Por un lado, el vocalista de Café Tacvba, Rubén Albarrán, emitió una declaración pública para responder a la polémica generada por la difusión de una Alerta Amber relacionada con su hija. Sus palabras, recogidas por Telediario, fueron contundentes: «No soy un criminal». La frase, breve pero cargada de significado, busca aclarar su situación personal y familiar ante la ola de especulaciones que se desató en redes sociales.\n\nEl caso, que involucra a la hija del músico y a las autoridades correspondientes en la búsqueda o localización, ha generado un intenso debate público. Usuarios en redes sociales han expresado opiniones divididas: algunos cuestionan el manejo del caso y la exposición mediática, mientras que otros respaldan al músico y piden respeto a su privacidad. No se identifican analistas formales en el cable, por lo que las posturas críticas provienen principalmente de la conversación digital. El tema conecta con la opinión pública por tratarse de una figura reconocida y un asunto familiar sensible, lo que ha llevado a reflexionar sobre la presunción de inocencia, el derecho a la privacidad y el manejo mediático de las Alertas Amber. Hasta el momento, no se han especificado fechas exactas, nombres de autoridades involucradas ni detalles del paradero de la hija, y se espera que el caso derive en aclaraciones legales o familiares, así como en posibles pronunciamientos oficiales.\n\nEn un tono completamente distinto, la industria de la música en vivo en México celebra su consolidación como potencia regional. Según información de El Universal, artistas internacionales de gran convocatoria como Bad Bunny, BTS y Chayanne han impulsado la relevancia del país como destino de giras mundiales. Aunque el cable no proporciona cifras específicas de asistencia, ingresos o fechas de conciertos, el posicionamiento implica una mayor derrama económica, una creciente demanda de infraestructura y una intensa competencia por boletos entre los fanáticos. La conversación entre seguidores y analistas de la industria sigue al alza, a la espera de datos concretos que confirmen el impacto económico de estos eventos.\n\nEn el terreno personal, Federica Quijano, integrante del grupo Kabah, confesó que estuvo a punto de perder la custodia de sus hijos. La declaración, difundida por Diario de Yucatán, se dio en el contexto de una entrevista o declaración pública, aunque no se especifican fechas, nombres de los hijos ni circunstancias legales. El cable no registra posturas en contraste ni pulso social específico, y se desconoce si habrá seguimiento sobre las implicaciones legales o familiares de esta revelación.\n\nComo contexto adicional de la farándula, los cables verificados incluyen otros hechos que no cupieron en el video. Fher Olvera, vocalista de Maná, reaccionó luego de que la presidenta Claudia Sheinbaum trotara al ritmo de «Oye, mi amor» y dijo: «sí sabes, Claudia»; además, exhortó a sus fanáticos a mantenerse activos. Por su parte, la banda Panteón Rococó se despidió con un homenaje al EZLN y a las madres buscadoras, bajo la consigna «¡Que viva México sin sangre!». En el ámbito del entretenimiento, la nueva serie de Harry Potter en HBO Max tendrá un calendario completo de ocho episodios, según Sin Embargo, y Emma Watson se graduó de Oxford con una maestría en Escritura Creativa, de acuerdo con Quién. Estos temas, aunque no forman parte de los ejes aprobados del Brief, aportan contexto sobre la industria musical, el debate social y la conversación de entretenimiento en México.\n\nLa jornada deja así un panorama complejo: la defensa pública de un músico icónico, el auge de los conciertos internacionales, la confesión de una figura del pop y una serie de hechos que alimentan la conversación social. La Gaceta Web seguirá dando seguimiento a cada uno de estos frentes, con datos duros y sin especulaciones.",
+    "narracion_video": "Te lo resumo: Rubén Albarrán, vocalista de Café Tacvba, declaró 'No soy un criminal' tras la polémica por la Alerta Amber de su hija. La Alerta Amber fue difundida y generó debate público en redes sociales. El caso involucra a la hija del músico y a las autoridades correspondientes en la búsqueda o localización. Albarrán sostiene que su declaración busca aclarar su situación personal y familiar. Usuarios en redes sociales han expresado opiniones divididas; algunos cuestionan el manejo del caso y otros respaldan al músico. No se identifican analistas formales en el cable. El tema conecta con la conversación social por tratarse de un músico reconocido y un caso familiar sensible. Esto genera debate sobre privacidad, presunción de inocencia y manejo mediático. El caso podría derivar en aclaraciones legales o familiares. Se espera seguimiento sobre la situación de la hija y posibles pronunciamientos de las autoridades o de la familia. En otro tema, Bad Bunny, BTS y Chayanne impulsan a México como potencia, en la música en vivo, según El Universal. La industria de conciertos ha cobrado relevancia con artistas internacionales de gran convocatoria. El cable no proporciona cifras específicas de asistencia, ingresos o fechas. El posicionamiento implica mayor derrama económica, demanda de infraestructura y competencia por boletos. Finalmente, Federica Quijano confesó que estuvo a punto de perder la custodia de sus hijos. La declaración se dio en el contexto de una entrevista o declaración pública, según Diario de Yucatán. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Rubén Albarrán declaró «No soy un criminal» tras la Alerta Amber de su hija, un caso que divide opiniones en redes. Mientras tanto, Bad Bunny, BTS y Chayanne impulsan a México como potencia en música en vivo, según El Universal, y Federica Quijano confesó que estuvo a punto de perder la custodia de sus hijos. Visita memexicanisimos.com",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Fher Olvera, de Maná, reacciona luego de que Sheinbaum trotara al ritmo de \"Oye, mi amor\": \"sí sabes, Claudia\"",
+        "url": "https://www.eluniversal.com.mx/espectaculos/fher-olvera-de-mana-reacciona-luego-de-que-claudia-sheinbaum-trotara-al-ritmo-de-oye-mi-amor/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: 5 cosas que probablemente no sabías sobre la nueva serie de Harry Potter de HBO",
+        "url": "https://www.quien.com/espectaculos/2026/12/27/5-cosas-que-no-sabias-nueva-serie-harry-potter-hbo",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Crítica del capítulo 12 de Dragon Ball Super Beerus: Champa, un nuevo dios de la destrucción, amenaza el destino de la Tierra",
+        "url": "https://news.google.com/read/CBMi6wFBVV95cUxQVENXY3VqbXpFUTlTZTkxOG5neVMxdjJ2bFV0Z1lJS2ZrWFk4c0FZTkZEbElpMHRRRHduNGJpU3ExQmg5QURwTVFocFVYZmVZWXF3M05ocUk5MXRQN1FkSUNNQVhaVDhXTE5PZ2w4LUZaU3JKVVFtUEczQkdtaXJFZHRrTzJSQkIzVjdvM1pUOUU1ei02OV84dmVETTZvQkt6VmxodTVZWnBWOXcxLXdJcUNNb3NCQkhNQ25reEx0eWZRcFJ2UHNfQ05VYk9QMkRqYnVJT1dUMHlJT0NIZ3JKU2dFSEdZNTM2NHdR?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: EE.UU. moviliza más de 20 aviones militares a Florida en medio de tensiones con Cuba",
+        "url": "https://lachispa.mx/ee-uu-moviliza-mas-de-20-aviones-militares-a-florida-en-medio-de-tensiones-con-cuba/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: “Duna 3” sigue en pausa en Pekín",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd2t6dFNKZHBxSGdWU0F2VE9HWFFVTTVzaXBFZy04LW8wR2J2TkxiT0VYQmlDNzBoVDVHSmllcXQ3OTk2ZUYtNUNrbUpEWmhBN0FZZHNkUDlOc1IxWU9NWGN6eEFwR09WdXY4bXh4V01jLUhaalBiNUlhUV96cTZrLU1iYkpxcVZOV0FlTFIzWQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Juanma Borbolla y su peli sonora",
+        "url": "https://www.eluniversal.com.mx/espectaculos/juanma-borbolla-y-su-peli-sonora/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Emma Watson se gradúa de Oxford con una maestría en Escritura Creativa",
+        "url": "https://www.quien.com/espectaculos/2026/12/26/emma-watson-se-gradua-de-oxford-maestria-escritura-creativa",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Meghan Markle comparte imágenes de su espectacular casa en el Reino Unido",
+        "url": "https://news.google.com/read/CBMirwFBVV95cUxPM2VXRjJiX2d1Z2ZZQU9ZWmw1MEhKVktPcTNtbE9tR3M4ODFmRUJxakxpLXNxWS1FOUp1ODBMQldOd2VWQ2pVVFhEUWRYYWpSZVlzckNCQlR5ZWRnNG9hWmlxN09CTmtaNGZCZlo5Nkh0U0FETm1LWVpPUjNSNWM2WWw1dVNWZFJSWThRNVlkUjl3eTZGNGtwZGJDOTJQM2JJWFJkalZsbTlobktxNG1J?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Mexicano que se unió al ejército ruso es capturado por fuerzas de Ucrania",
+        "url": "https://lachispa.mx/mexicano-que-se-unio-al-ejercito-ruso-es-capturado-por-fuerzas-de-ucrania/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Federica Quijano confiesa que estuvo a punto de perder la custodia de sus hijos",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRmFubUpQTmVNNG9yY0RNUHRmcTMxSlBkc2V4NW5PNVRJV2Y2WlFXVE9QOFZTbi1KMXp4R21EZHgweDBYbEtGMVFuWGVUUWs4YWlhTjF3NVMwQklGNjZ0TDVRb19wandVeFhfdHdJdUpzWk11MXFpckZPVS12RzRWWTZmT0IyN0VkSV83Q1Jid05aRmo4V2pxSXRSczZXT1VNblBCOGdFY0ZBeGt0emg5eUVnZUpFeFk2LWZESjltbVZhS1dNMnFqRm40N3kxRTB0?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Bianca Marroquín sufre síndrome del impostor",
+        "url": "https://www.eluniversal.com.mx/espectaculos/bianca-marroquin-sufre-sindrome-del-impostor/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: 5 bocadillos fáciles para sorprender a tus invitados con ingredientes que seguro ya tienes en casa",
+        "url": "https://www.quien.com/estilo-de-vida/2026/12/26/5-bocadillos-faciles-para-sorprender-a-tus-invitados-ingredientes-casa",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Esposa del guitarrista de The Killers recuerda asalto que la dejó ocho semanas en silla de ruedas",
+        "url": "https://news.google.com/read/CBMi2wFBVV95cUxQT2o5bGNtZG1vbFBqSDlyNzVDZFNsMlJ6UFA3ZFNhZ2NmNEpxcGFqOGt2NndMSGlaSEtqZWJCUTVwUWxXRGloejZmb1lSOWozazR1VmVfYUtJckFCMjI4MkRMamJlWTZfY0hxQlU0S0k1VVBPdDZQV0VOV1FOTGd1UDFOWmxQTVp3YlFZaGh4S3JfQS1qdjl4UjNFMGdreHZnY3ZZcXBnQUVMX1JhZkxSR0FxOGV5dWRwN3BzQTIxRW1LWm1RamR3bUlISWh0WkxUY2ticnliSGJkVW8?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: ¿Quién está detrás de Pastelerías La Esperanza? La cadena enfrenta investigación por presunta explotación laboral",
+        "url": "https://lachispa.mx/quien-esta-detras-de-pastelerias-la-esperanza-la-cadena-enfrenta-investigacion-por-presunta-explotacion-laboral/",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=8_04GJA8eM8"
+  },
+  {
     "id": 1798333217206,
     "fecha": "2026-12-26",
     "categoria": "Noticias México",
