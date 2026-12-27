@@ -1,5 +1,93 @@
 [
   {
+    "id": 1798398018006,
+    "fecha": "2026-12-27",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "México supera a Taiwán en servidores para EU; OIT alerta freno a la informalidad",
+    "descripcion": "México desplaza a Taiwán como proveedor de servidores a Estados Unidos en el auge de la IA, mientras la OIT reporta 33.1 millones de trabajadores informales en el país y hackers usan IA para un robo millonario en China.",
+    "narracion": "México superó a Taiwán como proveedor de servidores a Estados Unidos, un desplazamiento que lo coloca como pieza clave en la cadena de suministro de infraestructura para la inteligencia artificial, de acuerdo con un cable de julioastillero.com. El reporte, que no incluye cifras específicas de volumen o valor de exportación ni declaraciones de autoridades o empresas, confirma el hecho nuevo: el país dejó atrás al fabricante asiático en este segmento estratégico.\n\nEl dato se enlaza con el récord comercial que México registró en diciembre pasado, impulsado por centros de datos e inteligencia artificial, aunque el cable no detalla montos ni participantes. La nota tampoco registra posturas críticas de analistas, por lo que el contraste de opiniones no está documentado en las fuentes disponibles. El hecho, sin embargo, posiciona a México como un actor relevante en la proveeduría de hardware para IA, a la espera de cifras oficiales de exportación y de un seguimiento sobre el impacto en la industria tecnológica nacional.\n\nEn el terreno laboral, la Organización Internacional del Trabajo (OIT) alertó que América Latina dejó de reducir la informalidad. Su Panorama Laboral 2026 señala que 46.9% de las personas ocupadas en la región trabajaba en la informalidad durante el primer semestre, casi igual que el 47% de un año antes. En los 12 países analizados se sumaron 1.3 millones de trabajadores informales. México registró un aumento superior a un punto porcentual en informalidad, y la Encuesta Nacional de Ocupación y Empleo (ENOE) del INEGI contabilizó 33.1 millones de personas en esa condición. El cable de Xataka México, que difundió el informe, no incluye declaraciones de autoridades mexicanas ni de empresas, y tampoco documenta un debate social específico sobre el tema. El estancamiento, según la OIT, afecta la protección social y la productividad, y se espera seguimiento a las políticas laborales y a las cifras del INEGI en los próximos trimestres.\n\nEn el ámbito de la ciberseguridad, hackers utilizaron inteligencia artificial para perpetrar un robo millonario en China, según reportó Periódico Zócalo. El cable no detalla el monto específico del robo ni las entidades afectadas, y no incluye declaraciones de autoridades, empresas o analistas. Tampoco se registran implicaciones o medidas de respuesta en la información disponible. El caso, no obstante, se suma a la conversación global sobre el uso malicioso de la IA y la necesidad de controles más robustos.\n\nLa conversación pública en México sobre inteligencia artificial y tecnología sigue presente en medios de análisis, aunque sin datos duros verificables en el cable. Notas como las de López-Dóriga Digital y El Diario de Ciudad Victoria abordan el impacto de la IA en el panorama tecnológico nacional, pero no aportan cifras que puedan citarse como fuente. El pulso social, en tanto, no está documentado para los temas de informalidad y robo con IA en las fuentes disponibles.\n\nLas implicaciones prácticas del desplazamiento de Taiwán son claras: México gana relevancia en la proveeduría de servidores para IA, pero se requiere seguimiento oficial para medir el alcance. En informalidad, el freno regional y el aumento en México plantean desafíos para la protección social y la productividad. En ciberseguridad, el caso chino subraya la urgencia de marcos de respuesta ante delitos facilitados por IA. El lector queda con los hechos verificables y las lagunas explícitas: cifras de exportación, montos del robo, declaraciones y posturas críticas no están disponibles en los cables.",
+    "narracion_video": "Te lo resumo: México supera a Taiwán en exportación de servidores a Estados Unidos. El cable reporta que México se convierte en pieza clave del auge de la inteligencia artificial. El hecho nuevo es el desplazamiento de Taiwán como exportador de servidores a Estados Unidos. El cable no proporciona cifras específicas de volumen o valor de exportación. Tampoco incluye declaraciones de autoridades o empresas. No se registran posturas críticas en el cable. El dato posiciona a México como actor relevante, en la cadena de suministro de infraestructura para inteligencia artificial. Se espera seguimiento sobre cifras oficiales de exportación y el impacto en la industria tecnológica nacional. Conecta con la conversación sobre inteligencia artificial y tecnología en México. En el segundo tema, la Organización Internacional del Trabajo alerta que América Latina dejó de reducir la informalidad. El cuarenta y seis punto nueve por ciento de las personas ocupadas, en América Latina trabajaba en la informalidad durante el primer semestre. En los doce países analizados se sumaron un millón trescientos mil trabajadores informales. México registró un aumento superior a un punto porcentual en informalidad. La Encuesta Nacional de Ocupación y Empleo del INEGI registró treinta y tres punto un millones de personas en informalidad en México. El estancamiento afecta la protección social y la productividad. En el tercer tema, hackers utilizaron inteligencia artificial para perpetrar un robo millonario en China. El cable no detalla el monto específico del robo ni las entidades afectadas. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: México supera a Taiwán en exportación de servidores a Estados Unidos y se posiciona en el auge de la IA, aunque el cable no da cifras ni declaraciones. La OIT alerta que América Latina dejó de reducir la informalidad: 46.9% de ocupados en la región, 33.1 millones en México según el INEGI. Hackers usan IA para un robo millonario en China, sin monto ni entidades detalladas. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Sobre el derrame minero en el río Mapocho que cruza Santiago de Chile: “El daño que estamos viendo es gigantesco”",
+        "url": "https://es.wired.com/articulos/sobre-el-derrame-minero-en-el-rio-mapocho-que-cruza-santiago-de-chile-el-dano-que-estamos-viendo-es-gigantesco",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: DPL Spotlight Política Digital Weekly",
+        "url": "https://dplnews.com/dpl-spotlight-politica-digital-weekly-95/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Infobae: México, séptimo exportador mundial: la tecnología impulsa su salto en 2026",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeTZieUh5TFVfLVRjUUh1YUNvcndUcUJHR2NDRHJablI1MDIza0d2Vkl1YUZvUDFUeGhlRUpCTHNjNDZRZVRVZzVVTGVRS0dJcFBBSENjb2w1MGJPdjI2aVI5WGQteDhJWFZ2NlB1M3VlWU5oTDEyOHpYenA5OHg4ZUFzaGVGbDdCZGhibElUUEROV1FyTUJKWHpUOC1lTVlnM25NSF9WM1lEcFNRV2RVNWd2dkFjd9IB0AFBVV95cUxOZnVPVkZDUnV0VGhmVEJsbWc3ai1Ed3lfekIwOEFEbVNRVVdTbnpWOWFjWTVXdmRhZmR5WmtyUjBhZVE2bVR4ZmJFT1dRNE5ZUkVzbWt2eU1CSFRSY1RVVlM4eXhoLXFRUF9fanM0SzF3NXkwZzkzN3ktdUE0YlFvOWNOaVVxcFZnT2ZHYnN3ZXNPOTd6eXRUSTI1TDRscFZaelpOOGwxbmo3elRhMHVBNU1oVnBZMlY3NTRsWW90VW52NmpsTEVZWmNTUkc3UHJj?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Trabajaba de noche en una funeraria sin contrato. Demandó a sus empleadores y deberán pagarle más de 12 millones de pesos",
+        "url": "https://www.xataka.com.mx/otros-1/trabajaba-noche-funeraria-contrato-demando-a-sus-empleadores-deberan-pagarle-12-millones-pesos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Turistas captan un buque militar de EU cerca de Cuba en medio de las tensiones",
+        "url": "https://expansion.mx/mundo/2026/12/26/crecen-tensiones-avistan-buque-eu-cerca-costas-cubanas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Reseña Beats 360: perfectos para el gimnasio, pero no ideales para el día a día",
+        "url": "https://es.wired.com/review/resena-beats-360-perfectos-para-el-gimnasio-pero-no-ideales-para-el-dia-a-dia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Economista: Día de los Santos Inocentes 2026: ¿cómo detectar noticias falsas y engaños creados con inteligencia artificial?",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSURvc04xUlhjcDlXYlNIcnI5UHRXSVpsbjVYQ3NONDV5cXJNTXdkalA4VVFOUkpxTWlzeXllNzhKSk9SNHdMWkNCd3prVlc1Qk14bnU1STIzVWRzRjl1Qk5Ra3NVeFRUZFQxWXlqRU9MakpYc2NiSHpRRFhnQ2c4ZnozN1VNczkwU0E2cDl0cVhSS3BlTHNaVklOdV9MeWh6X3BLY2RzS21KYmVOVlhCV2I3Tm8xYVRoVUR1Qlc1UFRYd0l3TkFxb3RMTU5mbE52bTlQcUNKX3ZWZlVQR0hLWFB4aVI0X1RNWHpJ0gHwAUFVX3lxTFBKZzFtVDR3dHBTcnBwbUtxTXB2MnZkdlMteEJoZ2dCckJVbXQ1WVpUWWxpeFR4Zm9EYlJ6ZmxRX1N5MmQ4WWJwaVZHajBmYkFtRjFFbXBibkQ1NEtBeU5NcWlydlRfT2dhYXZ5SmRQY1dQTmJJR2V3ZkF3dnBxNS1Va0ZwTDlFS0NGSGJlM0RLRzVlOE1lMEMtSURWQjExdlVhc3VNb3ZiWl9FMHNkbENNcWdycWdiSkNFOEszdGZaUk01dGtyMmI5YVJGdHVSYllKaGRKRkVrZ295a1BUZGRoWEF3NUNTQS1iMkxWRjBSTQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Compró un taller mecánico y el primer día renunciaron todos sus empleados. Hoy gana más de 27 millones de pesos al año",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/compro-taller-mecanico-primer-dia-renunciaron-todos-sus-empleados-hoy-gana-27-millones-pesos-al-ano",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Adultos mayores tendrán más dinero en 2027 con aumento a la Pensión Bienestar, esto se sabe hasta ahora",
+        "url": "https://expansion.mx/finanzas-personales/2026/12/26/adultos-mayores-mas-dinero-2027-aumento-pension-bienestar",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: ¿Qué teléfono Motorola deberías comprar? Te lo contamos aquí",
+        "url": "https://es.wired.com/articulos/este-es-el-motorola-que-deberias-comprar",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Periódico Zócalo: Hackers utilizan inteligencia artificial para perpetrar robo millonario en China",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeE44UHl5Q28wYzFWQkhESWwxSk1FYncyNm1VMS04bFpITlljenlTdktWT1pGd25wR0w0Z3Y1QTZDaXloYWFDUjlzVDBjbm44Sy1MZUJiUi1rYVRtWmk3UHQ4MG5vMW9UNVhlQnUxdDRXel9EX0xhcm50VFhYcDVZMnh0ckk3QjJhX2huUUl0NXZPeDRnRFh3RUUzaTlsUUo5ZzZPeUFveUZwdEE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: México tiene 33 millones de trabajadores informales: la OIT alerta que América Latina dejó de reducirlos",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/mexico-tiene-33-millones-trabajadores-informales-oit-alerta-que-america-latina-dejo-reducirlos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: El negocio de los fideicomisos crece bajo la lupa de Banxico y el GAFI",
+        "url": "https://expansion.mx/economia/2026/12/26/el-negocio-de-los-fideicomisos-crece-bajo-la-lupa-de-banxico-y-el-gafi",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "julioastillero.com: México supera a Taiwán en exportación de servidores a EU y se convierte en pieza clave del auge de la inteligencia artificial (Redacción Astillero Informa)",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX0RIUDhOMl9JUEgxd096MTRWcFA0QmM1d3JsY20zUmxWYW41RnVZSTdvZFNxckxyenNzVmVwcXlPekRuNlJ3Ni03U080UjRlanpsd1dMWTMwTEtWU2hlWW01ZnlNSE1aYTkxdEpwci1YSTlxQ3UtenFDYWs3bng3M1FlUUZ0dFNWdmU4SHppQTIyN2dDNmx5VTJNSE02VHN0em5RaWxRaVVRN01FaVZ3?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=3pC1RwdeB6g"
+  },
+  {
     "id": 1798394414605,
     "fecha": "2026-12-27",
     "categoria": "Farándula",
