@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798412417959,
+    "fecha": "2026-12-27",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Streamer replica con IA la demo de Basement to the Sky y desarrollador denuncia decepción",
+    "descripcion": "Un streamer famoso replicó con inteligencia artificial la demo de Basement to the Sky, un juego desarrollado en solitario durante más de un año. El creador expresó su decepción y estrés. El cable no incluye declaraciones del streamer ni de la plataforma. En otros temas, Armatus ocupará 21,4 GB en Switch 2 y casi el triple en PC, y la CBPEH alerta por reclutamiento delictivo de menores en videojuegos en línea en Hidalgo.",
+    "narracion": "El caso de Basement to the Sky, un videojuego sobre construir un cohete en el sótano, ha puesto sobre la mesa el debate sobre el uso de inteligencia artificial para replicar ideas de demos independientes. Según el cable de 3DJuegos México, el creador del título trabajó más de un año en solitario y publicó una demo en Steam para pruebas del público. Un streamer famoso jugó esa demo y, con ayuda de inteligencia artificial, replicó la idea resumiendo el trabajo en unos cuantos prompts en Claude. El desarrollador reaccionó públicamente y declaró estar \"muy decepcionado y estresado\" por la situación.\n\nEl cable no incluye declaración del streamer ni de la plataforma, y tampoco especifica si el desarrollador tomó medidas legales o de otra índole. Tampoco se indica la fecha exacta de los hechos ni el tiempo que tomó la réplica con IA. La ausencia de estos datos deja abiertas preguntas sobre la protección de ideas en demos públicas, la ética del streaming y el impacto en creadores solitarios. El caso conecta con la conversación sobre IA generativa en videojuegos y con el reclamo de creadores independientes frente a la copia de ideas. No hay señal temática adicional en el pulso social del día.\n\nEn otro tema, el cable de Nintendúo reporta los requisitos de almacenamiento de Armatus en dos plataformas: Nintendo Switch 2 y PC. El juego ocupará 21,4 GB en Nintendo Switch 2, mientras que en PC pide casi el triple de espacio que en Switch 2. No se mencionan fechas de lanzamiento, desarrolladora, género ni otros requisitos técnicos. El dato es relevante para usuarios de ambas plataformas que planean comprar el título, por la diferencia de espacio requerido. No hay posturas en contraste ni declaraciones de la desarrolladora o de jugadores en el cable.\n\nFinalmente, la CBPEH alerta por riesgo de engaño y reclutamiento delictivo de menores a través de videojuegos en línea. Cables de La Silla Rota y El Universal Hidalgo reportan la misma alerta enfocada en menores en Hidalgo. No se especifican cifras de casos, fechas, nombres de videojuegos involucrados ni medidas concretas anunciadas. El cable recoge la alerta de la CBPEH, pero no incluye declaraciones de plataformas de videojuegos, desarrolladores ni de las familias afectadas. No hay postura contrapuesta en los cables ni señal temática adicional en el pulso social del día. La alerta se enfoca en el riesgo de engaño y reclutamiento delictivo a través de videojuegos en línea para menores en Hidalgo, sin que se detallen medidas concretas ni seguimiento.",
+    "narracion_video": "Te lo resumo: un streamer replicó con inteligencia artificial la demo de Basement to the Sky y su desarrollador denunció decepción y estrés. El creador de este juego sobre construir un cohete, en el sótano trabajó más de un año en solitario. Publicó una demo en Steam para que la gente lo probara. Según el cable de 3DJuegos México, un streamer famoso jugó esa demo y replicó la idea con ayuda de inteligencia artificial. Resumió el trabajo en unos cuantos prompts en Claude. El desarrollador reaccionó públicamente y declaró estar muy decepcionado y estresado. El cable no incluye declaración del streamer ni de la plataforma. El caso abre el debate sobre el uso de IA, para replicar ideas de demos independientes y el impacto en creadores solitarios. Conecta con la conversación sobre IA generativa en videojuegos y el reclamo de creadores independientes. Plantea preguntas sobre protección de ideas en demos públicas y ética del streaming. Se espera seguimiento sobre si el streamer o la plataforma responden y si el desarrollador toma medidas. En otro tema, Armatus ocupará veintiún coma cuatro gigabytes en Nintendo Switch 2. En PC el juego pide casi el triple de espacio que, en Switch 2, según reporta Nintendúo. Es un dato relevante para usuarios que planean comprar el título. Finalmente, la CBPEH alerta por riesgo de engaño y reclutamiento delictivo de menores a través de videojuegos en línea. Cables de La Silla Rota y El Universal Hidalgo reportan la misma alerta enfocada en menores en Hidalgo. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: un streamer replicó con IA la demo de Basement to the Sky y el desarrollador denunció decepción y estrés. El cable no incluye declaración del streamer ni de la plataforma. Armatus ocupará 21,4 GB en Switch 2 y casi el triple en PC. La CBPEH alerta por engaño y reclutamiento delictivo de menores en videojuegos en línea en Hidalgo. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Este famoso streamer jugó la demo de un título en Steam y lo copió con IA. El desarrollador esta furioso por la situación “estoy muy decepcionado y estresado”",
+        "url": "https://www.3djuegos.com.mx/pc/este-famoso-streamer-jugo-demo-titulo-steam-copio-ia-desarrollador-esta-furioso-situacion-estoy-muy-decepcionado-estresado",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: New presenta su colaboración con Harry Potter",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZeU1YMTVpVWtSdmVRX3dDS1Vvb01qUzEtZ2txZzAzYnNjZUROekhOMElHcmE4UTliQS10djZ0NlpabjVtWFVuTlRlTDM3eTFoNk42UEJCY2VGa0prN2lYUUJseU5HYVFiN3Z6cUJOZGU?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos: Los creadores de Croc hicieron uno de los videojuegos más disparatados de Disney, pero ni siquiera Kuzco pudo salvar sus ventas",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOTNqSHBqNGViVXdCVHF0UmlnZGlCQjVWelJmLWlVd0tuSEJqdXBGNjJiT3NRaHYzU2VvTHdnR1AwSUYtM2xNQlc2Mnh4bzQtd2lLSDNRdXhhdVdBWWN0SFp5VDFfVDBVX3RsNFRLdWtMY3dGRFNfVVJBT0llcWs4eTg0YzlXZUlXOVZ6VWJvYWM2RjA0TzNtbW5RcUJheGRHVnl0cE1JVmFJazdBeXdRNUduMFpGdVd5UFRMRlNaZkVYR0ttQkVNdUc3Yi01WmZQZG5IUGVtRFBtS3Fa0gHiAUFVX3lxTE5IeDdGbEJsN3NPSjN0YndoNm9tOXUtT0xUcVNYbWZNOWtPQmhQcC1UMWZHRWc0cVFwOVRSQUdOZGhLRkJHYy1RYTVCS1loaGxoLVEyVUFxeEVGTzZFZDJ1QjI3N1FESjFDVDdza2hpMm5uZlo4WWdFSXR1bnlWSG56TUFzU2otNElHY05ReERwMUozU29UeXZuNkJnSl94Y0NoY3pVcU9xY3I4dnduLThpUzNnU2tMRjdxaFUyLXFxVVlOREFvWWE4Y2FJd25MOURJYXlIYXgtYkRlR051RHRtNFE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Un desarrollador escondió una foto íntima en el código de Halo 2: le costó medio millón de dólares a Microsoft",
+        "url": "https://www.3djuegos.com.mx/shooters/desarrollador-escondio-foto-intima-codigo-halo-2-le-costo-medio-millon-dolares-a-microsoft",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Actor de Saros responde a la toxicidad en la comunidad del juego",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VS0xzaGVhQWpweXl5enFXYnF6ek1MNndYYlM0THNQWTBvUkkwZWtFOGE5V3N3NERJVjdHZXBPQkNuWU16eUlqXy0xZUpieUZUR0JIZlNPVW82VG9QQmIxT2dpQmFLTGp0VzJ4SUozUi1NQ0FQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Nintendúo: Armatus ocupará 21,4 GB en Nintendo Switch 2, y en PC os pide casi el triple",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xNndISUp5bkFKT2lCbHpKeS1MTV9Ld1hiT0p0VVBtclYxU2U1aHdFZ1Q1ZWp0Zi1vUGRnRzRCLUQ4M3U2ZlZJWDEtNFVlWmlQcTZlTTBHbDB6YlRQbjBYM1JfWUpXam43U1VxakZ5cnJZZw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Hobbyconsolas: 6 juegos buenísimos de Nintendo Switch y Switch 2 por menos de 8 euros, cada uno",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTG8tYnRoM2l2VkZpdUt4d0k3YWd0cWJod3pCMFZQZS1RTDloczFWQWdjVmdGOUNtSGtCSFFOc3VKVFgwQ0duTkM5Y2otQmhXdlh5NnpDLWVJV005OW9FQ0lxTzR5N3BxRWFua0F6QnVMM0pTMGRzNTBCYnVTbzdvczNNUFZFZVRlbXF4c2hLNTBpVVJlX2ZZcFptOEx6ZXp0TEVubHlPLVc0SlZKUDNtVGg4OVdldWxpM2w2RE5BdFAzdEJCdWZn?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Infobae: Rebajas de Steam: los juegos de menos de 10 dólares que están rompiendo récords",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0tqaU12MTZScVF0TjdoaDZyZHhCUVIxX05yTVFPTXQtejRfTzJ1Qzh2TzBxSThSeklwVDI3ZE5xUW0yWE1mRHlLay03MDJoanJRWnpWS05QV0JjVmZjNTFWX3labWtjenZIZ3FMTWJzRnhhQmlxSmhkYW5hMjNmb2RDQ2NTSzBSeEFNd0JFaHFTS1pRcm80UnhBMndiNkVPa09fSUxMZzJBVm54WkJ1ZVVyN2VUcm9aZzRydtIB1wFBVV95cUxNUHJ0LUgzYmNkRWU5ZVFObmFGelRaT01ZaGVSMTNxU0hvZnJKTF9ubkM0bkdHR21jaVVsV3RJZWl3YVg0RkhwNGVDOUtia2pvdm00bVVhTjVwUW1JeEpYYjM1ME1BX29lVFVsZTFuYlZxSUxzYjdqZ25GSmR5anNuUXRZNnZmRThha0VJMEV6dkcwQUdVclZqQW1SbEs2cExodHRMeVRvTTNLTVpFN200VFdmTmJmcDFOV3hKTzUwQ3VNYlAwakdMTzl6Y1ZEMjQ0MllLeDhWTQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Nintenderos: Las rebajas de fin de año de Bandai Namco dejan a precios tentadores todos estos juegos en las eShop de Nintendo Switch 2 y Nintendo Switch",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPX01ucXotSDRMOXVpYVAwYlVGeU16TE1SV01LNVpIVUpWMTZFbW16S1ZwVWVYcW4xTFZoMm5zUkZUZW5CSjhwb0gyYU1ubTY4Mnd2UHpLWF90Nk9OU2NZM1JFbXBlQWMyNkRPSGlmbTc0NDRERDVSMWpWbUp2STNxS1Fqb0U5clpVYTlPWVZpX0VMbm03Szl2c1ZiWWNVMEplLVNReHVXMjVGeUdzZGZkNzQ5eXRtb2NFazV0d3NxeHlNR3ZlMW9aOVVsTWJIZlJHbUVCU3huTlNBRzNLdU9tMU0yTTBEUkpXVE4xNHFtNFdjV3VqX0F1SnlWOXlRcTMxMUczem5jS2JFOUlQX0FiU0xIeDg?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "TierraGamer: Nintendo apuesta por la Inteligencia Artificial con la adquisición de una compañía japonesa",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOREdqaGt6WjNTQkluU2JZczJseV9ra1NlaEVMRVd3NlZMYWFJOHBPUS0tUWI4SDZCU0VGZ1lkckVpLWtUN0FydUFmcDFNUVpUZGtOSXduX1Nwd3hvMW9GcjRwN18wR3p5MlFURkE4SVFGR2Jick4xYUM2N2hoVkJPNkxBZ3ZDTWM3Rm11R3lOMzFuZzlva19aYXM2TnRvd3Npc1pWRWtYUG9hX0ZDQS1VVEpEWFNKQk1yS0h1T1REUFc2TWxqaUdrS2pMNmFZRktUeThv?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "CineMedios: Mario Kart World despide 2026 con un torneo abierto, horario y cómo participar en México",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVJjbHpuX3VJTllkMlhMZm1Sc3ljQ0I4MEY0QWxtNlhILVp0dmFIb3VxU2l0TENvM3lWdXdBQ3B0WDRROURERUNYOTNBLVlNeTUxelQ0cURYa2ZWejlNMDhmRldUUm9QbjBFNFJtOU9fbjBPQ2JxVkxmUWFVdVZsZElhWkF3SzBONDdGaFVmQWNCUTg?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario AS: Fue el Zelda de la primera PlayStation y su regreso 29 años después ha desatado una polémica: sus propios crea",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNR080NnNRY3I5MGhlNUw4QzJueFFMT1dJNkJZT0QtclpYU1FuMnBMeXJQM0h1a2RxRk14dGdqWHBQZjc3YktzODd6N3F0cE1uNW9wNE9FVEQzQVptVzE3MG5yQUEzckFYRUZhcmRZaDh5cGJkRE9YM3p6OVViOUFHTDlHTmVQcm94U05FMllvS19iX3duTU1mMlk2ZWRUYkpDSmlxY3FTRnlCb3ZfMms4ckEzS3ZCU3p6WVRHakxXbUxlZnljUzZmdDhxcmV3Y25wQXYya1lfY1hJTlllTTNlU3J5TVR6VG9vdDN0Q1hSY1NpWUk0bDkwWTcxMmhqcVdiYzNzRGpBSdIBmwJBVV95cUxNSTJWNGpRZEdrbGMySTB4MTh3amhzMWlUV0ZscDg4TDA5YkNkZkdKdnZBMmVLNl9IUlRpc3QybEJmUExPaWFnbDBsZGpYaXJhZmd0bFJyVk9YZU85YURjS3ZKZWN6U0JfN2VhRHAtcXlSOHotU0tvbURVd2djZzZiMHlteUY3YjJLWjlLWEk2WEtmUlhBc1BQUG5NQW9JREl3b3VnNVBGN2NMVEtFX0ttXzlVeWdPYmFFUm1ZaUJXVHF6bTY4X0txMWh3N2NESXZNejdYVy1NUmk3U0dldjg3WXk4czhLYVZuQUtvV3U4bHp3dkhFTEtrZDZReHBMZ0t0VDF2Um9aT1M1ZHZfeFAzbTNLaVVkeU13Q19V?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "MILENIO: CBPEH alerta por riesgo de engaño y reclutamiento delictivo a través de videojuegos en línea",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM3N0VDQ3NmhSSkJleHJYdGFka25OdXhMTDRweDVwUEtHVTA0ekRKZkJONUkzZndDRWwyeE5uS0taLTVyUWw5TmpPWkR4NlgxZlY3WVVmc25jb0I1eUI4MndlS01RNUw1VWJPcXJ6QnEwcERnOENqZ1VFcENZS29oRWJVR1FwZ9IBhgFBVV95cUxNNUUtNU1uYjZvLTY0VFZCdzVDUXhrRjdtMGRYMFlFS0piUFp3S3JwdGl0bnQwT1ZTRHVoMDdOaThteHZmeHRHVVBqeExpYnVOOWsxUzFMWG9UQlR6TlRiM1p5UWhEckgyUWphQ3N6OFEzRWY5empRcHFhaTI3VXJ0NV9BblFKQQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Silla Rota: Alertan por engaños y reclutamiento de menores a través de videojuegos en línea en Hidalgo",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUGxxWDE2eFF2TGNpNjlWcEJkZ0RHV3BuSG1GM2tPWU9mbGJjbUYxcFUtQ0JWRGhva3FqUVhpOE5GYXUydC1pbS0zV3Viand2Y3RBWFF2VnZIWTQ0elZhZm9wajlLbk5DRGR3S0hiaXlnNU1uQTJ1eHpINUdXR2lUZW91WXFrUWNHV3B1d242a3ZfSmgzTFJRSjRRNXVZUWctZWZCQXZCa0QxQ0RLSzJVRzJnMmFXbXVZX2NBQk1qN1JEb0wzOTRTZ0U5cw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=il_qfonF2f4"
+  },
+  {
     "id": 1798398018006,
     "fecha": "2026-12-27",
     "categoria": "Tecnología",
