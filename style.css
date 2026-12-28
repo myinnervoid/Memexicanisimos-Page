@@ -14,20 +14,24 @@ body {
 }
 
 :root {
-  /* --- Lienzos Minerales y Obsidiana (60% Dominante) --- */
-  --bg-dark: #111314;               /* Wada Black (Obsidiana) */
-  --bg-card: #161a1e;               /* Metate mineral */
-  --bg-card-hover: #1f262d;
-  --bg-card-inner: #252e36;
+  /* --- Lienzos Nocturnos de Barda de Fin de Año 2027 (60% Dominante · Sanzo Wada) --- */
+  --bg-dark: #051230;               /* Wada Deep Indigo (Noche de Fin de Año) */
+  --bg-card: #0e1e38;               /* Añil nocturno de barda */
+  --bg-card-hover: #142a4a;
+  --bg-card-inner: #12354e;         /* Wada Dark Tyrian Blue */
+  --obsidiana: #111314;             /* Wada Black (Bordes y sombras duras) */
   --blanco-hueso: #f5ecc2;          /* Wada Sulpher Yellow (Muro encalado) */
   --blanco-pergamino: #ebd3a2;      /* Wada Ivory Buff (Cantera blanca) */
   --texto-secundario: #a1a39a;      /* Wada Warm Gray (Ceniza volcánica) */
 
-  /* --- Tríada Ferrocarrilera & Rótulo Popular (30% & 10% Acentos) --- */
+  /* --- Paleta Barda de Gran Baile 2027 & Rótulo Popular (30% & 10% Acentos) --- */
   --rojo-patrio: #cc1236;           /* Wada Carmine (Grana Cochinilla) */
+  --rojo-enchilada: #dd4027;        /* Wada Red Orange (Encabezado de Barda) */
   --rojo-oscuro: #82241f;           /* Wada Vandyke Red (Tezontle) */
-  --rojo-glow: rgba(204, 18, 54, 0.4);
-  --verde-patrio: #1a7444;          /* Wada Diamine Green (Verde Bandera) */
+  --rojo-glow: rgba(221, 64, 39, 0.42);
+  --fuego-2027: #f37420;            /* Wada Orange (Chispa de Pirotecnia / 2027) */
+  --fuego-glow: rgba(243, 116, 32, 0.35);
+  --verde-patrio: #1a7444;          /* Wada Diamine Green */
   --verde-claro: #248a52;
   --verde-glow: rgba(26, 116, 68, 0.4);
   --oro-charro: #ffdd00;            /* Wada Apricot Yellow (Amarillo Canario) */
@@ -42,13 +46,14 @@ body {
   --rosa-mexicano: #b71f57;         /* Pomegranate Purple (Wada Canónico) */
   --rosa-glow: rgba(183, 31, 87, 0.35);
 
-  /* --- Azules de Rótulo y Talavera --- */
-  --azul-cobalto: #006eb8;          /* Wada Blue (Sombra de Rótulo / Facebook) */
+  /* --- Azules de Rótulo, Barda y Talavera --- */
+  --azul-cobalto: #006eb8;          /* Wada Blue (Sombra 3D de Rótulo / Facebook) */
+  --azul-tyrian: #12354e;           /* Wada Dark Tyrian Blue */
   --azul-cenote: #007190;           /* Wada Antwerp Blue */
   --azul-maya: #0093a5;             /* Wada Cerulian Blue */
 
-  --border-color: rgba(26, 116, 68, 0.35);
-  --border-patrio: rgba(204, 18, 54, 0.45);
+  --border-color: rgba(0, 110, 184, 0.42);
+  --border-patrio: rgba(243, 116, 32, 0.5);
 
   /* --- Tipografías Vernáculas --- */
   --font-rotulo: 'Oswald', sans-serif;
@@ -180,12 +185,12 @@ html {
   z-index: 102;
   background: linear-gradient(
     90deg,
-    var(--verde-patrio) 0%,
-    var(--verde-patrio) 33.33%,
-    var(--blanco-hueso) 33.33%,
-    var(--blanco-hueso) 66.66%,
-    var(--rojo-patrio) 66.66%,
-    var(--rojo-patrio) 100%
+    var(--rojo-enchilada) 0%,
+    var(--rojo-enchilada) 33.33%,
+    var(--fuego-2027) 33.33%,
+    var(--fuego-2027) 66.66%,
+    var(--oro-charro) 66.66%,
+    var(--oro-charro) 100%
   );
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
   border-bottom: 1px solid #000000;
@@ -196,8 +201,8 @@ html {
   top: 5px;
   z-index: 100;
   backdrop-filter: blur(14px);
-  background-color: rgba(15, 21, 18, 0.94);
-  border-bottom: 1.5px dashed rgba(245, 236, 194, 0.28);
+  background-color: rgba(5, 18, 48, 0.95);
+  border-bottom: 2px solid rgba(243, 116, 32, 0.38);
   box-shadow: rgba(0, 0, 0, 0.55) 0px 4px 20px;
 }
 
@@ -229,12 +234,14 @@ html {
 }
 
 .logo-rotulo-img {
-  height: 44px;
+  height: 50px;
   width: auto;
-  max-width: 210px;
+  max-width: 220px;
   object-fit: contain;
   display: block;
   border-radius: 4px;
+  border: 1px solid rgba(245, 236, 194, 0.28);
+  box-shadow: 2px 2px 0px #000000;
   filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.75));
   transition: transform 0.2s ease;
 }
@@ -349,20 +356,20 @@ html {
 .header-nav {
   display: flex;
   align-items: center;
-  row-gap: 12px;
-  column-gap: 12px;
+  row-gap: 14px;
+  column-gap: 14px;
 }
 
 /* ==========================================================================
-   BOTONES RÓTULO MEXICANO — TRÍADA FERROCARRILERA (WADA COMBO #313)
+   BOTONES RÓTULO MEXICANO — BARDA DE GRAN BAILE FIN DE AÑO 2027 (SANZO WADA)
    ========================================================================== */
 .btn-rotulo {
   position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  padding: 8px 14px;
+  gap: 8px;
+  padding: 8px 16px;
   font-family: 'Oswald', sans-serif;
   font-weight: 700;
   font-size: 0.92rem;
@@ -371,7 +378,7 @@ html {
   text-decoration: none;
   cursor: pointer;
   user-select: none;
-  border-radius: 4px;
+  border-radius: 3px;
   transition: transform 0.12s cubic-bezier(0.2, 0, 0, 1),
               box-shadow 0.12s cubic-bezier(0.2, 0, 0, 1),
               filter 0.15s ease;
@@ -379,21 +386,30 @@ html {
   white-space: nowrap;
 }
 
-/* Costura interior tipo hilván en parche de fieltro navideño (Parisina / Modatelas) */
+/* Filete interior sólido estilo rotulista a pincel */
 .btn-rotulo::before {
   content: "";
   position: absolute;
   inset: 3px;
-  border-radius: 5px;
+  border-radius: 1px;
   pointer-events: none;
   z-index: 1;
   transition: inset 0.12s ease, border-color 0.15s ease;
 }
 
-/* Esquinas metálicas ocultas en temporada de fieltro (reversión directa tras diciembre) */
+/* Esquinas ornamentales de rótulo tradicional restauradas */
 .btn-rotulo .rotulo-corner {
-  display: none;
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.92;
 }
+.btn-rotulo .c-tl { top: 2px; left: 2px; border-top: 2px solid currentColor; border-left: 2px solid currentColor; }
+.btn-rotulo .c-tr { top: 2px; right: 2px; border-top: 2px solid currentColor; border-right: 2px solid currentColor; }
+.btn-rotulo .c-bl { bottom: 2px; left: 2px; border-bottom: 2px solid currentColor; border-left: 2px solid currentColor; }
+.btn-rotulo .c-br { bottom: 2px; right: 2px; border-bottom: 2px solid currentColor; border-right: 2px solid currentColor; }
 
 .btn-rotulo .btn-icon {
   font-size: 1.05rem;
@@ -407,77 +423,92 @@ html {
   z-index: 2;
 }
 
-/* 1. Gaceta / Blog: Parche de Fieltro Amarillo Canario (#ffdd00) + Costura Hilván Rojo Carmín */
+/* 1. Gaceta / Blog: Apricot Yellow (#ffdd00) + Filete Rojo-Enchilada (#dd4027) + Sombra 3D Cobalto */
 .btn-rotulo.btn-gaceta {
   background-color: var(--oro-charro);
-  color: var(--bg-dark);
-  border: 2px solid #986f2d;
-  border-radius: 8px;
-  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+  color: var(--obsidiana);
+  border: 2px solid var(--obsidiana);
+  text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.4);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.35),
-    0 3px 0 #762c19,
-    0 5px 12px rgba(0, 0, 0, 0.6);
+    1px 1px 0px var(--azul-cobalto),
+    2px 2px 0px var(--azul-cobalto),
+    3px 3px 0px var(--azul-cobalto),
+    4px 4px 0px var(--azul-cobalto),
+    5px 5px 0px #000000,
+    6px 6px 14px rgba(0, 0, 0, 0.65);
 }
 .btn-rotulo.btn-gaceta::before {
-  border: 1.5px dashed var(--rojo-patrio);
+  border: 1.5px solid var(--rojo-enchilada);
 }
 .btn-rotulo.btn-gaceta .rotulo-corner {
-  color: var(--bg-dark);
+  color: var(--obsidiana);
 }
 
-/* 2. Editar en Rótulos Web: Parche de Fieltro Rojo Nochebuena (#cc1236) + Costura Hilván Oro */
+/* 2. Editar en Rótulos Web: Red Orange (#dd4027) + Filete Canario (#ffdd00) + Sombra 3D Cobalto */
 .btn-rotulo.btn-editar {
-  background-color: var(--rojo-patrio);
+  background-color: var(--rojo-enchilada);
   color: #ffffff;
-  border: 2px solid var(--rojo-oscuro);
-  border-radius: 8px;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+  border: 2px solid var(--obsidiana);
+  text-shadow:
+    1px 1px 0px var(--obsidiana),
+    2px 2px 0px #5e1714;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-    0 3px 0 #5e1714,
-    0 5px 12px rgba(0, 0, 0, 0.6);
+    1px 1px 0px var(--azul-cobalto),
+    2px 2px 0px var(--azul-cobalto),
+    3px 3px 0px var(--azul-cobalto),
+    4px 4px 0px var(--azul-cobalto),
+    5px 5px 0px #000000,
+    6px 6px 14px rgba(0, 0, 0, 0.65);
 }
 .btn-rotulo.btn-editar::before {
-  border: 1.5px dashed var(--oro-charro);
+  border: 1.5px solid var(--oro-charro);
 }
 .btn-rotulo.btn-editar .rotulo-corner {
   color: var(--oro-charro);
 }
 
-/* 3. Sonidero: Parche de Fieltro Verde Pino (#1a7444) + Costura Hilván Oro */
+/* 3. Sonidero: Azul Cobalto (#006eb8) + Filete Fuego 2027 (#f37420) + Sombra 3D Tyrian */
 .btn-rotulo.btn-sonidero {
-  background-color: var(--verde-patrio);
-  color: #ffffff;
-  border: 2px solid #0e4a2a;
-  border-radius: 8px;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+  background-color: var(--azul-cobalto);
+  color: var(--blanco-hueso);
+  border: 2px solid var(--obsidiana);
+  text-shadow:
+    1px 1px 0px var(--obsidiana),
+    2px 2px 0px var(--bg-dark);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-    0 3px 0 #0c3b22,
-    0 5px 12px rgba(0, 0, 0, 0.6);
+    1px 1px 0px var(--azul-tyrian),
+    2px 2px 0px var(--azul-tyrian),
+    3px 3px 0px var(--azul-tyrian),
+    4px 4px 0px var(--azul-tyrian),
+    5px 5px 0px #000000,
+    6px 6px 14px rgba(0, 0, 0, 0.65);
 }
 .btn-rotulo.btn-sonidero::before {
-  border: 1.5px dashed var(--oro-charro);
+  border: 1.5px solid var(--fuego-2027);
 }
 .btn-rotulo.btn-sonidero .rotulo-corner {
   color: var(--oro-charro);
 }
 
-/* Interacción Táctil de Parche de Fieltro */
+/* Interacción Física 3D de Placa de Rótulo */
 .btn-rotulo:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.07);
+  transform: translate(-2px, -2px);
+  filter: brightness(1.06);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.35),
-    0 5px 0 rgba(0, 0, 0, 0.75),
-    0 0 14px rgba(255, 221, 0, 0.28);
+    1px 1px 0px var(--azul-cobalto),
+    2px 2px 0px var(--azul-cobalto),
+    3px 3px 0px var(--azul-cobalto),
+    4px 4px 0px var(--azul-cobalto),
+    5px 5px 0px var(--azul-cobalto),
+    6px 6px 0px var(--oro-charro),
+    8px 8px 18px rgba(0, 0, 0, 0.82);
 }
 
 .btn-rotulo:active {
-  transform: translateY(2px);
+  transform: translate(3px, 3px);
   box-shadow:
-    0 1px 0 rgba(0, 0, 0, 0.8) !important;
+    1px 1px 0px var(--azul-cobalto),
+    2px 2px 0px #000000 !important;
 }
 
 .hero-section {
@@ -506,8 +537,8 @@ html {
 .hero-editorial-badge {
   display: inline-flex;
   align-items: center;
-  row-gap: 8px;
-  column-gap: 8px;
+  row-gap: 9px;
+  column-gap: 9px;
   background-image: initial;
   background-position-x: initial;
   background-position-y: initial;
@@ -516,10 +547,11 @@ html {
   background-attachment: initial;
   background-origin: initial;
   background-clip: initial;
-  background-color: rgba(0, 104, 71, 0.2);
-  color: rgb(85, 235, 178);
+  background-color: rgba(243, 116, 32, 0.18);
+  color: var(--oro-charro);
+  border: 1px solid rgba(255, 221, 0, 0.45);
   font-size: 0.85rem;
-  font-weight: 600;
+  font-weight: 700;
   padding-top: 6px;
   padding-right: 14px;
   padding-bottom: 6px;
@@ -592,18 +624,18 @@ html {
   z-index: 1;
 }
 
-/* Hero Primario: Wada Red Orange (Rojo-Enchilada #dd4027) + Filete Amarillo (#ffdd00) */
+/* Hero Primario: Wada Red Orange (Rojo-Enchilada #dd4027) + Filete Canario (#ffdd00) + Sombra Cobalto */
 .btn-hero-primary {
-  background: #dd4027 !important;
+  background: var(--rojo-enchilada) !important;
   color: #ffffff !important;
   text-shadow:
-    1px 1px 0px var(--bg-dark),
+    1px 1px 0px var(--obsidiana),
     2px 2px 0px #561a20;
   box-shadow:
-    1px 1px 0px var(--slate-ferrocarril),
-    2px 2px 0px var(--slate-ferrocarril),
-    3px 3px 0px var(--slate-ferrocarril),
-    4px 4px 0px var(--slate-ferrocarril),
+    1px 1px 0px var(--azul-cobalto),
+    2px 2px 0px var(--azul-cobalto),
+    3px 3px 0px var(--azul-cobalto),
+    4px 4px 0px var(--azul-cobalto),
     5px 5px 0px #000000,
     6px 6px 14px rgba(0, 0, 0, 0.65) !important;
 }
@@ -611,23 +643,23 @@ html {
   border: 1.5px solid var(--oro-charro);
 }
 
-/* Hero Secundario: Wada Deep Lyons Blue (Talavera #1c4286) + Filete Oro (#f99d1b) */
+/* Hero Secundario: Wada Blue (Azul Cobalto #006eb8) + Filete Cal (#f5ecc2) + Sombra Tyrian */
 .btn-hero-secondary {
-  background: #1c4286 !important;
+  background: var(--azul-cobalto) !important;
   color: var(--blanco-hueso) !important;
   text-shadow:
-    1px 1px 0px var(--bg-dark),
+    1px 1px 0px var(--obsidiana),
     2px 2px 0px #051230;
   box-shadow:
-    1px 1px 0px var(--slate-ferrocarril),
-    2px 2px 0px var(--slate-ferrocarril),
-    3px 3px 0px var(--slate-ferrocarril),
-    4px 4px 0px var(--slate-ferrocarril),
+    1px 1px 0px var(--azul-tyrian),
+    2px 2px 0px var(--azul-tyrian),
+    3px 3px 0px var(--azul-tyrian),
+    4px 4px 0px var(--azul-tyrian),
     5px 5px 0px #000000,
     6px 6px 14px rgba(0, 0, 0, 0.65) !important;
 }
 .btn-hero-secondary::before {
-  border: 1.5px solid #f99d1b;
+  border: 1.5px solid var(--blanco-hueso);
 }
 
 .btn-hero-primary:hover,
@@ -635,20 +667,20 @@ html {
   transform: translate(-2px, -2px) !important;
   filter: brightness(1.08);
   box-shadow:
-    1px 1px 0px var(--slate-ferrocarril),
-    2px 2px 0px var(--slate-ferrocarril),
-    3px 3px 0px var(--slate-ferrocarril),
-    4px 4px 0px var(--slate-ferrocarril),
-    5px 5px 0px var(--slate-ferrocarril),
+    1px 1px 0px var(--azul-cobalto),
+    2px 2px 0px var(--azul-cobalto),
+    3px 3px 0px var(--azul-cobalto),
+    4px 4px 0px var(--azul-cobalto),
+    5px 5px 0px var(--azul-cobalto),
     6px 6px 0px var(--oro-charro),
-    7px 7px 16px rgba(0, 0, 0, 0.8) !important;
+    7px 7px 16px rgba(0, 0, 0, 0.82) !important;
 }
 
 .btn-hero-primary:active,
 .btn-hero-secondary:active {
   transform: translate(3px, 3px) !important;
   box-shadow:
-    1px 1px 0px var(--slate-ferrocarril),
+    1px 1px 0px var(--azul-cobalto),
     2px 2px 0px #000000 !important;
 }
 
@@ -662,11 +694,11 @@ html {
   padding-right: 12px;
   padding-bottom: 12px;
   padding-left: 12px;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85), 0 0 28px rgba(255, 221, 0, 0.22) !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85), 0 0 30px rgba(243, 116, 32, 0.26) !important;
   overflow-x: hidden;
   overflow-y: hidden;
-  background-color: #161a1e !important;
-  border: 2px solid rgba(204, 18, 54, 0.55) !important;
+  background-color: var(--bg-card) !important;
+  border: 2px solid rgba(243, 116, 32, 0.65) !important;
   border-radius: 20px !important;
 }
 
@@ -738,8 +770,8 @@ html {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #1c2228 !important;
-  border-top: 1px solid rgba(255, 117, 24, 0.25) !important;
+  background: #0b182e !important;
+  border-top: 1px solid rgba(243, 116, 32, 0.32) !important;
   padding: 14px 14px 10px 14px !important;
 }
 
@@ -2529,10 +2561,10 @@ dialog:modal.narration-dialog {
 .welcome-rotulo-frame {
   position: relative;
   width: 100%;
-  max-height: 280px;
+  max-height: 320px;
   overflow: hidden;
-  background-color: var(--bg-dark);
-  border-bottom: 2.5px solid var(--rojo-patrio) !important;
+  background-color: var(--obsidiana);
+  border-bottom: 2.5px solid var(--fuego-2027) !important;
 }
 
 .welcome-rotulo-img {
@@ -2540,7 +2572,7 @@ dialog:modal.narration-dialog {
   height: auto;
   display: block;
   object-fit: contain;
-  background-color: var(--bg-dark);
+  background-color: var(--obsidiana);
 }
 
 .welcome-modal-body {
@@ -3427,19 +3459,19 @@ dialog:modal.narration-dialog {
   animation: pulse 1.8s ease infinite;
 }
 
-.pulse-posada {
-  width: 8px;
-  height: 8px;
+.pulse-2027 {
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
-  background-color: var(--rojo-patrio);
-  box-shadow: 0 0 10px var(--oro-charro), 0 0 4px var(--rojo-patrio);
+  background-color: var(--oro-charro);
+  box-shadow: 0 0 10px var(--fuego-2027), 0 0 4px var(--oro-charro);
   animation: pulse 1.8s ease infinite;
 }
 
 .badge-churros {
-  background: rgba(26, 116, 68, 0.2);
+  background: rgba(243, 116, 32, 0.2);
   color: var(--oro-charro);
-  border: 1px solid var(--verde-patrio);
+  border: 1px solid var(--fuego-2027);
   border-radius: 999px;
   padding: 4px 14px;
   font-weight: 800;
@@ -3447,7 +3479,7 @@ dialog:modal.narration-dialog {
   font-family: var(--font-mono);
   display: inline-flex;
   align-items: center;
-  box-shadow: 0 2px 8px var(--verde-glow);
+  box-shadow: 0 2px 10px var(--fuego-glow);
 }
 
 .app-icon-visual.icon-sonidero {
