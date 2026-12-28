@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798484414779,
+    "fecha": "2026-12-28",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "EU bombardea astillero en La Habana; Cuba rompe relaciones y México activa alerta consular",
+    "descripcion": "Cazas F-35 lanzaron 32 bombas sobre un astillero militar en La Habana. Washington afirma que destruyó un arsenal de drones; Cuba lo niega y rompe relaciones diplomáticas. Expertos cuestionan el alcance de las armas y la IA contamina el debate. En México, 113 millones de líneas vinculadas y apps de retail suspendidas por un incidente de seguridad.",
+    "narracion": "La tensión geopolítica en el Caribe escaló este 26 de diciembre de 2026 con un bombardeo de Estados Unidos sobre un astillero militar en La Habana. Cazas F-35 lanzaron 32 bombas contra la instalación, según reportes de WIRED en Español. Washington sostiene que el ataque destruyó un arsenal de drones que representaba una amenaza para su territorio. Cuba niega tener armas para atacar a Estados Unidos y anunció la ruptura de relaciones diplomáticas.\n\nEl presidente cubano Miguel Díaz-Canel respondió ese mismo día desde Santa Clara que \"no habrá rendición ni sorpresas\" ante las presiones y que su gobierno actuará con serenidad, de acuerdo con Expansión. La jornada estuvo marcada por una intensificación de los cercos militares: Estados Unidos desplegó 20 aviones en Florida y República Dominicana frenó un cargamento de diésel con destino a la isla, según el mismo medio. Cuba acumula más de 60 años de bloqueo comercial.\n\nEl presidente Donald Trump acusó a Cuba de fabricar drones y misiles y afirmó que \"tenemos una oportunidad de liberarla\", según La Jornada. Sin embargo, el propio Trump reconoció que no halló un plan de ataque declarado. Las fotografías difundidas muestran aparatos pequeños y de corto alcance, según expertos citados por WIRED, lo que pone en duda la magnitud de la amenaza que justificó la operación.\n\nEl contraste de posturas es sharp: Washington afirma que destruyó un arsenal capaz de amenazar su territorio; Cuba lo niega y rompe relaciones; los expertos cuestionan el alcance real de los drones. A ello se suma la desinformación: Expansión documenta que la inteligencia artificial distorsiona el conflicto con falsos discursos de la presidenta Claudia Sheinbaum y bombardeos ficticios, lo que añade ruido informativo al debate.\n\nEl pulso social en México sigue el tema por la cercanía con Cuba y el riesgo de escalada. La Embajada de México difundió contactos de emergencia para connacionales en la isla tras el ataque, según UnoTV. Luz Noticias publica consejos para detectar bromas y noticias falsas en el Día de los Inocentes, en un contexto donde la desinformación generada con IA ya circula.\n\nLas implicaciones para México incluyen atención consular para connacionales en Cuba y un entorno informativo contaminado por desinformación. Queda por verificar la naturaleza real de los drones y si Washington presenta evidencia adicional; también sigue la respuesta internacional y el impacto en el suministro energético cubano tras el freno al cargamento de diésel.\n\nEn el frente tecnológico nacional, Gob MX reporta más de 113 millones de líneas vinculadas en México, cifra que da cuenta de la escala de la conectividad móvil. En paralelo, El Universal informa que H-E-B y Mi Tienda suspendieron el servicio en sus aplicaciones por un incidente de seguridad, lo que evidencia riesgos operativos y de datos en servicios digitales de uso cotidiano. No consta en los cables una postura oficial de las empresas sobre el incidente ni una explicación de las autoridades sobre el alcance de la suspensión.\n\nLa audiencia enfrenta interrupciones en compras y pagos digitales. El pulso social incluye la discusión sobre \"Una sola aplicación para casi todo: la distancia entre tener celular y usarlo\" (EL PAÍS) y la \"Ley de Pagos Digitales en México\" (Gob MX), que contextualizan la dependencia digital cotidiana. Queda por conocerse el alcance del incidente, si hubo exposición de datos y cuándo se restablecerá el servicio.\n\nFinalmente, EL CEO reporta que Walmart transforma el retail en México con nuevas tiendas, inteligencia artificial y logística automatizada. El cable no detalla montos de inversión ni número de tiendas; se limita a reportar la estrategia. No consta una postura crítica o de analistas frente al anuncio. Sin cifras verificables no es posible dimensionar inversión, empleo o impacto en el mercado retail mexicano. Queda por conocerse el detalle de la estrategia y si la empresa presenta montos o número de tiendas.",
+    "narracion_video": "Te lo resumo: Estados Unidos bombardeó un astillero militar, en La Habana con treinta y dos bombas lanzadas por cazas F-35. Washington asegura que destruyó un arsenal de drones que amenazaba su territorio, mientras Cuba niega tener armas para atacar y rompió relaciones diplomáticas. El presidente cubano Miguel Díaz-Canel afirmó que no habrá rendición ni sorpresas ante las presiones. El despliegue incluyó veinte aviones en Florida y el freno a un cargamento de diésel con destino a la isla. Sin embargo, el propio Trump reconoció que no halló un plan de ataque declarado, y expertos citados por WIRED señalan que las fotos muestran aparatos pequeños y de corto alcance. La conversación también está contaminada por desinformación generada, con inteligencia artificial, con falsos discursos y bombardeos ficticios. En México, las autoridades difunden contactos de emergencia para connacionales en Cuba. Mientras tanto, México supera ciento trece millones de líneas vinculadas, según Gob MX, y H-E-B y Mi Tienda suspendieron sus aplicaciones por un incidente de seguridad, según El Universal. Finalmente, Walmart transforma el retail en México con nuevas tiendas, inteligencia artificial y logística automatizada, reporta EL CEO, sin detallar montos de inversión ni número de tiendas. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: EU bombardeó un astillero en La Habana con 32 bombas lanzadas por cazas F-35; Washington dice que destruyó un arsenal de drones, Cuba lo niega y rompe relaciones. Trump habló de \"liberar\" a Cuba, pero expertos cuestionan el alcance de los drones. La IA contamina el debate con falsos discursos. En México, 113 millones de líneas vinculadas y apps de H-E-B y Mi Tienda suspendidas por un incidente de seguridad. Walmart anuncia IA y logística automatizada sin cifras. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Trump atacó Cuba por una amenaza de drones que los expertos ponen en duda",
+        "url": "https://es.wired.com/articulos/trump-ataco-cuba-por-una-amenaza-de-drones-que-los-expertos-ponen-en-duda",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Context, la apuesta de AWS para que las empresas den sentido a sus datos",
+        "url": "https://dplnews.com/context-aws-para-que-empresas-den-sentido-a-datos/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Gob MX: Más de 113 millones de líneas vinculadas en México",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd1hzOV9PN3ljZzZ2SXRYSWYtTU1Td2tEeldZM2FoTkN3T1A3cjlIYmdxYkpMdzZUbTU3aHNFNFFRenhvYVZyWnc1NlFoLUYtS21aNHg5SUY1QnBHendTY2hTVEF5QUpsVmlFdDV6ZkVkSU5nWDI2aDR5WXNLY3B2YWVET2hRTEU?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: La Esperanza tendrá inspecciones de la STPS tras denuncias de jornadas de más de 30 horas",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/esperanza-tendra-inspecciones-stps-denuncias-jornadas-30-horas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: \"No habrá rendición ni sorpresas\", afirma Díaz-Canel tras intensificación de cercos militares de EU a la isla",
+        "url": "https://expansion.mx/mundo/2026/12/26/que-responde-presidente-cuba-diaz-canel-a-eu-donald-trump",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Los mamíferos conservan partes de las instrucciones biológicas que permiten a los ajolotes regenerar sus extremidades",
+        "url": "https://es.wired.com/articulos/los-mamiferos-conservan-partes-de-las-instrucciones-biologicas-que-permiten-a-los-ajolotes-regenerar-sus-extremidades",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Orange y Morrison crean empresa conjunta para construir Centros de Datos en Francia",
+        "url": "https://dplnews.com/orange-morrison-crean-empresa-conjunta-francia/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "EL CEO: Walmart transforma el retail en México con nuevas tiendas, inteligencia artificial y logística automatizada",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRVA4UkZ4S1Rna3dIaUdCakg1UnlaTFc0Y1lVVjVmbExXMjBORjZWX3gxTUxqQjB6NHE3M1dWRmRpN2dVNkpEVzBCZENHUUI5OUNSa3NvV0dFcjRGYk8tR2Zib0djMTV6a2tnMEtqOVU1b0Z4SE94U0ZFYw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Robert Downey Jr. consiguió con Avengers Doomsday convertir a Marvel en un nuevo concepto: rentismo cinematográfico",
+        "url": "https://www.xataka.com.mx/cine-y-tv/robert-downey-jr-consiguio-avengers-doomsday-convertir-a-marvel-nuevo-concepto-rentismo-cinematografico",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: EU despliega 20 aviones en Florida y República Dominicana frena un cargamento de diésel para Cuba",
+        "url": "https://expansion.mx/mundo/2026/12/26/eu-despliega-20-aviones-en-florida-y-republica-dominicana-frena-un-cargamento-de-diesel-para-cuba",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Todo lo que sabemos sobre el ataque de Estados Unidos a Cuba",
+        "url": "https://es.wired.com/articulos/todo-lo-que-sabemos-sobre-el-ataque-de-estados-unidos-a-cuba",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Colombia &#124; Hasta el 20 de enero de 2027 se amplía la consulta pública sobre la protección de la niñez y la adolescencia en entornos digitales",
+        "url": "https://dplnews.com/colombia-hasta-el-20-de-enero-de-2027-se-amplia-la-consulta-publica-sobre-la-proteccion-de-la-ninez-y-la-adolescencia-en-entornos-digitales/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Reforma: Busca México desarrollar chips por auge de IA",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa0l5NkRfWTBEQmU1SzdOOXF0RDdhRjJUWEZVVnV6YUR4MmFJelFmN2R4eVlIYzdyNklJZ013NzBfSWtBVDh2QW00Y3JtU0M0d2NuMEhDSEJyQkd1azR0Tng2MUZfTzdBTGVXN01oMUk0MXNMMVJFcHlEdThsREFJa2NnQWR1QQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Amazon tiene casi a mitad de precio el regalo perfecto para los fans de Harry Potter: la lechuza Hedwig interactiva",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-tiene-casi-a-mitad-precio-regalo-perfecto-para-fans-harry-potter-lechuza-hedwig-interactiva",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=c0FmlAfx4Xg"
+  },
+  {
     "id": 1798480818435,
     "fecha": "2026-12-28",
     "categoria": "Farándula",
