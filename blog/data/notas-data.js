@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798498818255,
+    "fecha": "2026-12-28",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Microsoft no vendería Xbox: informe apunta a subsidiaria y Project Helix en 2027",
+    "descripcion": "Un reporte citado por Hobbyconsolas asegura que Microsoft no venderá Xbox, aunque no descarta convertirla en subsidiaria. El mismo informe sitúa la posible presentación de Project Helix en verano de 2027. En paralelo, Naughty Dog apuntaría a finales de 2027 para Intergalactic y Alien: Isolation está gratis en Epic Games Store hasta el 29 de diciembre.",
+    "narracion": "La industria del videojuego vuelve a mirar hacia Redmond. Un informe citado por Hobbyconsolas asegura que Microsoft no venderá Xbox, aunque no descarta la posibilidad de convertir la marca en una subsidiaria. El mismo reporte señala que Project Helix, el proyecto que la compañía mantiene bajo reserva, podría presentarse en verano de 2027. El cable periodístico no detalla las fuentes primarias del informe ni cifras financieras asociadas, y tampoco recoge una declaración oficial directa de Microsoft. La información proviene únicamente del reporte citado por el medio, que se limita a reportar su contenido sin incluir posturas críticas ni de analistas.\n\nEl dato central es una negativa: Microsoft no vendería Xbox. La afirmación, sin embargo, llega acompañada de un matiz que alimenta la conversación sobre el futuro de la división de videojuegos. El informe no descarta que Xbox se convierta en una subsidiaria, una figura corporativa que implicaría una separación operativa y contable dentro del conglomerado, aunque el cable no ofrece detalles sobre cómo se aplicaría, qué activos abarcaría ni qué impacto tendría en usuarios, precios o catálogo. La posible conversión en subsidiaria y la ventana de presentación de Project Helix en verano de 2027 son los puntos que quedan sobre la mesa. El cable no ofrece confirmación oficial ni detalles adicionales sobre Project Helix más allá de esa posible fecha de presentación.\n\nEl contexto de la conversación es conocido: Xbox atraviesa un periodo de decisiones corporativas profundas dentro de Microsoft, y cualquier movimiento que sugiera una reestructuración de la marca activa de inmediato las alarmas entre jugadores y analistas. Sin embargo, el material disponible no documenta posturas críticas ni de analistas sobre el futuro de Xbox, ni cifras financieras que permitan dimensionar el alcance de la operación. El tema conecta con la conversación general sobre el futuro de Xbox y las decisiones corporativas de Microsoft en gaming, pero no aparece en las tendencias de búsqueda en México ni en los cables de pulso social listados. La confirmación oficial de Microsoft sobre la venta de Xbox, la subsidiaria o Project Helix sigue pendiente.\n\nEn paralelo, el catálogo de PS5 suma una expectativa de peso. IGN Latinoamérica cita un reporte de Bonus XP según el cual Intergalactic: The Heretic Prophet, el primer videojuego original de Naughty Dog en la generación de PS5, apuntaría a una ventana de lanzamiento entre finales de septiembre y diciembre de 2027. Atomix publica un cable adicional sobre la posible fecha de salida. La fecha aún no está confirmada oficialmente por Naughty Dog, y los cables no recogen postura oficial del estudio ni de Sony sobre esa ventana. Tampoco se documenta debate comunitario al respecto en los cables. La ventana de lanzamiento, aún no confirmada, marca la expectativa para el catálogo de PS5 en 2027 y deja pendiente una confirmación oficial de fecha.\n\nMientras tanto, la oferta de la semana en PC tiene nombre propio. Alien: Isolation está gratis en Epic Games Store a partir del 28 de diciembre y hasta el 29 de diciembre, como parte de la rotación de regalos de fin de año. IGN Latinoamérica informa de la promoción y presenta el título como el plan ideal antes del estreno de su secuela. 3DJuegos México lo describe como un survival horror aclamado, juego de SEGA que ha enamorado tanto a fans de la película de Ridley Scott como a nuevas generaciones, y lo califica como nuevo clásico del género y objeto de deseo entre la comunidad. Atomix también publica que el juego se pone totalmente gratis en PC por tiempo limitado. Los cables recogen valoración positiva de medios, pero no incluyen postura oficial de Epic Games Store ni de SEGA sobre la oferta, ni posturas críticas de la comunidad documentadas. La oferta es por tiempo limitado, con fechas concretas del 28 y 29 de diciembre, y queda pendiente el estreno de la secuela mencionada por IGN Latinoamérica, sin fecha en los cables.\n\nTres frentes, una misma lógica de industria: la reestructuración corporativa de Xbox, la planificación de lanzamientos de Naughty Dog en PS5 y la rotación de regalos de Epic Games Store coinciden en la misma semana y dibujan el pulso de un sector que se mueve entre la incertidumbre de los grandes conglomerados y la certeza de las promociones por tiempo limitado. La Gaceta Web seguirá estos frentes con la confirmación oficial como criterio editorial.",
+    "narracion_video": "Te lo resumo: Microsoft no venderá Xbox, según un informe citado por Hobbyconsolas. El reporte asegura que la compañía no venderá la marca, aunque no descarta convertirla en una subsidiaria. El mismo informe señala que Project Helix podría presentarse en verano de dos mil veintisiete. El cable no detalla las fuentes primarias del informe ni cifras financieras asociadas. Tampoco recoge una declaración oficial directa de Microsoft. La información proviene únicamente del reporte citado por el medio. El texto no incluye posturas críticas ni de analistas. Se limita a reportar el contenido del informe. El tema conecta con la conversación, sobre el futuro de Xbox y las decisiones corporativas de Microsoft en gaming. Sin embargo, no aparece en las tendencias de búsqueda, en México ni en los cables de pulso social. La posible conversión de Xbox en subsidiaria y la ventana de presentación de Project Helix son los puntos a seguir. El cable no ofrece confirmación oficial ni detalles sobre impacto en usuarios, precios o catálogo. En paralelo, IGN Latinoamérica cita un reporte de Bonus XP según el cual Intergalactic: The Heretic Prophet apuntaría a una ventana de lanzamiento entre finales de septiembre y diciembre de dos mil veintisiete. Es descrito como el primer juego inédito de Naughty Dog en PS5. La fecha aún no está confirmada oficialmente. Además, Alien: Isolation está gratis en Epic Games Store a partir del veintiocho de diciembre. La oferta estará disponible hasta el veintinueve de diciembre. Es un survival horror en primera persona y parte de la rotación de regalos de fin de año. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Microsoft no venderá Xbox según un informe citado por Hobbyconsolas, que no descarta convertirla en subsidiaria y sitúa Project Helix en verano de 2027. El cable no incluye declaración oficial ni cifras financieras. En paralelo, Naughty Dog apuntaría a finales de 2027 para Intergalactic: The Heretic Prophet, y Alien: Isolation está gratis en Epic Games Store del 28 al 29 de diciembre. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Juego gratis del 28 de diciembre en Epic Games Store: descarga Alien Isolation y quédatelo para siempre en tu biblioteca",
+        "url": "https://www.3djuegos.com.mx/survival-horror/juego-gratis-28-diciembre-epic-games-store-descarga-alien-isolation-quedatelo-para-siempre-tu-biblioteca",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: ¿Cómo va el desarrollo de Pokémon Winds & Waves?",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lRkdHMFZuTFBBUVhITFY3SVV6UUlVQU12QTVkVDd0MFRfbUduS3VIb3Q5R2g4VHNOSUJrSGp6b3NBSkY4d3duR2VOZlZZMGVnS0NyZGFQNmVBVnZfQ3o3eF9mdTdibEM3LW4tNGRCOA?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Avengers: Doomsday domina la taquilla con $1.54 mil millones de dólares, pero cae por detrás del ritmo de Spider-Man: Brand New Day",
+        "url": "https://latam.ign.com/avengers-doomsday/115908/avengers-doomsday-domina-la-taquilla-con-154-mil-millones-de-dolares-pero-cae-por-detras-del-ritmo-d",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Hobbyconsolas: Microsoft no venderá Xbox, asegura un nuevo informe, pero no se descarta convertirla en una subsidiaria, mientras Project Helix podría presentarse en verano de 2027",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPNFJCMTRCYjc5aU1HUE5yNkVkVzRuSURYZXBHSUNObmtyWFJQUjBGdDdwZjlURm05ZHFMRzJSbENZcUI2Q2g3Z3lwWFk1X3FJMnJRQUt6YjVJc0drbEczd25welRrWnl1T1FmTEE5OWlzbVY4aEtsdnU0V2tBbGw2V0NkV0RGdzZ0dzM4cmxWU1ctVi1fQlIyTjE2WjBjNVZHM2lnMGlWUEhwa2tjNk85MGpVbTVweUJWaVJFblVwWnFEWVpMV1lnR1ZSMG1HWTh5bkswYi1ranNUSTlpc1g5bE1FZFVFSUEwNHRsMVZnSHhHdHhZbkdDUzY0bFh0bjBTUEw2dU5rYWpUdVlzT2NqRkZ2dllyTzFOYTlSVW56ajQ1TmhhRlJuTzlvSUhPUS04UEJn?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: El 2027 será el año de Naruto: llegará un nuevo videojuego gratuito para celulares que retomará uno de los mejores aspectos del manga",
+        "url": "https://www.3djuegos.com.mx/celulares/2027-sera-ano-naruto-llegara-nuevo-videojuego-gratuito-para-celulares-que-retomara-uno-mejores-aspectos-manga",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Las películas más importantes que estrenarán en el 2027",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJV3BhWldyVFQzemxIZGdranp0cWFBVy1maUhjMDU3UlFWVEhoRW1mbGF5Q3E3NlM2eXk2RW1TU25pWW5ucVYxMVdFUjhVYnJBTE02MG5qWVd1d184aGpCRl9BNmFJNlE5SExldHBReFlqYlpCenNlTkcySVV5dw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Naughty Dog apuntaría a finales de 2027 para lanzar Intergalactic: The Heretic Prophet",
+        "url": "https://latam.ign.com/intergalactic-the-heretic-prophets/115909/naughty-dog-intergalactic-the-heretic-prophet-lanzamiento-2027",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: El ASUS ROG Xbox Ally X20 Bundle es una consola que no olvida las bases del Game Boy cuando se crearon las portátiles",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQnJtRDEteU1CNy1oMDhMa2prYXNSM1JhTGhPRldpNWRfRXBaZTZsSGJaZUp1SlVZN0JsMWtIOG1jcjc3SG1VVmNfak02NC1MUE1PMXRCSzF2aDkyMDZBWWJBVk05ZUR3cmtLbmQ2MGR1V0d3X3hSMTh2cEVqVXNicHM5WFVMZ9IBkwFBVV95cUxQUXpKWDBqLWRhSHBKQWFYdmZ0U2YxeERyRVhVNlhSSXp2RnpGZVFfNTZjOVVBVWdtdWRDalpXRUNxelNUZGZBa2dVUTM3Q2Z2dUVkc01RYVRBMHQxb1MyMXpteVJTNGJzNzAtM2RTWjZxcXRuQjcwQTFiV0UtWllBX0djSEI5S0FmSjc4UU52N3BOVDA?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Con el debut de la serie de Harry Potter, Hogwarts Legacy estrena mod que añade multijugador con más de 1,000 jugadores, PvP, y chat de proximidad",
+        "url": "https://www.3djuegos.com.mx/sandbox/debut-serie-harry-potter-hogwarts-legacy-estrena-mod-que-anade-multijugador-1-000-jugadores-pvp-chat-proximidad",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Alien: Isolation se pone totalmente gratis en PC por tiempo limitado",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2VnanRFQnZ4V3NXelg2STJFWTlSY2owVnlCdzRNeW9ZY2c4Z2RkUzlQSFJnTWJteS1RMmQyWGxfdG1rc29jQUo3cGhoQ3ZXU1J3c2o2cjVnV01SMUFxV1pYcnA1aFFLRmxINHRabWx5R2VnV3ItWEltc0dlWkRwbURDaE8wWDNjbWFXOHJn?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Alien: Isolation está gratis en la Epic Games Store por tiempo limitado",
+        "url": "https://latam.ign.com/alien-isolation/115907/alien-isolation-esta-gratis-en-la-epic-games-store-por-tiempo-limitado",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "PlayStation.Blog LATAM: Cómo los videojuegos independientes modernos están canalizando la era de la PlayStation original",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRlBtcWFiU2twX203dWY3MC1WeHY2d25aT2UxVEx4V2czRTRRQUZVSmRMNUxqdmpHa2wzcXZvVlQzVzhvY00xNzJNcHJTaVJuXzFzZFpFLUhob1h0X0w2Q0lXNENub1VlbnlmTTd4OGY5S2NsQVdvYTVLU0Z0WkNXRjZvRHRGN2hTUVc5ZDZJTjI3U18xNkZLWGVpMGNqMU5XUTFTQ3NnUFVFMTNkcTdZaEVmSGlJbS05MF9DR1lJX3lRNE5QUklDczB1UElxNHgyZjFRS3B4anR2c1E?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Los creadores de ChatGPT hicieron dos juegos gratis en tiempo récord, y dejaron a Epic Games impresionado: “El desarrollo nunca volverá a ser igual”",
+        "url": "https://www.3djuegos.com.mx/industria/creadores-chatgpt-hicieron-dos-juegos-gratis-tiempo-record-dejaron-a-epic-games-impresionado-desarrollo-nunca-volvera-a-ser-igual",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Revelan cuál podría ser la fecha de salida de Intergalactic: The Heretic Prophet",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTUs1UWdzMDdEc001dDg2bVptX2NMcXJhTmJkUDRUMUdHQlBSQzdhaURfVWFlaWdSb1hJVkVpa1kyVzZoVW8yWVRTVTZHek5LNG5nVV9JSW9oUjM1eHlsZHVISnJEeWpmMWRRMGRXTGFGVTR1ZGZHanJFYTF5Ui1RNmpCZXJLYldieGdSZkVmaUcyS0JIbmJwSzY5Z2hkUQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=r7vYMx_peeE"
+  },
+  {
     "id": 1798484414779,
     "fecha": "2026-12-28",
     "categoria": "Tecnología",
