@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798570814534,
+    "fecha": "2026-12-29",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Google sufre robo de código Gemini; CFE asigna 46 proyectos renovables y CDMX lidera talento digital",
+    "descripcion": "Google confirma el robo de código de dos modelos Gemini sin detalles sobre el método ni el alcance. En paralelo, la CFE asigna 46 proyectos renovables con inversión de 17 empresas privadas y la CDMX se posiciona como el mayor hub de talento digital de América Latina, mientras las investigaciones por fraude en la capital aumentan 96%.",
+    "narracion": "El robo de código de dos modelos Gemini, confirmado por Expansión, coloca a Google en el centro de una controversia sobre seguridad en inteligencia artificial. El reporte periodístico da cuenta del incidente, pero no especifica la fecha exacta del ataque, el método de intrusión, el alcance del robo ni si hubo exposición de datos de usuarios. Tampoco incluye declaraciones oficiales de la empresa ni posturas de analistas. La ausencia de estos elementos deja abiertas preguntas clave sobre la magnitud del incidente y sus posibles consecuencias para la propiedad intelectual y la seguridad de los modelos de IA.\n\nEl caso se enmarca en un contexto de creciente preocupación por la ciberseguridad en México. MILENIO reporta que las investigaciones por fraude en la Ciudad de México aumentaron 96%, impulsadas por el uso de redes sociales y nuevas tecnologías. Este dato, aunque no constituye una postura sobre el incidente de Google, refleja un pulso social que vincula la desconfianza hacia los servicios digitales con el aumento de fraudes facilitados por tecnología. Para empresas y usuarios que dependen de servicios de inteligencia artificial, el robo de código refuerza la necesidad de ciberseguridad, aunque los cables no aportan información sobre medidas concretas anunciadas por Google.\n\nEn el ámbito energético, la Comisión Federal de Electricidad (CFE) anunció la asignación de 46 proyectos de energía renovable que requerirán inversión de 17 empresas privadas por miles de millones de dólares. El plan, impulsado por el gobierno de Claudia Sheinbaum, busca aumentar la capacidad de generación eléctrica mediante paneles solares y parques eólicos, con una meta equivalente a la generación de nueve reactores nucleares, según Xataka México. El cable no detalla el calendario de ejecución, la ubicación de los proyectos ni el monto exacto de la inversión. Tampoco incluye declaraciones de críticos, analistas, empresas participantes o comunidades afectadas, lo que deja sin contraste la versión oficial del anuncio.\n\nLa asignación de estos proyectos impacta la capacidad energética del país, la inversión privada y la transición energética. Queda por conocer el calendario de ejecución, la ubicación de los proyectos y el detalle de la inversión. Para la audiencia, implica posibles cambios en el suministro eléctrico y en el costo de la energía, pero los cables no aportan datos sobre plazos ni precios. No hay en los cables reacciones sociales específicas sobre este anuncio, ya que el pulso social del Brief se centra en fraudes y ciberseguridad.\n\nEn el terreno del talento digital, El Economista reporta que la Ciudad de México es el mayor hub de talento digital de América Latina. El cable no proporciona cifras adicionales: no hay número de profesionistas, empresas, salarios ni comparación con otras ciudades. El dato se limita a la afirmación del medio, sin declaraciones de autoridades, empresas o analistas que la respalden o cuestionen. Queda por conocer qué instituciones o empresas respaldan la afirmación, qué metodología se usó y qué implicaciones tiene para el empleo y la inversión. Los cables no aportan información sobre políticas públicas ni programas de formación.\n\nEl aumento del 96% en las investigaciones por fraude en la Ciudad de México, reportado por MILENIO, forma parte de la conversación social sobre fraudes y ciberseguridad en México. El Brief menciona reportes de fraudes transformados por IA y redes sociales, pero no hay en los cables detalle sobre el tipo de fraudes, las cifras absolutas ni las autoridades involucradas. El cable de siete24.mx sobre fraudes con IA fue descartado por el Brief por no aportar cifras nuevas verificables. No hay en los cables reacciones de usuarios ni testimonios.\n\nEl aumento de investigaciones por fraude en CdMx refleja una preocupación creciente por la ciberseguridad. Queda por conocer qué tipos de fraude predominan, qué autoridades investigan y qué medidas se implementan. Los cables no aportan información sobre políticas públicas ni prevención.\n\nEn conjunto, estos hechos delinean un panorama donde la seguridad digital, la transición energética y el talento tecnológico se entrelazan. El robo de código a Google plantea riesgos de propiedad intelectual y seguridad en modelos de IA; la asignación de proyectos renovables por la CFE busca transformar la matriz energética con inversión privada; y la CDMX se posiciona como referente regional en talento digital. Sin embargo, la falta de detalles en los cables deja abiertas preguntas sobre el alcance de cada iniciativa y sus implicaciones reales para la audiencia.",
+    "narracion_video": "Te lo resumo: Google sufrió un ciberataque y le robaron código de dos modelos Gemini. El reporte de Expansión confirma el robo, pero no detalla la fecha exacta del incidente ni el método de intrusión. Tampoco incluye declaraciones oficiales de Google ni posturas de analistas. El caso plantea riesgos de propiedad intelectual y seguridad en modelos de inteligencia artificial. Además, conecta con la conversación sobre fraudes en México, donde las investigaciones, en la Ciudad de México aumentaron noventa y seis por ciento según Milenio. Queda por conocer la respuesta de la empresa y si hubo exposición de datos de usuarios. Para empresas y usuarios que dependen de servicios de inteligencia artificial, el incidente refuerza la necesidad de ciberseguridad. En energía, la Comisión Federal de Electricidad asignó cuarenta y seis proyectos renovables con inversión de diecisiete empresas privadas. El plan del gobierno de Claudia Sheinbaum busca generar electricidad equivalente a nueve reactores nucleares mediante paneles solares y parques eólicos. Queda por conocer el calendario de ejecución y la ubicación de los proyectos. Finalmente, la Ciudad de México es el mayor hub de talento digital de América Latina, según El Economista. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Google sufrió un ciberataque y le robaron código de dos modelos Gemini, según Expansión, sin detalles sobre fecha, método o alcance. En paralelo, la CFE asignó 46 proyectos renovables con inversión de 17 empresas privadas, con meta equivalente a nueve reactores nucleares. La CDMX es el mayor hub de talento digital de América Latina, según El Economista, mientras las investigaciones por fraude en la capital aumentaron 96%, reporta MILENIO. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: La vida digital de Cuba pasa entre cortinas de humo y desamparo tras el ataque de EE UU",
+        "url": "https://es.wired.com/articulos/la-vida-digital-de-cuba-tras-el-ataque-de-eeuu",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Millones de negocios esperan su transformación digital",
+        "url": "https://dplnews.com/millones-de-negocios-esperan-su-transformacion-digital/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Google sufre ciberataque y roban código de dos modelos Gemini",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEVSQnpPWHQ4OHRBX2VBMXNEQV8wQWJvSThoU3pxbkMwc0NJWVJua2ZHQjJUQmJIbkQ0OTVsNl8tSHV5TlJKRjdfWC1wVklSdFRzc3ZaS0JuenFSLXRJTVNHZng1aFRhTUE5ZDBxaHBvTlZEVHJKVjNTUXdtVlF2QmVPbjNtN1RGSmh6TmJLcVk1dnhOV1HSAaMBQVVfeXFMTXNOOEdlR2lwdkY4eUJ0Rm9KSDZRaXNMcU44UzFjM0JvdEtYLWw5U21wZDJFUmRFMDktb3Y5WUk0VDV6Q1NUbmlXc01mNHc0SVplZ0dxOW9uY0JJZlBhc3lDTWpLLUxiZFJnM2I4VjBVeUNiUFVmOHhsYkxqNnM4ZlN5VUtLV01KamtibG9RTkI5bWxrdWtoQ1RrMzdQR3B4Tk5Zaw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: El teclado de tu Galaxy puede darte una confirmación cada vez que escribes una letra",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/teclado-tu-galaxy-puede-darte-confirmacion-cada-vez-que-escribes-letra",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: De Sheinbaum a la BBC, la IA fabrica una realidad paralela sobre Cuba",
+        "url": "https://expansion.mx/tecnologia/2026/12/28/inteligencia-artificial-deepfakes-noticias-falsas-cuba",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Los perros tienen cinco tipos de personalidad, y la raza pesa menos de lo que parece.",
+        "url": "https://es.wired.com/articulos/los-perros-tienen-cinco-tipos-de-personalidad-y-la-raza-pesa-menos-de-lo-que-parece",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Perú crea grupo multisectorial para proteger las telecomunicaciones ante El Niño",
+        "url": "https://dplnews.com/peru-crea-grupo-de-trabajo-multisectorial-el-nino/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Economista: La Ciudad de México es el mayor hub de talento digital de América Latina",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkJUM0g2T01fUFkta3hQdHhLUXo4dTJsZjRyN0hiUUd5cHdrR3JBbTlPaDJhWmNwVjBvazJ4QzRrRzJfclBESzNaS2FwSlQ0VHJXbkF4d3JGZHJBZE1COTRtaUJ4Zm5aWHRYbFl4ZEUxYVU4eDh1cTdxNEtfZFE3Qk13b1ZZSk05aUFhbWJqVDFsY2RPUnFFOUtXcDFEaXVERXo5Yl96ZTRkQndZUFZDYlMtcVJVY05HaFo0d0REUdIBxAFBVV95cUxNYUhhbnNDQ0U4UG9ZeUN5QUJCN1F1RjVFV1N0aHBRS01CLTktakp0UXZlZ0l4UnFPRmFwX1BlbFcxNnlDTjNnRDhxaUE1MmZmUTVlSHhMVC16elNxM1gxb0xpVExxbktEWlhfb0dWNEtlQVozTWE2TnlfOUFibVNNUkdjQzFNQnJJUjZkZDJSN3JfTzZtby1BbXU3T0RteGxUdzFrb3h6QXRPZFFBX3psV19VeGFKUnNLdm02R2Z1MlZQRTJy?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: México quiere generar tanta electricidad como nueve reactores nucleares. Lo hará con paneles solares y parques eólicos",
+        "url": "https://www.xataka.com.mx/energia/mexico-quiere-generar-tanta-electricidad-como-nueve-reactores-nucleares-hara-paneles-solares-parques-eolicos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: BMW ve fecha de caducidad para los híbridos enchufables conforme sus eléctricos alcanzan 900 km de autonomía",
+        "url": "https://expansion.mx/empresas/2026/12/28/bmw-electricos-desplazaran-hibridos-enchufables-mexico",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Cómo Corea del Norte ha convertido el robo de criptomonedas en una estrategia de guerra",
+        "url": "https://es.wired.com/articulos/como-corea-del-norte-ha-convertido-el-robo-de-criptomonedas-en-una-estrategia-de-guerra",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Nueva York exige a los Centros de Datos pagar su energía y dar voz a las comunidades",
+        "url": "https://dplnews.com/nueva-york-exige-a-centros-de-datos-pagar-su-energia/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Financiero: IA en las empresas mexicanas: falta capacitación para aprovecharla",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYUQxWWdLV1YwenZsbmwxTjdaWVh5bUpSNklYX0F3VVBJeHZzNTZmYTV5Wjk5SGxIdndZVlRMeDN1ZElDRk1kTW00QzZuM3dfTVdlNV9zeVJQMFpGcWdSMFpXZ25VaDZuaF9ER0x5djFqNXRXNUtlNUpvdUFrc0hpbkx0V2oyTmd1aTB6NnVsdk1qVkNJd3ZVSTU1QlZLTUNYemZjSjdUcXpwVElraThQdm9ZVzJwT1I0djFEbG40eFo4VnlVTmV0RG15QQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Los panaderos coinciden: \"para que el pan dure más, no lo guardes en una bolsa de plástico, sino en una de papel\"",
+        "url": "https://www.xataka.com.mx/home/panaderos-coinciden-pan-dure-no-guardes-bolsa-plastico-sino-papel",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=KDHu-A-OoGU"
+  },
+  {
     "id": 1798567211855,
     "fecha": "2026-12-29",
     "categoria": "Farándula",
