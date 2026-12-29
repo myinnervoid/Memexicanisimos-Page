@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798585212946,
+    "fecha": "2026-12-29",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "eSports 2026: LoL, Mobile Legends y CS dominan; Silent Hill y IA en el radar",
+    "descripcion": "League of Legends, Mobile Legends: Bang Bang y Counter-Strike encabezan los torneos más vistos de 2026, según 3DJuegos México. Konami anticipa una 'segunda y tercera ola' de Silent Hill para 2027 y un estudio revela que casi el 63% de jugadores de Steam ve con negatividad la IA en videojuegos.",
+    "narracion": "Al cierre del calendario 2026, la conversación sobre los eSports volvió a girar en torno a tres nombres: League of Legends, Mobile Legends: Bang Bang y Counter-Strike. Así lo establece el ranking de torneos con mayor audiencia global publicado por 3DJuegos México, un recuento que, según el cable V14, confirma que millones de aficionados se conectaron durante los últimos 12 meses para seguir competiciones de distintas regiones. La nota destaca que la pelea por la atención global está más cerrada que nunca, aunque no ofrece cifras desglosadas por torneo, región o plataforma, ni nombres específicos de las competiciones que integran la lista.\n\nEl documento periodístico, que no incluye declaraciones corporativas, de organizadores, equipos o analistas, deja espacio para una lectura doble. Por un lado, ratifica el peso de tres franquicias que han sabido sostener audiencias masivas en circuitos competitivos. Por otro, evidencia una limitación informativa: sin datos pormenorizados, no es posible determinar cuánto pesa cada título en el total de horas vistas ni cómo se distribuye la audiencia entre regiones. El cable tampoco registra reacciones de jugadores o comunidades mexicanas al ranking, aunque el tema resuena entre comunidades de jugadores y forma parte de la conversación de la sección de Gaming, según el Brief. En términos prácticos, el ranking marca la pauta de qué títulos y circuitos concentran la atención global y plantea para 2027 el reto de seguir de cerca la evolución de sus escenas regionales.\n\nEn paralelo, Konami encendió las alarmas de los seguidores del survival horror. El productor de Silent Hill declaró al especial de fin de año de Famitsu que 2027 será el año de la serie, con una 'segunda y tercera ola' de juegos después del remake de la primera entrega. La declaración, recogida por 3DJuegos México (V8) y titulada por Atomix (V9) como 'Konami habla sobre el futuro de Silent Hill', anticipa una serie de anuncios que el propio productor calificó como 'increíbles'. Desde el remake de Silent Hill 2, la franquicia ha tenido una aceptación considerable de crítica y público, según el cable V8. Sin embargo, no constan en los cables títulos, fechas, plataformas ni detalles de los juegos que integrarán esas olas, ni declaraciones de jugadores, críticos o analistas que contrasten con la visión de Konami. El Brief señala que la declaración anticipa una expansión de la franquicia en 2027 con múltiples proyectos, lo que confirma la apuesta de la compañía por reactivar una de sus IP de survival horror más reconocidas.\n\nEl tercer frente informativo es la inteligencia artificial. Un estudio basado en medio millón de reseñas de Steam reveló que casi el 63% de los jugadores tiene una opinión negativa sobre la IA en los videojuegos, según el Brief y iXBT.games. El dato, que no especifica metodología, fecha de publicación, alcance geográfico ni autores, configura una postura mayoritariamente negativa de los usuarios de la plataforma. En contraste, el cable F2 de Expansión titula 'Tus datos de PlayStation podrán servir para entrenar inteligencia artificial', lo que apunta a una práctica corporativa de uso de datos de jugadores para entrenar IA. Los cables no incluyen declaraciones de Sony, de los autores del estudio ni de jugadores, por lo que el contraste debe leerse como una tensión entre datos verificables y no como un debate documentado con citas. Para la audiencia, el tema implica seguir de cerca las políticas de datos y el debate sobre IA en la industria; para la industria, marca una tensión entre adopción de IA y aceptación de los jugadores.\n\nA los tres temas centrales se suman dos titulares de contexto tecnológico. HardZone publica que transforman una Nintendo Switch 2 en una consola portátil capaz de ejecutar juegos de Steam (F1), mientras que Expansión titula que los datos de PlayStation podrán servir para entrenar inteligencia artificial (F2). Ambos cables aparecen solo con titular y URL, sin resumen detallado, por lo que deben tratarse como hechos verificables pero no desarrollados. No constan posturas detalladas ni reacciones de la comunidad en torno a F1 o F2. El pulso social verificable se limita a la conversación general sobre IA y hardware que el Brief asocia al tema de IA en videojuegos.\n\nEn conjunto, la jornada informativa deja tres frentes abiertos: la consolidación de League of Legends, Mobile Legends: Bang Bang y Counter-Strike en la audiencia global de eSports; la promesa de Konami de un 2027 con múltiples proyectos de Silent Hill; y la brecha entre la percepción negativa de los jugadores de Steam hacia la IA y las prácticas corporativas que apuntan al uso de datos de PlayStation para entrenar inteligencia artificial. La Gaceta Web seguirá estos frentes con los datos disponibles, sin inventar cifras ni atribuir declaraciones que no constan en los cables.",
+    "narracion_video": "Te lo resumo: League of Legends, Mobile Legends y Counter-Strike encabezan los torneos de eSports más vistos de dos mil veintiséis. Al cierre del calendario, el ranking global reveló que millones de aficionados se conectaron durante los últimos doce meses para seguir competiciones de distintas regiones. La nota de tres juegos México destaca que la pelea por la atención global está más cerrada que nunca, sin declaraciones corporativas ni posturas críticas en el cable. El tema conecta con el interés global por los eSports y con la conversación sobre qué franquicias dominan la audiencia. Aunque no aparece en tendencias de búsqueda en México, sí resuena entre comunidades de jugadores. El ranking confirma el peso de estas tres franquicias y marca la pauta de qué títulos concentran la atención. Para la audiencia implica seguir de cerca cómo evolucionan sus escenas regionales en dos mil veintisiete. En paralelo, Konami planea una segunda y tercera ola de juegos de Silent Hill después del remake de la primera entrega. Su productor declaró a Famitsu que dos mil veintisiete será el año de la serie con anuncios increíbles. Desde el remake de Silent Hill dos, la franquicia ha tenido aceptación considerable de crítica y público. Finalmente, un estudio basado en medio millón de reseñas de Steam reveló que casi el sesenta y tres por ciento de los jugadores tiene opinión negativa sobre la inteligencia artificial en videojuegos. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: League of Legends, Mobile Legends: Bang Bang y Counter-Strike encabezan los torneos de eSports más vistos de 2026, según 3DJuegos México, en un panorama donde la pelea por la atención global está más cerrada que nunca. Konami anticipa una 'segunda y tercera ola' de Silent Hill para 2027, con anuncios 'increíbles' según su productor. Un estudio basado en medio millón de reseñas de Steam revela que casi el 63% de los jugadores ve con negatividad la IA en videojuegos. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: Este juego de 2023 es la experiencia definitiva del Universo de Harry Potter: ahora puedes conseguirlo digital en Nintendo Switch con un 90% de descuento",
+        "url": "https://www.3djuegos.com.mx/accion/este-juego-2023-experiencia-definitiva-universo-harry-potter-ahora-puedes-conseguirlo-digital-nintendo-switch-90-descuento",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Dragon Ball FighterZ recibirá nueva actualización",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zZG9xREhtYjlnNnRQbTlYNUxNaHl1TEIzSjBOaG1admMzSFlLdkstYWVIakQyY2FLV3V5bzFCR2tJTEVsYjg0QzlzNWtnTkdPZ0RQS2JsNEV0X2tCNFEyOXoxR1hlQ0xrazZiLTVCUHFRMnliNHc?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: daredevil-born-again-temporada-3-linea-temporal-avengers-doomsday",
+        "url": "https://latam.ign.com/daredevil-born-again/115929/daredevil-born-again-temporada-3-linea-temporal-avengers-doomsday",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Amazon ya tiene la preventa del nuevo juego exclusivo de FromSoftware y Nintendo Switch 2: The Duskbloods",
+        "url": "https://www.xataka.com.mx/seleccion/amazon-tiene-preventa-nuevo-juego-exclusivo-fromsoftware-nintendo-switch-2-the-duskbloods",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Por más obvio que parezca, los jugadores de PC tienen una \"ventaja\" sutil frente a los usuarios de consola: el tiempo de respuesta y los FPS",
+        "url": "https://www.3djuegos.com.mx/pc/obvio-que-parezca-jugadores-pc-tienen-ventaja-sutil-frente-a-usuarios-consola-tiempo-respuesta-fps",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Mencionan cuándo podría estrenarse la secuela de F1",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YNWJfY3hQNUZadmw3MmpDam8yWTJlLXFZRThhaTdmTEl3VTBtN0xSRlgxQ3gxZ3JucVMtUEJzU3JuWWVmTVdoWi1aSWxKWWhCd0FZVFF3X3o1a0JIUmtOQTZ4a3ptT3kwNlFyWnZNRDhYeWd6bWZCYw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Dave Filoni rechaza críticas por \"reciclar\" personajes en Star Wars antes del estreno de Ahsoka T2",
+        "url": "https://latam.ign.com/star-wars-ahsoka-1/115928/star-wars-dave-filoni-personajes-reciclados",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: 2027 va a ser el año de Silent Hill: Konami planea extender el regreso de de la serie con una “segunda y tercera ola” de juegos después del remake de la primera entrega",
+        "url": "https://www.3djuegos.com.mx/survival-horror/2027-va-a-ser-ano-silent-hill-konami-planea-extender-regreso-serie-segunda-tercera-ola-juegos-despues-remake-primera-entrega",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Konami habla sobre el futuro de Silent Hill",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0td1VxZjdQRHdPYVBQTEloLVdvWWpBR0poT01MU2tRRUVKWGNraXgydUlaNEp4aS1IZjZJdHN6VlRpc3F1LXNSQXhlenpKVHJoR1lKQ01fMmNhLW5zSlVYTEZLXzR2cHFZaFlabG9B?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Canon Map: la nueva herramienta de Marvel para evitar contradicciones en el UCM",
+        "url": "https://latam.ign.com/avengers-doomsday/115927/canon-map-la-nueva-herramienta-de-marvel-para-evitar-contradicciones-en-el-ucm",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Rocket League acaba de lanzar uno de los crossovers más raros de toda la historia: el mundo de El Señor de los Anillos ya está en el juego",
+        "url": "https://www.3djuegos.com.mx/accion/rocket-league-acaba-lanzar-uno-crossovers-raros-toda-historia-mundo-senor-anillos-esta-juego",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Juegos nuevos que llegarán a PlayStation 5 en el 2027",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WWmg0em1PTk1OVGlmWUMtMGEycVNHdVQ0YWVPeUVaOUtvUjE5ZGtzNDdiTkZNUjZfbDllb3FGaS00QlRsNHd1UlBKeUwyUkhmU1VGQk56aWZtUmZLS2tWVG5qWHVKRGxQV0syUW8xelZDYlhLaVhMckdLYw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Actor de Cole Young adelanta novedades de Mortal Kombat 3: \"Hay muchos personajes nuevos que quieren incluir\"",
+        "url": "https://latam.ign.com/mortal-kombat-theater/115926/actor-de-cole-young-adelanta-novedades-de-mortal-kombat-3-hay-muchos-personajes-nuevos-que-quieren-i",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Se han revelado cuáles fueron los torneos de eSports más vistos de 2026: League of Legends, Mobile Legends y Counter Strike",
+        "url": "https://www.3djuegos.com.mx/esports/se-han-revelado-cuales-fueron-torneos-esports-vistos-2026-league-of-legends-mobile-legends-counter-strike",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=tY6___lgk6E"
+  },
+  {
     "id": 1798570814534,
     "fecha": "2026-12-29",
     "categoria": "Tecnología",
