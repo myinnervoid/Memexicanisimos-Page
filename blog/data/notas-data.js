@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798653609027,
+    "fecha": "2026-12-30",
+    "categoria": "Farándula",
+    "edicion": "Farándula y Espectáculos",
+    "titulo": "Sony bloquea película de Demon Slayer hecha por fan con IA; festivales y Diana Bracho",
+    "descripcion": "Sony ejerció su facultad de bloqueo contra una película de Demon Slayer creada por un fan con inteligencia artificial, según Google News MX. El cable no detalla fechas, plataformas ni alcance. En paralelo, más de 40 festivales de cine llegan a salas comerciales en México y Diana Bracho filma en su casa con donación de sueldos de Eugenio Caballero y el elenco.",
+    "narracion": "Sony bloqueó una película de Demon Slayer creada por un fan con inteligencia artificial, de acuerdo con un reporte de Google News MX. El cable confirma el hecho, pero no detalla la fecha exacta del bloqueo, la plataforma o plataformas donde se alojaba la obra, el alcance de la medida —países, duración o tipo de bloqueo— ni incluye declaraciones textuales de la empresa. Tampoco recoge posturas de críticos, usuarios o del creador de la película. Sony es titular de los derechos de la franquicia Demon Slayer y, según el reporte, habría ejercido su facultad de bloqueo sobre la obra generada por el fan.\n\nEl caso se inserta en la conversación global sobre derechos de autor, franquicias de anime y el uso de inteligencia artificial para crear contenido derivado. El bloqueo marca un precedente sobre cómo los titulares de derechos pueden actuar contra obras de fans generadas con IA. Sin embargo, con la información disponible no es posible confirmar si habrá acciones legales adicionales, si Sony emitirá un pronunciamiento formal o si el creador responderá públicamente. Estas ausencias se consignan como lagunas documentales y no como indicios de una postura no declarada.\n\nEn un segundo frente, El Universal reporta que más de 40 festivales de cine en México han llegado a la pantalla grande, es decir, a salas comerciales. El fenómeno se describe como festivales que conquistan las salas comerciales. El cable no detalla cifras de taquilla, fechas ni empresas participantes, y no recoge posturas oficiales, empresariales, de críticos ni de usuarios. La llegada de festivales a salas comerciales amplía la exhibición de cine de festivales en el país, pero los datos disponibles no permiten medir el impacto económico ni la respuesta del público.\n\nEn un tercer tema, El Universal informa que Diana Bracho filmó una película en su propia casa y que Eugenio Caballero y el elenco donaron sus sueldos para hacer realidad el proyecto. El cable no detalla el título de la película, la fecha de estreno, la empresa productora ni el presupuesto. Tampoco incluye declaraciones de Diana Bracho o de Eugenio Caballero sobre la donación de sus sueldos. La información confirma el hecho, pero deja abiertas las preguntas sobre las condiciones de producción y el destino comercial del filme.\n\nSobre el pulso social, los cables de 'Lo que habla la gente' no registran conversación específica en torno al bloqueo de Sony, a los festivales en salas comerciales ni a la película de Diana Bracho. El dossier también menciona temas descartados por la regla de 72 horas —como Pablo Lyle, Héctor Suárez Gomís, Rubén Albarrán, Gilda Méndez, Aislinn Derbez y Mauricio Ochmann, o Harry Potter en HBO Max—, pero no se incluyen aquí porque no cuentan con datos duros suficientes para una crónica verificable. La gaceta web se limita a los hechos confirmados y documenta explícitamente lo que falta por confirmar.",
+    "narracion_video": "Te lo resumo: Sony bloqueó una película de Demon Slayer creada por un fan con inteligencia artificial. El cable de Google News México reporta el hecho sin detallar fechas, plataformas ni el alcance del bloqueo. Sony, como titular de los derechos de la franquicia, habría ejercido su facultad de bloqueo sobre la obra generada por el fan. El cable no incluye declaración textual de la empresa. Tampoco recoge posturas de críticos, usuarios o del creador. El debate público sobre derechos de autor y contenido generado por inteligencia artificial no está documentado en la fuente disponible. El caso conecta con la conversación global, sobre franquicias de anime y el uso de inteligencia artificial para crear contenido derivado. El bloqueo marca un precedente sobre cómo los titulares de derechos pueden actuar contra obras de fans generadas con inteligencia artificial. Se desconoce si habrá acciones legales adicionales o declaraciones del creador. En otro tema, más de cuarenta festivales de cine, en México llegaron a la pantalla grande, es decir, a salas comerciales. El Universal reporta que el fenómeno conquista las salas comerciales, aunque no detalla cifras de taquilla, fechas ni empresas participantes. La llegada de festivales a salas comerciales amplía la exhibición de cine de festivales en el país. Finalmente, Diana Bracho filmó una película en su propia casa. Eugenio Caballero y el elenco donaron sus sueldos para hacer realidad el proyecto. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Sony bloqueó una película de Demon Slayer creada por un fan con IA, según Google News MX, sin que el cable detalle fechas, plataformas ni alcance. El Universal reporta que más de 40 festivales de cine llegan a salas comerciales en México y que Diana Bracho filmó en su casa con donación de sueldos de Eugenio Caballero y el elenco. Los cables no recogen posturas de críticos, usuarios ni declaraciones de los implicados. Visita memexicanisimos.com",
+    "personaje": "Dora el Axolote",
+    "personaje_rol": "Crónica de Farándula",
+    "imagen_plantilla": "assets/personajes/plantilla_farandula_dora.jpg",
+    "fuentes": [
+      {
+        "nombre": "El Universal: Festivales de cine conquistan las salas comerciales en México; más de 40 certámenes llegaron a la pantalla grande",
+        "url": "https://www.eluniversal.com.mx/espectaculos/festivales-de-cine-conquistan-las-salas-comerciales-en-mexico-mas-de-40-certamenes-llegaron-a-la-pantalla-grande/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Anahí y Manuel Velasco despiden al cardenal Felipe Arizmendi, quien los casó en Chiapas",
+        "url": "https://www.quien.com/espectaculos/2026/12/30/anahi-y-manuel-velasco-despiden-al-cardenal-felipe-arizmendi-quien-los-caso-en-chiapas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: Sony bloquea película de Demon Slayer creada por un fan con IA",
+        "url": "https://news.google.com/read/CBMinAFBVV95cUxPakR6T0xmajhqMFd4NldoZldtNmwzNWY4QzBOWEVwYmlCR21TWVVpbXFOcUVCSlBTMWIyeDQ1WXRXZnVCc1hvdG9wclFGbjI4ZG9Eb0IwVW1saDZzRDdQeXQ5WFZzZmZhQ04wbFp1eFFsb2hiUjBYVlBsU0M2QU9SQkxqUThRVjc3c1REcUZCWWZGR2pUWWdVekxmalc?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Sheinbaum reconoce a quienes protegen al país",
+        "url": "https://lachispa.mx/sheinbaum-reconoce-a-quienes-protegen-al-pais/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: El Wrapped de la cultura pop: Los momentos que marcaron nuestro 2026",
+        "url": "https://marieclaire.com.mx/momentos-cultura-pop-2026/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=momentos-cultura-pop-2026",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Conciertos en Mérida 2027: esta es la cartelera de artistas",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdW5PYXhzZ1VLdGhydm5yakVueUFZSkN1R3dnUEh2M3Z5NVR3UHdtTTU0eFhZNjE0X2lqWG9oQjFYek02MHc3YURmN1pNYURhR09MV3ZhSTRkVkVtM0NkQXByaUczNTNjRWlEem9Kd3BHM1JwSDhNZGp3cGNGVUxoNzQ0cmZmNjZGQVZ6elVId1F1c2ZVNU1FaDNjX2c4UjBJcWh4bWxOZGc0T2FWR2lSdl9Bal8?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Fernando Colunga pasea en crucero junto a Blanca Soto, la \"Señora Acero\"; disfrutan de un viaje familiar",
+        "url": "https://www.eluniversal.com.mx/espectaculos/fernando-colunga-pasea-en-crucero-junto-a-blanca-soto-la-senora-acero-disfrutan-de-un-viaje-familiar/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Andrea Legarreta celebra que Pablo Lyle salga de prisión y explica qué sigue para el actor",
+        "url": "https://www.quien.com/espectaculos/2026/12/30/andrea-legarreta-celebra-que-pablo-lyle-salga-de-prision-y-explica-que-sigue-para-el-actor",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Google News MX: 'Spider-Man: Un nuevo día' llega a Netflix en versión extendida",
+        "url": "https://news.google.com/read/CBMipwFBVV95cUxPRks0bHFTUDJJa2Y2dzZPX09JTmtvcE85dXB2VHNGVWxTcEpsWE9YYWFvNlNVQllETEJidWVxWjYyYkVBVEZFNk05NzEwM2Y5bk5jVllEc3lIYXVVTm5qYjZvdkJ3V21xVnhjeEFEaDVBY1Zpdmxwc3EyWW5oSDFKT1lzWnBMRUFnY3puOGpXU0MySGNESGJrTEhGUkt4NkZhMG9EMW5tcw?hl=es-419&amp;gl=MX&amp;ceid=MX%3Aes-419",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "La Chispa: Los tres caminos de la gratitud",
+        "url": "https://lachispa.mx/los-tres-caminos-de-la-gratitud/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Marie Claire: Macarena Achaga y Juanpa Zurita protagonizan &#8216;Este no era el plan&#8216;",
+        "url": "https://marieclaire.com.mx/este-no-era-el-plan-pelicula-mexicana/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=este-no-era-el-plan-pelicula-mexicana",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Diario de Yucatán: Los ritmos del mundo se encuentran en una banda",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXV1Njh5d0NkTjVwZ3lUVEZvTDJmbWZtLUpGUlRlbHhsMWZaREhDNmlVT2p6QmNRejVyN0lkdUVHMkRvQzBnVWVoSy1GOVhBbHVKU0NibHp5VzZzQWQ3TVFEajF4Q211eGlOZHJXN3NpVFVzeXZTMXZNcjVSSlRCakNRUnVmeGJyS245WXBlVWppMVNVYnVyNWVqbExXMlFnaGE4Sm1B?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "El Universal: Diana Bracho filma película en su propia casa; Eugenio Caballero y el elenco donaron sus sueldos para hacerla realidad",
+        "url": "https://www.eluniversal.com.mx/espectaculos/diana-bracho-filma-pelicula-en-su-propia-casa-eugenio-caballero-y-el-elenco-donaron-sus-sueldos-para-hacerla-realidad/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Quién: Neymar y Bruna Biancardi anuncian el nacimiento de Mariah, su tercera hija en común",
+        "url": "https://www.quien.com/espectaculos/2026/12/30/neymar-y-bruna-biancardi-anuncian-el-nacimiento-de-mariah-su-tercera-hija-en-comun",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=fPMII0mj43k"
+  },
+  {
     "id": 1798592420672,
     "fecha": "2026-12-29",
     "categoria": "Noticias México",
