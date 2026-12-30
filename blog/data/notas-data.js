@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798657217337,
+    "fecha": "2026-12-30",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "México suspenderá líneas no registradas; supercómputo y PlayStation, en la agenda tech",
+    "descripcion": "El último plazo para registrar líneas celulares vence el 31 de diciembre, en un contexto de fraudes digitales y pagos electrónicos. América Latina enfrenta una brecha de supercómputo y Sony actualiza su política de privacidad para entrenar IA con datos de jugadores.",
+    "narracion": "México se prepara para suspender las líneas de telefonía móvil que no hayan sido registradas antes del 31 de diciembre, de acuerdo con la información difundida por Debate. El cable periodístico confirma la medida y la fecha límite, pero no precisa cuál es la dependencia responsable de ejecutarla ni el mecanismo exacto mediante el cual se aplicará la suspensión. Tampoco detalla el volumen de líneas afectadas ni el número de usuarios que ya completaron el registro. La ausencia de estos datos deja abiertas preguntas operativas clave para millones de usuarios de telefonía móvil en el país.\n\nEl anuncio se produce en un entorno donde el fraude digital ocupa un lugar central en la conversación pública. Un cable de Facebook reporta que las investigaciones por fraudes en la Ciudad de México aumentaron 96%. La cifra, difundida en el pulso social, refleja una preocupación creciente por delitos cometidos a través de medios digitales. En paralelo, el Dossier de Prensa MX documenta la anatomía de los fraudes en WhatsApp en México, un fenómeno que abarca desde stickers virales hasta el secuestro de cuentas. La relación entre el registro de líneas y la contención de estos delitos es sugerida por el contexto, aunque los cables no establecen una conexión operativa explícita.\n\nLa Ley de Pagos Digitales en México aparece como otro marco citado en el pulso social. La legislación regula las transacciones electrónicas y establece obligaciones para los participantes del sistema financiero digital. Sin embargo, los cables no detallan cómo se vincula operativamente con el registro de líneas móviles. La coincidencia temporal entre la fecha límite del registro y la conversación sobre fraudes y pagos digitales sugiere un interés público por la seguridad de las comunicaciones y las transacciones, pero la falta de declaraciones oficiales impide confirmar el alcance de esa relación.\n\nEl pulso social registra que el tema del registro de líneas no registradas es de impacto directo para los usuarios de telefonía móvil. La conversación pública asocia la medida con la seguridad y la prevención de fraudes, aunque no se registran posturas críticas de analistas ni declaraciones de autoridades en los cables disponibles. Queda por verificar el mecanismo de registro, las cifras de líneas afectadas y las consecuencias legales o contractuales para los usuarios que enfrenten la suspensión del servicio después del 31 de diciembre.\n\nEn el ámbito regional, DPL News reporta que América Latina enfrenta una brecha de infraestructura de supercómputo, dependencia de proveedores tecnológicos y falta de inversión en cómputo soberano. El diagnóstico, difundido en las últimas horas, no incluye cifras específicas ni actores identificados, pero enuncia una limitación estructural para la autonomía tecnológica de la región en inteligencia artificial y supercómputo. El tema se vincula con la soberanía digital y con el auge de chips de inteligencia artificial, mencionado en el cable de Mexico Business News sobre la semana tech. La carencia de cómputo soberano limita la capacidad de la región para desarrollar y operar modelos de IA de forma autónoma, lo que a su vez condiciona su posición en la economía digital global. No se registran posturas oficiales ni críticas sobre este tema en los cables disponibles.\n\nFinalmente, Sony actualizó su política de privacidad para contemplar el entrenamiento de modelos de inteligencia artificial con información de sus jugadores de PlayStation, según Expansión. La actualización no ofrece una opción específica para rechazar este uso de los datos de juego. El cable no detalla el alcance de la información que se utilizará ni si la compañía ofrecerá mecanismos de exclusión o configuración de privacidad adicionales. Tampoco se registran declaraciones de Sony ni de críticos o analistas sobre el cambio. La implicación práctica es que los datos de juego de los usuarios podrán ser utilizados para entrenar modelos de IA sin una opción específica de rechazo, lo que plantea interrogantes sobre el consentimiento y el control de la información personal en el ámbito de los videojuegos.\n\nLos tres temas convergen en una agenda tecnológica marcada por la seguridad, la soberanía digital y la privacidad. El registro de líneas móviles en México, la brecha de supercómputo en América Latina y la actualización de privacidad de PlayStation plantean preguntas sobre el control de la infraestructura, la protección de los datos y la capacidad de los Estados y los usuarios para ejercer derechos sobre sus comunicaciones y su información. La Gaceta Web seguirá dando seguimiento a la confirmación de los mecanismos de registro, las cifras de líneas afectadas y las respuestas de las autoridades y las empresas involucradas.",
+    "narracion_video": "Te lo resumo: México suspenderá líneas de celulares que no sean registradas, y el último plazo vence el treinta y uno de diciembre. El cable de Debate informa la medida, pero no detalla la dependencia responsable ni el mecanismo exacto de suspensión. El tema se cruza con el pulso social sobre fraudes en la Ciudad de México, donde las investigaciones aumentaron noventa y seis por ciento según un cable de Facebook. También se vincula con la anatomía de fraudes, en WhatsApp en México y con la Ley de Pagos Digitales. Usuarios con líneas no registradas enfrentarán suspensión del servicio después de la fecha límite. Queda por verificar el mecanismo de registro y las cifras de líneas afectadas. En paralelo, DPL News reporta que América Latina enfrenta una brecha de infraestructura de supercómputo, dependencia de proveedores tecnológicos y falta de inversión en cómputo soberano. Esta carencia limita la autonomía tecnológica de la región en inteligencia artificial y supercómputo, un tema vinculado, con la soberanía digital y el auge de chips de inteligencia artificial. Finalmente, Sony actualizó su política de privacidad, para contemplar el entrenamiento de modelos de inteligencia artificial con información de sus jugadores de PlayStation. No se ofrece una opción específica para rechazar este uso. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: México suspenderá líneas de celular no registradas y el último plazo vence el 31 de diciembre, en un contexto de fraudes digitales y pagos electrónicos. América Latina enfrenta una brecha de supercómputo y dependencia de proveedores, mientras Sony actualiza su política de privacidad para entrenar IA con datos de jugadores de PlayStation sin opción específica de rechazo. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Cuidar de un familiar puede convertirse en un segundo trabajo. La IA promete aliviar esa carga",
+        "url": "https://es.wired.com/articulos/cuidar-de-un-familiar-puede-convertirse-en-un-segundo-trabajo-la-ia-promete-aliviar-esa-carga",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: La brecha de supercómputo amenaza la soberanía tecnológica de América Latina",
+        "url": "https://dplnews.com/brecha-supercomputo-amenaza-soberania-america-latina/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Centro Competencia: CeCo | Las privatizaciones y la evolución en la regulación de las telecomunicaciones en México",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMUdfZU0tRm41ZFR0VE5fSnBCelY5bE5OQTI0SHVXZ1F1d1BmR0kyYjlPeVlXellLS0NMTWl5X2laaVBnM2YtTk4wdlUwQ3pxN0FuSG1lMThhYzZnbDI3RjNNMmRyMklIZXpLUkVENDFtRFdDd3phMENqUGx4NGtLU2p5ZVljWDNJYmd5M0RzSUw5YVZWQ1FwOU5WSV95ZnRmMUlxc01pTHRndkNWN3dPc0QzbzE2UXJaLXc0ZXRnNzQ4UlNmVlU4ME5fSTBJanlBcVVxX0pZWEpHYzd2eHR6V1dVaHFGM25OcG4zRGRtN3owd3F2eWROdUNOTV90VktJdmNybjJ2NGNTSkROdzZMSQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Deja de buscar tus modos favoritos: así puedes personalizar la cámara de tu Samsung Galaxy",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/deja-buscar-tus-modos-favoritos-asi-puedes-personalizar-camara-tu-samsung-galaxy",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: PlayStation podrá utilizar tus datos de juego para entrenar su IA",
+        "url": "https://expansion.mx/tecnologia/2026/12/29/playstation-sony-datos-personales-entrenamiento-ia",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: 9 aplicaciones únicas para probar en el iPhone Duo",
+        "url": "https://es.wired.com/articulos/9-aplicaciones-unicas-para-probar-en-el-iphone-duo",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Estados Unidos busca extender su liderazgo tecnológico y militar hasta el espacio",
+        "url": "https://dplnews.com/estados-unidos-busca-extender-liderazgo-al-espacio/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Dólar supera los 20 pesos; mientras la Fed y Google inquietan a los mercados",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRER6dzE5X1BEaFYwMmRJNHBUSXcxVkZ3VWlyVWdBNFNDQ1VKNTk3YmZoMWZkUFNROGhPVDRtOVlTbS1ydVdiNF9KR190TDBDeUZteVowRGcwRDVQcFM5Uld0Q3ljWXVRLS1vSkNvY1NXVFVSbTRhM2V1cjBDbGIzTUJLTC1POVRhWXfSAZcBQVVfeXFMTXVXODQzLVlFVlQ2dHBQNlVrN0dHTDBTeUV1eDdReVdNS1VpSXU3YWFsUUZ1ZlYweGQ2MWctRnhnM0NGNHJHVmtQcG1rSFV3cEpSd0JDbEhVSWxpaEE4d2ppYV91NFBGNTRJR1pwZ0EyRzN1NnY4cl9ielhzXzFPOHdlcUswYXpUUEZsQzNDUXZPSFBkYUpqMA?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Un tiburón limón apareció frente a unas cámaras submarinas en Panamá: mide casi dos metros",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/tiburon-limon-aparecio-frente-a-unas-camaras-submarinas-panama-mide-casi-dos-metros",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: El tren de Jose Cuervo dejará de operar en 2027",
+        "url": "https://expansion.mx/empresas/2026/12/29/tren-jose-cuervo-express-termina-recorridos-2027",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Científicos crean un robot que usa algas vivas para moverse sin motores ni baterías",
+        "url": "https://es.wired.com/articulos/cientificos-crean-un-robot-que-usa-algas-vivas-para-moverse-sin-motores-ni-baterias",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Paraguay imputa a expresidente y exdirectivos de Conatel por depósito irregular en Ueno Bank",
+        "url": "https://dplnews.com/paraguay-imputa-a-exdirectivos-conatel-por-ueno-bank/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Mexico Business News: Auja. de eléc. y chips IA: Lo que dejó la semana tech",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcEYtSkI0RFFycmFQN3ppRGYzQUt0Y0kzdk9VOFEyaDYtdWxXY1pBUlp2ckR5WUhoZ2lGT0pNYkNGMkNKQ2dOczlOUmVoMTlSbHRKdDhCM1BaUGE0amVtbjRWcFRzaFQwckJOV2xLd2tEY1IxQ3R0dWVyOTZMcTNxdHRicndwVzdGSmlVZm9SenA1Tlc1UGxQWm14OFFOV3Vk?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Pakistán ha instalado tantos paneles solares en sus techos que consiguió bajar la demanda de red eléctrica por debajo de los niveles de 2021",
+        "url": "https://www.xataka.com.mx/energia/pakistan-ha-instalado-paneles-solares-sus-techos-que-consiguio-bajar-demanda-red-electrica-debajo-niveles-2021",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=oB8DzbYoq_E"
+  },
+  {
     "id": 1798653609027,
     "fecha": "2026-12-30",
     "categoria": "Farándula",
