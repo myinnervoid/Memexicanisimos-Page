@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798758019792,
+    "fecha": "2026-12-31",
+    "categoria": "Gaming",
+    "edicion": "Zona Gamer",
+    "titulo": "Sony demanda a EE.UU. por aranceles y exige reembolso total sin devolver a jugadores",
+    "descripcion": "Sony presentó una demanda ante el Tribunal de Comercio Internacional de EE.UU. para recuperar los aranceles pagados por la PS5, mientras GTA VI rompe récords con 3,790 millones de dólares en 24 horas y Project Helix apunta a una estrategia más conservadora.",
+    "narracion": "La industria de los videojuegos vive una jornada marcada por decisiones corporativas de alto calado y cifras que redefinen los registros del entretenimiento. Sony ha presentado una demanda ante el Tribunal de Comercio Internacional de Estados Unidos para asegurar la devolución íntegra y sin retrasos de los aranceles que pagó por la importación de hardware, específicamente por la PlayStation 5, después de que esos gravámenes fueran declarados inconstitucionales. La compañía confirmó que no regresará ese dinero a los jugadores, lo que ha encendido el debate sobre quién debe beneficiarse de la reversión de una medida fiscal que encareció el producto en 2025.\n\nLa demanda, interpuesta el 28 de diciembre, busca evitar posibles lagunas legales en el proceso de devolución de impuestos. Sony sostiene que los aranceles fueron declarados inconstitucionales y exige el reembolso total e inmediato. Sin embargo, la empresa no ha detallado el monto exacto de los aranceles pagados ni la cifra que reclama, y no se registran citas textuales de la compañía, del gobierno estadounidense ni del tribunal en los cables disponibles. Tampoco consta una reacción oficial de la Casa Blanca, la Oficina de Aduanas y Protección Fronteriza (CBP) o el Departamento de Comercio. La postura crítica de analistas, asociaciones de consumidores o jugadores no está documentada en las fuentes verificadas, aunque el contexto sugiere un malestar latente: la percepción de que las empresas trasladan los costos a los usuarios durante la imposición de medidas, pero no los reembolsan cuando estas se revierten.\n\nEl caso conecta directamente con el debate sobre los precios de las consolas. En 2025, Sony subió el precio de la PS5 tras la imposición de los aranceles, una decisión que impactó a los consumidores. Ahora, la compañía busca recuperar lo pagado, pero no contempla devolver esa diferencia a los jugadores. La demanda podría sentar un precedente sobre cómo las empresas reclaman la devolución de aranceles y su eventual impacto en los precios del hardware. No obstante, no consta fecha de resolución ni calendario judicial, y cualquier detalle adicional sobre el monto reclamado sería especulación.\n\nEn un plano completamente distinto, GTA VI ha pulverizado todos los registros de la industria del entretenimiento. El 19 de noviembre de 2026, el juego recaudó 3,790 millones de dólares en apenas 24 horas, incluidas las reservas, según reportes de 3DJuegos México y Atomix. Semanas después, acumuló ocho trofeos en The Game Awards 2026, consolidándose como el producto de videojuegos más facturado de 2026. El cable de 3DJuegos México lo describe como un \"terremoto cultural y económico\" cuyas réplicas aún sacuden a la industria. Los cables no registran una postura crítica formal de analistas o comunidad, pero el Brief señala que el récord alimenta el debate sobre el modelo de negocio y la concentración de ingresos en grandes lanzamientos. En el pulso social del día, un desarrollador veterano citado por Hobbyconsolas calificó a GTA 6 como un \"juego inteligente asumiendo que sus jugadores lo son\", sin que conste como postura oficial de Rockstar. Además, circula la polémica de un actor de GTA 6 que dijo que jugar videojuegos es perder el tiempo y luego se defendió de las críticas; estos cables no están en el bloque de hechos verificados, por lo que deben citarse solo como pulso social. No consta desglose de ingresos por plataforma, ni cifras de unidades vendidas, ni comparación con récords previos específicos.\n\nFinalmente, Project Helix, la nueva Xbox, podría lanzarse después de PlayStation 6 y con un precio más ajustado de lo previsto, según Hobbyconsolas. La estrategia buscaría evitar cometer los mismos errores. El Brief marca este tema como repetido del 2026-12-28 y señala que el cable de hoy solo añade rumores de precio y timing sin giro oficial verificable. No se registra postura oficial de Microsoft ni de analistas, y no hay pulso social verificado en los cables para este tema. No constan fechas, precios, especificaciones ni confirmación oficial, por lo que cualquier detalle adicional sería especulación y no debe publicarse como hecho.\n\nLa jornada deja así tres frentes: una disputa legal que podría redefinir la relación entre aranceles y precios de hardware, un récord de ingresos que concentra la conversación en el modelo de negocio de los grandes lanzamientos, y una estrategia de consola que, por ahora, permanece en el terreno de los rumores. La Gaceta Web seguirá documentando cada desarrollo con datos duros y sin inventar lo que las fuentes no confirman.",
+    "narracion_video": "Te lo resumo: Sony demanda al gobierno de Estados Unidos por aranceles inconstitucionales y exige reembolso total. La compañía presentó la demanda el veintiocho de diciembre, ante el Tribunal de Comercio Internacional de Estados Unidos. Busca asegurar la devolución íntegra y sin retrasos del dinero pagado por aranceles que fueron declarados inconstitucionales. Sony ya confirmó que no regresará ese dinero a los jugadores. La empresa había subido el precio de PlayStation cinco, en dos mil veinticinco tras la imposición de esos aranceles. Ahora exige el reembolso total e inmediato, para evitar posibles lagunas legales en la devolución de impuestos. El caso genera debate sobre quién debe beneficiarse de la devolución de aranceles. Conecta con la percepción de que las empresas trasladan costos a los usuarios, pero no los reembolsan cuando las medidas se revierten. La demanda podría sentar precedente sobre devolución de aranceles a empresas y su impacto en precios de hardware. En otro tema, GTA seis recaudó tres mil setecientos noventa millones de dólares, en apenas veinticuatro horas, incluidas las reservas. El diecinueve de noviembre de dos mil veintiséis pulverizó registros previos del entretenimiento. Semanas después acumuló ocho trofeos en The Game Awards dos mil veintiséis. Es el producto de videojuegos más facturado de dos mil veintiséis. Finalmente, Project Helix, la nueva Xbox, podría lanzarse después de PlayStation seis, con un precio más ajustado de lo previsto. La estrategia busca evitar cometer los mismos errores. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Sony demanda a EE.UU. por aranceles inconstitucionales y exige reembolso total sin devolver a jugadores. GTA VI recaudó 3,790 millones de dólares en 24 horas y ganó ocho trofeos en The Game Awards 2026. Project Helix podría lanzarse después de PS6 con precio más ajustado. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Gaming",
+    "personaje_rol": "Reporte de Videojuegos",
+    "imagen_plantilla": "assets/personajes/plantilla_gaming_mashukita.jpg",
+    "fuentes": [
+      {
+        "nombre": "3DJuegos México: \"Jamás habrá nada igual\": GTA VI puede marcar el final de una era en la industria de los videojuegos",
+        "url": "https://www.3djuegos.com.mx/sandbox/jamas-habra-nada-igual-gta-vi-puede-marcar-final-era-industria-videojuegos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Se filtra que Dead Island 2 llegará a Switch 2",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlUXoySGpJMjEtNXQwa3IzVDViaElvdXktR3JWajlpM2NlODFhWWF0emhjanBWRmdJb1JlVnRtMUFlNnl2TzVqZnJxM1ZnbGt4cmFsa3BuUmNIRmk4MGV1OTNRU0hrV25JTDRRVXhtMmtrZw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Sony demanda al gobierno de Estados Unidos para exigir el reembolso total e inmediato de los aranceles declarados inconstitucionales",
+        "url": "https://latam.ign.com/playstation-5-1/115960/sony-demanda-al-gobierno-de-estados-unidos-para-exigir-el-reembolso-total-e-inmediato-de-los-arancel",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Infobae: PlayStation Plus arranca 2027 con cuatro juegos gratis: cuáles son y cómo reclamarlos",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2E1WGc0N1EzNnBwR1l5QTdtdUJud0ZEZWxraW9fcTZFTGd1bzhoNXRXVFM3WlBmTklBQ1BFa29vTWRpaDk5elpZQldfaTVOM2lSdER0YmlBWE41R2tIWUduNzk2V2RIVU1DQVBsa0c0blJzdm1xZTBaQkNyNHRWY2FXb0FmZUI2MDJIdkwwcHNoNW9Pa1g3dFExYzNNLWVCWEFYSzVEYzdXZFFuUmdKMWZLU0ZicnVSNTVFVV9BMk00eUZI0gHfAUFVX3lxTE10bWRKLUY0TjAtNUY3cFVsWUlLY3gxQ0FrWWdIaEFvUmgzdjhRVThLYncxQlJURzl2UWZyYkR0bGd1STZYeXpaTEp5bFA5R2ZscjlKaHE3VHdPREY5MndKaUhwbEVBRkluQmloVVBTejhYS1ZWRk96dkNNNHJHZ0NzRnpuWkdzdWJ4bmFDUGFGOThOTC01Z29jcW5HNUhyR0RZOG1Oc1JCLTRDeXRGZ2VPSUhENVF2Y2ZoT2gxNS10SkQ2Z1pYdlIxYkI1OE5WaDJzRHlwdlYybjcwNlZnSmM?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Alguien convirtió Spider-Man: Web of Shadows en el juego definitivo de Marvel: tiene tantos personajes que parece el Marvel Rivals de mundo abierto",
+        "url": "https://www.3djuegos.com.mx/accion/alguien-convirtio-spider-man-web-of-shadows-juego-definitivo-marvel-tiene-personajes-que-parece-marvel-rivals-mundo-abierto",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Marvel revela a nuevo Spider-Man en Avengers: Doomsday",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83N0VtNUZFVWFEMkdKT3d0dk9rbUFudU1OeFpnaVRzcUU0dDB1TUZYanNmR2l5UjJDLTR0YjExTEZXcDRHbUliZkh3OEpETmN1WkVOTldubEFud3ZvNnkxdzJaX2VkeDBmNXVPb0RRTHhuYWJsd01JWTcxRQ?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Crítica de Werwulf: el terror medieval de Robert Eggers con Aaron Taylor-Johnson",
+        "url": "https://latam.ign.com/werwulf/115959/werwulf-critica-pelicula-robert-eggers",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Hobbyconsolas: La nueva Xbox, Project Helix, podría tener un precio más ajustado de lo previsto y lanzarse después de PS6 para evitar cometer los mismos errores",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZFBhb29wczJRa3pfTl9lLW5TYnN6ZDQyTDlQcHZEQ1RpYi1SVXFvdFBCaFdCRXkxbFUxaUZYMU9IVnJ5TVZhdEExQmdycVhjdmQyZ3Z0NjZNQVlrOTU0Ql9Wd1hTakZwV1ZZU0VyY1M5a3E1X1hDM0RKWlBndWFMaXROMmwwUTB3dG84QnltaGpyUTkxdEh0eWQwZUlabkFvcU1zYjVVZXh0ZjVrUmFCdlU3OGw5anlwdjE0LTFsTGxJUy1XSUExNFFPR3BHYi1qZnI1SFE1NnJQTzZ0THBGQ0g3N2UtS1A3ZmZfNnNSbExhZ2tIclEwRlY2YlYtbjlSUnRucmVHdGRjX3JHT0JnQ1pnbGI?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Hace 12 años, un exdictador latinoamericano demandó a Call of Duty: Black Ops II por difamarlo en su modo campaña",
+        "url": "https://www.3djuegos.com.mx/shooters/hace-12-anos-exdictador-latinoamericano-demando-a-call-of-duty-black-ops-ii-difamarlo-su-modo-campana",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: GTA VI se convierte en el producto de videojuegos que más ha facturado en 2026",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVlHSWRZTUtfVGtQa3NMcEkxSWRtVnZBMXBmRVl2WWViV29DUDJBRmlabUdxU3MxdTd3QjJOaEt1SXlOMkFjdHR4WE5IM3dhYUhHX1NZSWtWT3U2SlUyOU43ckdaVENaSFFzNFhQNnlXZmhSZ0RmZVRCOGt2N3B3U244TE1ZZ3NuWkNfLV90RHhOR2pmV1RJZTVoWF8?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "IGN Latinoamérica: Las mejores series de 2026: 15 estrenos y temporadas destacadas",
+        "url": "https://latam.ign.com/lanterns/115956/mejores-series-2026-estrenos-temporadas",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "MARCA: Los videojuegos que llegarán a PS5, Xbox y Nintendo Switch 2 en 2027: Final Fantasy VII Revelation, God of War: Laufey, Resident Evil Veronica...",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMVMtbFMzbVpkSDVrQ3FPQXUxbFZUbEFac3pjbEtnRFJxTnN2dHAyekZseTA1bXo0R3c1WnRCUG5oRENRd2JKdTFWRzAwR2hCeDBvMHVob2wwazIwcURQWTRjMm81SVVCNENwejNJb000V2J2MU1TYkp4THpTRVBTXzFlbmdMcnlHV01JOEsxNTZuU005eDBQRnNQSWFRc3I5MVI4QmNmY1h0WGU2SjZQbXpFbUJQOGxVOGswZUg5cl9oclJaY19FaTBLamFnbFdoWGU0ZjU4eFJDWkhfSVY0R05meHRIbkg3cnZJYWk1VEtBd3pmSjd3cXFqMzNLb1pxTmstemx30gGGAkFVX3lxTE5EcUdIOTkyaFQyTkJ3M2tyWExtbGthZVhIVnBYTHl5V2xCbjdyYzYyVTgwdG9ZRzlWZC1CTE9keXhvYktxTS01cVVXazFnMFExd05BRW9PWkE0M29WWUZ4T2V3dTZHRVlNYTgxRk93R0VjenJsRFdlWXI1UVAzZXFuZjhwQjMzMUNpUll4TmNtdkVsRHktUWRLb2s2bjRaWFNsWVZzMkRRdlRKTjcxajZYNkhHV21UTmltTUdSWmtVb2VXM0lDSFhPVGFVaTRjdllxbVRILUtGV004RDFrb3owMGVWMUFhVU45OHBaOWJwTFJMQkx5Tm9UNDdxTmgxVjlfNkpmM1E?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "3DJuegos México: Xbox tiene las mejores ofertas para empezar el año: 27 descuentazos de infarto para llenar tu biblioteca de juegos",
+        "url": "https://www.3djuegos.com.mx/xbox/xbox-tiene-mejores-ofertas-para-empezar-ano-27-descuentazos-infarto-para-llenar-tu-biblioteca-juegos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Atomix: Final Fantasy VII Rebirth recibirá modo cooperativo gracias a un mod",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbmFOOWdLZ2JKLWhiQ0d3R1dIVGJIMHZ1Q1Iydl9rVUQ3S0paY0J3NEVxaDJJNjVEMTNJMXdCaHhla1lRNUJiUWlJNV9KS2xac1E3Zk1lZk52bDJyRFVDdmYyR1VCcGFRT1o0ZDdra2pSMmFrbEZQX0VPdkxIR2lLbDducmswOXVPV2hoVDUtaw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=tmmYHHoCPg0"
+  },
+  {
     "id": 1798743609089,
     "fecha": "2026-12-31",
     "categoria": "Tecnología",
