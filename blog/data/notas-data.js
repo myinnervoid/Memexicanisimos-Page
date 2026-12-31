@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798743609089,
+    "fecha": "2026-12-31",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "Monex fuera del SPEI: pagos digitales en pausa y alertas de ciberseguridad",
+    "descripcion": "Monex continúa desconectado del SPEI y usuarios reportan fallas en transferencias. En paralelo, Expansión advierte sobre iPhones sin actualizar y Yahoo vincula la ampliación del uso de datos personales en México con fallas de ciberseguridad.",
+    "narracion": "La desconexión de Monex del Sistema de Pagos Electrónicos Interbancarios (SPEI) sigue sin una explicación oficial. El cable de sdpnoticias confirma que la institución financiera permanece fuera del sistema operado por el Banco de México, mientras usuarios reportan fallas en transferencias. El reporte no detalla la fecha de inicio de la falla ni la causa técnica de la desconexión. Tampoco incluye declaración de Monex ni del Banco de México sobre la causa o duración del problema. La única postura crítica documentada es la de los usuarios que reportan fallas en transferencias; el cable no recoge postura de analistas.\n\nEl contexto es relevante: El Sol de México señala que el país acelerará la transición a pagos digitales mientras persiste resistencia al efectivo. Una desconexión del SPEI afecta directamente a usuarios y empresas que dependen de transferencias interbancarias. La interrupción de un participante puede impactar la liquidez y la operación de comercios que usan Monex. Queda por confirmar la causa, el alcance y la fecha de restablecimiento del servicio.\n\nEn paralelo, Expansión advierte que usuarios de iPhone no actualizados podrían ser vulnerables a ataques que permiten a hackers acceder a cuentas sin conocer contraseñas. El cable no especifica la versión de iOS afectada ni el número de usuarios en riesgo. La recomendación práctica es actualizar el sistema operativo. No hay declaración de Apple en el cable ni postura de analistas. Queda por confirmar el alcance de la vulnerabilidad y si Apple ha emitido un parche específico.\n\nFinalmente, Yahoo reporta que México amplió el uso de datos personales en 2026 y vincula esa ampliación con fallas de ciberseguridad. El cable no ofrece cifras, instituciones responsables ni detalles de las fallas. No recoge postura oficial ni de críticos o analistas. Queda por confirmar qué instituciones ampliaron el uso de datos personales, qué fallas de ciberseguridad ocurrieron y si hubo afectaciones concretas.\n\nLa conversación sobre pagos digitales en México y la ciberseguridad se entrelaza: una desconexión del SPEI afecta a usuarios y empresas, mientras las advertencias sobre iPhones y datos personales subrayan la necesidad de mantener sistemas actualizados y proteger la información. El pulso social refleja preocupación por la continuidad de las transferencias y la seguridad de las cuentas, aunque los cables no recogen reacciones específicas sobre Monex ni sobre los otros temas. La Gaceta Web seguirá dando seguimiento a las confirmaciones oficiales sobre la causa, el alcance y la fecha de restablecimiento del servicio de Monex, así como a los detalles sobre la vulnerabilidad en iPhone y las fallas de ciberseguridad vinculadas a datos personales en México.",
+    "narracion_video": "Te lo resumo: Monex sigue desconectado del SPEI y usuarios reportan fallas en transferencias. El cable de sdpnoticias confirma que la institución financiera continúa fuera del Sistema de Pagos Electrónicos Interbancarios, operado por el Banco de México. El reporte no detalla la fecha de inicio de la falla ni la causa técnica de la desconexión. Tampoco incluye declaración de Monex ni del Banco de México, sobre la causa o duración del problema. Usuarios reportan fallas en transferencias, y el cable no recoge postura de analistas. El contexto es relevante: El Sol de México señala que el país acelerará la transición a pagos digitales mientras persiste resistencia al efectivo. Una desconexión del SPEI afecta directamente a usuarios y empresas que dependen de transferencias interbancarias. La interrupción de un participante puede impactar la liquidez y la operación de comercios que usan Monex. Queda por confirmar la causa, el alcance y la fecha de restablecimiento del servicio. En paralelo, Expansión advierte que usuarios de iPhone no actualizados podrían ser vulnerables a ataques que permiten a hackers acceder a cuentas sin conocer contraseñas. El cable no especifica la versión de iOS afectada ni el número de usuarios en riesgo. La recomendación práctica es actualizar el sistema operativo. Finalmente, Yahoo reporta que México amplió el uso de datos personales, en dos mil veintiséis, vinculando esa ampliación con fallas de ciberseguridad. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: Monex sigue desconectado del SPEI y usuarios reportan fallas en transferencias. El cable de sdpnoticias no detalla fecha de inicio ni causa técnica, y no hay declaración de Monex ni de Banco de México. En paralelo, Expansión advierte que iPhones sin actualizar podrían ser vulnerables a ataques que permiten acceder a cuentas sin contraseñas. Yahoo reporta que México amplió el uso de datos personales en 2026 y lo vincula con fallas de ciberseguridad. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Un nuevo whisky francés se elabora en enormes huevos de concreto y podría cambiar la industria",
+        "url": "https://es.wired.com/articulos/un-nuevo-whisky-frances-se-elabora-en-enormes-huevos-de-concreto-y-podria-cambiar-la-industria",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Paraguay &#124; MSPBS y Conatel articulan acciones para fortalecer la conectividad en establecimientos de salud pública",
+        "url": "https://dplnews.com/paraguay-mspbs-conatel-articulan-acciones-fortalecer-conectividad-establecimientos-salud-publica/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Yahoo: México amplió el uso de datos personales en 2026 entre fallas de ciberseguridad",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ0wyQjkyVXJJS2Fib3JTR2RXX2xzWVFpSFJhS2tDNkhqZUFublZySG8tbWJ5bmszU1JFeWxlUU95SkZfVzFDR0xwM08yalZoMFNPV1RTMGZpMDhXVnZna3BwVkZ6TzJwaHlHY1pNRjVnVjd5c3V0NHVlRW01SURQQV8xcTM1U09ILVI5dkd2YkVPU0FualVV?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Rosca, chocolate y juguetes: esto tendrán que gastar las familias mexicanas para el Día de Reyes 2027",
+        "url": "https://www.xataka.com.mx/otros-1/rosca-chocolate-juguetes-esto-tendran-que-gastar-familias-mexicanas-para-dia-reyes-2027",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: México cierra 2026 con mejores números, pero sin recuperar la confianza empresarial",
+        "url": "https://expansion.mx/economia/2026/12/30/mexico-recuperacion-economica-confianza-empresarial-coparmex",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: 5 remedios para cuidar tu piel después de una resaca",
+        "url": "https://es.wired.com/articulos/5-remedios-para-cuidar-tu-piel-despues-de-una-resaca",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Paraguay &#124; Mitic cierra el 2026 con avances en servicios digitales, conectividad y formación",
+        "url": "https://dplnews.com/paraguay-mitic-cierra-2026-avances-servicios-digitales-conectividad-formacion/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Mexico Business News: México demuestra la rentabilidad de la IA y debe sostenerla",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0Y0d1kza09tR3RiREJsZTljQnhKNmF6YW0zNXlWdkJmelhycTVWUTZpSTQwRldRSS1tWTBfUW9TQWV2N0taLWVXSzB3T2pnbHd0VmpQcGdyVk9JdURYem5oMDN1YW5hNGIyYlVJMlhtaTl6ZE4xczBudThTZmpXZldTRHRYc0ZsY2tialNBMUtsVFlaQkZHZFFsLVpWTUozMjQxQ2JzUFk3U1NJRkE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: En México importaron bicicletas chinas en 180 pesos. Los aranceles ya cambiaron eso",
+        "url": "https://www.xataka.com.mx/otros-1/mexico-importan-bicicletas-chinas-180-pesos-aranceles-buscan-cambiar-eso",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Pastelería Ideal empezó con un pequeño expendio en plena guerra y hoy esconde un negocio que alimenta al Valle de México",
+        "url": "https://expansion.mx/empresas/2026/12/30/pasteleria-ideal-historia-modelo-negocio-centenario",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Cadillac ESCALADE IQ: la potencia eléctrica toma una nueva dimensión",
+        "url": "https://es.wired.com/articulos/cadillac-escalade-iq-la-potencia-electrica-toma-una-nueva-dimension",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Perú &#124; Culmina instalación de la red de acceso del Proyecto Banda Ancha de Huánuco",
+        "url": "https://dplnews.com/peru-culmina-instalacion-red-acceso-del-proyecto-banda-ancha-huanuco/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "MILENIO: Pagos agénticos: cómo la IA transforma el comercio digital mexicano",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMW1jVERlYkg3ZFBEaENLaGk0VURIdVZMRlNoRGFWV21oOFJ2V0pLU2VlZjI0dnp4YnZINnR2TlNVODVhVUJJN2FHbS1zWW43UmpKSWZDX2pwZFBpN25HVlVGZmFJUFF3aTdaWERKSGVIQTdoclJiaEEzRmpBOUtRQTRB?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: En 1991, el gobierno de Sadam Huseín convirtió la zona de humedales del sur de Irak en un desierto. 35 años después, las lluvias le han devuelto la vida",
+        "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/1991-gobierno-sadam-husein-convirtio-zona-humedales-sur-irak-desierto-35-anos-despues-lluvias-le-han-devuelto-vida",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=VwkXc5j9VK8"
+  },
+  {
     "id": 1798740010256,
     "fecha": "2026-12-31",
     "categoria": "Farándula",
