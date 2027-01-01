@@ -1,5 +1,93 @@
 window.MEMEX_NOTAS = [
   {
+    "id": 1798830014154,
+    "fecha": "2027-01-01",
+    "categoria": "Tecnología",
+    "edicion": "Búnker Tecnológico",
+    "titulo": "México someterá a prueba su ciberseguridad electoral y de pagos en 2027",
+    "descripcion": "El cable de Yahoo anticipa que México pondrá a prueba su ciberseguridad en elecciones y pagos digitales para 2027, sin dependencias ni calendario público. En paralelo, Xataka México reporta dos cambios para ese año: reducir la jornada laboral y depender menos del efectivo, con costos que superarían el medio millón de pesos para algunas empresas. Samsung pasaría del 34% al 40% de ingresos en memorias HBM para IA.",
+    "narracion": "México pondrá a prueba su ciberseguridad en dos frentes críticos para 2027: los procesos electorales y los pagos digitales, según un cable de Yahoo que no detalla dependencias responsables, calendario de pruebas ni presupuesto asignado. La advertencia coincide con una conversación pública que vincula integridad del voto, seguridad del dinero y desinformación digital, y con una serie de publicaciones que abordan fraudes, economía digital y videos falsos generados con inteligencia artificial.\n\nEl cable de Yahoo, difundido sin citas de autoridades ni de empresas, se limita a señalar que el país someterá a revisión ambos frentes. No se identifican posturas críticas formales en el documento. En la mesa de cables de hoy, Siete24 publica una guía sobre cómo evitar fraudes digitales y proteger el dinero familiar; N+ analiza los retos que México enfrenta en 2027 en materia de economía digital; Expansión publica una guía para detectar videos falsos hechos con IA en WhatsApp, y La Crónica de Hoy informa que el IECM capacita a personal para atender a víctimas de violencia política de género. La combinación de elecciones y pagos digitales toca dos preocupaciones ciudadanas centrales: la integridad del voto y la seguridad del dinero. La tendencia de búsqueda 'contingencia hoy' en México no está directamente vinculada al cable.\n\nSi las pruebas de ciberseguridad se traducen en auditorías, simulacros o nuevas regulaciones, podrían afectar a bancos, fintech, operadores de telecomunicaciones y autoridades electorales. Para la audiencia, implica estar atenta a posibles cambios en los protocolos de pago digital y en la protección de datos durante los comicios. Queda por confirmar qué dependencias liderarán las pruebas, cuáles serán los plazos y si habrá sanciones o incentivos para las empresas que no cumplan.\n\nEn paralelo, Xataka México reporta que México tiene dos grandes cambios para 2027: la reducción progresiva de la jornada laboral y la implementación de nuevas disposiciones para depender cada vez menos del efectivo. El cable cita un reporte de Banco Covalto, retomado por Axis Negocios, según el cual la reducción de la jornada y las nuevas disposiciones podrían representar un desafío financiero para las empresas, con costos que en algunos casos superarían el medio millón de pesos. No se especifican en el cable los montos exactos por empresa ni el detalle de las disposiciones sobre efectivo. El cable no cita declaraciones de autoridades ni de empresas; la versión empresarial se limita al reporte de Banco Covalto retomado por Axis Negocios sobre el desafío financiero. No se identifican posturas críticas formales en el cable.\n\nEl tema se relaciona con la conversación sobre economía digital y retos para México en 2027 (N+) y con la preocupación por fraudes digitales y protección del dinero familiar (Siete24). No hay una tendencia de búsqueda directamente vinculada. Las empresas tendrán que ajustar costos laborales y adaptar sus sistemas de cobro y pago para operar con menos efectivo. Para los trabajadores, la reducción de la jornada podría mejorar condiciones laborales, pero para las empresas implica inversión en tecnología, capacitación y cumplimiento normativo. Queda por confirmar el alcance exacto de las disposiciones sobre efectivo y si habrá apoyos o plazos diferenciados para pequeñas y medianas empresas.\n\nEn el terreno de los semiconductores, Xataka México reporta que Samsung se convertiría en el mayor proveedor de chips de memoria HBM en 2027, según un informe de TrendForce citado por ZDNet Corea. La cuota de ingresos de Samsung en HBM es actualmente del 34%, con una proyección de aumento al 40% en 2027. Counterpoint Research también es mencionado en el cable, aunque no se detallan sus cifras específicas en el extracto disponible. Samsung ya domina áreas clave como la DRAM. El cable no cita declaraciones de autoridades ni de empresas; la proyección proviene de TrendForce y Counterpoint Research. No se identifican posturas críticas formales en el cable. El tema se relaciona con la conversación sobre economía digital y retos para México en 2027 (N+) y con el impacto de la IA y el 5G en la batería de los celulares (Debate). No hay una tendencia de búsqueda directamente vinculada. El cambio de liderazgo en memorias HBM para IA podría afectar la cadena de suministro de chips y la disponibilidad de hardware para centros de datos e inteligencia artificial. Queda por confirmar el detalle de las cifras de Counterpoint Research y el impacto específico en México.\n\nEl contexto tecnológico del día incluye otros cables complementarios. WIRED en Español publica un análisis sobre el miedo a que la IA nos trate como hemos tratado al mundo (V1) y otro sobre terapeutas de pareja que creen que la IA puede ayudar a resolver crisis (V6). DPL News informa que la FCC autorizó a Starcloud desplegar un centro de datos en el espacio (V2). DPL News reporta que usuarios de telefonía móvil en Perú consumieron en promedio 26.70 GB al mes en el tercer trimestre de 2026 (V7). Ciencia UANL aborda alfabetización digital y cuidado regenerativo con IA en México (V8). Expansión informa que Trump firmó una ley que prohíbe autos chinos en EU hasta 2042 (V10). DPL News reporta avances en modernización de redes de telecomunicaciones en Colombia (V12). Xataka México informa que la CFE trae de regreso las cabinas telefónicas a México con una gran diferencia (V13). Xataka México publica una entrevista a David Canales sobre contratación de personas mayores de 40 o 50 años (V14). En México, las personas de 50 años y más representan el 13.54% del total de la población desocupada, según datos del INEGI del tercer trimestre de 2026 citados por Xataka México (V14). WIRED en Español (V1) plantea el miedo a que una superinteligencia considere prescindible a la humanidad, mientras que WIRED en Español (V6) recoge la postura de terapeutas que creen que la IA puede ayudar en crisis de pareja, aunque el tema sigue siendo objeto de controversia. Expansión (V10) reporta que legisladores de ambos partidos defienden la protección de la industria automotriz estadounidense. No se identifican posturas críticas formales en el cable.",
+    "narracion_video": "Te lo resumo: México pondrá a prueba su ciberseguridad, en las elecciones y los pagos digitales de dos mil veintisiete. El cable de Yahoo adelanta que el país someterá a revisión dos frentes críticos para la economía digital. No se detallan dependencias responsables ni calendario de pruebas, pero la conversación pública ya gira en torno a la seguridad de las transacciones. En la mesa de cables, Siete24 publica una guía, para evitar fraudes digitales y proteger el dinero familiar. N+ analiza los retos de la economía digital para dos mil veintisiete. La combinación toca dos preocupaciones ciudadanas centrales: la integridad del voto y la seguridad del dinero. Si las pruebas derivan en auditorías o nuevas regulaciones, afectarían a bancos, fintech, operadores de telecomunicaciones y autoridades electorales. Queda por confirmar qué dependencias liderarán las pruebas y si habrá sanciones, para las empresas que no cumplan. En paralelo, Xataka México reporta dos cambios, para dos mil veintisiete: reducir la jornada laboral y depender cada vez menos del efectivo. Un reporte de Banco Covalto, retomado por Axis Negocios, señala que, para algunas empresas el cambio podría costar más de medio millón de pesos. Las empresas tendrán que ajustar costos laborales y adaptar sus sistemas de cobro. Finalmente, Samsung se convertiría en el mayor proveedor de chips de memoria HBM, en dos mil veintisiete, según TrendForce citado por ZDNet Corea. Su cuota de ingresos en HBM pasaría del treinta y cuatro por ciento al cuarenta por ciento. Visita memexicanisimos.com",
+    "narracion_corta": "Te lo resumo: México pondrá a prueba su ciberseguridad en elecciones y pagos digitales para 2027, según Yahoo, sin dependencias ni calendario público. En paralelo, Xataka México reporta reducción de jornada y menos efectivo para 2027, con costos que superarían el medio millón de pesos para algunas empresas, según Banco Covalto. Samsung pasaría del 34% al 40% de ingresos en memorias HBM para IA en 2027, según TrendForce. Visita memexicanisimos.com",
+    "personaje": "El Mashukita Hacker",
+    "personaje_rol": "Búnker Tecnológico",
+    "imagen_plantilla": "assets/personajes/plantilla_tecnologia_hacker.jpg",
+    "fuentes": [
+      {
+        "nombre": "WIRED en Español: Tememos que la IA nos trate como nosotros hemos tratado al mundo durante siglos",
+        "url": "https://es.wired.com/articulos/tememos-que-la-ia-nos-trate-como-nosotros-hemos-tratado-al-mundo-durante-siglos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: FCC autoriza a Starcloud desplegar un Centro de Datos en el espacio",
+        "url": "https://dplnews.com/fcc-autoriza-starcloud-centro-de-datos-espacio/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Yahoo: México pondrá a prueba su ciberseguridad en las elecciones y los pagos digitales de 2027",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNVJzZFB3XzNwdHRlaXpOZmppRThueUZNYk13OHY2RXZrS2JyRE85ZnU0Y1NOSTBsbmU5Vzc0VTJUN29HTnZmVDJWR0paY2YwQmdLSkhPRnhraF9xMFVXYUdlQzRJVFdVa1pXRUQ5emc2RzBLek0wUGRKVXE0NEM4Zy1aNVJxRlJCSVJPc09DYlJGSThKcUtndktYWEJldWV0bzlqV2Mzdw?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: México quiere que trabajemos menos y paguemos sin efectivo en 2027. Para algunas empresas, el cambio podría costar más de medio millón de pesos",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/mexico-quiere-que-trabajemos-paguemos-efectivo-2027-para-algunas-empresas-cambio-podria-costar-medio-millon-pesos",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Cualquier auto puede incendiarse, pero apagar uno eléctrico toma más tiempo: un ingeniero explica por qué",
+        "url": "https://expansion.mx/empresas/2026/12/31/cualquier-auto-puede-incendiarse-pero-apagar-uno-electrico-toma-mas-tiempo-un-ingeniero-explica-por-que",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Estos terapeutas de pareja creen que la IA puede ayudar a resolver tu crisis de pareja",
+        "url": "https://es.wired.com/articulos/estos-terapeutas-de-pareja-creen-que-la-ia-puede-ayudar-a-resolver-tu-crisis-de-pareja",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Perú &#124; Usuarios de telefonía móvil consumieron en promedio 26.70 GB al mes en el tercer trimestre de 2026",
+        "url": "https://dplnews.com/peru-usuarios-de-telefonia-movil-consumieron-26-70-gb-mes-tercer-trimestre-2026/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Ciencia UANL: Alfabetización digital y cuidado regenerativo: uso ético de inteligencia artificial en contextos de cuidado en México",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcXYzczRPc2pKRzUtU0dMaC1aYWt4RWw3MUlxOFFJbjE5LVl0aEplR2MzVFZSbU1ueDV5Z25vU3ZyUy1kMEFlVDk4OHRRb0swb2dYdWpjYXk0Tld2em91U3BRS014QTNucnF5WnlyQ3R1MTcyMDc1eHhmUXpacEVjaTJuNlRwSU1TLU00Sl9XR21uRmxhMUxtZkwxaTJsVkUzQUtOTTZ1aEU1ZDRtMjhGQ2dJbWJ3eDMyMDZ3ZHZfMnlWcWxOdHBJdTE2TXJzNXpJMjBzUjhvMmk4X0Z3NkE?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: Las memorias para IA podrían cambiar de líder en 2027: Samsung la gran ganadora",
+        "url": "https://www.xataka.com.mx/territorio-samsung-mexico/memorias-para-ia-podrian-cambiar-lider-2027-samsung-gran-ganadora",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Expansión: Con una firma, Trump le cierra las puertas de EU a los autos chinos hasta 2042 y desata un nuevo choque con Pekín",
+        "url": "https://expansion.mx/empresas/2026/12/31/trump-firma-ley-prohibe-autos-chinos-en-eu-hasta-2042",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "WIRED en Español: Empieza el 2027 con el mejor respaldo: las mejores sillas de oficina para llevar tu home office al siguiente nivel",
+        "url": "https://es.wired.com/galerias/las-mejores-sillas-de-oficina-para-llevar-tu-home-office-al-siguiente-nivel",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "DPL News: Colombia &#124; La CRC identifica avances en la modernización de las redes de telecomunicaciones y define retos para la siguiente etapa regulatoria",
+        "url": "https://dplnews.com/colombia-la-crc-identifica-avances-en-la-modernizacion-de-las-redes-de-telecomunicaciones-y-define-retos-para-la-siguiente-etapa-regulatoria/",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: En plena era del internet, la CFE trae de regreso las cabinas telefónicas a México, pero con una gran diferencia",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS2VwNVE4eHpqQTBPMzd5SWtuZkdGZUl2MFIzRWZDcEpLZnZjSHZuV3lJdzV1bVpSZVV4ZWs0ZlJENkFwWWdxUU1BLUZiOGpLZktCcDlWVDU0dDQzb2NkaGU5S1dBaktFLWZnazE2UHVNODlIN25Ib1JTUmlOYzlRYzRJTlVDNlJPM2l6SW5BUEUzdEZsWHBEQ09iYktUOHNxa05Bd1ZKY0ZQZHdEUndieE00MnVaTzhiam1Ib0g2YmJOVFc1c2fSAcsBQVVfeXFMT1NCV3VtS19WdndvVV9BNk5kRUZibm4xQUdEb3NsUEVWMTUxMEQ1R3ItN0ZFd2o1S3VRUG5GQTgwOS0xWUI5SGxEcDRnMmU4NWZxY0MwSHNQSGVUSGF5Vm5MN08wM3NHTXZKV1BMV2Z0cVhqY0xuRkxwXzJUVDVfY2laWnhVeDdJWXJiTUk1eUhSUGpLUHItS1REbXBrYUxDNHhxemwwdFJDV0VESDJNcFdTS3gyNl9vM2x3TlE1REN1YzRiQ3hBbFpOd3M?oc=5",
+        "tipo": "Insumo Verificado del Día"
+      },
+      {
+        "nombre": "Xataka México: David Canales, empresario: \"Prefiero contratar a una persona mayor de 40 o 50 años para señor o señora de la limpieza porque va a tener más responsabilidad\"",
+        "url": "https://www.xataka.com.mx/empresas-y-economia/david-canales-empresario-prefiero-contratar-a-persona-mayor-40-50-anos-para-senor-senora-limpieza-porque-va-a-tener-responsabilidad",
+        "tipo": "Insumo Verificado del Día"
+      }
+    ],
+    "estado": "publicado",
+    "youtube_url": "https://www.youtube.com/watch?v=G2a5jCpcyKM"
+  },
+  {
     "id": 1798826418020,
     "fecha": "2027-01-01",
     "categoria": "Farándula",
